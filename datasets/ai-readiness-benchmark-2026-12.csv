@@ -1,0 +1,290 @@
+domain,sector,reachable,httpStatus,aiReadinessScore,llmsTxtFound,llmsTxtSizeChars,llmsTxtLinksCount,llmsFullTxtFound,robotsTxtFound,sitemapFound,jsonLdCount,schemaTypes,blockedAiBotsCount,blockedAiBots,allowedAiBotsCount,hasOpenGraph,auditedAt
+auth0.com,Cloud & Security,True,200,100,True,4216,41,True,True,True,1,Organization; WebSite; WebPage; BreadcrumbList; SoftwareApplication,0,,9,True,2026-12-07T17:54:55.084Z
+awaytravel.com,E-commerce & Marketplaces,True,200,100,True,39459,123,True,True,True,3,Organization; WebSite; SiteNavigationElement,0,,9,True,2026-12-07T17:54:57.621Z
+brex.com,B2B SaaS,True,200,100,True,250000,1112,True,True,True,1,Corporation,0,,9,True,2026-12-07T17:54:54.397Z
+casper.com,E-commerce & Marketplaces,True,200,100,True,5666,18,True,True,True,2,BreadcrumbList; Organization,0,,9,True,2026-12-07T17:54:57.453Z
+clerk.com,Cloud & Security,True,200,100,True,6808,58,True,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:55.140Z
+cloudflare.com,AI & DevTools,True,200,100,True,17169,90,True,True,True,3,Organization; WebSite; WebPage,0,,9,True,2026-12-07T17:54:51.548Z
+digitalocean.com,Cloud & Security,True,200,100,True,13123,108,True,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:54:55.074Z
+fly.io,AI & DevTools,True,200,100,True,7666,55,True,True,True,7,Organization; WebSite; SoftwareApplication; Service,0,,9,True,2026-12-07T17:54:51.427Z
+grafana.com,AI & DevTools,True,200,100,True,10505,78,True,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.489Z
+milvus.io,AI & DevTools,True,200,100,True,22135,110,True,True,True,3,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.068Z
+mintlify.com,AI & DevTools,True,200,100,True,6839,43,True,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.140Z
+neon.tech,AI & DevTools,True,200,100,True,31502,203,True,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.576Z
+prisma.io,AI & DevTools,True,200,100,True,38496,216,True,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:52.495Z
+render.com,AI & DevTools,True,200,100,True,32661,299,True,True,True,3,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:51.748Z
+replit.com,AI & DevTools,True,200,100,True,20370,230,True,True,True,1,WebSite,0,,9,True,2026-12-07T17:54:51.801Z
+resend.com,AI & DevTools,True,200,100,True,16510,74,True,True,True,1,Organization; WebSite; SoftwareApplication; WebPage; BreadcrumbList,0,,9,True,2026-12-07T17:54:52.457Z
+supabase.com,AI & DevTools,True,200,100,True,67125,704,True,True,True,4,Organization; WebSite; SoftwareApplication; Service,0,,9,True,2026-12-07T17:54:51.779Z
+timescale.com,Cloud & Security,True,200,100,True,32493,224,True,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:56.940Z
+turso.tech,AI & DevTools,True,200,100,True,12092,40,True,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.302Z
+upstash.com,AI & DevTools,True,200,100,True,8463,56,True,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.338Z
+zapier.com,AI & DevTools,True,200,100,True,16462,106,True,True,True,2,Organization; WebSite; WebPage; SoftwareApplication; FAQPage,0,,9,True,2026-12-07T17:54:52.111Z
+amplitude.com,B2B SaaS,True,200,99,True,9818,99,True,True,True,2,WebPage; SoftwareApplication; VideoObject,1,Bytespider,8,True,2026-12-07T17:54:54.598Z
+modal.com,AI & DevTools,True,200,99,True,32007,392,True,True,True,1,Organization; WebSite,1,Bytespider,8,True,2026-12-07T17:54:52.931Z
+postman.com,AI & DevTools,True,200,99,True,21327,95,True,True,True,1,Organization,1,Bytespider,8,True,2026-12-07T17:54:52.312Z
+keboola.com,"EU, DACH & CZ Tech",True,200,96,True,22181,108,True,True,True,1,Organization; WebSite,4,GPTBot; ClaudeBot; CCBot; Bytespider,5,True,2026-12-07T17:55:04.210Z
+adobe.com,B2B SaaS,True,200,90,True,10481,46,False,True,True,1,WebSite; Organization; Corporation,0,,9,True,2026-12-07T17:54:54.153Z
+adyen.com,"EU, DACH & CZ Tech",True,200,90,True,250000,1145,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:59.773Z
+apify.com,AI & DevTools,True,200,90,True,17570,86,False,True,True,3,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.113Z
+asana.com,B2B SaaS,True,200,90,True,24683,183,False,True,True,1,Organization; WebSite; BreadcrumbList,0,,9,True,2026-12-07T17:54:53.284Z
+brevo.com,B2B SaaS,True,200,90,True,22157,211,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:54.297Z
+clickhouse.com,Cloud & Security,True,200,90,True,7978,59,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:55.879Z
+cohere.com,AI & DevTools,True,200,90,True,4801,61,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.280Z
+convex.dev,AI & DevTools,True,200,90,True,34831,41,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.738Z
+cursor.com,AI & DevTools,True,200,90,True,67196,582,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.424Z
+elastic.co,Cloud & Security,True,200,90,True,14936,196,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:54:55.814Z
+fireworks.ai,AI & DevTools,True,200,90,True,5250,47,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.290Z
+gong.io,B2B SaaS,True,200,90,True,21053,108,False,True,True,1,Organization; SoftwareApplication; WebSite; WebPage,0,,9,True,2026-12-07T17:54:53.863Z
+gooddata.com,"EU, DACH & CZ Tech",True,200,90,True,7738,40,False,True,True,1,Organization; WebSite; WebPage,0,,9,True,2026-12-07T17:55:03.878Z
+hashnode.com,Global Media & Knowledge,True,200,90,True,2007,16,False,True,True,2,WebSite; Organization,0,,9,True,2026-12-07T17:54:59.178Z
+hubspot.com,B2B SaaS,True,200,90,True,35510,232,False,True,True,1,Organization; WebSite; WebPage; Product,0,,9,True,2026-12-07T17:54:53.338Z
+klaviyo.com,B2B SaaS,True,200,90,True,21281,101,False,True,True,1,WebSite; Organization; WebPage; ItemList; FAQPage,0,,9,True,2026-12-07T17:54:53.700Z
+llamaindex.ai,AI & DevTools,True,200,90,True,24162,28,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.990Z
+mistral.ai,AI & DevTools,True,200,90,True,8670,65,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.457Z
+mixpanel.com,B2B SaaS,True,200,90,True,1880,13,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:54.555Z
+mongodb.com,Cloud & Security,True,200,90,True,11095,64,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:55.627Z
+n26.com,"EU, DACH & CZ Tech",True,200,90,True,20097,121,False,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:55:00.060Z
+n8n.io,AI & DevTools,True,200,90,True,1154,4,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.428Z
+netlify.com,AI & DevTools,True,200,90,True,2887,27,False,True,True,1,Organization; WebSite; WebPage; BreadcrumbList; SoftwareApplication,0,,9,True,2026-12-07T17:54:51.632Z
+newrelic.com,Cloud & Security,True,200,90,True,43751,202,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:55.966Z
+notion.so,B2B SaaS,True,200,90,True,6776,48,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.893Z
+pagerduty.com,Cloud & Security,True,200,90,True,22451,98,False,True,True,1,WebPage; WebSite; Organization,0,,9,True,2026-12-07T17:54:56.358Z
+pinecone.io,AI & DevTools,True,200,90,True,31988,219,False,True,True,1,Organization; WebSite; WebApplication,0,,9,True,2026-12-07T17:54:52.054Z
+pipedrive.com,B2B SaaS,True,200,90,True,9115,47,False,True,True,2,Organization; FAQPage,0,,9,True,2026-12-07T17:54:53.695Z
+plaid.com,B2B SaaS,True,200,90,True,250000,1036,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:54.293Z
+planetscale.com,AI & DevTools,True,200,90,True,29412,184,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.737Z
+productboard.com,"EU, DACH & CZ Tech",True,200,90,True,3926,17,False,True,True,2,SiteNavigationElement; WebPage; Organization,0,,9,True,2026-12-07T17:55:02.685Z
+pulumi.com,AI & DevTools,True,200,90,True,25497,136,False,True,True,1,WebPage; Organization; Corporation; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.922Z
+railway.com,AI & DevTools,True,200,90,True,7011,46,False,True,True,4,Organization; WebSite; SoftwareApplication; Service,0,,9,True,2026-12-07T17:54:51.315Z
+ramp.com,B2B SaaS,True,200,90,True,15251,73,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:54.670Z
+redis.io,Cloud & Security,True,200,90,True,46852,199,False,True,True,3,WebPage; Organization; BreadcrumbList,0,,9,True,2026-12-07T17:54:55.676Z
+salesforce.com,B2B SaaS,True,200,90,True,250000,985,False,True,True,1,WebSite,0,,9,True,2026-12-07T17:54:53.206Z
+sentry.io,AI & DevTools,True,200,90,True,93935,510,False,True,True,2,WebPage; Organization,0,,9,True,2026-12-07T17:54:52.771Z
+siemens.com,"EU, DACH & CZ Tech",True,200,90,True,2737,20,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:55:00.331Z
+snyk.io,Cloud & Security,True,200,90,True,23991,107,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:56.407Z
+squarespace.com,B2B SaaS,True,200,90,True,2409,7,False,True,True,3,WebSite; Organization; LocalBusiness,0,,9,True,2026-12-07T17:54:53.843Z
+stripe.com,B2B SaaS,True,200,90,True,69770,307,False,True,True,1,WebSite; Organization,0,,9,True,2026-12-07T17:54:52.789Z
+tally.so,B2B SaaS,True,200,90,True,4316,27,False,True,True,1,Organization; WebSite; SoftwareApplication; ImageObject,0,,9,True,2026-12-07T17:54:53.746Z
+time.com,Global Media & Knowledge,True,200,90,True,716,1,False,True,True,1,Organization; WebPage; BreadcrumbList,0,,9,True,2026-12-07T17:55:02.384Z
+twilio.com,B2B SaaS,True,200,90,True,250000,1120,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:54.307Z
+vercel.com,AI & DevTools,True,200,90,True,15118,114,False,True,True,3,Organization; Service; SoftwareApplication,0,,9,True,2026-12-07T17:54:51.257Z
+weaviate.io,AI & DevTools,True,200,90,True,32832,77,False,True,True,2,SoftwareApplication; ItemList; Organization; WebSite,0,,9,True,2026-12-07T17:54:51.831Z
+calendly.com,B2B SaaS,True,200,89,True,11889,65,False,True,True,1,Organization; WebSite,1,CCBot,8,True,2026-12-07T17:54:53.335Z
+businessinsider.com,Global Media & Knowledge,True,200,86,True,1066,9,False,True,True,2,CollectionPage; WebSite,4,ClaudeBot; anthropic-ai; CCBot; Bytespider,5,True,2026-12-07T17:54:58.501Z
+allbirds.com,E-commerce & Marketplaces,True,200,85,True,5767,19,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.754Z
+brooklinen.com,E-commerce & Marketplaces,True,200,85,True,5710,18,True,True,True,0,,0,,9,True,2026-12-07T17:54:57.185Z
+everlane.com,E-commerce & Marketplaces,True,200,85,True,5767,19,True,True,True,0,,0,,9,True,2026-12-07T17:54:57.164Z
+glossier.com,E-commerce & Marketplaces,True,200,85,True,5694,18,True,True,True,0,,0,,9,True,2026-12-07T17:54:57.005Z
+shopify.com,E-commerce & Marketplaces,True,200,85,True,12638,75,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.178Z
+stytch.com,Cloud & Security,True,200,85,True,98744,353,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.995Z
+substack.com,Global Media & Knowledge,True,200,85,True,19860,78,True,True,True,0,,0,,9,True,2026-12-07T17:54:59.247Z
+github.com,AI & DevTools,True,200,84,True,28650,120,True,True,True,0,,1,Bytespider,8,True,2026-12-07T17:54:51.444Z
+dynatrace.com,Cloud & Security,True,200,80,True,182044,1107,False,True,True,6,WebPage; Organization; BreadcrumbList; VideoObject; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:57.113Z
+fastly.com,Cloud & Security,True,200,80,True,16586,87,False,True,True,2,Organization; Corporation,0,,9,True,2026-12-07T17:54:55.286Z
+greenhouse.io,B2B SaaS,True,200,80,True,20958,1,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:54.917Z
+hetzner.com,Cloud & Security,True,200,80,True,9318,51,False,True,True,1,Organization; WebSite,0,,9,False,2026-12-07T17:54:55.537Z
+kentico.com,"EU, DACH & CZ Tech",True,200,80,True,1100,8,False,True,True,2,BreadcrumbList; Organization,0,,9,True,2026-12-07T17:55:04.480Z
+mailchimp.com,B2B SaaS,True,200,80,True,250000,480,False,True,True,2,Organization; WebSite; Service,0,,9,True,2026-12-07T17:54:53.738Z
+make.com,AI & DevTools,True,200,80,True,14344,70,False,True,True,2,WebPage; WebSite; Organization,0,,9,True,2026-12-07T17:54:52.888Z
+monday.com,B2B SaaS,True,200,80,True,9893,54,False,True,True,1,Organization; SoftwareApplication; WebSite; WebPage,0,,9,True,2026-12-07T17:54:53.311Z
+outreach.io,B2B SaaS,True,200,80,True,13819,94,False,True,True,2,WebPage; Organization,0,,9,True,2026-12-07T17:54:53.847Z
+rippling.com,B2B SaaS,True,200,80,True,22809,62,False,True,True,2,Organization; WebSite; Product,0,,9,True,2026-12-07T17:54:54.561Z
+target.com,E-commerce & Marketplaces,True,200,80,True,6158,54,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:54:56.637Z
+typeform.com,B2B SaaS,True,200,80,True,4720,30,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:53.483Z
+webflow.com,B2B SaaS,True,200,80,True,13258,78,False,True,True,1,Organization; WebSite; SoftwareApplication; WebPage,0,,9,True,2026-12-07T17:54:53.364Z
+loom.com,B2B SaaS,True,200,79,True,908,3,False,True,True,1,Corporation,1,GPTBot,8,True,2026-12-07T17:54:53.261Z
+together.ai,AI & DevTools,True,200,79,True,13146,96,False,True,True,1,Organization; WebSite,1,Google-Extended,8,True,2026-12-07T17:54:51.298Z
+apollo.io,B2B SaaS,True,200,75,True,37810,216,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.749Z
+atlassian.com,B2B SaaS,True,200,75,True,26567,105,True,True,True,0,,0,,9,True,2026-12-07T17:54:53.480Z
+bitwarden.com,Cloud & Security,True,200,75,True,8327,56,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.146Z
+clickup.com,B2B SaaS,True,200,75,True,8833,60,True,True,True,0,,0,,9,True,2026-12-07T17:54:53.135Z
+cockroachlabs.com,Cloud & Security,True,200,75,True,31115,81,False,True,True,0,,0,,9,True,2026-12-07T17:54:57.257Z
+databricks.com,B2B SaaS,True,200,75,True,12810,55,True,True,True,0,,0,,9,True,2026-12-07T17:54:54.206Z
+deel.com,B2B SaaS,True,200,75,True,9440,57,True,True,True,0,,0,,9,False,2026-12-07T17:54:54.569Z
+deepmind.google,AI & DevTools,True,200,75,True,6927,22,True,True,True,0,,0,,9,False,2026-12-07T17:54:51.264Z
+dev.to,Global Media & Knowledge,True,200,75,True,2835,7,False,True,True,0,,0,,9,True,2026-12-07T17:54:58.909Z
+framer.com,B2B SaaS,True,200,75,True,9825,61,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.463Z
+gitbook.com,AI & DevTools,True,200,75,True,15105,113,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.286Z
+gymshark.com,E-commerce & Marketplaces,True,200,75,True,5748,18,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.681Z
+launchdarkly.com,Cloud & Security,True,200,75,True,5013,26,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.982Z
+linear.app,AI & DevTools,True,200,75,True,18313,187,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.535Z
+okta.com,Cloud & Security,True,200,75,True,236877,1576,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.167Z
+paloaltonetworks.com,Cloud & Security,True,200,75,True,17901,115,True,True,True,0,,0,,9,False,2026-12-07T17:54:55.586Z
+posthog.com,AI & DevTools,True,200,75,True,32758,277,True,True,True,0,,0,,9,True,2026-12-07T17:54:52.475Z
+qdrant.tech,AI & DevTools,True,200,75,True,28660,99,True,True,True,0,,0,,9,True,2026-12-07T17:54:51.789Z
+slack.com,B2B SaaS,True,200,75,True,40604,165,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.579Z
+tailscale.com,Cloud & Security,True,200,75,True,415,1,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.243Z
+wiz.io,Cloud & Security,True,200,75,True,11332,47,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.570Z
+workos.com,Cloud & Security,True,200,75,True,7952,51,True,True,True,0,,0,,9,True,2026-12-07T17:54:55.867Z
+zendesk.com,B2B SaaS,True,200,75,True,250000,977,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.950Z
+sap.com,"EU, DACH & CZ Tech",True,200,73,True,9578,87,False,True,True,0,,2,anthropic-ai; Bytespider,7,True,2026-12-07T17:54:59.928Z
+anthropic.com,AI & DevTools,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.431Z
+azure.microsoft.com,Cloud & Security,True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:54:55.469Z
+basecamp.com,B2B SaaS,True,200,65,False,0,0,False,True,True,4,WebPage; WebSite; ItemList; Organization,0,,9,True,2026-12-07T17:54:53.234Z
+bolt.new,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,2,WebApplication; Organization,0,,9,True,2026-12-07T17:55:00.793Z
+box.com,B2B SaaS,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:54.012Z
+celonis.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:59.451Z
+chromadb.com,AI & DevTools,True,200,65,True,572,1,False,True,True,0,,0,,9,False,2026-12-07T17:54:51.866Z
+crowdstrike.com,Cloud & Security,True,200,65,True,3246,16,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.760Z
+datadoghq.com,AI & DevTools,True,200,65,True,250000,1022,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.454Z
+deepl.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,3,Organization; WebSite; ItemList,0,,9,True,2026-12-07T17:54:59.606Z
+docker.com,AI & DevTools,True,200,65,False,0,0,False,True,True,1,Corporation; WebSite; WebPage,0,,9,True,2026-12-07T17:54:52.753Z
+docusign.com,B2B SaaS,True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:54.008Z
+dropbox.com,B2B SaaS,True,200,65,True,250000,975,False,True,True,0,,0,,9,False,2026-12-07T17:54:54.415Z
+engadget.com,Global Media & Knowledge,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:58.721Z
+gitlab.com,AI & DevTools,True,200,65,False,0,0,False,True,True,1,WebSite; WebPage; Organization; Corporation,0,,9,True,2026-12-07T17:54:54.494Z
+hackerone.com,Cloud & Security,True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:55.800Z
+heise.de,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,False,True,16,ItemList; Thing,0,,9,True,2026-12-07T17:55:01.757Z
+ikea.com,E-commerce & Marketplaces,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:56.442Z
+intercom.com,B2B SaaS,True,200,65,True,20572,206,False,True,True,0,,0,,9,False,2026-12-07T17:54:53.308Z
+jetbrains.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:55:00.571Z
+kiwi.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:55:03.820Z
+klarna.com,"EU, DACH & CZ Tech",True,200,65,True,8520,58,False,True,True,0,,0,,9,True,2026-12-07T17:54:59.990Z
+lever.co,B2B SaaS,True,200,65,False,0,0,False,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:54:54.652Z
+mews.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,2,Organization; WebSite; WebPage; FAQPage,0,,9,True,2026-12-07T17:55:02.972Z
+olx.pl,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:55:04.192Z
+otodom.pl,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage; OnlineBusiness; WebSite; FAQPage,0,,9,True,2026-12-07T17:55:03.182Z
+otto.de,E-commerce & Marketplaces,True,200,65,True,14947,102,False,True,True,0,,0,,9,False,2026-12-07T17:54:58.511Z
+ovhcloud.com,Cloud & Security,True,200,65,False,0,0,False,True,True,1,Corporation; WebSite,0,,9,True,2026-12-07T17:54:54.956Z
+readme.com,AI & DevTools,True,200,65,True,61337,199,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.146Z
+redfin.com,E-commerce & Marketplaces,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:57.512Z
+remote.com,B2B SaaS,True,200,65,False,0,0,False,True,True,5,Organization; WebSite; Brand; ImageObject; WebPage; Review; FAQPage,0,,9,True,2026-12-07T17:54:55.114Z
+replicate.com,AI & DevTools,True,200,65,True,3406,2,False,True,True,0,,0,,9,False,2026-12-07T17:54:51.273Z
+rossum.ai,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T17:55:03.617Z
+shoptet.cz,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T17:55:03.889Z
+splunk.com,Cloud & Security,True,200,65,False,0,0,False,True,True,3,Organization; VideoObject,0,,9,True,2026-12-07T17:54:57.026Z
+trello.com,B2B SaaS,True,200,65,True,4477,26,False,True,True,0,,0,,9,False,2026-12-07T17:54:53.084Z
+walmart.com,E-commerce & Marketplaces,True,200,65,False,0,0,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:56.279Z
+wise.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:55:00.565Z
+wix.com,B2B SaaS,True,200,65,True,40917,247,False,True,True,0,,0,,9,False,2026-12-07T17:54:53.618Z
+zoom.us,B2B SaaS,True,200,65,False,0,0,False,True,True,2,Corporation; WebSite; WebPage,0,,9,True,2026-12-07T17:54:54.002Z
+airbnb.com,E-commerce & Marketplaces,True,200,63,False,0,0,False,True,True,1,WebSite,2,GPTBot; ClaudeBot,7,True,2026-12-07T17:54:57.709Z
+fortinet.com,Cloud & Security,True,200,61,False,0,0,False,True,True,2,Organization; WebSite,4,ClaudeBot; anthropic-ai; CCBot; Bytespider,5,True,2026-12-07T17:54:55.856Z
+techcrunch.com,Global Media & Knowledge,True,200,59,False,0,0,False,True,True,1,CollectionPage; BreadcrumbList; WebSite; Organization,5,GPTBot; ClaudeBot; anthropic-ai; CCBot; Bytespider,4,True,2026-12-07T17:54:59.300Z
+arstechnica.com,Global Media & Knowledge,True,200,58,False,0,0,False,True,True,1,WebSite; WebPage; Organization,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T17:54:58.760Z
+idnes.cz,"EU, DACH & CZ Tech",True,200,58,False,0,0,False,True,True,1,NewsMediaOrganization,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; Bytespider,3,True,2026-12-07T17:55:02.983Z
+rohlik.cz,"EU, DACH & CZ Tech",False,403,58,True,2769,11,True,True,True,0,,2,CCBot; Bytespider,7,False,2026-12-07T17:55:01.424Z
+spiegel.de,"EU, DACH & CZ Tech",True,200,57,False,0,0,False,True,True,1,WebPage,7,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; CCBot; Bytespider,2,True,2026-12-07T17:55:00.695Z
+theverge.com,Global Media & Knowledge,True,200,57,False,0,0,False,True,True,2,NewsMediaOrganization; WebSite,7,ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T17:54:58.549Z
+vox.com,Global Media & Knowledge,True,200,57,False,0,0,False,True,True,2,NewsMediaOrganization; WebSite,7,ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T17:54:58.831Z
+zdnet.com,Global Media & Knowledge,True,200,56,False,0,0,False,True,True,1,Organization; WebSite; ImageObject; WebPage; Person; Article,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T17:54:59.581Z
+bbc.com,Global Media & Knowledge,True,200,55,False,0,0,False,True,True,1,WebPage,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:54:58.221Z
+clay.com,B2B SaaS,True,200,55,False,0,0,False,True,True,2,SoftwareApplication; WebSite,0,,9,True,2026-12-07T17:54:54.952Z
+confluent.io,Cloud & Security,True,200,55,False,0,0,False,True,True,2,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:54:55.789Z
+aktualne.cz,"EU, DACH & CZ Tech",True,200,54,False,0,0,False,True,True,1,WebSite; BreadcrumbList,1,GPTBot,8,True,2026-12-07T17:55:02.692Z
+1password.com,Cloud & Security,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.070Z
+airtable.com,B2B SaaS,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.013Z
+aws.amazon.com,Cloud & Security,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.542Z
+bazos.cz,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,False,2,WebSite; Organization,0,,9,True,2026-12-07T17:55:01.851Z
+cloud.google.com,Cloud & Security,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.712Z
+coda.io,B2B SaaS,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.211Z
+huggingface.co,AI & DevTools,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.019Z
+insomnia.rest,AI & DevTools,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.189Z
+lovable.dev,"EU, DACH & CZ Tech",False,403,50,True,4745,45,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.955Z
+lupa.cz,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:02.992Z
+miro.com,B2B SaaS,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.951Z
+novinky.cz,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:03.008Z
+openai.com,AI & DevTools,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.434Z
+pitchbook.com,Global Media & Knowledge,False,403,50,True,4605,16,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.316Z
+producthunt.com,Global Media & Knowledge,False,403,50,True,8954,46,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.196Z
+prusa3d.com,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:04.524Z
+sentinelone.com,Cloud & Security,False,429,50,True,19439,157,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.472Z
+spotify.com,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:00.094Z
+willhaben.at,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:00.974Z
+zalando.de,E-commerce & Marketplaces,True,200,50,True,7258,104,False,True,False,0,,0,,9,False,2026-12-07T17:54:58.745Z
+zillow.com,E-commerce & Marketplaces,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:57.818Z
+g2.com,Global Media & Knowledge,False,403,49,True,4428,28,False,True,True,0,,1,Bytespider,8,False,2026-12-07T17:54:59.320Z
+livesport.cz,"EU, DACH & CZ Tech",True,200,49,False,0,0,False,True,True,0,,1,Bytespider,8,True,2026-12-07T17:55:03.665Z
+vinted.com,E-commerce & Marketplaces,True,200,46,False,0,0,False,True,True,0,,4,GPTBot; ClaudeBot; Google-Extended; CCBot,5,True,2026-12-07T17:54:58.623Z
+sreality.cz,"EU, DACH & CZ Tech",True,200,45,False,0,0,False,True,True,1,WebSite,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:55:01.954Z
+figma.com,B2B SaaS,True,200,44,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:54:53.944Z
+newyorker.com,Global Media & Knowledge,True,200,44,False,0,0,False,True,True,0,,5,ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:55:01.364Z
+wired.com,Global Media & Knowledge,True,200,44,False,0,0,False,True,True,0,,5,ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:54:58.916Z
+activecampaign.com,B2B SaaS,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.016Z
+bugcrowd.com,Cloud & Security,True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.602Z
+faz.net,"EU, DACH & CZ Tech",True,200,40,False,0,0,False,True,False,4,SiteNavigationElement; CollectionPage; ItemList; WebSite,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:55:01.081Z
+groq.com,AI & DevTools,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.165Z
+kubernetes.io,AI & DevTools,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.544Z
+langchain.com,AI & DevTools,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.102Z
+linode.com,Cloud & Security,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:03.582Z
+nike.com,E-commerce & Marketplaces,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:57.445Z
+segment.com,B2B SaaS,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.595Z
+seznam.cz,"EU, DACH & CZ Tech",True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:02.017Z
+vanta.com,Cloud & Security,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.600Z
+wikipedia.org,Global Media & Knowledge,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:59.025Z
+workday.com,B2B SaaS,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.364Z
+ihned.cz,"EU, DACH & CZ Tech",True,200,39,False,0,0,False,True,True,0,,1,GPTBot,8,True,2026-12-07T17:55:03.274Z
+rightmove.co.uk,E-commerce & Marketplaces,True,200,38,False,0,0,False,True,True,0,,2,GPTBot; CCBot,7,False,2026-12-07T17:54:57.712Z
+books.com,"EU, DACH & CZ Tech",True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:05.891Z
+etsy.com,E-commerce & Marketplaces,False,403,35,True,26705,81,False,True,False,0,,0,,9,False,2026-12-07T17:54:56.231Z
+expedia.com,E-commerce & Marketplaces,False,429,35,True,6979,15,False,True,False,0,,0,,9,False,2026-12-07T17:54:57.687Z
+stackblitz.com,AI & DevTools,True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:54:52.016Z
+instacart.com,E-commerce & Marketplaces,True,200,32,False,0,0,False,True,False,1,FAQPage; WebSite,7,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T17:54:58.151Z
+cnn.com,Global Media & Knowledge,True,200,31,False,0,0,False,True,True,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T17:54:59.231Z
+derstandard.at,"EU, DACH & CZ Tech",True,200,31,False,0,0,False,True,True,0,,8,GPTBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,1,False,2026-12-07T17:55:00.879Z
+cnbc.com,Global Media & Knowledge,True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:54:59.169Z
+orf.at,"EU, DACH & CZ Tech",True,200,29,False,0,0,False,True,False,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:55:01.651Z
+amazon.com,E-commerce & Marketplaces,True,200,26,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,1,True,2026-12-07T17:55:01.089Z
+bezrealitky.cz,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:02.227Z
+bitbucket.org,AI & DevTools,True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T17:54:51.816Z
+booking.com,E-commerce & Marketplaces,True,202,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.080Z
+codesandbox.io,AI & DevTools,True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:54:51.843Z
+crunch.cz,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:02.111Z
+docplanner.com,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:04.166Z
+drizzle.team,AI & DevTools,True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:52.724Z
+funda.nl,E-commerce & Marketplaces,True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:58.213Z
+hackernews.com,Global Media & Knowledge,True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T17:54:59.479Z
+hashicorp.com,AI & DevTools,False,429,25,False,0,0,False,False,True,0,,0,,9,False,2026-12-07T17:54:52.919Z
+heureka.cz,"EU, DACH & CZ Tech",False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:55:01.283Z
+immobilienscout24.de,E-commerce & Marketplaces,False,401,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:57.826Z
+jobs.cz,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T17:55:02.208Z
+patagonia.com,E-commerce & Marketplaces,True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.480Z
+perplexity.ai,AI & DevTools,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:51.158Z
+realtor.com,E-commerce & Marketplaces,False,429,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:57.900Z
+revolut.com,"EU, DACH & CZ Tech",False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.838Z
+snowflake.com,B2B SaaS,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.065Z
+stockx.com,E-commerce & Marketplaces,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:58.114Z
+uber.com,E-commerce & Marketplaces,False,406,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:57.290Z
+vultr.com,Cloud & Security,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:54.930Z
+capterra.com,Global Media & Knowledge,False,403,24,False,0,0,False,True,True,0,,1,Bytespider,8,False,2026-12-07T17:54:59.322Z
+axios.com,Global Media & Knowledge,False,403,23,False,0,0,False,True,True,0,,2,CCBot; Bytespider,7,False,2026-12-07T17:54:59.004Z
+trustpilot.com,Global Media & Knowledge,False,403,23,False,0,0,False,True,True,0,,2,anthropic-ai; Bytespider,7,False,2026-12-07T17:54:59.454Z
+medium.com,Global Media & Knowledge,False,403,22,False,0,0,False,True,True,0,,3,GPTBot; ClaudeBot; Bytespider,6,False,2026-12-07T17:54:58.845Z
+apnews.com,Global Media & Knowledge,False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot,4,False,2026-12-07T17:54:58.630Z
+canva.com,B2B SaaS,False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; anthropic-ai; CCBot; Bytespider,4,False,2026-12-07T17:54:54.028Z
+theguardian.com,Global Media & Knowledge,False,403,19,False,0,0,False,True,True,0,,5,ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,4,False,2026-12-07T17:54:58.061Z
+tripadvisor.com,E-commerce & Marketplaces,False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,False,2026-12-07T17:54:57.146Z
+washingtonpost.com,Global Media & Knowledge,False,,19,False,0,0,False,True,True,0,,5,ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,4,False,2026-12-07T17:55:06.869Z
+crunchbase.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:55:00.136Z
+ebay.com,E-commerce & Marketplaces,False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,3,False,2026-12-07T17:54:56.555Z
+forbes.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,3,False,2026-12-07T17:54:58.498Z
+ft.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:54:58.542Z
+theatlantic.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:54:58.819Z
+wsj.com,Global Media & Knowledge,False,401,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:54:58.365Z
+reuters.com,Global Media & Knowledge,False,401,17,False,0,0,False,True,True,0,,7,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,False,2026-12-07T17:54:58.337Z
+bloomberg.com,Global Media & Knowledge,False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:58.300Z
+economist.com,Global Media & Knowledge,False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:58.361Z
+nytimes.com,Global Media & Knowledge,False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:58.216Z
+zeit.de,"EU, DACH & CZ Tech",False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:55:00.352Z
+adidas.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.000Z
+akamai.com,Cloud & Security,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:55.030Z
+allegro.pl,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:58.470Z
+alza.cz,"EU, DACH & CZ Tech",False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:55:01.003Z
+autodesk.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.055Z
+bestbuy.com,E-commerce & Marketplaces,False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:55:14.006Z
+bombas.com,E-commerce & Marketplaces,False,429,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:56.552Z
+doordash.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.625Z
+drata.com,Cloud & Security,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:55.511Z
+freshworks.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.474Z
+gusto.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.404Z
+idealista.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T17:54:57.640Z
+pandadoc.com,B2B SaaS,False,429,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:53.876Z
+personio.de,"EU, DACH & CZ Tech",False,429,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:59.422Z
+pipedream.com,AI & DevTools,False,503,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:52.030Z
+seloger.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T17:54:57.822Z
+servicenow.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.357Z
+stackoverflow.com,Global Media & Knowledge,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:59.071Z
+warbyparker.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:56.686Z
+quora.com,Global Media & Knowledge,False,403,1,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,False,2026-12-07T17:54:59.222Z
+reddit.com,Global Media & Knowledge,False,403,0,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:59.102Z
