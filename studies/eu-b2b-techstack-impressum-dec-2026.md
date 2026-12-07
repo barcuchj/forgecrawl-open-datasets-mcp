@@ -1,49 +1,42 @@
-# European B2B Tech Stack, Impressum & DNS MX Compliance Study — 124 Companies (Dec 2026)
+# European B2B Tech Stack, Impressum & DNS MX Compliance Study — 944 Companies Across 11 Markets (Dec 2026)
 
-> **Live Audit Date:** `2026-12-07` | **Companies Enriched:** `124` (DE, AT, CH, CZ, SK, PL, EU) | **Parallel Runtime:** `85.7s` | **Apify Compute Cost:** `$0.0090` | **Tool:** [`forgecrawl/eu-contact-impressum-enricher`](https://apify.com/forgecrawl/eu-contact-impressum-enricher) (`$0.80/1k` flat per domain, `$0` start)
+> **Live Audit Date:** `2026-12-07` | **Companies Enriched:** `944` | **Impressum Found:** `311 (32.9%)` | **MX-Verified Emails:** `347 (36.8%)` | **Apify Compute Cost:** `$0.2601` | **Tool:** [`forgecrawl/eu-contact-impressum-enricher`](https://apify.com/forgecrawl/eu-contact-impressum-enricher) (`$0.80/1k`)
 
-## Executive Summary
+## 1. Compliance & Contact Discovery by Country
 
-- **Legal Impressum Page Discovered:** **65/124 (52.4%)**
-- **Live DNS MX-Verified Emails Found:** **51/124 (41.1%)**
-- **VAT / IČO Legal Identifiers Extracted:** **17/124 (13.7%)**
-- **LinkedIn Company Profiles Matched:** **60/124 (48.4%)**
-- **Named Managing Directors Extracted:** **7/124 (5.6%)**
+| Country | Domains | Impressum % | MX Emails % | VAT / IČO % |
+|---|---:|---:|---:|---:|
+| **DE** | 180 | **62.8%** | **51.7%** | 26.7% |
+| **CZ** | 113 | **21.2%** | **44.2%** | 31.9% |
+| **PL** | 100 | **11.0%** | **38.0%** | 2.0% |
+| **AT** | 92 | **52.2%** | **39.1%** | 22.8% |
+| **CH** | 92 | **46.7%** | **42.4%** | 15.2% |
+| **FR** | 90 | **37.8%** | **17.8%** | 2.2% |
+| **NL** | 80 | **2.5%** | **27.5%** | 3.8% |
+| **SE** | 60 | **6.7%** | **40.0%** | 1.7% |
+| **UK** | 60 | **28.3%** | **13.3%** | 0.0% |
+| **SK** | 54 | **5.6%** | **27.8%** | 22.2% |
+| **EU** | 23 | **52.2%** | **26.1%** | 4.3% |
 
-## 1. Compliance & Contact Discovery by European Region
+## 2. Top B2B Tech Stack Signatures
 
-| Country / Region | Domains | Impressum Found | Impressum % | MX Emails Found | MX % | VAT/IČO Found | VAT/IČO % |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| **DE** | 40 | 24 | **60.0%** | 19 | **47.5%** | 11 | 27.5% |
-| **CZ** | 23 | 11 | **47.8%** | 9 | **39.1%** | 1 | 4.3% |
-| **EU** | 23 | 12 | **52.2%** | 6 | **26.1%** | 1 | 4.3% |
-| **AT** | 12 | 7 | **58.3%** | 4 | **33.3%** | 3 | 25.0% |
-| **CH** | 12 | 7 | **58.3%** | 7 | **58.3%** | 0 | 0.0% |
-| **PL** | 10 | 3 | **30.0%** | 4 | **40.0%** | 0 | 0.0% |
-| **SK** | 4 | 1 | **25.0%** | 2 | **50.0%** | 1 | 25.0% |
-
-## 2. Most Common B2B Tech Stack Signals Across European Tech Companies
-
-| Technology Signature | Companies Detected | Share |
+| Technology | Companies | Share |
 |---|---:|---:|
-| **Cloudflare** | 41 | **33.1%** |
-| **Next.js** | 29 | **23.4%** |
-| **Vercel** | 14 | **11.3%** |
-| **WordPress** | 11 | **8.9%** |
-| **Nuxt.js** | 10 | **8.1%** |
-| **Google Tag Manager** | 7 | **5.6%** |
-| **Vue.js** | 7 | **5.6%** |
-| **HubSpot** | 7 | **5.6%** |
-| **Webflow** | 6 | **4.8%** |
-| **Magento** | 5 | **4.0%** |
-| **Shopware** | 5 | **4.0%** |
-| **WooCommerce** | 5 | **4.0%** |
-| **React** | 4 | **3.2%** |
-| **Cookiebot** | 4 | **3.2%** |
-| **LinkedIn Insight Tag** | 2 | **1.6%** |
+| **Cloudflare** | 206 | **21.8%** |
+| **Next.js** | 91 | **9.6%** |
+| **WordPress** | 70 | **7.4%** |
+| **Matomo** | 58 | **6.1%** |
+| **Google Analytics 4** | 37 | **3.9%** |
+| **Vue.js** | 29 | **3.1%** |
+| **React** | 26 | **2.8%** |
+| **WooCommerce** | 26 | **2.8%** |
+| **Nuxt.js** | 24 | **2.5%** |
+| **TYPO3** | 22 | **2.3%** |
+| **Vercel** | 18 | **1.9%** |
+| **Meta Pixel** | 18 | **1.9%** |
+| **Cookiebot** | 15 | **1.6%** |
+| **Magento** | 14 | **1.5%** |
+| **Google Tag Manager** | 13 | **1.4%** |
 
-## 3. Open Dataset & Flat-Rate EU Enrichment (Zero Per-Subpage Billing Shock)
-
-- **Full Open CSV (124 rows):** [`datasets/eu-b2b-techstack-impressum-2026-12.csv`](../datasets/eu-b2b-techstack-impressum-2026-12.csv)
-- **Interactive Explorer:** [ForgeCrawl Live Data Dashboard](https://barcuchj.github.io/forgecrawl-open-datasets-mcp/)
-- **Enrich your own domain list:** [`forgecrawl/eu-contact-impressum-enricher`](https://apify.com/forgecrawl/eu-contact-impressum-enricher) (`$0.80 / 1,000 domains` flat — never per-subpage billed).
+- **Full Open CSV (944 rows):** [`datasets/eu-b2b-techstack-impressum-2026-12.csv`](../datasets/eu-b2b-techstack-impressum-2026-12.csv)
+- **Interactive Observatory:** [barcuchj.github.io/forgecrawl-open-datasets-mcp/#b2b](https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#b2b)

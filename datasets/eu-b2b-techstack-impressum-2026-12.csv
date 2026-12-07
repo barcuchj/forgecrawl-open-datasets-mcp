@@ -123,3 +123,823 @@ monzo.com,EU,Monzo | Open a Free Account,True,https://monzo.com/legal/terms-and-
 bolt.eu,EU,Explore Bolt services | The all-in-one mobility app | Bolt,True,https://bolt.eu/en/blog/e-invoicing-company-details/,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/bolt-eu
 vinted.com,EU,,False,,0,0,0,0,,,,
 typeform.com,EU,Form Builder with AI Automation | Typeform,True,https://www.typeform.com/legal,0,1,0,0,,,Cloudflare; Webflow,https://www.linkedin.com/company/typeform-com
+gandi-ns.fr,FR,,False,,0,0,0,0,,,,
+mobile.de,DE,Access Denied,False,,0,0,0,0,,,,
+amazon.fr,FR,,False,,0,0,0,0,,,,
+amazon.de,DE,,False,,0,0,0,0,,,,
+kleinanzeigen.de,DE,,False,,0,0,0,0,,,,
+lemonde.fr,FR,"Le Monde in English – World news, culture and opinion",False,,0,0,0,0,,,,
+bild.de,DE,Aktuelle Nachrichten | BILD.de,True,https://www.bild.de/corporate/site/bild-de/impressum-81395212.bild.html,0,0,0,0,,,Vue.js,
+google.de,DE,Google,False,,0,0,0,0,,,,
+ebay.de,DE,Error Page | eBay,False,,0,0,0,0,,,,
+spiegel.de,DE,DER SPIEGEL | Online-Nachrichten,True,https://www.spiegel.de/impressum/autor-77cf5313-0001-0003-0000-000000001532,1,1,0,1,,,,
+t-online.de,DE,"News & E-Mail bei t-online | Politik, Sport, Unterhaltung & Ratgeber",True,https://www.t-online.de/id_12511434/impressum-von-t-online.html,3,7,1,7,,,Next.js,
+welt.de,DE,"WELT - Aktuelle Nachrichten, News, Hintergründe & Videos",True,https://www.welt.de/services/article7893735/impressum.html,12,29,8,8,DE296826903; ATU67388944,,,
+onet.pl,PL,Onet – Jesteś na bieżąco,False,,0,0,0,0,,,Next.js,
+wp.pl,PL,Wirtualna Polska - Wszystko co ważne - www.wp.pl,False,,0,0,0,0,,,,
+bund.de,DE,Bundesportal | start page,False,,0,0,0,0,,,,
+otto.de,DE,"OTTO - Mode, Möbel & Technik » Zum Online-Shop",True,https://www.otto.de/service/impressum/,5,7,0,1,,,,
+leboncoin.fr,FR,,False,,0,0,0,0,,,,
+n-tv.de,DE,"Nachrichten, aktuelle Schlagzeilen und Videos - n-tv.de",True,https://www.n-tv.de/ntvintern/Impressum-id6405904.html,0,3,0,4,,,Next.js,
+nu.nl,NL,,False,,0,0,0,0,,,,
+kicker.de,DE,,False,,0,0,0,0,,,,
+ad.nl,NL,,False,,0,0,0,0,,,,
+lequipe.fr,FR,Access Denied,False,,0,0,0,0,,,,
+vinted.fr,FR,Vinted,False,,0,0,0,0,,,Cloudflare,
+google.fr,FR,Google,False,,0,0,0,0,,,,
+threema.ch,CH,Threema – Sichere Kommunikation für Privatpersonen und Unternehmen,True,https://threema.com/de/impressum,0,0,0,0,,,,https://linkedin.com/company/threema
+free.fr,FR,,False,,0,0,0,0,,,,
+mediaexpert.pl,PL,,False,,0,0,0,0,,,,
+admin.ch,CH,Welcome to the official website of the Swiss government,True,https://www.admin.ch/en/impressum-en,1,2,2,0,,,Matomo; Nuxt.js,
+focus.de,DE,FOCUS online - Aktuelle Nachrichten,True,https://www.focus.de/intern/impressum/,6,12,0,1,,,,
+actu.fr,FR,Actu : toute l'information locale et nationale en direct,True,https://actu.fr/mentions-legales,0,0,1,0,,,Cloudflare,
+toyhou.se,SE,Toyhouse,False,,0,0,0,0,,,Cloudflare,
+marktplaats.nl,NL,Marktplaats - De plek om nieuwe en tweedehands spullen te kopen en verkopen,False,,0,0,0,0,,,React,
+leroymerlin.fr,FR,,False,,0,0,0,0,,,,
+otomoto.pl,PL,OTOMOTO - nowe i używane samochody i motocykle oraz części samochodowe. Ogłoszenia motoryzacyjne.,False,,0,0,0,0,,,Google Tag Manager; Next.js,
+ladies.de,DE,"Ladies DE | Rotlicht Erotik Portal | Huren, Escort, Sex Clubs, TS",True,https://ladies.de/nojs/impressum,0,0,0,0,,,Cloudflare; WordPress,
+markt.de,DE,Kostenlose Kleinanzeigen in Deutschland | markt.de,True,https://www.markt.de/impressum.htm,4,4,0,1,,,,
+joyclub.de,DE,JOYclub - Lebe deine Lust! ❤,False,,0,0,0,0,,,Cloudflare,
+ouest-france.fr,FR,,False,,0,0,0,0,,,,
+idnes.cz,CZ,iDNES.cz – s námi víte víc,True,https://www.idnes.cz/ucet/podminky-pouzivani,1,1,0,0,,,,
+ioam.de,DE,,False,,0,0,0,0,,,,
+aftonbladet.se,SE,Aftonbladet,False,,5,8,0,0,,,React,https://se.linkedin.com/company/aftonbladet
+novinky.cz,CZ,Novinky.cz - nejčtenější zprávy na českém internetu,True,https://www.novinky.cz/clanek/domaci-zpravy-karlovarsky-kraj-stromy-okousal-bobr-muz-v-karlovych-varech-nahlasil-nelegalni-tezbu-dreva-40612272,0,0,0,0,,,,
+librus.pl,PL,Librus - Systemy informatyczne wspierające edukację,False,,13,23,2,0,,,WordPress,
+your-server.de,DE,404 Not Found,False,,0,0,0,0,,,,
+livescore.cz,CZ,Livescore - soccer results,False,,0,0,0,0,,,Cloudflare,
+nlnetlabs.nl,NL,NLnet Labs - Home,False,,1,1,0,0,,,,https://www.linkedin.com/company/nlnetlabs
+rzone.de,DE,,False,,0,0,0,0,,,,
+flashscore.fr,FR,"Foot en direct, Résultats Foot, Match en Direct Live | Flashscore.fr",True,https://www.flashscore.fr/impressum/,0,1,1,0,CZ2743372295,,,
+filmweb.pl,PL,Filmweb - filmy takie jak Ty!,False,,0,0,0,0,,,Hotjar; Matomo,
+tube8.fr,FR,Vidéos Porno Gratuites et Films de Sexe XXX | Tube8 Français,True,https://www.tube8.fr/information/terms/,3,5,0,0,,,,
+bazos.sk,SK,"Bazos.sk - Inzercia, bazár",False,,1,1,0,0,,65773551,Google Analytics 4,
+hostpoint.ch,CH,"Hostpoint | Domains, Webhosting, Managed Server, E-Mail und mehr!",True,https://www.hostpoint.ch/hostpoint/kontakt-agb.html,4,4,7,0,CHE-101.974.997; CHE-101.974.997MWST,,,https://ch.linkedin.com/company/hostpoint-ag
+ladepeche.fr,FR,La Dépêche : Actualités en temps réel et l'info en continu - ladepeche.fr,True,https://www.ladepeche.fr/annonces/legales/haute-garonne,159,159,0,0,,,,
+freenet.de,DE,,False,,0,0,0,0,,,,
+strato.de,DE,STRATO | Gedacht. Gemacht.,True,https://www.strato.de/impressum/,4,4,4,1,,,Matomo; WooCommerce,https://de.linkedin.com/company/strato-ag
+google.nl,NL,Google,False,,0,0,0,0,,,,
+zeit.de,DE,"DIE ZEIT | Nachrichten, News, Hintergründe und Debatten",False,,0,0,0,0,,,,
+your-storageshare.de,DE,Managed nextcloud: cheap cloud storage,True,https://www.hetzner.com/legal/legal-notice/,4,4,5,0,DE812871812,,,https://www.linkedin.com/company/hetzner-online
+mpg.de,DE,Startseite | Max-Planck-Gesellschaft,True,https://www.mpg.de/impressum,2,10,5,0,DE129517720,,,
+nic.uk,UK,,False,,0,0,0,0,,,,
+cnil.fr,FR,Particulier | CNIL,True,https://cnil.fr/fr/mentions-legales,0,0,1,0,,,Cloudflare; Matomo,https://fr.linkedin.com/company/cnil---commission-nationale-de-l%27informatique-et-des-libert-s
+shorturl.at,AT,URL Shortener: Free URL Shortening,True,https://www.shorturl.at/terms-of-service.php,0,0,0,0,,,Cloudflare; Google Analytics 4,
+tfkc.de,DE,Gruppen-Login,False,,0,0,0,0,,,,
+web.de,DE,"WEB.DE - kostenlose E-Mail-Adresse, FreeMail & Nachrichten",True,https://web.de/impressum/,5,8,0,5,DE243413002,,,
+lefigaro.fr,FR,Le Figaro - Actualité en direct et informations en continu,False,,0,0,0,0,,,,https://www.linkedin.com/company/le-figaro/mycompany
+orange.fr,FR,‍,False,,0,0,0,0,,,,
+curl.se,SE,curl,False,,0,0,0,0,,,,
+ethz.ch,CH,ETH Zürich - Homepage | ETH Zürich,True,https://ethz.ch/de/footer/impressum.html,0,0,4,0,,,,
+gesetze-im-internet.de,DE,,False,,0,0,0,0,,,,
+ccc.de,DE,CCC | Startseite,True,https://www.ccc.de/imprint,6,6,0,0,,,,
+wanadoo.fr,FR,‍,False,,0,0,0,0,,,,
+sueddeutsche.de,DE,Aktuelle Nachrichten und Kommentare - SZ.de,True,https://www.sueddeutsche.de/impressum,9,17,10,1,,,Google Tag Manager,
+tagesschau.de,DE,tagesschau.de - die erste Adresse für Nachrichten und Information | tagesschau.de,True,https://www.tagesschau.de/impressum,3,3,0,0,,,,
+websupport.sk,SK,Websupport | Registrácia domén a najspoľahlivejší hosting,False,,3,3,2,0,SK2021869234,,WordPress,https://sk.linkedin.com/company/websupportsk
+chip.de,DE,"CHIP – News, Tests, Downloads, Tech- & Verbraucherberatung",True,https://www.chip.de/static/impressum-chip_07704620-7bee-4255-a927-3596c5f3917d.html,0,0,0,0,,,,
+cern.ch,CH,Home | CERN,False,,6,8,10,0,,,Matomo; React; WordPress,https://www.linkedin.com/company/cern
+haxx.se,SE,Haxx,False,,1,1,0,0,,,,
+google.pl,PL,Google,False,,0,0,0,0,,,,
+franceinfo.fr,FR,franceinfo - Actualités en temps réel et info en direct,False,,0,1,0,0,,,Meta Pixel; Next.js,
+immobilienscout24.de,DE,Ich bin kein Roboter - ImmobilienScout24,True,https://www.immobilienscout24.de/impressum.html,2,2,0,3,DE200269419,,,https://www.linkedin.com/company/immoscout24
+home.pl,PL,,False,,0,0,0,0,,,,
+dhl.de,DE,DHL Privatkunden - Paketversand und Paketempfang mit DHL,True,https://www.dhl.de/de/toolbar/footer/impressum/dhlpaket.html,1,1,2,1,DE813312787,,,https://www.linkedin.com/company/dhl
+google.at,AT,Google,False,,0,0,0,0,,,,
+sfr.fr,FR,"SFR | Internet Fibre et ADSL, Forfaits 5G, Téléphone, TV",True,https://www.sfr.fr/mentions-legales.html,0,0,0,0,,,,
+leparisien.fr,FR,Access Denied,False,,0,0,0,0,,,,
+joyn.de,DE,"Joyn - Serien, Filme, Sport & Live TV jederzeit streamen",True,https://www.joyn.de/impressum,8,8,0,10,DE313840330; DE814453232,,Next.js; Vercel,
+google.ch,CH,Google,False,,0,0,0,0,,,,
+sbb.ch,CH,,False,,0,0,0,0,,,Next.js,
+second-ns.de,DE,,False,,0,0,0,0,,,,
+48j.uk,UK,,False,,0,0,0,0,,,,
+webgo.de,DE,"Erstellen Sie Ihre schnelle Website! Webhosting, Server, Domains & mehr",True,https://webgo.de/impressum,2,7,3,1,DE296224196,,Shopware; WooCommerce,https://www.linkedin.com/company/12429742
+e-recht24.de,DE,eRecht24: Internetrecht von Rechtsanwalt Sören Siebert,True,https://www.e-recht24.de/impressum/,0,0,0,1,DE242329852,,Matomo; WordPress,https://de.linkedin.com/company/erecht24
+ardmediathek.de,DE,"ARD Mediathek: Filme, Serien und Dokus online anschauen",False,,0,0,0,0,,,,
+wdr.de,DE,WDR - Nachrichten und Geschichten aus NRW,True,https://www1.wdr.de/impressum/index.html,2,2,0,0,,,,
+orf.at,AT,news.ORF.at,True,https://orf.at/stories/impressum/,1,1,0,0,,,,
+transip.nl,NL,Hosting Provider | Domeinen Webhosting VPS. Own it / TransIP,True,https://www.transip.nl/legal-and-security/,4,6,0,0,,,HubSpot; WooCommerce,https://www.linkedin.com/company/transip
+tagesspiegel.de,DE,Aktuelle News: Nachrichten aus Berlin und der Welt,True,https://www.tagesspiegel.de/impressum-tagesspiegel-online-471039.html,11,19,0,4,,,Cloudflare; React; Wix,https://www.linkedin.com/company/verlag-der-tagesspiegel-gmbh
+zdf.de,DE,"ZDF Streaming-Portal: Filme, Serien und Dokus online anschauen",True,https://www.zdf.de/impressum,13,16,3,0,DE812481116; DE114110440; DE141510836; DE118509776; DE114397654; DE228847705; DE138117038,,Next.js,
+ddnss.de,DE,,False,,0,0,0,0,,,,
+loopia.se,SE,,False,,0,0,0,0,,,,
+interia.pl,PL,"Interia - Polska i świat: informacje, sport, gwiazdy.",False,,0,0,0,0,,,,
+ipcc.ch,CH,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+cnrs.fr,FR,Centre national de la recherche scientifique (CNRS),True,https://www.cnrs.fr/fr/mentions-legales,1,1,2,0,,,Matomo,https://www.linkedin.com/company/cnrs
+bahn.de,DE,"DB Fahrplan, Auskunft, Tickets, informieren und buchen - Deutsche Bahn",True,https://www.bahn.de/impressum/informationen-barrierefreiheit?dbkanal_007=footerlinks-barrierefreiheit,2,2,2,1,DE260656754,,,https://www.linkedin.com/company/db-fernverkehr
+wetteronline.de,DE,"Wetter aktuell, Wettervorhersage und Wetterbericht - WetterOnline",True,https://www.wetteronline.de/impressum,2,2,2,0,DE205571094,,,
+ndr.de,DE,NDR.de - Das Beste am Norden - Radio - Fernsehen - Nachrichten | ndr.de,True,https://www.ndr.de/service/impressum,3,3,0,0,,,,
+fraunhofer.de,DE,Startseite Fraunhofer-Gesellschaft,True,https://www.fraunhofer.de/de/impressum.html,2,2,1,1,DE129515865,,,https://de.linkedin.com/company/fraunhofer-gesellschaft
+nos.nl,NL,"NOS.nl - Nieuws, Sport en Evenementen | Nederlandse Omroep Stichting",False,,0,0,0,0,,,Next.js,
+arbeitsagentur.de,DE,Startseite | Bundesagentur für Arbeit,True,https://www.arbeitsagentur.de/impressum,1,2,6,0,DE811458858,,Matomo; Next.js,
+amazon.nl,NL,,False,,0,0,0,0,,,,
+adscale.de,DE,Ströer SSP | STRÖER,True,https://www.stroeer.de/impressum/,1,3,2,0,,,Cloudflare; Cookiebot; Matomo; TYPO3,https://www.linkedin.com/company/stroeer
+liberation.fr,FR,,False,,0,0,0,0,,,,
+google.se,SE,Google,False,,0,0,0,0,,,,
+admatic.de,DE,AdMatic GmbH – AI-Driven Advertising | Human-Centric Results,True,https://admatic.de/imprint,0,0,0,0,DE368343824,,Cloudflare; WooCommerce; WordPress,https://www.linkedin.com/in/alicihanozsut
+nrw.de,DE,,False,,0,0,0,0,,,,
+telefonica.de,DE,Telefónica Deutschland: Startseite,True,https://www.telefonica.de/impressum.html,2,2,0,0,,,WordPress,https://www.linkedin.com/company/telefonica-germany
+br.de,DE,"Bayerischer Rundfunk: Nachrichten von BR24, Highlights aus der BR Mediathek, Live Radio hören und BR",True,https://www.br.de/unternehmen/service/impressum/datenschutz-br-102.html,2,4,0,0,,,,
+stern.de,DE,"Nachrichten, Hintergründe & Reportagen | STERN.de",True,https://www.stern.de/impressum-www-stern-de-3347228.html,22,23,2,5,DE226688699,,,
+ec-lyon.fr,FR,,False,,0,0,0,0,,,,
+rfi.fr,FR,"RFI - All the news from France, Europe, Africa and the rest of the world.",True,https://www.rfi.fr/en/africa/20261207-dr-congo-frees-13-french-nationals-suspected-of-illegal-mining,0,0,0,0,,,Vue.js,
+ors.at,AT,403 Forbidden,False,,0,0,0,0,,,,
+bayern.de,DE,Bayerisches Landesportal – Das Landesportal des Freistaats Bayern und der Bayerischen Staatsregierun,True,https://www.bayern.de/impressum/,9,9,0,0,DE811335517,,Matomo; WordPress,https://www.linkedin.com/company/bayernde
+1und1.de,DE,1&1 Sicherheitsprüfung,False,,0,0,0,0,,,Cloudflare,
+goethe.de,DE,Goethe-Institut | Sprache. Kultur. Deutschland.,True,https://www.goethe.de/de/imp.html,0,0,0,0,,,,https://www.linkedin.com/company/goethe-institut
+tpnet.pl,PL,,False,,0,0,0,0,,,,
+amazon.se,SE,,False,,0,0,0,0,,,,
+radiofrance.fr,FR,Access Denied,False,,0,0,0,0,,,,
+tum.de,DE,The Entrepreneurial University - TUM,True,https://www.tum.de/ueber-die-tum/kontakt-und-anfahrt/impressum,1,1,4,0,DE811193231,,TYPO3,
+spdns.de,DE,spDYN - der sichere Dynamic-DNS-Service von Securepoint,False,,0,0,0,0,,,,
+infomaniak.ch,CH,"The European cloud for your domain names, email and websites | Infomaniak",False,,0,0,0,0,,,WordPress,https://www.linkedin.com/company/infomaniak
+expressen.se,SE,Nyheter - senaste nyheterna i Sverige och världen,False,,17,22,2,0,,,,
+weborama.fr,FR,Weborama - From Data to Value,False,,0,0,0,0,,,Cloudflare; Webflow,https://www.linkedin.com/company/weborama
+20minutes.fr,FR,20 Minutes - Toute l’actualité en direct et les dernières infos en continu,False,,0,0,0,0,,,Cloudflare; React,
+google.cz,CZ,Google,False,,0,0,0,0,,,,
+t-ipconnect.de,DE,,False,,0,0,0,0,,,,
+uu.nl,NL,"Universiteit Utrecht | Sharing science, shaping tomorrow",False,,7,12,4,0,,,,
+swr.de,DE,Südwestrundfunk | SWR.de,True,https://www.swr.de/impressum/index.html,62,63,0,0,DE812481116,,,
+amsnet.nl,NL,Advanced Network Services,False,,0,0,0,0,,,,
+siemens.de,DE,Human Verification,False,,0,0,0,0,,,,
+srf.ch,CH,Schweizer Radio und Fernsehen (SRF),True,https://www.srf.ch/ueber-srf-impressum,1,1,1,0,,,,https://www.linkedin.com/company/1764032/admin/page-posts/published
+cwi.nl,NL,Home,False,,1,1,3,0,,,,https://www.linkedin.com/company/centrum-wiskunde-en-informatica
+telekom.de,DE,403 Forbidden,False,,0,0,0,0,,,,
+ameli.fr,FR,Vérification de sécurité,False,,0,0,0,0,,,Cloudflare,
+nazwa.pl,PL,"nazwa.pl | Domeny za 0 zł, Nowoczesne usługi w chmurze, Hosting dla firm, Poczta biznesowa 10 TB, Em",False,,2,2,0,0,,,TYPO3,
+mailin.fr,FR,Sendinblue technical domain,False,,1,1,0,0,,,Cloudflare,
+mdr.de,DE,"mdr.de – Radio, Fernsehen, Nachrichten für Mitteldeutschland | mdr.de",True,https://www.mdr.de/service/impressum,3,3,0,0,,,,
+uni-heidelberg.de,DE,Heidelberg University,True,https://www.uni-heidelberg.de/en/imprint,4,4,3,0,DE811225433,,,
+telegraaf.nl,NL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+iso.ch,CH,,False,,0,0,0,0,,,,
+service-public.fr,FR,Accueil | Service Public,False,,0,0,0,0,,,,https://www.linkedin.com/company/service-public-fr
+amazon.pl,PL,,False,,0,0,0,0,,,,
+muni.cz,CZ,Masarykova univerzita | MUNI,False,,1,1,1,0,CZ00216224,00216224,Matomo,
+bnf.fr,FR,Accueil | BnF – Site institutionnel,True,https://www.bnf.fr/fr/le-depot-legal-une-mission-cle-pour-la-bnf,2,2,3,0,,,,https://fr.linkedin.com/company/bnf
+blogspot.de,DE,Google,False,,0,0,0,0,,,,
+certum.pl,PL,"Podpis Elektroniczny, Certyfikaty SSL, Certyfikaty S/MIME",False,,2,2,2,0,,,WordPress,https://www.linkedin.com/company/assecods
+vodafone.de,DE,"Vodafone | Mobilfunk, Handys, Internet & TV-Anbieter",True,https://www.vodafone.de/de/rechtliches/impressum,3,5,0,3,,,Next.js,https://www.linkedin.com/company/vodafone
+tf1.fr,FR,TF1+ : Séries et films en streaming gratuit,True,https://www.tf1.fr/mentions-legales,0,0,1,0,,,Next.js,
+rwth-aachen.de,DE,,False,,0,0,0,0,,,,
+udag.de,DE,,False,,0,0,0,0,,,,
+hessen.de,DE,Startseite | HESSEN Landesregierung,True,https://hessen.de/impressum,4,7,1,0,,,,http://www.linkedin.com/in/boris-rhein
+berlin.de,DE,Berlin - Offizielles Stadtportal der Hauptstadt Deutschlands – Berlin.de,True,https://www.berlin.de/wir-ueber-uns/impressum/,4,6,4,2,,,,
+your-storagebox.de,DE,Storage Box: secure & cheap online backup solution,True,https://www.hetzner.com/legal/legal-notice/,4,4,5,0,DE812871812,,,https://www.linkedin.com/company/hetzner-online
+eventim.de,DE,Eventim - Tickets für über 200.000 Events & Konzerte,True,https://www.eventim.de/help/imprint/,3,3,1,1,DE181155470,,TYPO3,
+krone.at,AT,Kronen Zeitung | Aktuelle Nachrichten | krone.at,False,,2,2,0,0,,,Meta Pixel,
+francetravail.fr,FR,Accueil | France Travail,False,,0,0,0,0,,,,
+laposte.fr,FR,"Achetez des Timbres, Envoyez Courrier, Colis - La Poste",True,https://www.laposte.fr/mentions-legales,1,1,0,0,,,Nuxt.js; Vue.js,https://fr.linkedin.com/company/la-poste-groupe
+elster.de,DE,ELSTER - Startseite,True,https://www.elster.de/eportal/helpGlobal?themaGlobal=impressum_public,2,3,0,0,,,,
+20min.ch,CH,"20 Minuten: Aktuelle Nachrichten, Schlagzeilen - News von Jetzt",True,https://www.20min.ch/impressum,229,490,4,0,,,Next.js,https://www.linkedin.com/company/20minuten/posts
+vinted.de,DE,Vinted,False,,0,0,0,0,,,Cloudflare,
+fu-berlin.de,DE,Freie Universität Berlin: Startseite,True,https://www.fu-berlin.de/redaktion/impressum/index.html,3,3,0,0,DE811304768,,,
+uni-bonn.de,DE,Universität Bonn,True,https://www.uni-bonn.de/de/impressum,2,2,2,0,DE122119125,,Matomo,
+easybell.de,DE,Easybell - Telefon- und Internet-Anschlüsse | Easybell,True,https://www.easybell.de/impressum/,2,5,3,3,,,Matomo; TYPO3,https://www.linkedin.com/company/8692507
+cuni.cz,CZ,Univerzita Karlova,False,,3,3,8,0,CZ00216208,00216208,,
+blick.ch,CH,Blick: Nachrichten und Schlagzeilen aus der Schweiz und aller Welt,True,https://www.blick.ch/services/impressum-blick/1w9e0bn,13,22,0,0,,,Next.js,
+juris.de,DE,,False,,0,0,0,0,,,,
+lesechos.fr,FR,"Les Echos : actualités en direct, Économie, Finance, Marchés, Politique, Entreprises, Start-up - Les",True,https://www.lesechos.fr/legal,0,0,0,0,,,,https://www.linkedin.com/company/les-echos
+fr.de,DE,"FR.de | News aus Politik, Wirtschaft, Sport, Frankfurt, Hessen und der Welt",True,https://www.fr.de/ueber-uns/impressum/,7,13,3,1,DE815227055,,,
+merkur.de,DE,"Merkur.de | News aus Politik, Sport, für Verbraucher, der Welt und aus Bayern",True,https://www.merkur.de/ueber-uns/impressum/,7,14,5,3,,,,
+thalia.de,DE,Zugriff geblockt,False,,0,0,0,0,,,Cloudflare,
+epfl.ch,CH,EPFL,False,,0,0,7,0,,,Cloudflare; WordPress,
+uni-hamburg.de,DE,UHH : Universität Hamburg,True,https://www.uni-hamburg.de/impressum.html,1,1,4,0,,,,
+uni-muenchen.de,DE,,False,,0,0,0,0,,,,
+vodafone-ip.de,DE,,False,,0,0,0,0,,,,
+ebay.fr,FR,Error Page | eBay,False,,0,0,0,0,,,,
+allocine.fr,FR,"AlloCiné : Cinéma, Séries TV, BO de films et séries, Vidéos, DVD et VOD",False,,0,0,0,0,,,Cloudflare,
+pagesjaunes.fr,FR,,False,,0,0,0,0,,,,
+cyberfolks.pl,PL,cyber_Folks - hosting | domeny | e-marketing | certyfikaty ssl,False,,5,9,4,0,,,WooCommerce; WordPress,https://www.linkedin.com/company/cyber-folks
+kaufland.de,DE,,False,,0,0,0,0,,,,
+ici.fr,FR,"ICI, le média de la vie locale : actualités en direct",True,https://www.ici.fr/grand-est/alsace-cea/ensisheim/mort-de-francis-heaulme-aucun-element-ne-revele-l-intervention-d-un-tiers-des-constatations-medico-legales-en-cours-1215798,0,0,0,0,,,,
+netnod.se,SE,Netnod - Rock-solid Internet infrastructure,False,,7,8,0,0,,,Matomo,https://www.linkedin.com/company/netnod
+arcor.de,DE,"Vodafone live | Nachrichten, E-Mail, Games, Musik und mehr",True,https://live.vodafone.de/impressum,7,10,0,2,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/vodafone
+goneo.de,DE,Homepage | goneo,True,https://www.goneo.de/impressum,2,2,3,1,,,,
+lu.se,SE,Start | Lunds universitet,False,,13,14,4,0,,,Matomo,https://www.linkedin.com/company/lunduniversity
+nzz.ch,CH,"NZZ – Neue Zürcher Zeitung | Aktuelle News, Hintergründe & mehr",True,https://www.nzz.ch/information/impressum-ld.148422,0,0,1,0,CHE-106.838.812,,Cloudflare,https://www.linkedin.com/company/neue-zurcher-zeitung
+francetvinfo.fr,FR,franceinfo - Actualités en temps réel et info en direct,False,,0,1,0,0,,,Meta Pixel; Next.js,
+tudelft.nl,NL,TU Delft | Technische Universiteit Delft | Challenge. Change. Impact!,False,,1,1,10,0,,,LinkedIn Insight Tag; Meta Pixel; TYPO3,
+hosteurope.de,DE,,False,,0,0,0,0,,,,
+paris.fr,FR,"Paris.fr, site officiel de la Ville de Paris",True,https://www.paris.fr/mentions-legales,1,4,0,0,,,Matomo,https://www.linkedin.com/company/villedeparis
+sudouest.fr,FR,Sud Ouest : actualités du jour et info locale en continu,False,,0,0,0,0,,,,
+bundestag.de,DE,,False,,0,0,0,0,,,,
+e5.sk,SK,,False,,0,0,0,0,,,,
+xs4all.nl,NL,XS4ALL - First Class Internet,False,,0,0,0,0,,,,
+dn.se,SE,Dagens Nyheter – senaste nyheterna från Sverige och världen,False,,17,29,0,0,,,,
+tvn24.pl,PL,403,False,,0,0,0,0,,,,
+ziggo.nl,NL,Ziggo | Internet • TV & Streaming • Bellen,False,,0,0,0,0,,,,
+rtl.nl,NL,,False,,0,0,0,0,,,,
+server-he.de,DE,,False,,0,0,0,0,,,,
+adac.de,DE,ADAC: Allgemeiner Deutscher Automobil-Club,True,https://www.adac.de/impressum-ev/,3,3,1,1,DE129513253,,,https://de.linkedin.com/company/adac
+immowelt.de,DE,,False,,0,0,0,0,,,,
+gdatasecurity.de,DE,,False,,0,0,0,0,,,Matomo; Next.js,
+uni-erlangen.de,DE,Making sure you're not a bot!,False,,0,0,0,0,,,,
+ceneo.pl,PL,"Ceneo - porównanie cen, sklepy internetowe - kup najtaniej",False,,0,0,0,0,,,,
+credit-agricole.fr,FR,Banque & Assurances - Crédit Agricole,True,https://www.credit-agricole.fr/particulier/informations/mentions-legales.html,0,0,0,0,,,,
+blocket.se,SE,"Nytt och begagnat, köp och sälj på Blocket – alltid en bra affär",False,,0,0,0,0,,,,
+dfn.nl,NL,DELTA Fiber | DELTA Fiber,False,,0,0,0,0,,,Cloudflare; Cookiebot,
+berliner-zeitung.de,DE,,False,,0,0,0,0,,,,
+alza.cz,CZ,,False,,0,0,0,0,,,,
+rtl.fr,FR,,False,,0,0,0,0,,,,
+cra.cz,CZ,"Datové centrum, přenos dat, Cloud a IoT | České Radiokomunikace",False,,3,3,4,0,CZ24738875,24738875,Cookiebot,https://www.linkedin.com/company/ceske-radiokomunikace-a.-s.
+uva.nl,NL,Universiteit van Amsterdam,False,,0,0,2,0,,,Matomo; Nuxt.js; Vue.js,
+caissedesdepots.fr,FR,,False,,0,0,0,0,,,,
+hostnet.nl,NL,"Hostnet | Domeinen, webhosting en websites voor ondernemers",False,,1,2,1,0,,,HubSpot; Next.js; WooCommerce,https://nl.linkedin.com/company/hostnet-bv
+imedia.cz,CZ,,False,,0,0,0,0,,,,
+niedersachsen.de,DE,Portal Niedersachsen,True,https://www.niedersachsen.de/startseite/service/presse/impressum-20049.html,2,2,0,0,,,Matomo,
+mediamarkt.de,DE,"Elektronik, Trends & Technik kaufen im Onlineshop von Media Markt",True,https://www.mediamarkt.de/de/legal/impressum,0,0,0,0,,,Cloudflare,
+rug.nl,NL,Top 100 University | University of Groningen,False,,0,0,10,0,,,,
+zxcs.nl,NL,zxcs.nl,False,,0,0,0,0,,,,
+hu-berlin.de,DE,Making sure you're not a bot!,True,https://www.hu-berlin.de/impressum,0,0,0,0,,,,
+autoscout24.de,DE,Gebrauchtwagen und Neuwagen bei AutoScout24,True,https://www.autoscout24.de/unternehmen/impressum/,7,7,1,0,DE207254100,,Next.js,
+rtl.de,DE,"RTL.de: Nachrichten, die Deutschland bewegen.",True,https://www.rtl.de/impressum/,9,15,3,5,,,Next.js,
+dfn.de,DE,Startseite - DFN,True,https://www.dfn.de/impressum/,32,32,1,1,DE136623822,,WordPress,https://www.linkedin.com/company/dfn-verein
+uzh.ch,CH,Universität Zürich | Universität Zürich | UZH,True,https://www.uzh.ch/de/impressum.html,5,5,2,0,,,Matomo,https://linkedin.com/company/uzh
+rp.pl,PL,Rzeczpospolita - Najważniejsze wiadomości z Polski i ze świata - rp.pl,True,https://www.rp.pl/spoleczenstwo/art45597391-iranki-beda-mogly-legalnie-jezdzic-na-motocyklach-wladze-stawiaja-jednak-warunki,0,0,0,0,,,Cloudflare,https://www.linkedin.com/company/rzeczpospolita
+bfv.de,DE,Bayerischer Fussball-Verband,True,https://www.bfv.de/allgemein/impressum,1,1,11,1,,,,https://www.linkedin.com/company/bayerischer-fußball-verband
+inria.fr,FR,Making sure you're not a bot!,True,https://inria.fr/.within.website/x/cmd/anubis/api/imprint,0,0,0,0,,,,
+carrefour.fr,FR,Carrefour,False,,0,0,0,0,,,Cloudflare,
+uni-freiburg.de,DE,Universität Freiburg,True,https://uni-freiburg.de/impressum/,3,6,3,0,DE142116817,,Matomo; WordPress,
+svt.se,SE,SVT Nyheter,False,,3,4,0,0,,,React,
+giga.de,DE,"GIGA | News und Tipps zu Android, Apple, Games, Entertainment, Tech und Haushalt",True,https://www.giga.de/impressum/,3,6,1,4,,,WordPress,
+united-domains.de,DE,"Domain Check: Kostenlos, schnell & mit Top-Service",True,https://www.united-domains.de/unternehmen/kontakt/,5,5,2,2,DE203066334; CHE-274.284.535MWST,,WordPress,https://www.linkedin.com/company/uniteddomains/mycompany
+blogspot.fr,FR,Google,False,,0,0,0,0,,,,
+buienradar.nl,NL,"Buienradar.nl - Weer - Actuele neerslag, weerbericht, weersverwachting, sneeuwradar en satellietbeel",False,,1,2,0,0,,,Next.js,
+cyon.ch,CH,,False,,0,0,0,0,,,,
+uni-frankfurt.de,DE,Home | Goethe University Frankfurt,True,https://www.uni-frankfurt.de/en/impressum,1,2,0,0,,,Matomo; Next.js,
+nic.de,DE,DENIC eG: DENIC – Registrierungsstelle für alle .de Domains,True,https://www.denic.de/impressum/,3,3,4,4,DE189976656,,Matomo; TYPO3,https://de.linkedin.com/company/denic-eg
+257.cz,CZ,"257.cz - Domény, expirované domény",False,,2,2,1,0,,,,
+vinted.pl,PL,"Vinted | Sell and buy clothes, shoes and accessories",True,https://www.vinted.pl/terms_and_conditions,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/vinted
+tf1info.fr,FR,TF1 Info - Actualités du jour en direct : Actualité en France et à l'International,True,https://www.tf1info.fr/immobilier/videos/video-logement-occupe-illegalement-comment-obtenir-une-expulsion-le-13h-a-vos-cotes-11471-2479941.html,0,0,0,0,,,Next.js,
+meinbezirk.at,AT,Lokalnachrichten aus ganz Österreich auf meinbezirk.at,True,https://www.meinbezirk.at/s/impressum,1,1,1,0,,,WordPress,
+gazeta.pl,PL,Gazeta.pl - Polska i świat - wiadomości | informacje | wydarzenia,False,,0,0,0,0,,,,
+letelegramme.fr,FR,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+chefkoch.de,DE,Chefkoch – 380.000 Rezepte fürs Kochen & Backen,True,https://www.chefkoch.de/impressum,7,12,0,5,,,Nuxt.js; Vue.js,
+allegro.cz,CZ,,False,,0,0,0,0,,,,
+netcologne.de,DE,"Internet, Glasfaser & DSL für dein Zuhause | NetCologne",True,https://www.netcologne.de/impressum/,1,2,4,2,,,Cookiebot; Next.js,https://www.linkedin.com/company/netcologne
+gemius.pl,PL,"Gemius - Pomiar widowni internetowej, telewizyjnej, radiowej i reklamy zewnętrznej",False,,14,14,10,0,,,,https://www.linkedin.com/company/gemius
+sport1.de,DE,"SPORT1 - Aktuelle Sportnachrichten, News, Liveticker & Ergebnisse",True,https://www.sport1.de/unternehmen/impressum,2,2,1,1,,,React; WordPress,
+midilibre.fr,FR,Actualités et infos de Montpellier et sa région - À la une - midilibre.fr,True,https://www.midilibre.fr/annonces/legales/aude,19,19,0,0,,,,
+leprogres.fr,FR,"Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura",False,,3,3,0,0,,,,https://www.linkedin.com/company/leprogres
+rp-online.de,DE,Aktuelle Nachrichten | RP ONLINE,True,https://rp-online.de/info/impressum/,0,0,5,5,,,Cloudflare,
+swissinfo.ch,CH,Switzerland - News and perspectives - SWI swissinfo.ch,True,https://www.swissinfo.ch/eng/about-us/imprint/37650898,0,0,0,0,,,WordPress,
+bluewin.ch,CH,"News & Email at blue News | Switzerland, Sports, People, International",True,https://www.bluewin.ch/en/editorial-blue-news,1,1,0,0,,,Next.js,https://ch.linkedin.com/company/blue-entertainment
+adg.de,DE,"Software, Hardware, Know-how für Apotheken | ADG",True,https://www.adg.de/rechtliches/impressum,15,16,0,0,,,TYPO3,https://www.linkedin.com/company/adg-apotheken-software
+uni-tuebingen.de,DE,Startseite | Universität Tübingen,True,https://uni-tuebingen.de/impressum/,3,3,8,0,,,Matomo; TYPO3,
+decathlon.fr,FR,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+fussball.de,DE,FUSSBALL.DE - Die Heimat des Amateurfußballs,True,https://www.fussball.de/imprint,1,1,1,0,DE114232696,,LinkedIn Insight Tag; Meta Pixel,
+louvre.fr,FR,,False,,0,0,0,0,,,,
+vu.nl,NL,Vrije Universiteit Amsterdam,False,,0,0,0,0,,,,
+funda.nl,NL,Zoek huizen en appartementen te koop / huur in Nederland | Funda,False,,1,2,0,0,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/funda
+lidl.de,DE,Lidl lohnt sich - Lokal bei Dir vor Ort und Online,True,https://www.lidl.de/c/impressum/s10005238,3,6,0,0,,,Vue.js,
+heute.at,AT,Heute.at,True,https://www.heute.at/impressum,0,0,2,1,ATU71138967,,Cloudflare; Matomo,
+nova.cz,CZ,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+uu.se,SE,Uppsala universitet,False,,6,7,2,0,,,,
+o2.pl,PL,o2 - Blisko Ludzi,False,,0,8,0,0,,,,
+rijksoverheid.nl,NL,Informatie van de Rijksoverheid | Rijksoverheid.nl,False,,0,0,1,0,,,Next.js,
+tvspielfilm.de,DE,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+pravda.sk,SK,Pravda,False,,2,2,10,0,SK2120658001,51267055,Cloudflare; Google Analytics 4,
+destatis.de,DE,Startseite - Statistisches Bundesamt,True,https://www.destatis.de/DE/Service/Impressum/_inhalt.html,3,3,0,0,DE206511374,,,https://www.linkedin.com/company/statistisches-bundesamt-destatis
+pracuj.pl,PL,Pracuj.pl - Praca - Strona główna,False,,0,0,0,0,,,Cloudflare; Next.js,
+uni-stuttgart.de,DE,Universität Stuttgart,True,https://www.uni-stuttgart.de/impressum/,0,0,2,0,,,Matomo,
+cnews.fr,FR,"Actualités, Infos et News en direct vidéo et replay | CNEWS",True,https://www.cnews.fr/mentions-legales,0,0,0,0,,,Cloudflare,https://fr.linkedin.com/company/cnews-fr
+kth.se,SE,KTH - Sveriges största tekniska universitet | KTH,False,,1,1,0,0,,,Matomo,
+blesk.cz,CZ,,False,,0,0,0,0,,,,
+wprost.pl,PL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+sdn.cz,CZ,,False,,0,0,0,0,,,,
+auerproxy.de,DE,,False,,0,0,0,0,,,,
+gelderlander.nl,NL,,False,,0,0,0,0,,,,
+bankier.pl,PL,"Bankier.pl – Portal Finansowy – Rynki, Twoje finanse, Biznes",False,,2,2,0,0,,,Cloudflare; WordPress,https://www.linkedin.com/company/bankier.pl
+utwente.nl,NL,Universiteit Twente (UT) | Enschede,False,,5,12,6,0,,,,
+tag24.de,DE,TAG24 | Aktuelle Nachrichten aus Deiner Region | Was jetzt alle lesen,True,https://www.tag24.de/content/impressum,0,0,10,2,,,Cloudflare,https://www.linkedin.com/company/10550843
+di.se,SE,Dagens industri - Di.se nyhetssajt,True,https://www.di.se/lediga-jobb/compliance-legal-officer-till-arctic-securities/,6,10,8,0,,,,https://www.linkedin.com/company/dagens-industri
+money.pl,PL,Money.pl - portal finansowy,False,,0,0,0,0,,,,
+sportschau.de,DE,"Sportschau - Sport-News, Live-Ticker, Videos, Ergebnisse und Tabellen | sportschau.de",True,https://www.sportschau.de/impressum,3,3,0,0,,,,
+zalando.fr,FR,"Chaussures et vêtements pour homme, femme, enfant en ligne | Zalando",True,https://www.zalando.fr/zalando-mentions-legales/,2,2,0,0,DE260543043,,React,
+aktuality.sk,SK,Aktuálne správy zo Slovenska a zo sveta | Aktuality.sk,False,,5,8,1,0,,,LinkedIn Insight Tag; Nuxt.js; Vue.js,
+lanouvellerepublique.fr,FR,"La Nouvelle République - L'actualité en direct en régions Centre, Poitou, France et Étranger",True,https://www.lanouvellerepublique.fr/annonces/legales,30,30,0,0,,,Next.js,
+tu-dresden.de,DE,,False,,0,0,0,0,,,,
+bundesregierung.de,DE,,False,,0,0,0,0,,,,
+c-srv.de,DE,,False,,0,0,0,0,,,,
+uni-koeln.de,DE,,False,,0,0,0,0,,,,
+uni-kiel.de,DE,,False,,0,0,0,0,,,,
+tripadvisor.fr,FR,,False,,0,0,0,0,,,,
+csfd.cz,CZ,Making sure you're not a bot!,False,,0,0,0,0,,,,
+liu.se,SE,Linköpings universitet - Linköpings universitet,False,,3,3,1,0,,,,
+zalando.nl,NL,"Zalando | Kleding, schoenen & accessoires online kopen",False,,0,0,0,0,,,React,
+ns.se,SE,,False,,0,0,0,0,,,,
+fakt.pl,PL,"Fakt.pl – Wiadomości, Wydarzenia, Informacje",False,,0,0,0,0,,,,
+taz.de,DE,taz.de | taz.de,True,https://taz.de/Impressum/!vn5957311/,1,1,0,5,DE136627665; DE136626234,,Matomo,
+schwaebische.de,DE,Regionale und lokale Nachrichten aus Baden-Württemberg,True,https://www.schwaebische.de/impressum/,0,1,6,1,,,Cloudflare; React,
+vinted.nl,NL,Vinted,False,,0,0,0,0,,,Cloudflare,
+lmu.de,DE,Startseite - LMU München,True,https://www.lmu.de/de/footer/impressum/,1,1,2,0,DE811205325,,Matomo,
+ihk.de,DE,Startseite - IHK,True,https://www.ihk.de/impressum-5255930,3,3,0,1,DE463476492,,,
+uni-goettingen.de,DE,Universität Göttingen - Georg-August-Universität Göttingen,True,https://uni-goettingen.de/de/105.html,2,2,0,0,,,Matomo,
+nordkurier.de,DE,Regionale Nachrichten aus Mecklenburg-Vorpommern & Brandenburg | nordkurier.de,True,https://www.nordkurier.de/impressum/,0,1,7,0,,,Cloudflare; React,
+zus.pl,PL,Strona główna - ZUS,False,,2,2,0,0,,,Google Analytics 4,https://www.linkedin.com/company/zus-pl
+seznamzpravy.cz,CZ,Seznam Zprávy,False,,0,2,0,0,,13974475,,https://www.linkedin.com/company/byznys-seznam-zprávy
+lexpress.fr,FR,"Actualités Politique, Monde, Economie et Culture - L'Express",True,https://www.lexpress.fr/outils/mentions-legales.html,0,0,0,0,,,,https://fr.linkedin.com/company/lexpress
+hemnet.se,SE,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+azet.sk,SK,Azet.sk - Všetky správy a informácie na jednom mieste,False,,0,0,0,0,,,Next.js; WordPress,
+comdirect.de,DE,comdirect - eine Marke der Commerzbank AG,True,https://www.comdirect.de/cms/hilfe-service-impressum.html,0,0,0,0,,,,
+swisscom.ch,CH,"Mobile, TV, Internet & Security: Residential Customers | Swisscom",False,,0,0,0,0,,,,
+dm.de,DE,dm-drogerie markt - dauerhaft günstig online kaufen,False,,0,0,0,0,,,,
+tchibo.de,DE,"Tchibo - Kaffee, Mode, Möbel, Mobilfunk & mehr",True,https://www.tchibo.de/c/service-impressum,1,2,1,1,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/tchibo
+nic.fr,FR,"Afnic, solution de Registre Internet des noms de domaine Accueil - Afnic",True,https://www.afnic.fr/credits-mentions-legales/,3,3,1,0,,,Matomo; WordPress,https://www.linkedin.com/company/afnic
+zdfheute.de,DE,,False,,0,0,0,0,,,,
+dziennik.pl,PL,Dziennik.pl - na bieżąco,False,,0,7,0,0,,,Next.js,
+rmf24.pl,PL,RMF24 - Najbliżej faktów - Wydarzenia z Polski i Świata,True,"https://www.rmf24.pl/regiony/warszawa/news-jest-decyzja-sadu-ws-lindy-i-cieleckiej-chodzi-o-nielegalna-,nIdn,1029351",6,6,2,0,,,Google Analytics 4,
+hornbach.de,DE,Client Challenge,False,,0,0,0,0,,,,
+eurosport.fr,FR,"Sport infos, vidéos & résultats en direct - Eurosport",True,https://www.eurosport.fr/eurosport/legal/2020-2021/conditions-generales-en-vigueur-au-1er-avril-2020_sto7711082/story.shtml,0,0,0,0,,,Next.js,
+oe24.at,AT,oe24 | Aktuelle Nachrichten und Top News - oe24.at,True,https://www.oe24.at/service/impressum-oe24/1637563,5,9,1,1,ATU81222339; ATU69844047,,,https://at.linkedin.com/company/mediengruppe-österreich-gmbh
+journaldesfemmes.fr,FR,"Journal des Femmes : Magazine féminin mode, beauté, déco, cuisine...",True,https://www.journaldesfemmes.fr/societe/actu/1134770-mentions-legales/,0,0,0,0,,,,https://fr.linkedin.com/company/le-journal-des-femmes
+gamestar.de,DE,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+mod.uk,UK,,False,,0,0,0,0,,,,
+parliament.uk,UK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+krakow.pl,PL,Oficjalny serwis miejski - Oficjalny serwis miejski - Magiczny Kraków,False,,5,5,0,0,,,Matomo,https://www.linkedin.com/company/urz%C4%85d-miasta-krakowa
+autoriteitpersoonsgegevens.nl,NL,Home | Autoriteit Persoonsgegevens,False,,0,4,4,0,,,,https://nl.linkedin.com/company/college-bescherming-persoonsgegevens-dutch-dpa-
+zalando.pl,PL,"Buty i odzież online na Zalando. Moda damska, męska i dziecięca",False,,0,0,0,0,,,React,
+destentor.nl,NL,,False,,0,0,0,0,,,,
+gala.de,DE,"GALA.de ⋄ Stars, Fashion, Beauty und die besten Promi-News | GALA.de",True,https://www.gala.de/service/impressum-20103686.html,6,6,0,6,DE454347799,,,
+windguru.cz,CZ,Windguru,True,https://www.windguru.cz/help.php?sec=terms,1,1,0,0,,,,
+auchan.fr,FR,"Auchan. Promos, infos drives et magasins, courses en ligne livrées à domicile.",True,https://www.auchan.fr/mentions-legales/ep-mentions-legales,0,0,2,0,,,,
+bl.uk,UK,The British Library - the national Library of the UK,True,https://www.bl.uk/services/legal-deposit,6,10,2,0,,,Google Tag Manager; Next.js,https://linkedin.com/company/the-british-library
+tue.nl,NL,Eindhoven University of Technology,False,,0,1,2,0,,,TYPO3,https://www.linkedin.com/company/4838
+msa.fr,FR,MSA - La sécurité sociale agricole - MSA_FR,False,,0,0,0,0,,,Matomo,
+nrc.nl,NL,,False,,0,0,0,0,,,,
+creditmutuel.fr,FR,Banque Crédit Mutuel,True,https://www.creditmutuel.fr/mentions-legales.html,0,0,1,0,,,,
+but.fr,FR,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+lindependant.fr,FR,Actualités et infos de Perpignan et sa région - À la une - lindependant.fr,True,https://www.lindependant.fr/annonces/legales/aude,1,1,0,0,,,,
+profesia.sk,SK,ERROR: The request could not be satisfied,False,,0,0,0,0,,,,
+insee.fr,FR,Accueil − Insee − Institut national de la statistique et des études économiques | Insee,False,,0,0,0,0,,,Matomo,https://www.linkedin.com/company/insee
+yadi.sk,SK,"Yandex Disk — your Yandex 360 cloud for files, photos, and videos",False,,0,0,0,0,,,,
+gala.fr,FR,Stars : toute l'actu des stars - Gala,False,,0,0,0,0,,,,
+polsatnews.pl,PL,Najnowsze wiadomości z kraju i ze świata - PolsatNews.pl,False,,18,18,0,0,,,,
+topky.sk,SK,Topky.sk | Online spravodajstvo,False,,0,0,0,0,,,Cloudflare,
+sport.cz,CZ,Sport.cz - s námi jste ve hře,False,,1,1,0,0,,26168685,,
+chronopost.fr,FR,Accueil - Chronopost | Chronopost,False,,0,0,0,0,,,Cloudflare,https://fr.linkedin.com/company/chronopost
+dorzeczy.pl,PL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+leroymerlin.pl,PL,,False,,0,0,0,0,,,,
+sport.pl,PL,Sport na Sport.pl - Wyniki i wiadomości sportowe,False,,0,0,0,0,,,,
+conforama.fr,FR,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+meteociel.fr,FR,Meteociel - Météo - observations météo en temps réel et prévisions météo pour la France,False,,0,0,0,0,,,Matomo,
+unige.ch,CH,,False,,0,0,0,0,,,,
+volkskrant.nl,NL,DPG Media Privacy Gate,False,,0,0,0,0,,,,
+labanquepostale.fr,FR,Accueil - Banque et Assurance - Ouverture Compte en Ligne - La Banque Postale,False,,0,0,0,0,,,,https://fr.linkedin.com/company/la-banque-postale
+centrum24.pl,PL,Centrum24 - Logowanie | Erste Bank Polska,False,,6,6,4,0,,,,
+doz.pl,PL,"DOZ.pl - leki, suplementy diety, kosmetyki",False,,2,2,1,0,,,,
+homegate.ch,CH,Homegate | Swiss real estate marketplace,True,https://www.homegate.ch/c/en/about-us/legal-issues,1,1,1,0,CHE-102.002.341,,Cloudflare; Vue.js; WooCommerce,https://ch.linkedin.com/company/smg-real-estate
+intersport.fr,FR,,False,,0,0,0,0,,,,
+tvp.pl,PL,Telewizja Polska S.A.,False,,0,0,0,0,,,,
+overheid.nl,NL,Homepage | Overheid.nl,False,,3,4,1,0,,,,
+mijnwoordenboek.nl,NL,Mijnwoordenboek | Vertalen,False,,0,0,0,0,,,Google Analytics 4,
+fdj.fr,FR,,False,,0,0,0,0,,,,
+hdfilmcehennemi.nl,NL,451 - Yasal Nedenlerle Erisime Kapali,False,,0,0,0,0,,,Cloudflare,
+super.cz,CZ,Super.cz,False,,1,1,0,0,,26168685,,
+melty.fr,FR,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+allegro.sk,SK,,False,,0,0,0,0,,,,
+nic.cz,CZ,Home page,False,,6,9,6,0,CZ67985726,67985726,Matomo,https://www.linkedin.com/company/cz.nic-z.s.p.o./mycompany
+mariefrance.fr,FR,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+kurier.at,AT,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+unibe.ch,CH,Universität Bern,True,https://www.unibe.ch/impressum/index_ger.html,0,0,2,0,CHE-115.250.351MWST,,,
+google.sk,SK,Google,False,,0,0,0,0,,,,
+laredoute.fr,FR,La Redoute,False,,0,0,0,0,,,Cloudflare,
+protonmail.ch,CH,Proton Mail: Get a free email account with privacy and encryption | Proton,True,https://proton.me/legal/privacy,0,0,0,0,,,,https://www.linkedin.com/company/protonprivacy
+kriesi.at,AT,Home - Kriesi.at - Premium WordPress Themes,True,https://kriesi.at/legal-information,0,0,0,1,ATU71352207,,Cloudflare; WordPress,
+glasvezelactiveren.nl,NL,Glasvezel Activeren,False,,0,0,0,0,,,,
+wedos.cz,CZ,"VEDOS.cz | Webhosting, Domény, Servery, Mailhosting",False,,0,0,0,0,CZ28115694; CZ28115708,28115694,WordPress,https://www.linkedin.com/company/wedos
+cic.fr,FR,Banque CIC,False,,1,1,1,0,,,,https://www.linkedin.com/company/cic
+anikoto.cz,CZ,Anikoto – Stream Anime Online Free in HD | Sub & Dub Episodes,False,,0,0,0,0,,,Cloudflare,
+allwyn.cz,CZ,"Loterie a hry, stírací losy, kurzové sázky | Allwyn.cz",True,https://www.allwyn.cz/obchodni-podminky,1,1,1,0,CZ699003312,26493993,,
+pudelek.pl,PL,"Pudelek.pl - Plotki, Gwiazdy, Sensacja",False,,0,0,0,0,,,,
+turfomania.fr,FR,"TURFOMANIA - Turf & PMU : pronostics, partants et rapports",True,https://www.turfomania.fr/divers/mentions-legales.php,0,0,1,0,,,Cloudflare; Google Analytics 4,
+poznan.pl,PL,Strona główna | Poznan.pl,False,,0,0,1,0,,,Google Analytics 4; WordPress,
+sciencepost.fr,FR,"Sciencepost - Sciences, découvertes, innovations",True,https://sciencepost.fr/mentions-legales/,1,1,0,0,,,WordPress,
+portalsamorzadowy.pl,PL,"Portal Samorządowy - gmina, powiat, województwo w pigułce",True,"https://www.portalsamorzadowy.pl/polityka-i-spoleczenstwo/3000-zl-kary-za-legalna-choinke-do-domu-podczas-kontroli-nie-ma-litosci,687358.html",16,16,6,0,,,,
+rynekzdrowia.pl,PL,"RynekZdrowia - portal medyczny: służba zdrowia, polityka, zarządzanie",False,,39,39,3,0,,,,
+idos.cz,CZ,IDOS • Všechny jízdní řády • Vyhledání spojení,False,,0,0,0,0,,,,
+win2day.at,AT,Lotto - Online Casino - Sportwetten - Poker und mehr | win2day,False,,0,0,0,0,,,,
+kupi.cz,CZ,"Kupi.cz | Akční letáky, akce a slevy z obchodů",False,,0,0,0,0,CZ02869802,02869802,Cloudflare,
+flashscore.pl,PL,"Flashscore.pl: wyniki piłki nożnej, wyniki na żywo",True,https://www.flashscore.pl/impressum/,0,1,1,0,CZ2743372295,,,
+wien.at,AT,Stadt Wien - Offizielle & aktuelle Infos und Services der Wiener Stadtverwaltung,True,https://www.wien.gv.at/inhalt/impressum,4,6,7,0,,,,https://www.linkedin.com/company/city-of-vienna
+naturabuy.fr,FR,"Chasse, p�che, tir, tactique, d�fense et collection, articles neufs et d'occasion | NaturaBuy",True,https://www.naturabuy.fr/mentions-legales.html,3,3,1,0,,,Matomo,
+aniagotuje.pl,PL,Ania Gotuje | Tylko najlepsze przepisy,False,,0,0,0,0,,,Cloudflare; Google Analytics 4; Nuxt.js; Vue.js,
+andersnoren.se,SE,Anders Norén – Designer and creator of free WordPress themes,False,,1,1,0,0,,,Cloudflare; WooCommerce; WordPress,
+komikindo.ch,CH,KomikIndo - Baca Komik Manga Bahasa Indonesia,False,,0,0,0,0,,,Cloudflare; WordPress,
+eduvulcan.pl,PL,eduVULCAN,False,,1,1,2,0,,,WordPress,
+lepoint.fr,FR,,False,,0,0,0,0,,,,
+zone-turf.fr,FR,"Turf : quinté+, résultats PMU, pronostics gratuits | Zone-Turf.fr",True,https://www.zone-turf.fr/mentions-legales.html,0,0,1,0,,,,
+zeturf.fr,FR,ZETURF - Horse racing Bets & Tips,True,https://zeturf.fr/en/document/1,0,0,0,0,,,,
+xdate.ch,CH,xdate.ch ▷ Das schweizer Sex und Erotik Inserate Portal.,False,,0,0,1,0,,,Cloudflare,
+weda.fr,FR,Logiciel médical en ligne Weda pour les professionnels de santé,True,https://weda.fr/mentions-legales,0,1,0,0,,,WordPress,https://www.linkedin.com/company/weda-sas
+schoolsoft.se,SE,Checking your browser...,False,,0,0,0,0,,,,
+centertel.pl,PL,,False,,0,0,0,0,,,,
+fsolver.fr,FR,Moteur de recherche pour mots croisés et mots fléchés,False,,0,0,0,0,,,Cloudflare; Google Analytics 4,
+freevideo.cz,CZ,Recommended Sites For You,False,,0,0,0,0,,,Cloudflare; Matomo,
+kurnik.pl,PL,"KURNIK - Gry Online - Szachy, Brydż, Literaki itp.",False,,0,0,0,0,,,,
+cp.sk,SK,CP • Všetky cestovné poriadky • Vyhľadanie spojenia,False,,0,0,0,0,,,,
+pomponik.pl,PL,"Pomponik.pl - Plotki o gwiazdach, najnowsze ploty z życia gwiazd",False,,0,1,0,0,,,Next.js,
+vertbaudet.fr,FR,Vertbaudet,False,,0,0,0,0,,,Cloudflare,
+chalmers.se,SE,Chalmers tekniska högskola,False,,2,2,1,0,,,Cookiebot; Next.js,
+forpsi.cz,CZ,"Cenově výhodné domény, webhosting a servery | FORPSI.COM",False,,0,0,4,0,CZ26043319,26043319,Cloudflare,
+plotek.pl,PL,"Plotek.pl - Najnowsze Plotki, Gwiazdy, Zdj�cia",False,,1,3,0,0,,,,
+atg.se,SE,ATG,False,,0,0,0,0,,,,
+cloud86.nl,NL,"Snelste webhosting van Nederland vanaf €1,95 p/m | Cloud86",False,,1,1,3,0,NL860003231B01,,Magento; WooCommerce; WordPress,https://linkedin.com/company/cloud86
+pomorska.pl,PL,"Gazeta Pomorska - Wiadomości Bydgoszcz, Wiadomości Kujawsko-Pomorskie",False,,0,0,10,0,,,Cloudflare; Google Analytics 4,
+cvut.cz,CZ,Home - Veřejný web - České vysoké učení technické v Praze,False,,1,1,1,0,CZ68407700,68407700,Meta Pixel,
+sme.sk,SK,,False,,0,0,0,0,,,,
+wur.nl,NL,Wageningen University & Research | WUR,False,,5,11,4,0,,,Next.js,
+wko.at,AT,WKO.at - das Portal der Wirtschaftskammern - WKO,True,https://www.wko.at/oe/wko/rechtliches,0,0,0,0,,,,
+prehrajto.cz,CZ,Přehraj.to - Sledování a stahování neomezeně,True,https://prehrajto.cz/nahlasit-nelegalni-soubor,1,1,0,0,,07925573,,
+electrodepot.fr,FR,,False,,0,0,0,0,,,,
+dns.nl,NL,,False,,0,0,0,0,,,,
+orange.pl,PL,"Internet, abonament komórkowy, telefony, telewizja | Orange Polska",False,,0,1,2,0,,,Next.js,https://www.linkedin.com/company/orangepolska
+flashscore.sk,SK,⚽ Flashscore.sk: futbal - live výsledky a futbal livescore,True,https://www.flashscore.sk/impressum/,0,1,1,0,,,,
+nic.ch,CH,Internet Domains,True,https://www.nic.ch/about/imprint/,1,1,0,0,CHE-101.494.993,,Matomo,
+iec.ch,CH,ERROR: The request could not be satisfied,False,,0,0,0,0,,,,
+svd.se,SE,Svenska Dagbladet,False,,8,14,0,0,,,React,https://se.linkedin.com/company/svenska-dagbladet
+lodz.pl,PL,ŁÓDŹ.PL,False,,8,8,6,0,,,TYPO3,
+ru.nl,NL,Radboud Universiteit,False,,12,12,15,0,,,,
+ck44.nl,NL,,False,,0,0,0,0,,,,
+umu.se,SE,Umeå universitet,False,,0,0,0,0,,,Cloudflare; Matomo,
+stomatologia-rybnik.pl,PL,,False,,0,0,0,0,,,,
+wyborcza.pl,PL,Wyborcza.pl - Najświeższe wiadomości od Gazety Wyborczej,False,,45,78,3,0,,,Vue.js; Webflow,https://www.linkedin.com/company/gazeta-wyborcza#s=S.spolecznosc-K.C-B.1-L.4.zw
+telenor.se,SE,,False,,0,0,0,0,,,,
+watson.ch,CH,"watson - News, aber deep",True,https://www.watson.ch/u/impressum,0,0,0,0,,,,
+infor.pl,PL,"INFOR.PL - portal internetowy - informacje, wiadomości - podatki, rachunkowość, kadry, prawo pracy, ",False,,8,8,1,0,,,,
+kpnmail.nl,NL,KPN Webmail,False,,0,0,0,0,,,,
+rabobank.nl,NL,Particulieren - Rabobank,False,,0,0,0,0,,,,https://www.linkedin.com/company/rabobank
+anwb.nl,NL,ANWB helpt Nederland op weg | En niet alleen bij pech,False,,1,2,2,0,,,Next.js,
+su.se,SE,Stockholms universitet,False,,2,4,0,0,,,Matomo; React,
+nominetdns.uk,UK,,False,,0,0,0,0,,,,
+switch.ch,CH,,False,,0,0,0,0,,,,
+kleinezeitung.at,AT,Kleine Zeitung | Aktuelle Nachrichten und Services,True,https://www.kleinezeitung.at/artikel/17089718/impressum-and-offenlegung,9,16,5,0,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/kleine-zeitung
+datart.cz,CZ,,False,,0,0,0,0,,,,
+gu.se,SE,,False,,0,0,0,0,,,,
+wroc.pl,PL,,False,,0,0,0,0,,,,
+coolblue.nl,NL,Coolblue,False,,0,0,0,0,,,,
+universiteitleiden.nl,NL,Home - Universiteit Leiden,False,,1,1,1,0,,,,https://www.linkedin.com/company/leiden-university
+flexwebhosting.nl,NL,Kwaliteit webhosting - Flexwebhosting,False,,2,4,1,0,NL813259307B01,,WooCommerce; WordPress,https://www.linkedin.com/company/flexwebhosting
+ceskatelevize.cz,CZ,Česká televize,False,,12,17,10,0,,00027383,Next.js,
+zoznam.sk,SK,Zoznam slovenského internetu,False,,0,1,0,0,,,Cloudflare,
+mobiri.se,SE,"Mobirise AI Website Builder: Free Prompt to Website, No Sign-Up",False,,0,0,0,0,,,Cloudflare,
+ah.nl,NL,Albert Heijn: boodschappen doen bij de grootste supermarkt,False,,0,0,0,0,,,Next.js,
+cas.cz,CZ,Akademie věd České republiky - Akademie věd České republiky,False,,5,8,6,0,,,Google Analytics 4,https://www.linkedin.com/company/11383453
+bergfex.at,AT,429 Too Many Requests,False,,0,0,0,0,,,,
+belastingdienst.nl,NL,Belastingdienst Nederland | Belastingdienst,False,,0,0,0,0,,,,
+hitta.se,SE,Hitta.se | Privatpersoner och Företag i Sverige,False,,0,0,0,0,,,Next.js,
+vsrv6.nl,NL,,False,,0,0,0,0,,,,
+lh.pl,PL,Hosting i Domeny • LH.pl • Zamów Teraz,False,,3,3,3,0,,,Magento; Shopware; WooCommerce,https://www.linkedin.com/company/lh.pl
+albelli.nl,NL,"Albelli.nl | Black Friday: --40% kalendars, -35% fotoboeken",False,,0,0,0,0,,,Hotjar,
+zalando.ch,CH,"Schuhe, Mode und Accessoires online kaufen | ZALANDO",True,https://www.zalando.ch/zalando-impressum/,1,1,2,2,CHE-221.479.187MWST,,React,
+tvn.pl,PL,"TVN - filmy, seriale, wywiady, gwiazdy - TVN",False,,6,6,10,0,,,,
+chomikuj.pl,PL,Przyjazny dysk internetowy - Chomikuj.pl,True,https://chomikuj.pl/Regulamin.aspx,2,2,0,0,,,Cloudflare,
+ntp.se,SE,,False,,0,0,0,0,,,,
+cda.pl,PL,"CDA - Filmy, Seriale i Telewizja internetowa",False,,1,1,0,0,,,Cloudflare; Meta Pixel,
+surfnet.nl,NL,,False,,0,0,0,0,,,,
+apa.at,AT,APA – Austria Presse Agentur | Nationale Nachrichtenagentur,True,https://apa.at/about/impressum/,5,5,2,0,ATU16310105; ATU53197008; ATU53122400,,WordPress,https://www.linkedin.com/company/40672465
+tugraz.at,AT,Home,True,https://www.tugraz.at/impressum,4,4,4,0,,,Matomo; TYPO3,
+mapy.cz,CZ,Mapy.com,False,,0,0,0,0,,,,
+unibas.ch,CH,Universität Basel | Universität Basel,True,https://www.unibas.ch/de/Impressum.html,2,2,0,0,,,Cookiebot; Matomo,
+internic.at,AT,,False,,0,0,0,0,,,,
+tagesanzeiger.ch,CH,,False,,0,0,0,0,,,,
+hosttech.ch,CH,"Webhosting, Domains und Server aus der Schweiz – hosttech",True,https://www.hosttech.ch/impressum/,2,3,2,0,,,HubSpot; WooCommerce; WordPress,https://www.linkedin.com/company/hosttech
+seohost.pl,PL,Tani i szybki hosting WWW. Tanie domeny z hostingiem w SeoHost.pl,False,,2,2,0,0,,,Magento; WooCommerce,https://www.linkedin.com/company/seohost
+erli.pl,PL,Platforma zakupowa ERLI - Bezpieczne i szybkie zakupy - ERLI.pl,False,,0,0,0,0,,,Cloudflare,
+npo.nl,NL,De portal van de Publieke Omroep,False,,0,0,0,0,,,Next.js,https://www.linkedin.com/company/npo
+rts.ch,CH,Radio Télévision Suisse | RTS,True,https://www.rts.ch/entreprise/2026/article/mentions-legales-rts-radio-television-suisse-29350728.html,1,1,10,0,,,,
+sunrise.ch,CH,Sunrise | Mobile • Internet • TV & Entertainment • Geräte,True,https://www.sunrise.ch/de/allgemein/impressum,1,2,2,0,CHE-106.848.147,,Next.js; React,https://www.linkedin.com/company/sunrisegmbh
+lovefromallareas.at,AT,,False,,0,0,0,0,,,,
+sverigesradio.se,SE,Nyheter från Sveriges Radio,False,,1,1,1,0,,,Next.js,
+hema.nl,NL,HEMA.nl - Met liefde gemaakt - Echt HEMA,False,,1,1,1,0,,,Next.js,
+rijksmuseum.nl,NL,"Rijksmuseum, hét museum van Nederland",False,,0,0,1,0,NL803813636B01,,,https://www.linkedin.com/company/rijksmuseum
+gda.pl,PL,Domeny internetowe | CI TASK,False,,9,12,3,0,,,Google Analytics 4,https://www.linkedin.com/company/ci-task
+seenthis.se,SE,Your video advertising partner on the open web | SeenThis,False,,0,0,0,0,,,Google Analytics 4,https://www.linkedin.com/company/seenthis/posts
+metanet.ch,CH,"Web, Mail & Server für die Schweiz",True,https://www.metanet.ch/de/ueber-metanet/ueber-uns,1,2,4,0,CHE-105.519.847,,,https://www.linkedin.com/company/metanet-ch
+art.pl,PL,Bank domen ART.PL,False,,1,1,0,0,,,,
+abnamro.nl,NL,ABN AMRO Bank - Jouw bankzaken goed geregeld - ABN AMRO,False,,0,0,0,0,,,Nuxt.js; Vue.js,http://www.linkedin.com/company/abn-amro
+phoca.cz,CZ,Phoca,False,,0,0,0,0,,,Google Analytics 4,
+unil.ch,CH,Université de Lausanne - Unil,True,https://www.unil.ch/unil/fr/home/impressum.html,1,1,3,0,,,,https://www.linkedin.com/company/university-of-lausanne
+gazetaprawna.pl,PL,"GazetaPrawna.pl - biznes, podatki, prawo, finanse, wiadomości, praca, kadry, magazyn, wideo, samorzą",True,https://www.gazetaprawna.pl/wideo/na-legalu,8,10,0,0,,,Next.js,https://www.linkedin.com/company/dziennik-gazeta-prawna
+centrum.cz,CZ,,False,,0,0,0,0,,,,
+domaintechnik.at,AT,"Domaintechnik | Domain, Website & E-Mail aus Österreich",True,https://www.domaintechnik.at/impressum/,0,0,0,0,,,Matomo; WordPress,
+trojmiasto.pl,PL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+bnr.nl,NL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+jwwb.nl,NL,,False,,0,0,0,0,,,,
+abuse.ch,CH,abuse.ch | Fighting malware and botnets,True,https://abuse.ch/terms-and-conditions/,1,1,0,0,CHE-172.684.863,,Google Analytics 4,https://linkedin.com/company/abuse-ch
+vinted.cz,CZ,Vinted,False,,0,0,0,0,,,Cloudflare,
+nltimes.nl,NL,NL Times | Netherlands news in English,False,,0,0,0,0,,,Cloudflare; Google Analytics 4,https://www.linkedin.com/company/nltimes
+naszemiasto.pl,PL,"Nasze Miasto - Wiadomości, informacje i wydarzenia",False,,0,0,0,0,,,Cloudflare; Google Analytics 4,
+blogspot.nl,NL,Google,False,,0,0,0,0,,,,
+se.pl,PL,"Wiadomości, Polityka, Sport - Super Express",False,,0,0,0,0,,,Cloudflare; Meta Pixel,
+wnp.pl,PL,"wnp.pl - portal gospodarczy: przemysł, biznes, finanse",False,,8,8,2,0,,,,
+iprima.cz,CZ,"prima+ | sledujte filmy, seriály a pořady TV Prima na Prima plus",False,,12,15,4,0,CZ48115908,48115908,Nuxt.js; Vue.js,
+thinline.cz,CZ,"THINline s.r.o. - Vše, co potřebujete v on-line světě",False,,3,3,0,0,CZ26747359,26747359,,
+gamer-network.uk,UK,,False,,0,0,0,0,,,,
+chello.nl,NL,Ziggo | Internet • TV & Streaming • Bellen,False,,0,0,0,0,,,,
+cbs.nl,NL,Centraal Bureau voor de Statistiek | CBS,False,,8,8,0,0,,,,https://www.linkedin.com/company/centraal-bureau-voor-de-statistiek
+vliegwinkel.nl,NL,Goedkoop vliegen? Vergelijk vliegtickets | vliegwinkel.nl,True,https://www.vliegwinkel.nl/legal,2,2,0,0,,,Google Tag Manager; Next.js,
+letemps.ch,CH,Le Temps: actualités et informations en Suisse et dans le Monde,True,https://www.letemps.ch/impressum,0,0,8,0,,,Cloudflare,https://www.linkedin.com/company/le-temps
+dennikn.sk,SK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+bd.nl,NL,,False,,0,0,0,0,,,,
+musta.ch,CH,"Airbnb: Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experiences",False,,0,0,0,0,,,,
+sunet.se,SE,Sunet,False,,1,1,0,0,,,Next.js; WordPress,
+ed.nl,NL,,False,,0,0,0,0,,,,
+mijndomein.nl,NL,"Mijndomein - Domeinnaam, Hosting, Website, Webshop en meer",False,,0,0,0,0,,,,
+allegrolokalnie.pl,PL,Allegro Lokalnie - Wystaw ogłoszenia za darmo i kupuj od osób z Twojej okolicy,False,,0,0,0,0,,,,
+ricardo.ch,CH,,False,,0,0,0,0,,,,
+eur.nl,NL,Erasmus University Rotterdam,False,,2,3,1,0,,,,
+nameservice.at,AT,,False,,0,0,0,0,,,,
+ki.se,SE,Karolinska Institutet - ett medicinskt universitet,False,,3,5,3,0,,,,
+axc.nl,NL,,False,,0,0,0,0,,,,
+znanylekarz.pl,PL,,False,,0,0,0,0,,,,
+firmy.cz,CZ,Katalog firem a institucí • Firmy.cz,False,,0,0,0,0,,,,
+exoscale.ch,CH,European cloud provider Exoscale for modern infrastructure,True,https://www.exoscale.com/terms/,4,4,1,0,CHE-423.524.322,,Matomo,https://www.linkedin.com/company/exoscale
+oebb.at,AT,Startseite - ÖBB,False,,0,0,0,0,,,,
+lubimyczytac.pl,PL,"Największy serwis o książkach. Porównywarka cen książek, opinie, oceny, rekomendacje, wywiady, aktua",False,,6,6,0,0,,,Cloudflare; Google Analytics 4; Meta Pixel,https://www.linkedin.com/company/lubimyczytac-pl-sp-z-o-o-
+kreativmedia.ch,CH,"Hosting Switzerland: Web hosting, servers, domains | KreativMedia",False,,2,2,3,0,CHE-100.853.095MWST; CHE-100.854.095,,Magento; Meta Pixel; Shopware; WordPress,https://www.linkedin.com/company/kreativmediach
+z-library.sk,SK,,False,,0,0,0,0,,,,
+tele2.se,SE,Du är nr 1. Vi är Tele2.,False,,0,0,0,0,,,,https://www.linkedin.com/company/tele2
+neostrada.nl,NL,Goedkope Webhosting - Snelle & Betrouwbare Hosting | Neostrada,False,,1,1,0,0,,,Hotjar; Magento; WooCommerce,https://www.linkedin.com/company/neostrada
+jku.at,AT,JKU - Johannes Kepler Universität Linz,True,https://www.jku.at/impressum/,1,1,5,0,ATU57515567,,Matomo; TYPO3,
+ica.se,SE,Din matbutik för en prisvärd och enklare vardag | ICA,False,,0,0,0,0,,,Vue.js,
+trouw.nl,NL,DPG Media Privacy Gate,False,,0,0,0,0,,,,
+castorama.pl,PL,Castorama.pl,False,,0,0,0,0,,,,
+voetbalzone.nl,NL,"Voetbalnieuws, live tussenstanden, uitslagen en transfers | Voetbalzone",False,,0,0,0,0,,,Next.js,
+nbp.pl,PL,,False,,0,0,0,0,,,,
+1177.se,SE,1177,False,,1,2,0,0,,,,
+lublin.pl,PL,lublin.pl – dobra strona koziego grodu,False,,0,0,0,0,,,,
+maastrichtuniversity.nl,NL,The European university of the Netherlands | Maastricht University,False,,1,1,3,0,,,,https://www.linkedin.com/company/maastricht-university
+webhouse.sk,SK,,False,,0,0,0,0,,,,
+ns.nl,NL,,False,,0,0,0,0,,,,
+government.nl,NL,Information from the Government of the Netherlands | Government.nl,False,,0,0,2,0,,,Next.js,
+zalando.at,AT,"Schuhe, Mode und Accessoires online kaufen | ZALANDO",True,https://www.zalando.at/zalando-impressum/,2,2,0,2,DE260543043,,React,
+gamma.nl,NL,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,
+wehkamp.nl,NL,Wehkamp - Even puzzelen en je kan weer door,False,,0,0,0,0,,,Cloudflare,
+post.ch,CH,,False,,0,0,0,0,,,,
+name-servers.ch,CH,,False,,0,0,0,0,,,,
+fourmilab.ch,CH,Fourmilab,False,,0,0,0,0,,,,
+tubantia.nl,NL,DPG Media Privacy Gate,False,,0,0,0,0,,,,
+zalando.se,SE,"Kläder, skor, accessoarer & beauty online | ZALANDO",True,https://www.zalando.se/zalando-impressum/,2,2,0,0,DE260543043,,React,
+migros.ch,CH,Migros,False,,0,0,0,0,,,Cloudflare,
+tophost.ch,CH,,False,,0,0,0,0,,,,
+tipsport.cz,CZ,,False,,0,0,0,0,,,Cloudflare,
+forsal.pl,PL,"Forsal.pl - Biznes, Gospodarka, Świat",True,"https://forsal.pl/kraj/aktualnosci/artykuly/11413311,mandat-za-korzystanie-z-ekranu-dotykowego-w-samochodzie-kara-moze-byc-wyzsza-niz-za-telefon.html",1,6,0,0,,,Next.js,
+decathlon.pl,PL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+uni-graz.at,AT,,False,,0,0,0,0,,,,
+alza.sk,SK,,False,,0,0,0,0,,,,
+denik.cz,CZ,"Deník.cz - informace, které jsou vám nejblíž",False,,0,0,0,0,,,Cloudflare,
+blsp.at,AT,,False,,0,0,0,0,,,,
+gandas.uk,UK,,False,,0,0,0,0,,,,
+polskieradio.pl,PL,,False,,0,0,0,0,,,,
+play.pl,PL,"Play.pl - Telewizja, Internet, Abonament komórkowy | Play",False,,0,0,0,0,,,Vue.js,https://pl.linkedin.com/company/p4
+militaria.pl,PL,"Militaria.pl - sklep z militariami, outdoorem i samoobroną",False,,1,1,2,0,,,Magento,
+sch.uk,UK,,False,,0,0,0,0,,,,
+webd.pl,PL,"Profesjonalny Hosting WWW, Serwery, Domeny, Certyfikaty SSL | WEBD.PL",False,,2,2,1,0,PL9570804786,,Cookiebot,
+cas.sk,SK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+webland.ch,CH,"Webland: Web Hosting, Domains & Cloud Services in Switzerland",True,https://www.webland.ch/en-us/terms-conditions/,4,7,2,0,CHE-112.417.413MWST,,Intercom; WordPress,https://www.linkedin.com/company/weblandch
+wz.cz,CZ,404 Not Found,False,,0,0,0,0,,,,
+web4u.cz,CZ,Profesionální webové služby pro vaši online prezentaci - Web4U,False,,1,1,1,0,CZ17311501,17311501,Google Analytics 4; Intercom,
+svenskaspel.se,SE,Välkommen till Svenska Spel,False,,0,0,1,0,,,,
+pepper.pl,PL,"Pepper.pl - Najlepsze Okazje, Rabaty, Promocje i Błędy Cenowe",False,,0,0,0,0,,,Cloudflare,
+gry-online.pl,PL,"GRYOnline.pl - Wiadomości, recenzje i poradniki do gier",False,,0,0,0,0,,,Cloudflare; Google Analytics 4,https://www.linkedin.com/company/webedia
+elgiganten.se,SE,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,
+unifr.ch,CH,University of Fribourg - Home | | University of Fribourg,True,https://www.unifr.ch/home/en/impressum.html,0,0,5,0,,,,
+radio.cz,CZ,News from the Czech Republic | Radio Prague International,False,,0,0,1,0,,,Cloudflare,
+fio.cz,CZ,Fio banka - účty bez poplatků a podmínek | Fio banka,False,,47,47,10,0,,,,https://www.linkedin.com/company/fio-banka
+123ok.uk,UK,,False,,0,0,0,0,,,,
+zenbox.pl,PL,"Wybierz spokój. Hosting, Wordpress, domeny, SSL, poczta, certyfikaty SSL",False,,0,0,0,0,,,Hotjar; Magento; Meta Pixel; WordPress,https://www.linkedin.com/company/zenbox-pl
+active24.cz,CZ,Domény a profesionální webhosting | Active24,True,https://www.active24.cz/o-spolecnosti/obchodni-podminky,4,4,1,0,CZ25115804,25115804,WordPress,https://cz.linkedin.com/company/active24
+dziennikzachodni.pl,PL,"Dziennik Zachodni - Wiadomości Śląsk, Wiadomości Śląskie",False,,37,39,10,0,,,Cloudflare; Google Analytics 4,
+imhd.sk,SK,MHD Bratislava • imhd.sk Bratislava,False,,5,9,5,0,,,,
+adocean.pl,PL,,False,,0,0,0,0,,,,
+ab.pl,PL,"AB S.A. Dystrybutor produktów IT, AGD, RTV i GSM",False,,7,7,6,0,,,WordPress,https://www.linkedin.com/company/ab-s-a-
+nike.sk,SK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+sprzedajemy.pl,PL,,False,,0,0,0,0,,,,
+meczyki.pl,PL,,False,,0,0,0,0,,,,
+forsakringskassan.se,SE,,False,,0,0,0,0,,,,
+kb.se,SE,,False,,0,0,0,0,,,,
+rivm.nl,NL,,False,,0,0,0,0,,,,
+itu.ch,CH,ITU: Connecting the world and beyond,False,,0,0,0,0,,,Hotjar,
+webglobe.cz,CZ,,False,,0,0,0,0,,,,
+umk.pl,PL,,False,,0,0,0,0,,,,
+ns.at,AT,,False,,0,0,0,0,,,,
+namesystem.se,SE,,False,,0,0,0,0,,,,
+apotea.se,SE,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+extra.cz,CZ,eXtra.cz – Lifestylový magazín,False,,0,0,0,0,,,Cloudflare; Meta Pixel,
+aachstrasse.ch,CH,,False,,0,0,0,0,,,,
+toprecepty.cz,CZ,Recepty - Toprecepty.cz,False,,0,0,0,0,CZ15273598,15273598,Cloudflare; Hotjar; Meta Pixel,
+sportisimo.cz,CZ,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+vinted.at,AT,Vinted,False,,0,0,0,0,,,Cloudflare,
+ownit.se,SE,Snabbt bredband till ett suveränt pris - Ownit,False,,0,0,0,0,,,,
+shmu.sk,SK,SHMÚ.sk - Meteo / Počasie / Hydrológia / Kvalita ovzdušia,False,,29,29,11,0,SK2020749852,,,
+stuba.sk,SK,Slovenská technická univerzita v Bratislave,False,,3,3,0,0,,,,
+prozeny.cz,CZ,Proženy.cz,False,,1,1,0,0,,,,
+hostfactory.ch,CH,"Schweizer Webhosting und Domains, Cloud Server, Exchange Online",True,https://www.hostfactory.ch/hostfactory/impressum/,0,0,0,0,CHE-110.292.862MWST; CHE-110.292.862,,,https://ch.linkedin.com/company/hostfactory
+regzone.cz,CZ,"Doména a registrace domén, .CZ doména - regZone.cz",False,,5,5,4,0,,,,
+thelocal.se,SE,The Local Sweden - News and practical guides in English,True,https://www.thelocal.se/terms-of-use,1,1,0,0,,,WordPress,https://www.linkedin.com/company/thelocaleurope
+skatteverket.se,SE,Startsida | Skatteverket,False,,0,0,2,0,,,Matomo,
+search.ch,CH,The Swiss Search Engine - search.ch,True,https://search.ch/terms,1,1,0,0,,,,
+vodafone.cz,CZ,"Mobilní telefony, tarify, internet a televize - Vodafone.cz",False,,4,4,7,0,,25788001,,
+megaknihy.cz,CZ,MegaKnihy.cz - Levné Knihy Online - Megaknihy.cz,True,https://www.megaknihy.cz/content/3-obchodni-podminky,1,1,0,0,,,Cookiebot,
+tnlive.sk,SK,tnlive.sk | Najnovšie správy | Domáce a zahraničné spravodajstvo,False,,0,0,0,0,,,Cloudflare; Next.js,
+animesuge.cz,CZ,AnimeSuge – Watch Anime Online Free in HD,False,,0,0,0,0,,,Cloudflare,
+anycastdns.cz,CZ,Gransy Anycast - Global DNS Anycast Provider,False,,1,1,1,0,,,,https://www.linkedin.com/company/gransy-s-r-o-
+nuevoloquo.ch,CH,Anuncios de contactos en España | NuevoLoquo,False,,0,0,0,0,,,Google Analytics 4,
+internex.at,AT,Webhosting aus Österreich - Premium Managed Hosting,True,https://www.internex.at/de/impressum/,1,1,6,1,ATU65604535,,Cloudflare; Magento; Matomo; Shopware; WooCommerce,
+vutbr.cz,CZ,Vysoké učení technické v Brně,False,,2,2,0,0,CZ00216305,00216305,,
+lidl.cz,CZ,Lidl. To se vyplatí.,True,https://www.lidl.cz/c/impresum/s10007921?pageId=20029855/10009304/10007921,1,1,0,0,,26178541,Vue.js,https://www.linkedin.com/company/lidl-esk-republika-v-o-s-
+webnode.cz,CZ,Tvorba webových stránek zdarma | Webnode,False,,1,2,0,0,,,Next.js,https://www.linkedin.com/company/webnode-ag
+fgirl.ch,CH,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+marcusoscarsson.se,SE,Marcus Oscarsson | Nyheter,False,,0,0,0,0,,,Cloudflare; WooCommerce; WordPress,
+royal.uk,UK,The official website of the Royal Family | The Royal Family,False,,0,0,10,0,,,Cloudflare; Cookiebot,
+bahnhof.se,SE,Sveriges Snabbaste Bredband via Fiber - Bahnhof,False,,0,0,0,0,,,Matomo; WooCommerce; WordPress,https://se.linkedin.com/company/bahnhof
+hoststar.ch,CH,,False,,0,0,0,0,,,,
+blogspot.se,SE,Google,False,,0,0,0,0,,,,
+pvip.se,SE,Todo el Porno VIP que buscas 100% Gratis - PornoVIP.gratis,False,,0,0,0,0,,,Cloudflare; WordPress,
+petitesannonces.ch,CH,"Petites annonces auto, immobilier, emploi, occasions,... en Suisse romande - Petitesannonces.ch",False,,0,0,0,0,,,Google Analytics 4,
+hispeed.ch,CH,,False,,0,0,0,0,,,,
+5min.at,AT,"Österreich News: Aktuelle Nachrichten aus allen neun Bundesländern – Chronik, Politik, Verkehr, Wett",True,https://www.5min.at/impressum/,4,4,0,1,ATU72489201,,WordPress,https://www.linkedin.com/company/5-minuten
+ignum.cz,CZ,,False,,0,0,0,0,,,,
+estranky.cz,CZ,Tvorba webových stránek zdarma a rychle - eStránky.cz,False,,1,1,2,0,CZ01440578,01440578,,
+rozhlas.cz,CZ,Portál Českého rozhlasu,False,,0,0,0,0,,,,https://www.linkedin.com/company/czech-radio
+erotikforum.at,AT,Erotikforum.at – Sex und Erotik in Österreich,True,https://www.erotikforum.at/infos/impressum/,1,1,1,0,ATU60683335,,Cookiebot; Google Analytics 4,
+pvideo.cz,CZ,PVideo.cz - Dlouhá porno videa zdarma,False,,1,1,0,0,,,Cloudflare; Google Analytics 4; WordPress,
+biltema.se,SE,,False,,0,0,0,0,,,,
+waust.at,AT,,False,,0,0,0,0,,,,
+amaterky.sk,SK,Amaterky.sk - Erotická inzercia,False,,1,1,0,0,,,Google Analytics 4; WordPress,
+skolplus.se,SE,Skolplus,False,,0,0,0,0,,,,
+svtplay.se,SE,SVT Play,False,,0,0,0,0,,,Next.js,
+stesti.cz,CZ,�t�st�.cz - osudov� seznamka,False,,0,0,0,0,,,,
+ad4m.at,AT,Ad Server – ad4mat,False,,2,2,0,0,,,Cloudflare,
+ebay.at,AT,Error Page | eBay,False,,0,0,0,0,,,,
+master.cz,CZ,MasterDC – Specialisté na firemní IT infrastrukturu,True,https://www.master.cz/devops/,24,24,10,0,CZ26277557,,WooCommerce; WordPress,https://www.linkedin.com/company/masterdc
+odkarla.cz,CZ,"Bazar, největší bazar | OdKarla.cz",False,,1,1,1,0,,,Cloudflare,
+brnostavi.cz,CZ,Site Under Construction,False,,0,0,0,0,,,Cloudflare,
+ilait.se,SE,Cloud Computing and Hosting Wholesale - ilait,True,https://www.ilait.com/legal,2,2,0,0,,,,https://www.linkedin.com/company/208453
+slu.se,SE,SLU – Science and Education for Sustainable Life,False,,5,6,0,0,,,,
+or.cz,CZ,403 Forbidden,False,,0,0,0,0,,,,
+upol.cz,CZ,,False,,0,0,0,0,,,,
+vinted.se,SE,Vinted,False,,0,0,0,0,,,Cloudflare,
+uniba.sk,SK,Univerzita Komenského,False,,2,2,1,0,,,Matomo; Meta Pixel; TYPO3,
+infrawat.ch,CH,Infrawatch Traffic Reference,False,,2,2,0,0,,,Cloudflare,
+acrobits.cz,CZ,Acrobits | Business Softphone Apps | Cloud Softphone | SDKs,True,https://acrobits.net/terms-of-services/,1,3,0,0,CZ28487923,,Next.js; Vercel,
+inera.se,SE,Inera,False,,0,0,0,0,,,,https://www.linkedin.com/company/inera-ab
+justice.cz,CZ,Aktuality - Ministerstvo spravedlnosti České republiky - Portál justice,False,,5,5,2,0,,,React,https://cz.linkedin.com/company/ministerstvo-spravedlnosti-%C4%8Desk%C3%A9-republiky
+mergesigma.uk,UK,,False,,0,0,0,0,,,,
+sn.at,AT,Salzburger Nachrichten: News aus Salzburg und der Welt - SN.at,True,https://www.sn.at/impressum,13,24,10,0,,,,
+telekom.at,AT,,False,,0,0,0,0,,,,
+dobryprivat.cz,CZ,Přes 1200+ holek na sex z celé ČR – DobryPrivat.cz,False,,0,0,12,0,,,Cloudflare; Google Analytics 4; WooCommerce; WordPress,
+aktualne.cz,CZ,Aktuálně.cz - kompletní zpravodajství z domova i ze světa,False,,0,0,0,0,,,Cloudflare,
+ohtogel.at,AT,OHTOGEL : Situs Platform Link Toto Slot 4D Dengan Games Togel WLA,False,,0,0,0,0,,,Cloudflare,
+hearthis.at,AT,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+martinus.sk,SK,Martinus - Najväčšie internetové kníhkupectvo | Martinus,False,,8,8,0,0,SK2023008911,,Cookiebot,
+heureka.sk,SK,Checking security,False,,0,0,0,0,,,Cloudflare,
+zer0day.ch,CH,OpenTrackr.org - Free to use (high) performance tracker!,False,,0,0,0,0,,,,
+solnet.ch,CH,SolNet Internet & Solution Provider - Willkommen,False,,1,1,3,0,,,,https://www.linkedin.com/company/bse-software-gmbh-solnet-data11
+ots.at,AT,"OTS.at - aktuelle Inhalte in Text, Bild, Ton und Video",False,,0,0,4,0,,,Cloudflare; Google Analytics 4,
+vse.cz,CZ,Vysoká škola ekonomická v Praze,False,,11,11,5,0,CZ61384399,61384399,Google Analytics 4; WordPress,
+nachrichten.at,AT,Oberösterreichische Nachrichten | OÖN | Nachrichten.at,True,"https://www.nachrichten.at/aboservice/ueber_uns/impressum/art138,54713",42,50,10,1,,,Cloudflare,https://www.linkedin.com/company/o%C3%B6nachrichten
+zcu.cz,CZ,Západočeská univerzita v Plzni,False,,26,26,10,0,CZ49777513,49777513,,
+stvr.sk,SK,Slovenská televízia a rozhlas - STVR,False,,3,3,2,0,SK2122292832,,,https://www.linkedin.com/company/stvr
+zhaw.ch,CH,Willkommen an der ZHAW | ZHAW Zürcher Hochschule für Angewandte Wissenschaften,True,https://www.zhaw.ch/de/impressum,20,22,13,0,,,Matomo; TYPO3,
+vsb.cz,CZ,,False,,0,0,0,0,,,,
+tuwien.at,AT,Technische Universität Wien | TU Wien,True,https://www.tuwien.at/tu-wien/kontakt/impressum,2,2,3,0,ATU37675002,,TYPO3,
+blogspot.ch,CH,Google,False,,0,0,0,0,,,,
+nominet.uk,UK,Home - Nominet,True,https://nominet.uk/terms-of-use/,9,14,5,0,,,Cloudflare; React; WordPress,https://www.linkedin.com/company/nominet-uk
+aukro.cz,CZ,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+hokej.cz,CZ,Hokej.cz - web českého hokeje,True,https://www.hokej.cz/hokejka/terms/cookies,0,0,0,0,CZ04597605,04597605,Cloudflare; React,
+ceskyflorbal.cz,CZ,,False,,0,0,0,0,,,,
+coop.ch,CH,,False,,0,0,0,0,,,,
+tele3.cz,CZ,TELE3 | registrace domén | webhosting | virtuální servery,True,https://www.tele3.cz/vseobecne-obchodni-podminky.html,3,3,1,0,CZ26096960,,,https://www.linkedin.com/company/tele3-s-r-o-
+unisg.ch,CH,University of St.Gallen | unisg.ch,False,,4,18,10,0,,,TYPO3,
+ebu.ch,CH,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+ge.ch,CH,ge.ch – République et canton de Genève | ge.ch,False,,1,1,3,0,,,,
+24heures.ch,CH,,False,,0,0,0,0,,,,
+rsi.ch,CH,RSI - RSI Radiotelevisione svizzera,True,https://www.rsi.ch/la-rsi/l-azienda/Impressum--1246466.html,2,7,2,0,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/rsi-radiotelevisione-svizzera-swiss-tv-
+vol.at,AT,"VOL.AT | Nachrichten aus Vorarlberg, Österreich und der Welt",True,https://www.vol.at/features/vol-impressum,0,0,0,0,,,Nuxt.js; Vue.js,
+r2b2.cz,CZ,,False,,0,0,0,0,,,,
+nay.sk,SK,,False,,0,0,0,0,,,,
+riksdagen.se,SE,Start | Sveriges riksdag,False,,2,4,2,0,,,Next.js,https://www.linkedin.com/company/riksdagen-se
+tld.sk,SK,,False,,0,0,0,0,,,,
+darestshop.ch,CH,,False,,0,0,0,0,,,,
+klaun.ch,CH,,False,,0,0,0,0,,,,
+toplist.cz,CZ,TOPlist - audit návštěvnosti webových stránek,False,,2,2,0,0,CZ27204171,27204171,,
+nau.ch,CH,News für die Schweiz - Nau.ch,True,https://www.nau.ch/impressum,0,0,0,0,,,Cloudflare,
+o2.cz,CZ,"O2 | Mobilní tarify, internet, Oneplay a balíčky O2 Spolu",False,,0,0,1,0,CZ60193336,60193336,,https://www.linkedin.com/company/o2-czech-republic
+blueboard.cz,CZ,"Webhosting s podporou, které se dovoláte | Blueboard",False,,1,1,2,0,CZ05448565,05448565,,
+vinted.sk,SK,Vinted,False,,0,0,0,0,,,Cloudflare,
+asfinag.at,AT,ASFINAG,False,,1,1,0,0,,,,
+hostcreators.sk,SK,"HostCreators - Webhosting, Hosting, Registrácia domén",False,,2,2,2,0,SK2022944671,,Matomo,https://www.linkedin.com/company/hostcreators
+szn.cz,CZ,"Seznam – najdu tam, co neznám",False,,0,0,0,0,,,,
+lidovky.cz,CZ,"Lidovky.cz - zprávy, analýzy, rozhovory",True,https://www.lidovky.cz/ucet/podminky-pouzivani,1,1,0,0,,,,
+tiscali.cz,CZ,"Tiscali.cz - Zprávy, Finance, Sport, Magazín",False,,3,3,0,0,CZ28516117,,Google Analytics 4,
+financescout24.ch,CH,Plattform für Finanz- und Versicherungsprodukte | FinanceScout24,False,,1,3,1,0,,,Cloudflare; Next.js,
+profimontaze.sk,SK,"Kasína s minimálnym vkladom 1 €, 5, 10 a 20 eur (2026)",False,,0,0,1,0,,,Cloudflare,
+aau.at,AT,CrowdSec Challenge,False,,0,0,0,0,,,,
+futurezone.at,AT,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+fhnw.ch,CH,Fachhochschule Nordwestschweiz | FHNW,True,https://www.fhnw.ch/de/impressum/datenschutz,1,2,0,0,,,,
+arbeiterkammer.at,AT,Arbeiterkammer | Arbeiterkammer,True,https://arbeiterkammer.at/Impressum.html,0,1,1,0,,,Meta Pixel,
+immoscout24.ch,CH,ImmoScout24: Real estate in Switzerland to buy and to rent,True,https://www.immoscout24.ch/c/en/about-us/legal,1,1,1,0,CHE-102.002.341,,Cloudflare; Vue.js; WooCommerce,
+t-mobile.cz,CZ,Spolehlivý operátor pro mobilní i pevné služby - T-Mobile,False,,0,0,3,0,,64949681,Magento; Meta Pixel; React,https://www.linkedin.com/company/t-mobile-czech-republic-a-s-/mycompany/verification
+gmx.at,AT,"GMX - kostenlose E-Mail, Cloud, Nachrichten & Freemail",True,https://www.gmx.at/impressum/,0,0,0,1,,,,
+laola1.at,AT,"LAOLA1 - Sportnachrichten, LIVE-Ticker, Streams und Videos",False,,0,0,0,0,,,,
+2day.uk,UK,2day - Your Own Local and National Information Portal,True,https://homepage.2day.uk/section/LegalMatters,0,0,0,0,,,Cloudflare; Google Analytics 4,
+argus-po.sk,SK,Automaty online reálne peniaze na Slovensku: sprievodca 2026,False,,0,0,1,0,,,Cloudflare,
+alphotography.sk,SK,Německé Online Casino Bonus Bez Vkladu 2026 – Test Siedmich Platforiem,False,,0,0,2,0,,,Cloudflare,
+webglobe.sk,SK,,False,,0,0,0,0,,,,
+korculkovo.sk,SK,"Ruleta online zadarmo 2026: pravidlá, tipy a licencované kasína",False,,0,0,2,0,,,Cloudflare,
+urocentrum-kosice.sk,SK,Kasína s Minimálnym Vkladom 20 Eur – Koľko Hry Kúpi Dvadsiatka v 2026,False,,0,0,1,0,,,Cloudflare,
+wienerzeitung.at,AT,Wiener Zeitung • WZ,True,https://www.wienerzeitung.at/s/impressum,1,1,2,1,ATU45075109,,Matomo,https://at.linkedin.com/company/wiener-zeitung
+aboutyou.at,AT,,True,https://en.aboutyou.at/imprint,0,0,1,0,,,Cloudflare,
+rct.uk,UK,Royal Collection Trust | Royal Collection Trust,False,,0,0,0,0,,,Cloudflare; Next.js,
+judiciary.uk,UK,Home - Courts and Tribunals Judiciary,True,https://www.judiciary.uk/terms-conditions/,2,2,0,0,,,Google Analytics 4; WordPress,
+websupport.cz,CZ,Websupport | Registrace domén a nejspolehlivější hosting,False,,3,3,4,0,SK2021869234,,WordPress,
+stadt-zuerich.ch,CH,,False,,0,0,0,0,,,,
+antik.sk,SK,ANTIK | Najlepší internet a digitálna TV + smart technológie – ANTIK Telecom s.r.o.,False,,21,21,10,0,,,Cloudflare; Google Analytics 4; Shopify; WordPress,https://sk.linkedin.com/company/antik-telecom-s-r-o-
+minv.sk,SK,Ministerstvo vnútra Slovenskej republiky,False,,0,1,1,0,,,,
+pluska.sk,SK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+cssz.cz,CZ,Úvod - Česká správa sociálního zabezpečení,False,,0,0,1,0,,,Matomo,https://cz.linkedin.com/company/cssz
+noen.at,AT,,False,,0,0,0,0,,,,
+mymagenta.at,AT,,False,,0,0,0,0,,,,
+liwest.at,AT,"Internet, Fernsehen, Mobilfunk & mehr | LIWEST",True,https://www.liwest.at/impressum,6,6,10,2,,,TYPO3,
+tuke.sk,SK,Technical University of Košice,False,,0,0,2,0,SK2020486710,,Next.js,
+buytickets.at,AT,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+1lib.sk,SK,,False,,0,0,0,0,,,,
+nameserver.sk,SK,,False,,0,0,0,0,,,,
+cloudns.uk,UK,"Free DNS hosting, Cloud DNS hosting and Domain names | ClouDNS",False,,5,5,0,0,,,Google Tag Manager,
+oeamtc.at,AT,Willkommen | ÖAMTC,False,,0,0,0,0,,,,
+medunigraz.at,AT,Medizinische Universität Graz | pioneering minds | medunigraz.at,True,https://www.medunigraz.at/impressum,0,2,2,0,,,Matomo; TYPO3,
+parish.uk,UK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+bazar.sk,SK,Bazar.sk | Chceš predať alebo kúpiť jednoducho a rýchlo? Inzercia zdarma,False,,0,0,1,0,SK2120153101,50020161,,
+orange.sk,SK,Orange internet a televízia: Najlepšie služby pre váš domov | Orange,False,,0,0,10,0,,,TYPO3,https://www.linkedin.com/company/orange/life/6391d0af-df01-4011-a0ab-2a23f35f3c65
+aon.at,AT,,False,,0,0,0,0,,,,
+obdev.at,AT,Objective Development — Network Monitoring & Productivity Software for macOS,False,,0,0,0,0,,,,https://linkedin.com/company/littlesnitch
+hnonline.sk,SK,"HNonline.sk - Správy z politiky, ekonomiky a financií",True,https://hnonline.sk/prakticke-hn/poradenstvo/96316954-vlastnici-nepovolenych-stavieb-dostanu-novu-moznost-legalizacie-platit-budu-prisne-podmienky,0,0,2,0,SK2120837224,,Cloudflare; Meta Pixel,https://www.linkedin.com/company/hospod%C3%A1rske-noviny
+ams.at,AT,Service für Arbeitsuchende » online informieren | AMS,True,https://www.ams.at/organisation/ueber-ams/impressum,2,2,2,2,ATU38908009,,,https://at.linkedin.com/company/ams-arbeitsmarktservice
+post.at,AT,Post AG - PostAG,True,https://www.post.at/en/i/c/imprint,1,1,2,0,ATU46674503,,,https://www.linkedin.com/company/%C3%B6sterreichische-post-ag
+raiffeisen.at,AT,Raiffeisen » Unser Angebot für Privatkund:innen,True,https://www.raiffeisen.at/de/meine-bank/raiffeisen-bankengruppe/impressum.html,1,1,0,1,ATU74587636,,,
+drei.at,AT,www.drei.at - Weiterleitung zur Startseite,False,,0,0,0,0,,,,
+lieferando.at,AT,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+movielinkbd.at,AT,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+joj.sk,SK,TV JOJ,False,,0,0,0,0,SK2020239023; SK7120001966; SK2020484587,00618322,Cloudflare; Google Tag Manager,
+idealo.at,AT,idealo – Österreichs großer Preisvergleich,True,https://www.idealo.at/legal/agb,0,0,0,0,,,Next.js,
+landingpage.at,AT,Welcome to landingpage.at! — landingpage.at,True,http://landingpage.at/de/impressum/,1,1,2,0,ATU71786329,,,
+elite.uk,UK,Elite - Managed Services and Connectivity Provider,True,https://elite.uk/legal/,0,0,1,0,,,,https://www.linkedin.com/company/elite-limited
+vintagestory.at,AT,Wilderness Survival Sandbox Game - Vintage Story,True,https://www.vintagestory.at/impressum.html,2,2,0,0,,,,
+mediamarkt.at,AT,Bald noch bessser!,True,https://www.mediamarkt.at/de/legal/impressum,0,0,0,0,,,Cloudflare,
+sparkasse.at,AT,Das modernste Banking Österreichs | Erste Sparkasse,False,,0,0,0,0,,,,
+airbnb.at,AT,"Airbnb: Ferienwohnungen, Blockhütten, Strandhäuser, besondere Unterkünfte & Erlebnisse",True,https://www.airbnb.at/terms/cookie_policy,2,2,0,0,,,,
+immobilienscout24.at,AT,Ich bin kein Roboter,True,https://www.immobilienscout24.at/unternehmen/impressum.html,1,1,1,3,ATU69045357,,,https://www.linkedin.com/company/immoscout24-austria
+oefb.at,AT,ÖFB – Österreichischer Fußball-Bund | oefb.at,False,,0,0,0,0,,,,
+belvedere.at,AT,Belvedere Museum Wien | Österreichische Galerie Belvedere,True,https://www.belvedere.at/impressum,1,2,3,0,,,Matomo,https://www.linkedin.com/company/belvederemuseum
+thalia.at,AT,Zugriff geblockt,False,,0,0,0,0,,,Cloudflare,
+khm.at,AT,Das Kunsthistorische Museum - Wien - KHM.at,True,https://www.khm.at/impressum-agb,26,29,11,2,ATU45940200,,TYPO3,
+3cx.uk,UK,,False,,0,0,0,0,,,,
+zoho.uk,UK,Zoho | Cloud Software Suite for Businesses,False,,0,0,0,0,,,Cloudflare,
+mergecola.uk,UK,mergecola.uk,False,,0,0,0,0,,,,
+statistik.at,AT,Startseite - STATISTIK AUSTRIA - Die Informationsmanager,True,https://www.statistik.at/ueber-uns/aufgaben-und-grundsaetze/rechtsgrundlagen/impressum,5,5,4,0,ATU37869909,,Matomo; TYPO3,https://at.linkedin.com/company/statistics-austria
+heartinternet.uk,UK,"Hosting, Domains, Servers, Email and SSL - Heart Internet",True,https://www.heartinternet.uk/terms,0,0,0,0,,,Cloudflare,
+herold.at,AT,Herold | Firmensuche & Online Marketing für Unternehmen,True,https://www.herold.at/impressum/,2,3,1,3,,,WordPress,https://www.linkedin.com/company/herolddigital
+gesundheitsverbund.at,AT,"Wiener Gesundheitsverbund – Thomas Klestil Platz 7/1, 1030 Wien",True,https://gesundheitsverbund.at/impressum/,2,2,1,0,,,WooCommerce; WordPress,https://at.linkedin.com/company/wiener-gesundheitsverbund
+emdns.uk,UK,,False,,0,0,0,0,,,,
+videyox.uk,UK,videyox.uk,True,https://videyox.uk/terms-of-service,0,0,0,0,,,Cloudflare,
+prat.uk,UK,"The London Prat - Bollocks, Codswallop and Basically Rubbish",True,https://prat.uk/terms-of-service/,0,0,1,0,,,Cloudflare; WordPress,
+friendsoftheearth.uk,UK,Friends of the Earth | Home,True,https://friendsoftheearth.uk/legal-and-planning,0,0,0,0,,,Cloudflare,
+cameldns.uk,UK,8086,True,https://www.8086.net/termsofservice,0,0,1,0,,,Cloudflare,
+pinayflix.uk,UK,PinayFlix – Free Pinay Porn Site,True,https://pinayflix.ac/terms-of-service/,0,0,0,0,,,Cloudflare; WordPress,
+opencompanies.uk,UK,OpenCompanies,False,,0,0,0,0,,,Cloudflare,
+efinding.uk,UK,Finding company of The United Kingdom 2026 - Free access to over 11 million companies in the UK,False,,0,0,0,0,,,Cloudflare,
+salzburg24.at,AT,,False,,0,0,0,0,,,,
+sokuja.uk,UK,Error 404 (Not Found)!!1,False,,0,0,0,0,,,Cloudflare,
+izib.uk,UK,ИзиБук - Топовые Аудиокниги Бесплатно!,False,,1,1,0,0,,,Google Analytics 4,
+nls.uk,UK,National Library of Scotland | Home,False,,0,0,0,0,,,,https://uk.linkedin.com/company/national-library-of-scotland
+supremecourt.uk,UK,The Supreme Court of the United Kingdom,False,,0,0,0,0,,,Next.js,https://uk.linkedin.com/company/uksupremecourt
+rustoria.uk,UK,Rustoria – Official Vanilla Rust Servers,True,https://rustoria.co/terms,0,0,0,0,,,Cloudflare; Next.js,
+buny.uk,UK,,False,,0,0,0,0,,,,
+i-web.ch,CH,Innovative Web AG,True,https://www.i-web.ch/impressum,1,1,2,0,,,,
+gareth.uk,UK,Albums by Gareth (gareth) - gareth.uk,True,https://www.gareth.uk/page/tos,0,0,0,0,,,,
+thundercloud.uk,UK,,False,,0,0,0,0,,,,
+gotoassist.at,AT,,False,,0,0,0,0,,,,
+atlasrust.uk,UK,,False,,0,0,0,0,,,,
+swinog.ch,CH,,False,,0,0,0,0,,,,
+greybeardconsulting.uk,UK,,False,,0,0,0,0,,,,
+nomgslb.uk,UK,,False,,0,0,0,0,,,,
+ferrin.uk,UK,,False,,0,0,0,0,,,,
+fashionunited.uk,UK,Fashion news and fashion jobs,False,,0,0,0,0,,,,
+alpha123.uk,UK,Alpha Airdrop Calendar - Real-time Tracking,False,,0,0,0,0,,,Cloudflare,
+nyacat.uk,UK,,False,,0,0,0,0,,,,
+slastik.uk,UK,,False,,0,0,0,0,,,,
+tidalcache.uk,UK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+freeshipping-essential-apps.uk,UK,,False,,0,0,0,0,,,Cloudflare,
+mergeab.uk,UK,mergeab.uk,False,,0,0,0,0,,,,
+socialeducation.uk,UK,Error,False,,0,0,0,0,,,Cloudflare,
+domainlore.uk,UK,"DomainLore: .uk Domain Sales and Auctions, Backorder Deleting .uk Domains",False,,0,0,0,0,,,,
+fscbiodiversity.uk,UK,Biodiversity Projects | The website for FSC BioLinks and more besides,False,,0,0,0,0,,,Cloudflare,
+coffeee.uk,UK,Buy Coffee Machines and Coffee Makers for Your Home,True,https://www.coffeee.uk/terms-of-use,0,0,0,0,,,Matomo,
+meisterdrucke.uk,UK,"MeisterDrucke - Art Prints, Paintings & Reproductions",True,https://www.meisterdrucke.uk/legal-notice,1,1,2,0,,,,
+krystal.uk,UK,UK web hosting that's fair to you and the planet | Krystal Hosting,True,https://krystal.io/legal,2,2,1,0,,,Next.js,https://www.linkedin.com/company/krystal-webhosting
+forestryengland.uk,UK,"Forestry England | Discover England’s forests, wildlife & days out",False,,3,4,0,0,,,,https://uk.linkedin.com/company/forestry-england
+hsbc.uk,UK,"HSBC UK - Personal Banking, Mortgages, Loans & Bank Accounts",True,https://www.hsbc.co.uk/legal/,0,0,0,0,,,,
+ssuu.uk,UK,Connecting...,False,,0,0,0,0,,,Cloudflare,
+nhsp.uk,UK,,False,,0,0,0,0,,,,

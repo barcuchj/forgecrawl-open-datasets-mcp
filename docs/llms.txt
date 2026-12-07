@@ -1,0 +1,53 @@
+# ForgeCrawl Open Data Observatory (2026-12-07)
+
+> The largest open monthly market, AI Search Readiness (`/llms.txt`), SaaS, Real Estate, Hiring, E-Commerce & YouTube RAG benchmark — 53,604 freshly extracted MIT-licensed records + 1,840,165 transcript words across 7 live studies, refreshed automatically on the 1st of every month via ForgeCrawl Labs Apify Actors.
+
+## Live Explorer
+- Interactive 7-Tab Observatory: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/
+- GitHub Repository (MIT Open Data): https://github.com/barcuchj/forgecrawl-open-datasets-mcp
+- Free Importable n8n Workflow Templates: https://github.com/barcuchj/forgecrawl-n8n-templates
+- All 35 ForgeCrawl Apify Actors: https://apify.com/forgecrawl
+
+## 7 Live Open Benchmarks (Updated 2026-12-07)
+
+1. **AI Search Readiness & `/llms.txt` Adoption (10,000 Global Websites)**
+   - Headline: 1,309 / 10,000 (13.1%) publish `/llms.txt`; 1,385 (13.9%) block >=1 AI crawler (RFC 9309).
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#ai
+   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-benchmark-2026-12.csv
+   - Actor: https://apify.com/forgecrawl/ai-readiness-auditor
+
+2. **Central European Real Estate Price/m² & Gross Rental Yield (5,344 Listings Across 13 Cities in CZ/AT/PL)**
+   - Headline: Gross annual rental yields range from 3.41% to 5.62% across 13 Czech, Austrian & Polish cities.
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#realestate
+   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ce-real-estate-index-2026-12.csv
+   - Actors: https://apify.com/forgecrawl/sreality-cz-scraper | https://apify.com/forgecrawl/willhaben-at-scraper | https://apify.com/forgecrawl/otodom-pl-scraper
+
+3. **Top 108 AI, SaaS & Consumer iOS Apps (20,622 Customer Reviews)**
+   - Headline: 43.4% of recent reviews are 1–2 stars despite high headline store averages.
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#appstore
+   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/saas-ai-ios-reviews-5000-2026-12.csv
+   - Actor: https://apify.com/forgecrawl/appstore-reviews-apps-scraper
+
+4. **Live Tech ATS Hiring Signals (10,666 Open Roles Across 86 Companies)**
+   - Headline: Only 20.6% of open Greenhouse, Lever & Ashby tech roles explicitly list Remote work.
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#ats
+   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/tech-ats-hiring-index-2026-12.csv
+   - Actor: https://apify.com/forgecrawl/ats-jobs-scraper
+
+5. **European B2B Tech Stack, Impressum & DNS MX Compliance (944 Companies Across 11 Markets)**
+   - Headline: 32.9% expose legal Impressum pages; 36.8% expose live DNS MX-verified emails.
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#b2b
+   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/eu-b2b-techstack-impressum-2026-12.csv
+   - Actor: https://apify.com/forgecrawl/eu-contact-impressum-enricher
+
+6. **YouTube AI & Developer Talks RAG Corpus (213 Full Transcripts, 1,840,165 Words, 181.3 Hours)**
+   - Headline: Clean MIT-licensed spoken-language JSONL corpus of top AI, ML & software engineering lectures ready for chunking & RAG embeddings.
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#youtube
+   - Raw JSONL: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/youtube-ai-dev-rag-corpus-2026-12.jsonl
+   - Actor: https://apify.com/forgecrawl/youtube-video-transcript-scraper
+
+7. **Shopify D2C Holiday Discounts & Stockouts (5,815 Live SKUs Across 30 Brands)**
+   - Headline: 23.5% (1,369/5,815) of sampled SKUs carry active holiday compare-at markdowns.
+   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#shopify
+   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/shopify-d2c-discounts-2026-12.csv
+   - Actor: https://apify.com/forgecrawl/shopify-products-fast-scraper

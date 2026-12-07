@@ -1,40 +1,50 @@
-# Live Tech Hiring Signals Index — 1,981 Open Roles Across 28 Top ATS Boards (Dec 2026)
+# Live Tech Hiring Signals Index — 10,666 Open Roles Across 86 Top ATS Boards (Dec 2026)
 
-> **Live Audit Date:** `2026-12-07` | **Companies Scraped:** `28` (Greenhouse, Lever & Ashby) | **Open Roles Sampled:** `1,981` (capped at 80/board) | **Explicit Remote Share:** `15.1%` | **Runtime:** `5.1s` | **Apify Compute Cost:** `$0.0111` | **Tool:** [`forgecrawl/ats-jobs-scraper`](https://apify.com/forgecrawl/ats-jobs-scraper) (`$0.80/1k`)
+> **Live Audit Date:** `2026-12-07` | **Active Companies:** `86` (Greenhouse, Lever & Ashby) | **Open Roles Sampled:** `10,666` (max 250/board) | **Explicit Remote Share:** `20.6%` | **Apify Compute Cost:** `$0.0041` | **Tool:** [`forgecrawl/ats-jobs-scraper`](https://apify.com/forgecrawl/ats-jobs-scraper) (`$0.80/1k`)
 
-## 1. Where Top Tech Companies Are Hiring Right Now (Role Breakdown)
+## 1. Where Top Tech Companies Are Hiring Right Now
 
 | Role Function | Sampled Roles | Share |
 |---|---:|---:|
-| **Operations / Finance / Legal / Other** | 945 | **47.7%** |
-| **Sales / GTM / Account Exec** | 442 | **22.3%** |
-| **AI / ML / Research** | 238 | **12.0%** |
-| **Software Engineering (Backend/Fullstack/Infra)** | 215 | **10.9%** |
-| **Product & Design** | 63 | **3.2%** |
-| **Security & Trust** | 59 | **3.0%** |
-| **Data & Analytics** | 19 | **1.0%** |
+| **Operations / Finance / Legal / Other** | 4,702 | **44.1%** |
+| **Sales / GTM / Account Exec** | 2,249 | **21.1%** |
+| **Software Engineering (Backend/Fullstack/Infra)** | 1,898 | **17.8%** |
+| **AI / ML / Research** | 940 | **8.8%** |
+| **Product & Design** | 477 | **4.5%** |
+| **Security & Trust** | 308 | **2.9%** |
+| **Data & Analytics** | 92 | **0.9%** |
 
-## 2. Top 15 Most Actively Hiring Companies in Sample
+## 2. Top 25 Most Actively Hiring Companies
 
-| Company | Sampled Open Roles (max 80/board) |
+| Company | Sampled Open Roles |
 |---|---:|
-| **anthropic** | 80 |
-| **stripe** | 80 |
-| **figma** | 80 |
-| **cloudflare** | 80 |
-| **vercel** | 80 |
-| **databricks** | 80 |
-| **coinbase** | 80 |
-| **airbnb** | 80 |
-| **gitlab** | 80 |
-| **mongodb** | 80 |
-| **robinhood** | 80 |
-| **scaleai** | 80 |
-| **brex** | 80 |
-| **celonis** | 80 |
-| **adyen** | 80 |
+| **anthropic** | 250 |
+| **stripe** | 250 |
+| **cloudflare** | 250 |
+| **databricks** | 250 |
+| **coinbase** | 250 |
+| **mongodb** | 250 |
+| **brex** | 250 |
+| **elastic** | 250 |
+| **okta** | 250 |
+| **roblox** | 250 |
+| **samsara** | 250 |
+| **toast** | 250 |
+| **waymo** | 250 |
+| **zscaler** | 250 |
+| **datadog** | 250 |
+| **braze** | 250 |
+| **palantir** | 250 |
+| **openai** | 250 |
+| **harvey** | 250 |
+| **zoox** | 247 |
+| **adyen** | 246 |
+| **celonis** | 235 |
+| **gitlab** | 228 |
+| **affirm** | 226 |
+| **flexport** | 215 |
 
-## 3. Open Dataset & B2B Hiring-Signal Lead Gen Automation
+## 3. Open Dataset & B2B Hiring-Signal Lead Gen
 
-- **Full Open CSV (1,981 rows):** [`datasets/tech-ats-hiring-index-2026-12.csv`](../datasets/tech-ats-hiring-index-2026-12.csv)
-- **Turn hiring signals into enriched B2B leads (free n8n template):** [`b2b-hiring-signal-eu-enricher.json`](https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-hiring-signal-eu-enricher.json) combining [`forgecrawl/ats-jobs-scraper`](https://apify.com/forgecrawl/ats-jobs-scraper) + [`forgecrawl/eu-contact-impressum-enricher`](https://apify.com/forgecrawl/eu-contact-impressum-enricher).
+- **Full Open CSV (10,666 rows):** [`datasets/tech-ats-hiring-index-2026-12.csv`](../datasets/tech-ats-hiring-index-2026-12.csv)
+- **Interactive Observatory:** [barcuchj.github.io/forgecrawl-open-datasets-mcp/#ats](https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#ats)
