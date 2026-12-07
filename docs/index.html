@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>ForgeCrawl Open Data Benchmarks — 9,042 Live Records (Dec 2026)</title>
-  <meta name="description" content="Interactive open-data benchmarks powered by ForgeCrawl Labs Apify Actors: Central European real estate rental yields, AI Readiness & llms.txt adoption across 289 websites, 5,000 SaaS/AI iOS reviews, 1,981 live ATS roles & EU B2B tech stacks.">
+  <title>ForgeCrawl Open Data Observatory — 10,824 Live Records Across 7 Studies (Dec 2026)</title>
+  <meta name="description" content="Interactive open-data benchmarks powered by ForgeCrawl Labs Apify Actors: Central European real estate yields, AI Readiness & llms.txt across 1,000 global websites, 5,000 SaaS/AI iOS reviews, 1,981 live ATS roles, EU B2B tech stacks, 663k-word YouTube RAG corpus & 1,037 Shopify D2C SKUs.">
   <style>
     :root {
       --bg-light: #f8fafc;
@@ -295,6 +295,9 @@
       font-weight: 600;
     }
     tbody tr:hover td, tbody tr:hover th { background: var(--surface-alt); }
+    table a { color: var(--accent); text-decoration: none; }
+    table a:hover { text-decoration: underline; }
+    .subhead { margin: 1.5rem 0 0.65rem; font-size: 1.05rem; }
 
     .badge {
       display: inline-block;
@@ -334,31 +337,34 @@
   <div class="container">
     <header class="hero">
       <span class="eyebrow">ForgeCrawl Labs · Open Data Observatory · Dec 2026</span>
-      <h1>Live Market, AI Readiness &amp; SaaS Benchmarks</h1>
+      <h1>Live Market, AI Readiness, RAG &amp; E-Commerce Benchmarks</h1>
       <p class="subtitle">
-        <strong id="hero-total">9,042</strong> freshly extracted public records across 5 reproducible studies — generated with HTTP-first Apify Actors (<code>$0.30–$3.00/1k</code>, <code>$0</code> start fee) and ready for n8n, Make &amp; Apify MCP.
+        <strong id="hero-total">10,824</strong> freshly extracted public records + a <strong>663,752-word</strong> YouTube RAG corpus across <strong>7 reproducible studies</strong> — generated with HTTP-first Apify Actors (<code>$0.30–$3.00/1k</code>, <code>$0</code> start fee) and ready for n8n, Make &amp; Apify MCP.
       </p>
       <div class="cta-row">
         <a class="btn primary" href="https://apify.com/forgecrawl" target="_blank" rel="noopener">Explore All 35 Apify Actors →</a>
         <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates" target="_blank" rel="noopener">Free n8n Workflows (5 JSONs)</a>
-        <a class="btn" href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">GitHub Repo &amp; Raw CSVs</a>
+        <a class="btn" href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">GitHub Repo &amp; Raw CSVs/JSONL</a>
       </div>
     </header>
 
     <section class="kpis" aria-label="Dataset overview metrics">
-      <div class="kpi"><div class="kpi-num" id="kpi-total">9,042</div><div class="kpi-label">Live Records (Dec 2026)</div></div>
+      <div class="kpi"><div class="kpi-num" id="kpi-total">10,824</div><div class="kpi-label">Live Records (7 Studies, Dec 2026)</div></div>
+      <div class="kpi"><div class="kpi-num">22.3%</div><div class="kpi-label">Top 1,000 Sites with /llms.txt</div></div>
       <div class="kpi"><div class="kpi-num">3.18% – 5.37%</div><div class="kpi-label">CE Gross Rental Yields (5 Cities)</div></div>
-      <div class="kpi"><div class="kpi-num">48.4%</div><div class="kpi-label">Top Sites with /llms.txt (289 Audited)</div></div>
-      <div class="kpi"><div class="kpi-num">40.3%</div><div class="kpi-label">1–2★ Share in 5,000 Top iOS Reviews</div></div>
-      <div class="kpi"><div class="kpi-num">15.1%</div><div class="kpi-label">Explicit Remote Share (1,981 ATS Roles)</div></div>
+      <div class="kpi"><div class="kpi-num">40.3%</div><div class="kpi-label">1–2★ Share in 5,000 iOS Reviews</div></div>
+      <div class="kpi"><div class="kpi-num">663.8k</div><div class="kpi-label">YouTube RAG Words (64.3 hrs)</div></div>
+      <div class="kpi"><div class="kpi-num">24.7%</div><div class="kpi-label">Shopify D2C SKUs On Sale (1,037)</div></div>
     </section>
 
     <nav class="tabs" role="tablist" aria-label="Benchmark studies">
       <button class="tab-btn" role="tab" aria-selected="true" data-tab="realestate">🏠 CE Real Estate &amp; Yield %</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="ai">🤖 AI Readiness &amp; llms.txt</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="ai">🤖 AI Readiness (1,000 Sites)</button>
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="appstore">📱 5,000 iOS App Pain Points</button>
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="ats">💼 1,981 Live Tech ATS Roles</button>
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="b2b">🇪🇺 EU B2B Stack &amp; Impressum</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="youtube">🎬 YouTube RAG (663k Words)</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="shopify">🛍️ Shopify D2C Discounts</button>
     </nav>
 
     <div id="sort-status" class="sr-only" role="status" aria-live="polite"></div>
@@ -401,22 +407,22 @@
     <section class="panel" id="panel-ai" role="tabpanel">
       <div class="panel-head">
         <div>
-          <h2>AI Search Readiness, /llms.txt &amp; AI Bot Blocking (289 Global Websites)</h2>
-          <p>RFC 9309 robots.txt &amp; /llms.txt audit across 6 sectors: AI &amp; DevTools lead at 73.3% /llms.txt adoption, while 75.0% of Global Media sites block AI crawlers.</p>
+          <h2>AI Search Readiness, /llms.txt &amp; AI Bot Blocking (1,000 Top Global Websites)</h2>
+          <p>RFC 9309 robots.txt &amp; /llms.txt audit across 289 curated tech/media/EU sites + 711 Tranco Top-1K domains: 22.3% publish /llms.txt (73.3% in AI &amp; DevTools vs. 11.7% in Tranco Top-1K), while 16.8% block at least one AI crawler.</p>
         </div>
         <div class="cta-row">
           <a class="btn primary" href="https://apify.com/forgecrawl/ai-readiness-auditor" target="_blank" rel="noopener">Audit Your Domains ($3.00/1k)</a>
-          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-benchmark-2026-12.csv" target="_blank" rel="noopener">Download CSV</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-benchmark-2026-12.csv" target="_blank" rel="noopener">Download 1,000-Row CSV</a>
         </div>
       </div>
       <div class="bars" id="bars-ai"></div>
       <div class="controls">
-        <input class="search-input" type="search" id="search-ai" placeholder="Filter 289 domains or sectors (e.g. stripe, Media, CZ)..." aria-label="Filter AI Readiness domains">
+        <input class="search-input" type="search" id="search-ai" placeholder="Filter 1,000 domains or sectors (e.g. stripe, Media, Tranco, CZ)..." aria-label="Filter AI Readiness domains">
         <span id="count-ai" style="color:var(--muted);font-size:.85rem;"></span>
       </div>
       <div tabindex="0" role="region" aria-labelledby="cap-ai" class="table-wrapper">
         <table id="tbl-ai">
-          <caption id="cap-ai">All 289 Audited Websites (RFC 9309 robots.txt, /llms.txt &amp; JSON-LD)</caption>
+          <caption id="cap-ai">All 1,000 Audited Global Websites (RFC 9309 robots.txt, /llms.txt &amp; JSON-LD)</caption>
           <thead>
             <tr>
               <th scope="col" data-type="text"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">Domain</button></th>
@@ -529,6 +535,97 @@
       </div>
     </section>
 
+    <!-- PANEL 6: YOUTUBE RAG CORPUS -->
+    <section class="panel" id="panel-youtube" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>Open YouTube AI &amp; Developer Talks RAG Corpus — 34 Transcripts (663,752 Words)</h2>
+          <p>64.3 hours of Andrej Karpathy, 3Blue1Brown, freeCodeCamp, Fireship, Programming with Mosh &amp; TED lectures extracted into clean RAG-ready JSONL at $0.50/1k (20× cheaper than $10/1k alternatives).</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/youtube-video-transcript-scraper" target="_blank" rel="noopener">Scrape YouTube ($0.50/1k)</a>
+          <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/youtube-transcript-ai-summary-notion.json" target="_blank" rel="noopener">Free n8n AI Brief</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/youtube-ai-dev-rag-corpus-2026-12.jsonl" target="_blank" rel="noopener">Download RAG JSONL (3.3 MB)</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/youtube-ai-dev-rag-corpus-2026-12.csv" target="_blank" rel="noopener">Metadata CSV</a>
+        </div>
+      </div>
+      <div class="bars" id="bars-youtube"></div>
+      <div class="controls">
+        <input class="search-input" type="search" id="search-yt" placeholder="Filter 34 videos by title or channel (e.g. Karpathy, 3Blue1Brown, Docker)..." aria-label="Filter YouTube RAG videos">
+        <span id="count-yt" style="color:var(--muted);font-size:.85rem;"></span>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="cap-yt" class="table-wrapper">
+        <table id="tbl-yt">
+          <caption id="cap-yt">34 Full-Transcript Tech &amp; AI Lectures Ready for RAG Embeddings (click headers to sort)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-yt" command="--sort" aria-description="Sortable">Video Title</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-yt" command="--sort" aria-description="Sortable">Channel</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-yt" command="--sort" aria-description="Sortable">Published</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-yt" command="--sort" aria-description="Sortable">Duration (min)</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-yt" command="--sort" aria-description="Sortable">Caption Tracks</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-yt" command="--sort" aria-description="Sortable">Words</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 7: SHOPIFY D2C DISCOUNTS -->
+    <section class="panel" id="panel-shopify" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>Shopify D2C Holiday Discounts &amp; Stockouts — 1,037 Live SKUs Across 6 Brands</h2>
+          <p>24.7% of sampled SKUs (256/1,037) carry active compare-at holiday markdowns, led by Our Place (85.4% on sale) and Kylie Cosmetics (44.4% on sale), extracted in seconds via HTTP-first Shopify catalog JSON.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/shopify-products-fast-scraper" target="_blank" rel="noopener">Scrape Shopify ($0.40/1k)</a>
+          <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/shopify-competitor-price-stock-alerts.json" target="_blank" rel="noopener">Free n8n Price Bot</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/shopify-d2c-discounts-2026-12.csv" target="_blank" rel="noopener">Download 1,037-SKU CSV</a>
+        </div>
+      </div>
+      <div class="bars" id="bars-shopify"></div>
+      <div tabindex="0" role="region" aria-labelledby="cap-sh-brands" class="table-wrapper">
+        <table id="tbl-sh-brands">
+          <caption id="cap-sh-brands">Brand-Level Holiday Discounting &amp; Stockout Rates (Dec 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">Shopify Store</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">SKUs Sampled</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">Median Price</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">SKUs On Sale</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">% On Sale</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">Avg Discount %</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-brands" command="--sort" aria-description="Sortable">Stockout %</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <h3 class="subhead">Live Discounted SKUs Explorer (256 Active Holiday Markdowns)</h3>
+      <div class="controls">
+        <input class="search-input" type="search" id="search-sh" placeholder="Filter 256 discounted SKUs by brand or product (e.g. aloyoga, pan, lip)..." aria-label="Filter discounted Shopify SKUs">
+        <span id="count-sh" style="color:var(--muted);font-size:.85rem;"></span>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="cap-sh-deals" class="table-wrapper">
+        <table id="tbl-sh-deals">
+          <caption id="cap-sh-deals">All 256 Live Discounted Shopify Products (compareAtPrice &gt; price)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">Product</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">Store</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">Sale Price</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">Compare At</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">Discount %</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">In Stock</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
     <footer>
       <span>Data refreshed <strong>2026-12-07</strong> via <a href="https://apify.com/forgecrawl" target="_blank" rel="noopener">ForgeCrawl Labs</a> (MIT Open Data).</span>
       <span>Need custom automation? <a href="https://github.com/barcuchj/forgecrawl-n8n-templates" target="_blank" rel="noopener">Free n8n Templates</a> · <a href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">Source Repository</a></span>
@@ -588,15 +685,26 @@
       `).join('');
     }
 
-    // Tabs
-    for (const btn of document.querySelectorAll('.tab-btn')) {
-      btn.addEventListener('click', () => {
-        for (const b of document.querySelectorAll('.tab-btn')) b.setAttribute('aria-selected', 'false');
-        for (const p of document.querySelectorAll('.panel')) p.classList.remove('active');
-        btn.setAttribute('aria-selected', 'true');
-        document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
-      });
+    // Tabs + URL hash deep-linking (#ai, #youtube, #shopify, etc.)
+    function activateTab(tabId, updateHash = true) {
+      const targetBtn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+      const targetPanel = document.getElementById('panel-' + tabId);
+      if (!targetBtn || !targetPanel) return;
+      for (const b of document.querySelectorAll('.tab-btn')) b.setAttribute('aria-selected', 'false');
+      for (const p of document.querySelectorAll('.panel')) p.classList.remove('active');
+      targetBtn.setAttribute('aria-selected', 'true');
+      targetPanel.classList.add('active');
+      if (updateHash && location.hash !== '#' + tabId) {
+        history.replaceState(null, '', '#' + tabId);
+      }
     }
+    for (const btn of document.querySelectorAll('.tab-btn')) {
+      btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+    }
+    if (location.hash) activateTab(location.hash.slice(1), false);
+    window.addEventListener('hashchange', () => {
+      if (location.hash) activateTab(location.hash.slice(1), false);
+    });
 
     fetch('./data.json')
       .then(r => r.json())
@@ -704,6 +812,72 @@
         };
         renderB2bRows();
         document.getElementById('search-b2b').addEventListener('input', e => renderB2bRows(e.target.value));
+
+        // 6. YouTube AI & Dev RAG Corpus
+        const ytMaxWords = Math.max(...data.youtubeVideos.map(v => v.words), 1);
+        renderBars(document.getElementById('bars-youtube'), data.youtubeVideos.slice(0, 8).map(v => ({
+          label: v.title.slice(0, 30),
+          pct: (v.words / ytMaxWords) * 100,
+          text: `${v.words.toLocaleString()} words · ${v.durationMin} min (${v.channel})`
+        })));
+        const ytTbody = document.querySelector('#tbl-yt tbody');
+        const renderYtRows = (q = '') => {
+          const term = q.trim().toLowerCase();
+          const filtered = term ? data.youtubeVideos.filter(v =>
+            v.title.toLowerCase().includes(term) || v.channel.toLowerCase().includes(term)
+          ) : data.youtubeVideos;
+          document.getElementById('count-yt').textContent = `Showing ${filtered.length} of ${data.youtubeVideos.length} full transcripts`;
+          ytTbody.innerHTML = filtered.map(v => `
+            <tr>
+              <th scope="row"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title.slice(0, 68))}${v.title.length > 68 ? '…' : ''}</a></th>
+              <td>${esc(v.channel)}</td>
+              <td>${esc(v.published || '—')}</td>
+              <td data-value="${v.durationMin}">${v.durationMin.toFixed(1)}</td>
+              <td data-value="${v.captionTracks}">${v.captionTracks}</td>
+              <td data-value="${v.words}"><span class="badge good">${v.words.toLocaleString()}</span></td>
+            </tr>
+          `).join('');
+        };
+        renderYtRows();
+        document.getElementById('search-yt').addEventListener('input', e => renderYtRows(e.target.value));
+
+        // 7. Shopify D2C Holiday Discounts
+        renderBars(document.getElementById('bars-shopify'), data.shopifyBrands.map(b => ({
+          label: b.store,
+          pct: b.onSalePct,
+          text: `${b.onSalePct}% on sale (${b.onSale}/${b.skus} SKUs · avg -${b.avgDiscountPct}%)`
+        })), 'warn');
+        document.querySelector('#tbl-sh-brands tbody').innerHTML = data.shopifyBrands.map(b => `
+          <tr>
+            <th scope="row">${esc(b.store)}</th>
+            <td data-value="${b.skus}">${b.skus}</td>
+            <td data-value="${b.medianPrice}">$${b.medianPrice.toFixed(2)}</td>
+            <td data-value="${b.onSale}">${b.onSale}</td>
+            <td data-value="${b.onSalePct}"><span class="badge ${b.onSalePct >= 40 ? 'bad' : 'good'}">${b.onSalePct.toFixed(1)}%</span></td>
+            <td data-value="${b.avgDiscountPct}">${b.avgDiscountPct.toFixed(1)}%</td>
+            <td data-value="${b.stockoutPct}">${b.stockoutPct.toFixed(1)}%</td>
+          </tr>
+        `).join('');
+        const shDealsTbody = document.querySelector('#tbl-sh-deals tbody');
+        const renderShDeals = (q = '') => {
+          const term = q.trim().toLowerCase();
+          const filtered = term ? data.shopifyDeals.filter(d =>
+            d.store.toLowerCase().includes(term) || d.title.toLowerCase().includes(term) || d.type.toLowerCase().includes(term)
+          ) : data.shopifyDeals;
+          document.getElementById('count-sh').textContent = `Showing ${filtered.length} of ${data.shopifyDeals.length} discounted SKUs`;
+          shDealsTbody.innerHTML = filtered.map(d => `
+            <tr>
+              <th scope="row"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title.slice(0, 62))}${d.title.length > 62 ? '…' : ''}</a></th>
+              <td>${esc(d.store)}</td>
+              <td data-value="${d.price}">$${d.price.toFixed(2)}</td>
+              <td data-value="${d.compareAt}">$${d.compareAt.toFixed(2)}</td>
+              <td data-value="${d.discountPct}"><span class="badge bad">-${d.discountPct.toFixed(1)}%</span></td>
+              <td data-value="${d.available ? 1 : 0}">${d.available ? '✅ Yes' : '❌ OOS'}</td>
+            </tr>
+          `).join('');
+        };
+        renderShDeals();
+        document.getElementById('search-sh').addEventListener('input', e => renderShDeals(e.target.value));
 
         for (const t of document.querySelectorAll('table')) wireSortable(t);
       });

@@ -3,14 +3,17 @@ auth0.com,Cloud & Security,True,200,100,True,4216,41,True,True,True,1,Organizati
 awaytravel.com,E-commerce & Marketplaces,True,200,100,True,39459,123,True,True,True,3,Organization; WebSite; SiteNavigationElement,0,,9,True,2026-12-07T17:54:57.621Z
 brex.com,B2B SaaS,True,200,100,True,250000,1112,True,True,True,1,Corporation,0,,9,True,2026-12-07T17:54:54.397Z
 casper.com,E-commerce & Marketplaces,True,200,100,True,5666,18,True,True,True,2,BreadcrumbList; Organization,0,,9,True,2026-12-07T17:54:57.453Z
+centinel-analytica.com,Global Top-1K Web (Tranco),True,200,100,True,53839,246,True,True,True,2,WebSite; Organization; Person; FAQPage,0,,9,True,2026-12-07T18:32:42.433Z
 clerk.com,Cloud & Security,True,200,100,True,6808,58,True,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:55.140Z
 cloudflare.com,AI & DevTools,True,200,100,True,17169,90,True,True,True,3,Organization; WebSite; WebPage,0,,9,True,2026-12-07T17:54:51.548Z
 digitalocean.com,Cloud & Security,True,200,100,True,13123,108,True,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:54:55.074Z
 fly.io,AI & DevTools,True,200,100,True,7666,55,True,True,True,7,Organization; WebSite; SoftwareApplication; Service,0,,9,True,2026-12-07T17:54:51.427Z
 grafana.com,AI & DevTools,True,200,100,True,10505,78,True,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.489Z
+intel.com,Global Top-1K Web (Tranco),True,200,100,True,12820,64,True,True,True,1,WebSite; Organization,0,,9,True,2026-12-07T18:32:42.910Z
 milvus.io,AI & DevTools,True,200,100,True,22135,110,True,True,True,3,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.068Z
 mintlify.com,AI & DevTools,True,200,100,True,6839,43,True,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.140Z
 neon.tech,AI & DevTools,True,200,100,True,31502,203,True,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.576Z
+porkbun.com,Global Top-1K Web (Tranco),True,200,100,True,108581,111,True,True,True,1,Organization,0,,9,True,2026-12-07T18:32:53.543Z
 prisma.io,AI & DevTools,True,200,100,True,38496,216,True,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:52.495Z
 render.com,AI & DevTools,True,200,100,True,32661,299,True,True,True,3,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:51.748Z
 replit.com,AI & DevTools,True,200,100,True,20370,230,True,True,True,1,WebSite,0,,9,True,2026-12-07T17:54:51.801Z
@@ -18,71 +21,118 @@ resend.com,AI & DevTools,True,200,100,True,16510,74,True,True,True,1,Organizatio
 supabase.com,AI & DevTools,True,200,100,True,67125,704,True,True,True,4,Organization; WebSite; SoftwareApplication; Service,0,,9,True,2026-12-07T17:54:51.779Z
 timescale.com,Cloud & Security,True,200,100,True,32493,224,True,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:56.940Z
 turso.tech,AI & DevTools,True,200,100,True,12092,40,True,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.302Z
+ubuntu.com,Global Top-1K Web (Tranco),True,200,100,True,12879,65,True,True,True,1,Organization,0,,9,True,2026-12-07T18:32:47.004Z
+unpkg.com,Global Top-1K Web (Tranco),True,200,100,True,2004,14,True,True,True,1,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:41.914Z
 upstash.com,AI & DevTools,True,200,100,True,8463,56,True,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.338Z
 zapier.com,AI & DevTools,True,200,100,True,16462,106,True,True,True,2,Organization; WebSite; WebPage; SoftwareApplication; FAQPage,0,,9,True,2026-12-07T17:54:52.111Z
 amplitude.com,B2B SaaS,True,200,99,True,9818,99,True,True,True,2,WebPage; SoftwareApplication; VideoObject,1,Bytespider,8,True,2026-12-07T17:54:54.598Z
 modal.com,AI & DevTools,True,200,99,True,32007,392,True,True,True,1,Organization; WebSite,1,Bytespider,8,True,2026-12-07T17:54:52.931Z
 postman.com,AI & DevTools,True,200,99,True,21327,95,True,True,True,1,Organization,1,Bytespider,8,True,2026-12-07T17:54:52.312Z
+forter.com,Global Top-1K Web (Tranco),True,200,98,True,20807,84,True,True,True,3,WebPage; BreadcrumbList; WebSite; Organization; ItemList; FAQPage; SoftwareApplication; Service; Product; SpeakableSpecification,2,CCBot; Bytespider,7,True,2026-12-07T18:32:47.010Z
 keboola.com,"EU, DACH & CZ Tech",True,200,96,True,22181,108,True,True,True,1,Organization; WebSite,4,GPTBot; ClaudeBot; CCBot; Bytespider,5,True,2026-12-07T17:55:04.210Z
+unesco.org,Global Top-1K Web (Tranco),True,200,96,True,10575,60,True,True,True,3,Organization; WebSite; WebPage; VideoObject,4,GPTBot; ClaudeBot; CCBot; Bytespider,5,True,2026-12-07T18:32:52.909Z
 adobe.com,B2B SaaS,True,200,90,True,10481,46,False,True,True,1,WebSite; Organization; Corporation,0,,9,True,2026-12-07T17:54:54.153Z
 adyen.com,"EU, DACH & CZ Tech",True,200,90,True,250000,1145,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:59.773Z
+agora.io,Global Top-1K Web (Tranco),True,200,90,True,106756,823,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T18:33:04.102Z
 apify.com,AI & DevTools,True,200,90,True,17570,86,False,True,True,3,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.113Z
 asana.com,B2B SaaS,True,200,90,True,24683,183,False,True,True,1,Organization; WebSite; BreadcrumbList,0,,9,True,2026-12-07T17:54:53.284Z
+asus.com,Global Top-1K Web (Tranco),True,200,90,True,37598,454,False,True,True,2,Corporation; WebSite,0,,9,True,2026-12-07T18:33:01.663Z
 brevo.com,B2B SaaS,True,200,90,True,22157,211,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:54.297Z
+capcut.com,Global Top-1K Web (Tranco),True,200,90,True,27735,156,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:48.153Z
+checkpoint.com,Global Top-1K Web (Tranco),True,200,90,True,12478,51,False,True,True,2,Organization; SiteNavigationElement,0,,9,True,2026-12-07T18:32:59.059Z
+cisco.com,Global Top-1K Web (Tranco),True,200,90,True,60340,212,False,True,True,1,Corporation; WebSite,0,,9,True,2026-12-07T18:32:50.248Z
 clickhouse.com,Cloud & Security,True,200,90,True,7978,59,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:55.879Z
+cloudinary.com,Global Top-1K Web (Tranco),True,200,90,True,16201,73,False,True,True,3,WebPage; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T18:33:01.959Z
+cloudns.net,Global Top-1K Web (Tranco),True,200,90,True,8146,47,False,True,True,1,Corporation,0,,9,True,2026-12-07T18:32:51.269Z
 cohere.com,AI & DevTools,True,200,90,True,4801,61,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.280Z
 convex.dev,AI & DevTools,True,200,90,True,34831,41,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.738Z
 cursor.com,AI & DevTools,True,200,90,True,67196,582,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.424Z
+dell.com,Global Top-1K Web (Tranco),True,200,90,True,98508,308,False,True,True,2,Organization; VideoObject,0,,9,True,2026-12-07T18:32:58.139Z
 elastic.co,Cloud & Security,True,200,90,True,14936,196,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:54:55.814Z
+epicgames.dev,Global Top-1K Web (Tranco),True,200,90,True,2407,13,False,True,True,2,WebSite; Organization,0,,9,True,2026-12-07T18:32:57.305Z
 fireworks.ai,AI & DevTools,True,200,90,True,5250,47,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.290Z
+fontawesome.com,Global Top-1K Web (Tranco),True,200,90,True,7080,29,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T18:32:56.277Z
+fwmrm.net,Global Top-1K Web (Tranco),True,200,90,True,5973,43,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:32:43.585Z
 gong.io,B2B SaaS,True,200,90,True,21053,108,False,True,True,1,Organization; SoftwareApplication; WebSite; WebPage,0,,9,True,2026-12-07T17:54:53.863Z
 gooddata.com,"EU, DACH & CZ Tech",True,200,90,True,7738,40,False,True,True,1,Organization; WebSite; WebPage,0,,9,True,2026-12-07T17:55:03.878Z
 hashnode.com,Global Media & Knowledge,True,200,90,True,2007,16,False,True,True,2,WebSite; Organization,0,,9,True,2026-12-07T17:54:59.178Z
 hubspot.com,B2B SaaS,True,200,90,True,35510,232,False,True,True,1,Organization; WebSite; WebPage; Product,0,,9,True,2026-12-07T17:54:53.338Z
+instructure.com,Global Top-1K Web (Tranco),True,200,90,True,250000,1688,False,True,True,1,Organization; WebPage,0,,9,True,2026-12-07T18:32:40.687Z
+intuit.com,Global Top-1K Web (Tranco),True,200,90,True,5786,49,False,True,True,1,Organization; Person; WebSite; WebPage; BreadcrumbList; SiteNavigationElement; WPFooter,0,,9,True,2026-12-07T18:32:43.761Z
 klaviyo.com,B2B SaaS,True,200,90,True,21281,101,False,True,True,1,WebSite; Organization; WebPage; ItemList; FAQPage,0,,9,True,2026-12-07T17:54:53.700Z
+lg.com,Global Top-1K Web (Tranco),True,200,90,True,2342,12,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:43.900Z
 llamaindex.ai,AI & DevTools,True,200,90,True,24162,28,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.990Z
 mistral.ai,AI & DevTools,True,200,90,True,8670,65,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:51.457Z
 mixpanel.com,B2B SaaS,True,200,90,True,1880,13,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:54.555Z
 mongodb.com,Cloud & Security,True,200,90,True,11095,64,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:55.627Z
 n26.com,"EU, DACH & CZ Tech",True,200,90,True,20097,121,False,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:55:00.060Z
 n8n.io,AI & DevTools,True,200,90,True,1154,4,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:52.428Z
+netgear.com,Global Top-1K Web (Tranco),True,200,90,True,17118,92,False,True,True,2,WebSite; Organization,0,,9,True,2026-12-07T18:32:58.810Z
 netlify.com,AI & DevTools,True,200,90,True,2887,27,False,True,True,1,Organization; WebSite; WebPage; BreadcrumbList; SoftwareApplication,0,,9,True,2026-12-07T17:54:51.632Z
 newrelic.com,Cloud & Security,True,200,90,True,43751,202,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:55.966Z
+no-ip.com,Global Top-1K Web (Tranco),True,200,90,True,8943,49,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:43.504Z
 notion.so,B2B SaaS,True,200,90,True,6776,48,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.893Z
+nvidia.com,Global Top-1K Web (Tranco),True,200,90,True,2742,21,False,True,True,1,Corporation,0,,9,True,2026-12-07T18:32:55.952Z
+onetrust.com,Global Top-1K Web (Tranco),True,200,90,True,6853,97,False,True,True,1,WebSite; Corporation; WebPage; BreadcrumbList,0,,9,True,2026-12-07T18:32:52.367Z
+opera.com,Global Top-1K Web (Tranco),True,200,90,True,11611,53,False,True,True,2,Organization; SoftwareApplication,0,,9,True,2026-12-07T18:32:43.218Z
+optimizely.com,Global Top-1K Web (Tranco),True,200,90,True,10739,82,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T18:32:53.448Z
 pagerduty.com,Cloud & Security,True,200,90,True,22451,98,False,True,True,1,WebPage; WebSite; Organization,0,,9,True,2026-12-07T17:54:56.358Z
+pendo.io,Global Top-1K Web (Tranco),True,200,90,True,20343,80,False,True,True,2,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T18:32:42.488Z
 pinecone.io,AI & DevTools,True,200,90,True,31988,219,False,True,True,1,Organization; WebSite; WebApplication,0,,9,True,2026-12-07T17:54:52.054Z
 pipedrive.com,B2B SaaS,True,200,90,True,9115,47,False,True,True,2,Organization; FAQPage,0,,9,True,2026-12-07T17:54:53.695Z
 plaid.com,B2B SaaS,True,200,90,True,250000,1036,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:54.293Z
 planetscale.com,AI & DevTools,True,200,90,True,29412,184,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.737Z
+playstation.com,Global Top-1K Web (Tranco),True,200,90,True,3842,21,False,True,True,1,BroadcastEvent,0,,9,True,2026-12-07T18:32:52.410Z
+plesk.com,Global Top-1K Web (Tranco),True,200,90,True,8817,82,False,True,True,1,WebPage; BreadcrumbList,0,,9,True,2026-12-07T18:32:41.062Z
 productboard.com,"EU, DACH & CZ Tech",True,200,90,True,3926,17,False,True,True,2,SiteNavigationElement; WebPage; Organization,0,,9,True,2026-12-07T17:55:02.685Z
 pulumi.com,AI & DevTools,True,200,90,True,25497,136,False,True,True,1,WebPage; Organization; Corporation; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:52.922Z
 railway.com,AI & DevTools,True,200,90,True,7011,46,False,True,True,4,Organization; WebSite; SoftwareApplication; Service,0,,9,True,2026-12-07T17:54:51.315Z
 ramp.com,B2B SaaS,True,200,90,True,15251,73,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:54.670Z
 redis.io,Cloud & Security,True,200,90,True,46852,199,False,True,True,3,WebPage; Organization; BreadcrumbList,0,,9,True,2026-12-07T17:54:55.676Z
+ring.com,Global Top-1K Web (Tranco),True,200,90,True,7370,30,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T18:32:52.249Z
+roku.com,Global Top-1K Web (Tranco),True,200,90,True,15674,70,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:48.229Z
 salesforce.com,B2B SaaS,True,200,90,True,250000,985,False,True,True,1,WebSite,0,,9,True,2026-12-07T17:54:53.206Z
+samsung.com,Global Top-1K Web (Tranco),True,200,90,True,4597,31,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:46.834Z
 sentry.io,AI & DevTools,True,200,90,True,93935,510,False,True,True,2,WebPage; Organization,0,,9,True,2026-12-07T17:54:52.771Z
 siemens.com,"EU, DACH & CZ Tech",True,200,90,True,2737,20,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:55:00.331Z
 snyk.io,Cloud & Security,True,200,90,True,23991,107,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:56.407Z
+sophos.com,Global Top-1K Web (Tranco),True,200,90,True,28993,150,False,True,True,1,Organization; WebPage; VideoObject,0,,9,True,2026-12-07T18:32:48.474Z
 squarespace.com,B2B SaaS,True,200,90,True,2409,7,False,True,True,3,WebSite; Organization; LocalBusiness,0,,9,True,2026-12-07T17:54:53.843Z
+stackadapt.com,Global Top-1K Web (Tranco),True,200,90,True,22682,71,False,True,True,1,WebPage; ImageObject; WebSite; Organization,0,,9,True,2026-12-07T18:32:52.748Z
 stripe.com,B2B SaaS,True,200,90,True,69770,307,False,True,True,1,WebSite; Organization,0,,9,True,2026-12-07T17:54:52.789Z
+surveymonkey.com,Global Top-1K Web (Tranco),True,200,90,True,14540,81,False,True,True,1,Organization,0,,9,True,2026-12-07T18:33:00.075Z
 tally.so,B2B SaaS,True,200,90,True,4316,27,False,True,True,1,Organization; WebSite; SoftwareApplication; ImageObject,0,,9,True,2026-12-07T17:54:53.746Z
 time.com,Global Media & Knowledge,True,200,90,True,716,1,False,True,True,1,Organization; WebPage; BreadcrumbList,0,,9,True,2026-12-07T17:55:02.384Z
+trendmicro.com,Global Top-1K Web (Tranco),True,200,90,True,22997,78,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:43.573Z
 twilio.com,B2B SaaS,True,200,90,True,250000,1120,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:54.307Z
 vercel.com,AI & DevTools,True,200,90,True,15118,114,False,True,True,3,Organization; Service; SoftwareApplication,0,,9,True,2026-12-07T17:54:51.257Z
 weaviate.io,AI & DevTools,True,200,90,True,32832,77,False,True,True,2,SoftwareApplication; ItemList; Organization; WebSite,0,,9,True,2026-12-07T17:54:51.831Z
+wordpress.org,Global Top-1K Web (Tranco),True,200,90,True,5763,36,False,True,True,1,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:41.617Z
+wps.com,Global Top-1K Web (Tranco),True,200,90,True,6576,53,False,True,True,1,SoftwareApplication; FAQPage; Review,0,,9,True,2026-12-07T18:33:02.078Z
+xing.com,Global Top-1K Web (Tranco),True,200,90,True,5150,38,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:54.658Z
+zoho.com,Global Top-1K Web (Tranco),True,200,90,True,38670,154,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:33:01.048Z
 calendly.com,B2B SaaS,True,200,89,True,11889,65,False,True,True,1,Organization; WebSite,1,CCBot,8,True,2026-12-07T17:54:53.335Z
+unity3d.com,Global Top-1K Web (Tranco),True,200,89,True,250000,595,False,True,True,1,Organization,1,Bytespider,8,True,2026-12-07T18:32:48.181Z
+weather.com,Global Top-1K Web (Tranco),True,200,88,True,9101,7,False,True,True,2,WebPage; Organization,2,CCBot; Bytespider,7,True,2026-12-07T18:32:50.045Z
 businessinsider.com,Global Media & Knowledge,True,200,86,True,1066,9,False,True,True,2,CollectionPage; WebSite,4,ClaudeBot; anthropic-ai; CCBot; Bytespider,5,True,2026-12-07T17:54:58.501Z
 allbirds.com,E-commerce & Marketplaces,True,200,85,True,5767,19,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.754Z
 brooklinen.com,E-commerce & Marketplaces,True,200,85,True,5710,18,True,True,True,0,,0,,9,True,2026-12-07T17:54:57.185Z
 everlane.com,E-commerce & Marketplaces,True,200,85,True,5767,19,True,True,True,0,,0,,9,True,2026-12-07T17:54:57.164Z
 glossier.com,E-commerce & Marketplaces,True,200,85,True,5694,18,True,True,True,0,,0,,9,True,2026-12-07T17:54:57.005Z
+name.com,Global Top-1K Web (Tranco),True,200,85,True,549,5,True,True,True,0,,0,,9,True,2026-12-07T18:32:42.129Z
 shopify.com,E-commerce & Marketplaces,True,200,85,True,12638,75,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.178Z
 stytch.com,Cloud & Security,True,200,85,True,98744,353,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.995Z
 substack.com,Global Media & Knowledge,True,200,85,True,19860,78,True,True,True,0,,0,,9,True,2026-12-07T17:54:59.247Z
+wyzecam.com,Global Top-1K Web (Tranco),True,200,85,True,5684,18,True,True,True,0,,0,,9,True,2026-12-07T18:32:42.414Z
 github.com,AI & DevTools,True,200,84,True,28650,120,True,True,True,0,,1,Bytespider,8,True,2026-12-07T17:54:51.444Z
+kwai.com,Global Top-1K Web (Tranco),True,200,84,True,5130,43,True,True,True,0,,1,Bytespider,8,True,2026-12-07T18:32:55.341Z
+foxnews.com,Global Top-1K Web (Tranco),True,200,83,True,2191,21,False,True,True,1,NewsMediaOrganization; WebSite; WebPage; CollectionPage; VideoObject,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:44.766Z
+classlink.com,Global Top-1K Web (Tranco),True,200,80,True,18400,77,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:44.241Z
 dynatrace.com,Cloud & Security,True,200,80,True,182044,1107,False,True,True,6,WebPage; Organization; BreadcrumbList; VideoObject; WebSite; SoftwareApplication,0,,9,True,2026-12-07T17:54:57.113Z
 fastly.com,Cloud & Security,True,200,80,True,16586,87,False,True,True,2,Organization; Corporation,0,,9,True,2026-12-07T17:54:55.286Z
 greenhouse.io,B2B SaaS,True,200,80,True,20958,1,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:54.917Z
+gumgum.com,Global Top-1K Web (Tranco),True,200,80,True,3760,15,False,True,True,1,Organization; WebSite; WebPage; Service,0,,9,True,2026-12-07T18:33:00.717Z
+hcaptcha.com,Global Top-1K Web (Tranco),True,200,80,True,16257,73,False,True,True,4,SoftwareApplication; FAQPage; Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:47.529Z
 hetzner.com,Cloud & Security,True,200,80,True,9318,51,False,True,True,1,Organization; WebSite,0,,9,False,2026-12-07T17:54:55.537Z
 kentico.com,"EU, DACH & CZ Tech",True,200,80,True,1100,8,False,True,True,2,BreadcrumbList; Organization,0,,9,True,2026-12-07T17:55:04.480Z
 mailchimp.com,B2B SaaS,True,200,80,True,250000,480,False,True,True,2,Organization; WebSite; Service,0,,9,True,2026-12-07T17:54:53.738Z
@@ -90,201 +140,862 @@ make.com,AI & DevTools,True,200,80,True,14344,70,False,True,True,2,WebPage; WebS
 monday.com,B2B SaaS,True,200,80,True,9893,54,False,True,True,1,Organization; SoftwareApplication; WebSite; WebPage,0,,9,True,2026-12-07T17:54:53.311Z
 outreach.io,B2B SaaS,True,200,80,True,13819,94,False,True,True,2,WebPage; Organization,0,,9,True,2026-12-07T17:54:53.847Z
 rippling.com,B2B SaaS,True,200,80,True,22809,62,False,True,True,2,Organization; WebSite; Product,0,,9,True,2026-12-07T17:54:54.561Z
+shein.com,Global Top-1K Web (Tranco),True,200,80,True,63743,196,False,True,True,1,OnlineStore,0,,9,False,2026-12-07T18:32:44.483Z
+sourceforge.net,Global Top-1K Web (Tranco),True,200,80,True,250000,243,False,True,True,3,Organization; WebSite,0,,9,False,2026-12-07T18:32:50.743Z
 target.com,E-commerce & Marketplaces,True,200,80,True,6158,54,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:54:56.637Z
 typeform.com,B2B SaaS,True,200,80,True,4720,30,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:53.483Z
 webflow.com,B2B SaaS,True,200,80,True,13258,78,False,True,True,1,Organization; WebSite; SoftwareApplication; WebPage,0,,9,True,2026-12-07T17:54:53.364Z
 loom.com,B2B SaaS,True,200,79,True,908,3,False,True,True,1,Corporation,1,GPTBot,8,True,2026-12-07T17:54:53.261Z
+moloco.com,Global Top-1K Web (Tranco),True,200,79,True,8655,49,False,True,True,1,WebPage,1,Bytespider,8,True,2026-12-07T18:32:40.182Z
 together.ai,AI & DevTools,True,200,79,True,13146,96,False,True,True,1,Organization; WebSite,1,Google-Extended,8,True,2026-12-07T17:54:51.298Z
 apollo.io,B2B SaaS,True,200,75,True,37810,216,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.749Z
 atlassian.com,B2B SaaS,True,200,75,True,26567,105,True,True,True,0,,0,,9,True,2026-12-07T17:54:53.480Z
 bitwarden.com,Cloud & Security,True,200,75,True,8327,56,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.146Z
+braze.com,Global Top-1K Web (Tranco),True,200,75,True,97241,238,False,True,True,0,,0,,9,True,2026-12-07T18:32:42.904Z
 clickup.com,B2B SaaS,True,200,75,True,8833,60,True,True,True,0,,0,,9,True,2026-12-07T17:54:53.135Z
 cockroachlabs.com,Cloud & Security,True,200,75,True,31115,81,False,True,True,0,,0,,9,True,2026-12-07T17:54:57.257Z
 databricks.com,B2B SaaS,True,200,75,True,12810,55,True,True,True,0,,0,,9,True,2026-12-07T17:54:54.206Z
 deel.com,B2B SaaS,True,200,75,True,9440,57,True,True,True,0,,0,,9,False,2026-12-07T17:54:54.569Z
 deepmind.google,AI & DevTools,True,200,75,True,6927,22,True,True,True,0,,0,,9,False,2026-12-07T17:54:51.264Z
 dev.to,Global Media & Knowledge,True,200,75,True,2835,7,False,True,True,0,,0,,9,True,2026-12-07T17:54:58.909Z
+dreamhost.com,Global Top-1K Web (Tranco),True,200,75,True,19439,125,False,True,True,0,,0,,9,True,2026-12-07T18:32:53.391Z
 framer.com,B2B SaaS,True,200,75,True,9825,61,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.463Z
 gitbook.com,AI & DevTools,True,200,75,True,15105,113,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.286Z
 gymshark.com,E-commerce & Marketplaces,True,200,75,True,5748,18,True,True,True,0,,0,,9,True,2026-12-07T17:54:56.681Z
 launchdarkly.com,Cloud & Security,True,200,75,True,5013,26,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.982Z
 linear.app,AI & DevTools,True,200,75,True,18313,187,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.535Z
+mdpi.com,Global Top-1K Web (Tranco),True,200,75,True,2402,6,False,True,True,0,,0,,9,True,2026-12-07T18:32:52.110Z
 okta.com,Cloud & Security,True,200,75,True,236877,1576,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.167Z
+onesignal.com,Global Top-1K Web (Tranco),True,200,75,True,3130,27,True,True,True,0,,0,,9,True,2026-12-07T18:32:56.268Z
 paloaltonetworks.com,Cloud & Security,True,200,75,True,17901,115,True,True,True,0,,0,,9,False,2026-12-07T17:54:55.586Z
 posthog.com,AI & DevTools,True,200,75,True,32758,277,True,True,True,0,,0,,9,True,2026-12-07T17:54:52.475Z
 qdrant.tech,AI & DevTools,True,200,75,True,28660,99,True,True,True,0,,0,,9,True,2026-12-07T17:54:51.789Z
+redhat.com,Global Top-1K Web (Tranco),True,200,75,True,4366,28,False,True,True,0,,0,,9,True,2026-12-07T18:32:59.387Z
+revenuecat.com,Global Top-1K Web (Tranco),True,200,75,True,12027,60,False,True,True,0,,0,,9,True,2026-12-07T18:32:46.596Z
 slack.com,B2B SaaS,True,200,75,True,40604,165,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.579Z
 tailscale.com,Cloud & Security,True,200,75,True,415,1,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.243Z
 wiz.io,Cloud & Security,True,200,75,True,11332,47,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.570Z
 workos.com,Cloud & Security,True,200,75,True,7952,51,True,True,True,0,,0,,9,True,2026-12-07T17:54:55.867Z
 zendesk.com,B2B SaaS,True,200,75,True,250000,977,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.950Z
 sap.com,"EU, DACH & CZ Tech",True,200,73,True,9578,87,False,True,True,0,,2,anthropic-ai; Bytespider,7,True,2026-12-07T17:54:59.928Z
+android.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:45.551Z
 anthropic.com,AI & DevTools,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:51.431Z
+applovin.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,2,WebSite; WebPage; Organization; ImageObject; BreadcrumbList; SoftwareApplication,0,,9,True,2026-12-07T18:32:50.621Z
 azure.microsoft.com,Cloud & Security,True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:54:55.469Z
+bankofamerica.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,3,Corporation; Organization; WebPage,0,,9,True,2026-12-07T18:32:42.490Z
 basecamp.com,B2B SaaS,True,200,65,False,0,0,False,True,True,4,WebPage; WebSite; ItemList; Organization,0,,9,True,2026-12-07T17:54:53.234Z
+berkeley.edu,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:32:56.603Z
+bilibili.com,Global Top-1K Web (Tranco),True,200,65,True,8520,52,False,True,True,0,,0,,9,False,2026-12-07T18:32:59.423Z
 bolt.new,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,2,WebApplication; Organization,0,,9,True,2026-12-07T17:55:00.793Z
 box.com,B2B SaaS,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:54.012Z
+brave.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,2,WebSite; WebPage,0,,9,True,2026-12-07T18:32:48.205Z
 celonis.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:59.451Z
+change.org,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; ImageObject,0,,9,True,2026-12-07T18:32:47.207Z
+chess.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:40.298Z
 chromadb.com,AI & DevTools,True,200,65,True,572,1,False,True,True,0,,0,,9,False,2026-12-07T17:54:51.866Z
+clever.com,Global Top-1K Web (Tranco),True,200,65,True,205447,648,False,True,True,0,,0,,9,False,2026-12-07T18:32:50.649Z
+cpanel.net,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Product; WebPage; BreadcrumbList; Organization,0,,9,True,2026-12-07T18:32:51.484Z
+crazygames.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T18:32:56.728Z
 crowdstrike.com,Cloud & Security,True,200,65,True,3246,16,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.760Z
 datadoghq.com,AI & DevTools,True,200,65,True,250000,1022,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.454Z
 deepl.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,3,Organization; WebSite; ItemList,0,,9,True,2026-12-07T17:54:59.606Z
+deloitte.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,3,ImageObject,0,,9,True,2026-12-07T18:32:42.293Z
+deviantart.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:50.514Z
 docker.com,AI & DevTools,True,200,65,False,0,0,False,True,True,1,Corporation; WebSite; WebPage,0,,9,True,2026-12-07T17:54:52.753Z
+docker.io,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Corporation; WebSite; WebPage,0,,9,True,2026-12-07T18:32:44.299Z
 docusign.com,B2B SaaS,True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:54.008Z
 dropbox.com,B2B SaaS,True,200,65,True,250000,975,False,True,True,0,,0,,9,False,2026-12-07T17:54:54.415Z
 engadget.com,Global Media & Knowledge,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:58.721Z
+eset.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,BreadcrumbList,0,,9,True,2026-12-07T18:32:49.680Z
+f5.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T18:32:44.133Z
+firefox.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; Brand; WebSite; WebPage; SoftwareApplication,0,,9,True,2026-12-07T18:32:48.339Z
+free.fr,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,FAQPage,0,,9,True,2026-12-07T18:33:01.020Z
 gitlab.com,AI & DevTools,True,200,65,False,0,0,False,True,True,1,WebSite; WebPage; Organization; Corporation,0,,9,True,2026-12-07T17:54:54.494Z
 hackerone.com,Cloud & Security,True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T17:54:55.800Z
+harvard.edu,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T18:32:56.547Z
 heise.de,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,False,True,16,ItemList; Thing,0,,9,True,2026-12-07T17:55:01.757Z
+huawei.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite; Corporation,0,,9,True,2026-12-07T18:32:45.933Z
 ikea.com,E-commerce & Marketplaces,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:56.442Z
+indiatimes.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,3,NewsMediaOrganization; WebPage; WebSite,0,,9,True,2026-12-07T18:32:45.532Z
+infobae.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,NewsMediaOrganization,0,,9,True,2026-12-07T18:32:56.187Z
 intercom.com,B2B SaaS,True,200,65,True,20572,206,False,True,True,0,,0,,9,False,2026-12-07T17:54:53.308Z
+intercom.io,Global Top-1K Web (Tranco),True,200,65,True,20572,206,False,True,True,0,,0,,9,False,2026-12-07T18:32:52.100Z
+ipinfo.io,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; Service,0,,9,True,2026-12-07T18:32:59.321Z
 jetbrains.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:55:00.571Z
+jotform.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,2,Corporation; WebPage,0,,9,True,2026-12-07T18:32:56.157Z
+kargo.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,2,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:42.571Z
 kiwi.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:55:03.820Z
 klarna.com,"EU, DACH & CZ Tech",True,200,65,True,8520,58,False,True,True,0,,0,,9,True,2026-12-07T17:54:59.990Z
+kleinanzeigen.de,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:41.198Z
 lever.co,B2B SaaS,True,200,65,False,0,0,False,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:54:54.652Z
+markmonitor.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; ImageObject; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T18:32:45.918Z
+meta.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; Organization; Brand; Corporation; ImageObject; WebSite,0,,9,True,2026-12-07T18:32:53.725Z
 mews.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,2,Organization; WebSite; WebPage; FAQPage,0,,9,True,2026-12-07T17:55:02.972Z
+mi.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:45.930Z
+microsoft.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:40.403Z
+nationalgeographic.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; WebSite; NewsMediaOrganization; ImageObject; BreadcrumbList; ItemList,0,,9,True,2026-12-07T18:32:56.626Z
+networkadvertising.org,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:32:43.187Z
+nextcloud.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; ImageObject; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T18:32:56.245Z
+odoo.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:46.404Z
 olx.pl,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage,0,,9,True,2026-12-07T17:55:04.192Z
 otodom.pl,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage; OnlineBusiness; WebSite; FAQPage,0,,9,True,2026-12-07T17:55:03.182Z
 otto.de,E-commerce & Marketplaces,True,200,65,True,14947,102,False,True,True,0,,0,,9,False,2026-12-07T17:54:58.511Z
 ovhcloud.com,Cloud & Security,True,200,65,False,0,0,False,True,True,1,Corporation; WebSite,0,,9,True,2026-12-07T17:54:54.956Z
+qualtrics.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T18:32:43.959Z
+rackspace.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Corporation; Organization; WebSite; ImageObject; WebPage; Person; Article,0,,9,True,2026-12-07T18:33:00.039Z
+rakuten.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:41.089Z
 readme.com,AI & DevTools,True,200,65,True,61337,199,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.146Z
 redfin.com,E-commerce & Marketplaces,True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:54:57.512Z
 remote.com,B2B SaaS,True,200,65,False,0,0,False,True,True,5,Organization; WebSite; Brand; ImageObject; WebPage; Review; FAQPage,0,,9,True,2026-12-07T17:54:55.114Z
 replicate.com,AI & DevTools,True,200,65,True,3406,2,False,True,True,0,,0,,9,False,2026-12-07T17:54:51.273Z
+roblox.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:42.260Z
 rossum.ai,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T17:55:03.617Z
+seedtag.com,Global Top-1K Web (Tranco),True,200,65,True,19326,89,False,True,True,0,,0,,9,True,2026-12-07T18:32:44.156Z
 shoptet.cz,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T17:55:03.889Z
 splunk.com,Cloud & Security,True,200,65,False,0,0,False,True,True,3,Organization; VideoObject,0,,9,True,2026-12-07T17:54:57.026Z
+thenai.org,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:32:48.506Z
+tp-link.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Corporation,0,,9,True,2026-12-07T18:32:57.345Z
+tradingview.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:56.513Z
 trello.com,B2B SaaS,True,200,65,True,4477,26,False,True,True,0,,0,,9,False,2026-12-07T17:54:53.084Z
+ui.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,3,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:43.983Z
+usps.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; WebSite,0,,9,True,2026-12-07T18:32:42.033Z
+visualstudio.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite; ImageObject; WebPage,0,,9,True,2026-12-07T18:32:43.071Z
+vungle.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; ImageObject; WebSite; Organization,0,,9,True,2026-12-07T18:32:55.459Z
 walmart.com,E-commerce & Marketplaces,True,200,65,False,0,0,False,True,True,2,Organization; WebSite,0,,9,True,2026-12-07T17:54:56.279Z
+weebly.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:59.883Z
+windows.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,False,True,4,VideoObject; FAQPage,0,,9,True,2026-12-07T18:32:47.078Z
 wise.com,"EU, DACH & CZ Tech",True,200,65,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T17:55:00.565Z
 wix.com,B2B SaaS,True,200,65,True,40917,247,False,True,True,0,,0,,9,False,2026-12-07T17:54:53.618Z
+wordpress.com,Global Top-1K Web (Tranco),True,200,65,True,10930,59,False,True,True,0,,0,,9,False,2026-12-07T18:32:43.766Z
+worldbank.org,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,Organization; WebSite; WebPage; BreadcrumbList,0,,9,True,2026-12-07T18:32:41.910Z
+wp.com,Global Top-1K Web (Tranco),True,200,65,True,10930,59,False,True,True,0,,0,,9,False,2026-12-07T18:32:45.280Z
+wpguardian.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:33:01.819Z
+wpguardian.io,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:33:02.080Z
+xiaomi.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,1,WebSite,0,,9,True,2026-12-07T18:32:53.841Z
+zoom.com,Global Top-1K Web (Tranco),True,200,65,False,0,0,False,True,True,2,Corporation; WebSite; WebPage,0,,9,True,2026-12-07T18:32:43.403Z
 zoom.us,B2B SaaS,True,200,65,False,0,0,False,True,True,2,Corporation; WebSite; WebPage,0,,9,True,2026-12-07T17:54:54.002Z
+cbsnews.com,Global Top-1K Web (Tranco),True,200,64,False,0,0,False,True,True,4,NewsMediaOrganization; WebSite; BreadcrumbList; CollectionPage,1,GPTBot,8,True,2026-12-07T18:32:58.844Z
+dailymotion.com,Global Top-1K Web (Tranco),True,200,64,True,6934,17,False,True,True,0,,1,Bytespider,8,False,2026-12-07T18:32:42.118Z
+ea.com,Global Top-1K Web (Tranco),True,200,64,True,12381,29,False,True,True,0,,1,Bytespider,8,True,2026-12-07T18:32:56.644Z
 airbnb.com,E-commerce & Marketplaces,True,200,63,False,0,0,False,True,True,1,WebSite,2,GPTBot; ClaudeBot,7,True,2026-12-07T17:54:57.709Z
+bild.de,Global Top-1K Web (Tranco),True,200,62,False,0,0,False,True,True,1,WebPage; NewsMediaOrganization; BreadcrumbList,3,PerplexityBot; CCBot; Bytespider,6,True,2026-12-07T18:33:02.516Z
+welt.de,Global Top-1K Web (Tranco),True,200,62,False,0,0,False,True,True,1,WebPage,3,PerplexityBot; CCBot; Bytespider,6,True,2026-12-07T18:32:40.710Z
 fortinet.com,Cloud & Security,True,200,61,False,0,0,False,True,True,2,Organization; WebSite,4,ClaudeBot; anthropic-ai; CCBot; Bytespider,5,True,2026-12-07T17:54:55.856Z
+gravatar.com,Global Top-1K Web (Tranco),True,200,61,True,22346,38,False,True,True,0,,4,GPTBot; Google-Extended; CCBot; Bytespider,5,False,2026-12-07T18:32:47.081Z
+pbs.org,Global Top-1K Web (Tranco),True,200,61,False,0,0,False,True,True,1,Organization,4,GPTBot; PerplexityBot; CCBot; Bytespider,5,True,2026-12-07T18:32:45.398Z
+tumblr.com,Global Top-1K Web (Tranco),True,200,61,True,194,1,False,True,True,0,,4,ClaudeBot; anthropic-ai; Google-Extended; CCBot,5,True,2026-12-07T18:32:46.871Z
+adsafeprotected.com,Global Top-1K Web (Tranco),True,200,60,True,43,0,True,False,False,0,,0,,9,False,2026-12-07T18:32:42.882Z
+alidns.com,Global Top-1K Web (Tranco),True,200,60,True,64,0,True,False,False,0,,0,,9,True,2026-12-07T18:32:53.031Z
+r2zb9by05ne1mdf3-a.com,Global Top-1K Web (Tranco),True,200,60,True,459,3,True,True,False,0,,0,,9,False,2026-12-07T18:32:51.538Z
+globalsign.com,Global Top-1K Web (Tranco),True,200,59,False,0,0,False,True,True,2,Organization; WebSite,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T18:33:02.818Z
+n-tv.de,Global Top-1K Web (Tranco),True,200,59,False,0,0,False,True,True,2,WebPage; BreadcrumbList,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T18:32:50.309Z
+nintendo.com,Global Top-1K Web (Tranco),True,200,59,False,0,0,False,True,True,1,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T18:32:55.735Z
 techcrunch.com,Global Media & Knowledge,True,200,59,False,0,0,False,True,True,1,CollectionPage; BreadcrumbList; WebSite; Organization,5,GPTBot; ClaudeBot; anthropic-ai; CCBot; Bytespider,4,True,2026-12-07T17:54:59.300Z
 arstechnica.com,Global Media & Knowledge,True,200,58,False,0,0,False,True,True,1,WebSite; WebPage; Organization,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T17:54:58.760Z
+espn.com,Global Top-1K Web (Tranco),True,200,58,False,0,0,False,True,True,2,WebSite; Organization,6,GPTBot; ChatGPT-User; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:55.790Z
 idnes.cz,"EU, DACH & CZ Tech",True,200,58,False,0,0,False,True,True,1,NewsMediaOrganization,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; Bytespider,3,True,2026-12-07T17:55:02.983Z
 rohlik.cz,"EU, DACH & CZ Tech",False,403,58,True,2769,11,True,True,True,0,,2,CCBot; Bytespider,7,False,2026-12-07T17:55:01.424Z
 spiegel.de,"EU, DACH & CZ Tech",True,200,57,False,0,0,False,True,True,1,WebPage,7,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; CCBot; Bytespider,2,True,2026-12-07T17:55:00.695Z
 theverge.com,Global Media & Knowledge,True,200,57,False,0,0,False,True,True,2,NewsMediaOrganization; WebSite,7,ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T17:54:58.549Z
 vox.com,Global Media & Knowledge,True,200,57,False,0,0,False,True,True,2,NewsMediaOrganization; WebSite,7,ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T17:54:58.831Z
+cnet.com,Global Top-1K Web (Tranco),True,200,56,False,0,0,False,True,True,1,Person; Organization; WebSite; ImageObject; WebPage; Article,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T18:32:40.409Z
 zdnet.com,Global Media & Knowledge,True,200,56,False,0,0,False,True,True,1,Organization; WebSite; ImageObject; WebPage; Person; Article,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T17:54:59.581Z
+agoda.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,1,,0,,9,False,2026-12-07T18:32:43.217Z
+arcgis.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,1,WebSite,0,,9,False,2026-12-07T18:32:40.562Z
 bbc.com,Global Media & Knowledge,True,200,55,False,0,0,False,True,True,1,WebPage,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:54:58.221Z
 clay.com,B2B SaaS,True,200,55,False,0,0,False,True,True,2,SoftwareApplication; WebSite,0,,9,True,2026-12-07T17:54:54.952Z
 confluent.io,Cloud & Security,True,200,55,False,0,0,False,True,True,2,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T17:54:55.789Z
+conviva.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,1,Organization,0,,9,True,2026-12-07T18:32:45.147Z
+creativecommons.org,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,1,WebPage; BreadcrumbList; WebSite,0,,9,True,2026-12-07T18:32:47.037Z
+discord.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,3,WebSite; WebPage; Organization,0,,9,True,2026-12-07T18:32:47.379Z
+discordapp.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,3,WebSite; WebPage; Organization,0,,9,True,2026-12-07T18:32:40.869Z
+gandi.net,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T18:32:42.373Z
+huffpost.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,1,NewsMediaOrganization; WebSite; WebPage,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:45.516Z
+itch.io,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,1,WebSite; Organization,0,,9,True,2026-12-07T18:32:59.105Z
+nbcnews.com,Global Top-1K Web (Tranco),True,200,55,False,0,0,False,True,True,3,CollectionPage; Dataset; WebSite,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:43.191Z
 aktualne.cz,"EU, DACH & CZ Tech",True,200,54,False,0,0,False,True,True,1,WebSite; BreadcrumbList,1,GPTBot,8,True,2026-12-07T17:55:02.692Z
+bidmachine.io,Global Top-1K Web (Tranco),True,200,54,False,0,0,False,True,True,1,Organization; WebSite; WebPage,1,GPTBot,8,True,2026-12-07T18:32:57.524Z
+hugedomains.com,Global Top-1K Web (Tranco),False,403,53,True,8186,41,True,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T18:32:40.617Z
 1password.com,Cloud & Security,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.070Z
+adblockplus.org,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,False,2,Organization; SoftwareApplication,0,,9,True,2026-12-07T18:32:59.778Z
+adobe.io,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:45.333Z
+afternic.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:56.314Z
 airtable.com,B2B SaaS,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.013Z
+apple.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:40.324Z
 aws.amazon.com,Cloud & Security,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.542Z
+azure.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebPage,0,,9,True,2026-12-07T18:32:41.990Z
 bazos.cz,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,False,2,WebSite; Organization,0,,9,True,2026-12-07T17:55:01.851Z
+biblegateway.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:42.614Z
+bugsnag.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,True,0,,0,,9,True,2026-12-07T18:33:00.595Z
+claudeusercontent.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebSite; Organization; Brand,0,,9,True,2026-12-07T18:32:58.920Z
 cloud.google.com,Cloud & Security,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.712Z
 coda.io,B2B SaaS,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:53.211Z
+craigslist.org,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,False,1,WebSite,0,,9,True,2026-12-07T18:33:01.884Z
+deepseek.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:59.540Z
+digitaloceanspaces.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,3,Organization; WebSite; FAQPage,0,,9,True,2026-12-07T18:32:41.572Z
+dotomi.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,3,WebPage; Organization; ImageObject,0,,9,True,2026-12-07T18:32:57.627Z
+duckduckgo.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.305Z
+duolingo.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.367Z
+fiverr.com,Global Top-1K Web (Tranco),False,403,50,True,8137,38,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.617Z
+frontiersin.org,Global Top-1K Web (Tranco),False,,50,True,5254,53,False,True,True,0,,0,,9,False,2026-12-07T18:32:41.555Z
+github.io,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebSite,0,,9,True,2026-12-07T18:32:45.329Z
+googleblog.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebSite,0,,9,True,2026-12-07T18:32:51.277Z
+gotinder.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,False,2,WebApplication; Organization,0,,9,True,2026-12-07T18:32:54.756Z
+grammarly.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:54.003Z
+hp.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:52.776Z
 huggingface.co,AI & DevTools,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.019Z
+ilovepdf.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:59.836Z
+inmobi.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:47.759Z
 insomnia.rest,AI & DevTools,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.189Z
 lovable.dev,"EU, DACH & CZ Tech",False,403,50,True,4745,45,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.955Z
 lupa.cz,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:02.992Z
+max.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,False,1,Organization; WebSite,0,,9,True,2026-12-07T18:32:44.512Z
+mediafire.com,Global Top-1K Web (Tranco),True,200,50,True,4992,39,False,True,False,0,,0,,9,True,2026-12-07T18:33:02.600Z
+mediatek.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,2,Organization; WebPage,0,,9,True,2026-12-07T18:32:50.231Z
 miro.com,B2B SaaS,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.951Z
+mozilla.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,False,1,Organization; Brand; WebSite; WebPage; SoftwareApplication,0,,9,True,2026-12-07T18:32:48.583Z
+myspace.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:51.213Z
+nginx.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebPage; BreadcrumbList,0,,9,True,2026-12-07T18:32:44.080Z
+note.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:44.546Z
 novinky.cz,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:03.008Z
+ntp.org,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:44.177Z
 openai.com,AI & DevTools,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.434Z
+opendns.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.139Z
+oup.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebPage; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T18:32:49.331Z
+pages.dev,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,3,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:47.412Z
+paypal.com,Global Top-1K Web (Tranco),False,403,50,True,34047,167,False,True,True,0,,0,,9,False,2026-12-07T18:32:47.531Z
+php.net,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:55.826Z
 pitchbook.com,Global Media & Knowledge,False,403,50,True,4605,16,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.316Z
 producthunt.com,Global Media & Knowledge,False,403,50,True,8954,46,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.196Z
 prusa3d.com,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:04.524Z
+publicnode.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:49.247Z
+rfc-editor.org,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:54.973Z
+samsungcloud.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:47.270Z
+scribd.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,2,WebSite; Organization,0,,9,True,2026-12-07T18:32:43.994Z
 sentinelone.com,Cloud & Security,False,429,50,True,19439,157,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.472Z
+smilewanted.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,WebPage; BreadcrumbList; WebSite; Organization,0,,9,True,2026-12-07T18:32:44.588Z
+soundcloud.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:47.768Z
+speedtest.net,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:43.323Z
 spotify.com,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:00.094Z
+stanford.edu,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:33:00.917Z
+supercell.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:51.455Z
+uk.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,True,0,,0,,9,True,2026-12-07T18:32:43.543Z
+warnerbros.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,1,Organization,0,,9,True,2026-12-07T18:33:00.118Z
 willhaben.at,"EU, DACH & CZ Tech",True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:00.974Z
+workers.dev,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,False,False,3,Organization; WebSite; WebPage,0,,9,True,2026-12-07T18:32:44.053Z
+youtube.com,Global Top-1K Web (Tranco),True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:40.273Z
 zalando.de,E-commerce & Marketplaces,True,200,50,True,7258,104,False,True,False,0,,0,,9,False,2026-12-07T17:54:58.745Z
 zillow.com,E-commerce & Marketplaces,True,200,50,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:57.818Z
+disneyplus.com,Global Top-1K Web (Tranco),True,200,49,False,0,0,False,True,True,0,,1,anthropic-ai,8,True,2026-12-07T18:32:41.329Z
+eventbrite.com,Global Top-1K Web (Tranco),True,200,49,False,0,0,False,True,True,0,,1,CCBot,8,True,2026-12-07T18:32:44.981Z
 g2.com,Global Media & Knowledge,False,403,49,True,4428,28,False,True,True,0,,1,Bytespider,8,False,2026-12-07T17:54:59.320Z
 livesport.cz,"EU, DACH & CZ Tech",True,200,49,False,0,0,False,True,True,0,,1,Bytespider,8,True,2026-12-07T17:55:03.665Z
+alibaba.com,Global Top-1K Web (Tranco),True,200,48,False,0,0,False,True,False,1,WebSite,2,GPTBot; Google-Extended,7,True,2026-12-07T18:32:42.332Z
+flightradar24.com,Global Top-1K Web (Tranco),False,403,48,True,2078,14,False,True,True,0,,2,GPTBot; CCBot,7,False,2026-12-07T18:32:49.653Z
+go.com,Global Top-1K Web (Tranco),True,200,48,False,0,0,False,True,True,0,,2,GPTBot; Google-Extended,7,True,2026-12-07T18:32:40.401Z
+globo.com,Global Top-1K Web (Tranco),True,200,47,False,0,0,False,True,True,0,,3,GPTBot; Google-Extended; CCBot,6,True,2026-12-07T18:33:02.061Z
+statista.com,Global Top-1K Web (Tranco),True,200,47,False,0,0,False,True,True,1,,7,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T18:32:45.677Z
 vinted.com,E-commerce & Marketplaces,True,200,46,False,0,0,False,True,True,0,,4,GPTBot; ClaudeBot; Google-Extended; CCBot,5,True,2026-12-07T17:54:58.623Z
+whatsapp.com,Global Top-1K Web (Tranco),True,200,46,False,0,0,False,True,True,0,,4,GPTBot; ClaudeBot; PerplexityBot; Google-Extended,5,True,2026-12-07T18:32:41.569Z
+whatsapp.net,Global Top-1K Web (Tranco),True,200,46,False,0,0,False,True,True,0,,4,GPTBot; ClaudeBot; PerplexityBot; Google-Extended,5,True,2026-12-07T18:32:41.443Z
 sreality.cz,"EU, DACH & CZ Tech",True,200,45,False,0,0,False,True,True,1,WebSite,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:55:01.954Z
+themoviedb.org,Global Top-1K Web (Tranco),True,200,45,False,0,0,False,True,True,2,WebSite,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:42.619Z
+youku.com,Global Top-1K Web (Tranco),False,,45,True,1095,2,True,False,False,0,,0,,9,False,2026-12-07T18:32:48.225Z
 figma.com,B2B SaaS,True,200,44,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:54:53.944Z
+lemonde.fr,Global Top-1K Web (Tranco),True,200,44,False,0,0,False,True,True,0,,5,ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T18:33:00.139Z
 newyorker.com,Global Media & Knowledge,True,200,44,False,0,0,False,True,True,0,,5,ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:55:01.364Z
+t-online.de,Global Top-1K Web (Tranco),True,200,44,False,0,0,False,True,False,1,WebPage; NewsMediaOrganization,5,GPTBot; ClaudeBot; PerplexityBot; CCBot; Bytespider,4,True,2026-12-07T18:32:45.170Z
 wired.com,Global Media & Knowledge,True,200,44,False,0,0,False,True,True,0,,5,ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:54:58.916Z
+cookielaw.org,Global Top-1K Web (Tranco),True,200,43,False,0,0,False,True,False,1,WebSite; Corporation; WebPage; BreadcrumbList,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:33:02.345Z
+kick.com,Global Top-1K Web (Tranco),True,200,43,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:58.792Z
+snapchat.com,Global Top-1K Web (Tranco),True,200,43,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:47.540Z
+ted.com,Global Top-1K Web (Tranco),True,200,43,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:42.052Z
+nature.com,Global Top-1K Web (Tranco),True,200,41,False,0,0,False,True,True,0,,8,GPTBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,1,True,2026-12-07T18:32:54.754Z
+twitter.com,Global Top-1K Web (Tranco),True,200,41,False,0,0,False,True,True,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T18:32:41.289Z
+x.com,Global Top-1K Web (Tranco),True,200,41,False,0,0,False,True,True,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T18:32:41.296Z
 activecampaign.com,B2B SaaS,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.016Z
+ameblo.jp,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.922Z
+app-ads-services.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:45.491Z
+archive.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:46.596Z
+bfmtv.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:57.616Z
+binance.com,Global Top-1K Web (Tranco),True,202,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:56.913Z
+bing.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.377Z
+blizzard.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,False,False,1,,0,,9,True,2026-12-07T18:32:44.019Z
 bugcrowd.com,Cloud & Security,True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.602Z
+bund.de,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:47.332Z
+canada.ca,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:33:05.973Z
+charter.net,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:56.339Z
+cornell.edu,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:48.230Z
+costco.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:49.747Z
+cpmstar.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:41.331Z
+dailymail.com,Global Top-1K Web (Tranco),False,403,40,True,39603,169,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:49.229Z
+ddnss.de,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:47.618Z
+disqus.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:44.341Z
+doi.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,False,True,0,,0,,9,False,2026-12-07T18:32:48.158Z
+douyin.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:33:00.417Z
+duckdns.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,False,True,0,,0,,9,False,2026-12-07T18:32:49.690Z
 faz.net,"EU, DACH & CZ Tech",True,200,40,False,0,0,False,True,False,4,SiteNavigationElement; CollectionPage; ItemList; WebSite,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:55:01.081Z
+flurry.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:54.343Z
+gmail.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:50.425Z
+google.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:40.166Z
+google.de,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:45.733Z
 groq.com,AI & DevTools,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:51.165Z
+hilton.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:45.033Z
+homedepot.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:33:02.698Z
+ietf.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:43.696Z
+instagram.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:41.489Z
+ip-api.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:51.630Z
+ipify.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:47.222Z
+issuu.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:39.589Z
+jquery.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:50.150Z
 kubernetes.io,AI & DevTools,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.544Z
+kueezrtb.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,False,False,1,WebPage,0,,9,True,2026-12-07T18:32:57.625Z
 langchain.com,AI & DevTools,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:52.102Z
 linode.com,Cloud & Security,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:03.582Z
+media.net,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:49.700Z
+nginx.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:43.540Z
 nike.com,E-commerce & Marketplaces,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:57.445Z
+office.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,False,False,1,WebPage,0,,9,False,2026-12-07T18:32:41.470Z
+parklogic.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:57.426Z
+poki.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:42.271Z
+python.org,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,False,1,WebSite,0,,9,True,2026-12-07T18:33:01.184Z
+salesforceliveagent.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,False,1,Organization,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:44.769Z
 segment.com,B2B SaaS,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.595Z
 seznam.cz,"EU, DACH & CZ Tech",True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:55:02.017Z
+springer.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:55.336Z
+teamviewer.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:41.673Z
+temu.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:41.205Z
+threads.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:48.900Z
+threema.ch,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:53.640Z
+tinyurl.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:53.992Z
 vanta.com,Cloud & Security,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:55.600Z
 wikipedia.org,Global Media & Knowledge,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:59.025Z
 workday.com,B2B SaaS,True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T17:54:54.364Z
+yandex.com,Global Top-1K Web (Tranco),True,200,40,False,0,0,False,True,True,0,,0,,9,True,2026-12-07T18:32:40.728Z
 ihned.cz,"EU, DACH & CZ Tech",True,200,39,False,0,0,False,True,True,0,,1,GPTBot,8,True,2026-12-07T17:55:03.274Z
+onet.pl,Global Top-1K Web (Tranco),True,200,39,False,0,0,False,True,False,1,NewsMediaOrganization; WebPage; WebSite,1,Bytespider,8,False,2026-12-07T18:32:46.206Z
+patreon.com,Global Top-1K Web (Tranco),True,200,39,False,0,0,False,True,True,0,,1,PerplexityBot,8,True,2026-12-07T18:32:45.234Z
+wattpad.com,Global Top-1K Web (Tranco),True,200,39,False,0,0,False,True,True,0,,1,GPTBot,8,False,2026-12-07T18:33:02.895Z
+goodreads.com,Global Top-1K Web (Tranco),True,200,38,False,0,0,False,True,True,0,,2,GPTBot; CCBot,7,True,2026-12-07T18:32:43.838Z
 rightmove.co.uk,E-commerce & Marketplaces,True,200,38,False,0,0,False,True,True,0,,2,GPTBot; CCBot,7,False,2026-12-07T17:54:57.712Z
+latimes.com,Global Top-1K Web (Tranco),True,200,37,False,0,0,False,True,True,0,,3,GPTBot; ClaudeBot; Bytespider,6,True,2026-12-07T18:32:44.767Z
+netflix.com,Global Top-1K Web (Tranco),True,200,37,False,0,0,False,True,True,0,,3,anthropic-ai; CCBot; Bytespider,6,True,2026-12-07T18:32:41.486Z
+netflix.net,Global Top-1K Web (Tranco),True,200,37,False,0,0,False,True,True,0,,3,anthropic-ai; CCBot; Bytespider,6,True,2026-12-07T18:33:02.455Z
+addtoany.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:45.580Z
+bitdefender.net,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:33:00.156Z
+bluehost.com,Global Top-1K Web (Tranco),False,403,35,True,13352,87,False,False,False,0,,0,,9,True,2026-12-07T18:32:41.739Z
 books.com,"EU, DACH & CZ Tech",True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:05.891Z
+cloudflare-dns.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:46.450Z
+dnsmadeeasy.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:51.899Z
 etsy.com,E-commerce & Marketplaces,False,403,35,True,26705,81,False,True,False,0,,0,,9,False,2026-12-07T17:54:56.231Z
 expedia.com,E-commerce & Marketplaces,False,429,35,True,6979,15,False,True,False,0,,0,,9,False,2026-12-07T17:54:57.687Z
+icloud-content.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:46.025Z
+meraki.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:54.535Z
+mozilla.org,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:44.235Z
+nikkei.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:40.210Z
+paramountplus.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:43.695Z
+qq.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:47.194Z
+readthedocs.io,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:41.834Z
 stackblitz.com,AI & DevTools,True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:54:52.016Z
+steampowered.com,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:53.814Z
+trendyol.com,Global Top-1K Web (Tranco),False,403,35,True,4520,24,False,True,False,0,,0,,9,False,2026-12-07T18:32:54.961Z
+webex.com,Global Top-1K Web (Tranco),False,403,35,True,36071,123,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.529Z
+yandex.net,Global Top-1K Web (Tranco),True,200,35,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:47.566Z
+chatgpt.com,Global Top-1K Web (Tranco),True,200,34,False,0,0,False,True,True,0,,5,anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,4,False,2026-12-07T18:32:43.930Z
+pandora.com,Global Top-1K Web (Tranco),True,200,34,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T18:32:57.308Z
+aol.com,Global Top-1K Web (Tranco),True,200,33,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:42.478Z
+flickr.com,Global Top-1K Web (Tranco),True,200,33,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:47.518Z
+vimeo.com,Global Top-1K Web (Tranco),True,200,33,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:42.089Z
 instacart.com,E-commerce & Marketplaces,True,200,32,False,0,0,False,True,False,1,FAQPage; WebSite,7,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T17:54:58.151Z
+amazonvideo.com,Global Top-1K Web (Tranco),True,200,31,False,0,0,False,True,False,0,,4,ChatGPT-User; PerplexityBot; CCBot; Bytespider,5,True,2026-12-07T18:32:43.026Z
 cnn.com,Global Media & Knowledge,True,200,31,False,0,0,False,True,True,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,True,2026-12-07T17:54:59.231Z
 derstandard.at,"EU, DACH & CZ Tech",True,200,31,False,0,0,False,True,True,0,,8,GPTBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,1,False,2026-12-07T17:55:00.879Z
+primevideo.com,Global Top-1K Web (Tranco),True,200,31,False,0,0,False,True,False,0,,4,ChatGPT-User; PerplexityBot; CCBot; Bytespider,5,True,2026-12-07T18:32:58.346Z
+yahoo.com,Global Top-1K Web (Tranco),True,200,31,False,0,0,False,True,False,1,WebSite; NewsMediaOrganization,8,GPTBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,1,False,2026-12-07T18:32:42.268Z
 cnbc.com,Global Media & Knowledge,True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T17:54:59.169Z
+marca.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:33:00.089Z
+myfritz.net,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:43.118Z
+pinimg.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:33:01.510Z
+pinterest.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:41.546Z
+tiktok.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:42.004Z
+usatoday.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:55.137Z
+weibo.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:58.035Z
+xiaohongshu.com,Global Top-1K Web (Tranco),True,200,30,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:54.515Z
 orf.at,"EU, DACH & CZ Tech",True,200,29,False,0,0,False,True,False,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T17:55:01.651Z
+pixiv.net,Global Top-1K Web (Tranco),True,200,28,False,0,0,False,True,False,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:55.587Z
+amazon.ca,Global Top-1K Web (Tranco),True,200,26,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,1,True,2026-12-07T18:32:54.543Z
 amazon.com,E-commerce & Marketplaces,True,200,26,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,1,True,2026-12-07T17:55:01.089Z
+amazon.fr,Global Top-1K Web (Tranco),True,200,26,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,1,True,2026-12-07T18:32:53.616Z
+163.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:46.491Z
+2gis.com,Global Top-1K Web (Tranco),False,,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:48.856Z
+360yield.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:50.832Z
+3lift.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.403Z
+a-mo.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.342Z
+alipay.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.305Z
+aliyun.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:33:02.181Z
+amazonalexa.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.233Z
+amazontrust.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:16.965Z
+amemv.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.460Z
+apache.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:45.910Z
+appspot.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.320Z
+arxiv.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:41.276Z
+astrumu.io,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:46.495Z
+atlassian.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:43.703Z
+att.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:33:02.370Z
 bezrealitky.cz,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:02.227Z
 bitbucket.org,AI & DevTools,True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T17:54:51.816Z
+blogger.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:45.752Z
+blogspot.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:44.213Z
+bol.com,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:56.722Z
 booking.com,E-commerce & Marketplaces,True,202,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.080Z
+britannica.com,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:58.543Z
+character.ai,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:44.764Z
+cloudflare.net,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:41.347Z
+cloudflareinsights.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.812Z
 codesandbox.io,AI & DevTools,True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:54:51.843Z
 crunch.cz,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:02.111Z
+debian.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.455Z
 docplanner.com,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T17:55:04.166Z
 drizzle.team,AI & DevTools,True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:52.724Z
+dropcatch.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:44.962Z
+dyndns.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.163Z
+erome.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:40.812Z
+example.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.493Z
+ezvizlife.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.312Z
+faphouse.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:56.251Z
+fast.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:48.793Z
+firefox-portal-detection.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.304Z
 funda.nl,E-commerce & Marketplaces,True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:58.213Z
+googledomains.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:41.804Z
 hackernews.com,Global Media & Knowledge,True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T17:54:59.479Z
 hashicorp.com,AI & DevTools,False,429,25,False,0,0,False,False,True,0,,0,,9,False,2026-12-07T17:54:52.919Z
 heureka.cz,"EU, DACH & CZ Tech",False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:55:01.283Z
+heytapmobi.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.430Z
+ibm.com,Global Top-1K Web (Tranco),False,404,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:52.062Z
+icanhazip.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.784Z
+ieee.org,Global Top-1K Web (Tranco),True,202,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.366Z
+imgur.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:40.957Z
 immobilienscout24.de,E-commerce & Marketplaces,False,401,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:57.826Z
+jd.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:50.728Z
 jobs.cz,"EU, DACH & CZ Tech",True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T17:55:02.208Z
+lencr.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:45.571Z
+lijit.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:02.139Z
+linkedin.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.184Z
+live-video.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.670Z
+lowes.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.330Z
+marriott.com,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:40.585Z
+me.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.166Z
+merriam-webster.com,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:54.109Z
+mit.edu,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:50.446Z
+miui.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.515Z
+mysql.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:48.721Z
+namecheap.com,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:49.655Z
+naver.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,True,2026-12-07T18:32:58.543Z
+oecd.org,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:51.663Z
+onetag-sys.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.522Z
+openstreetmap.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:41.775Z
+outlook.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.319Z
+ovh.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:40.768Z
+palmplaystore.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.969Z
 patagonia.com,E-commerce & Marketplaces,True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.480Z
 perplexity.ai,AI & DevTools,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:51.158Z
+playrix.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:51.666Z
+prnewswire.com,Global Top-1K Web (Tranco),False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:32:40.425Z
+pushy.io,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:45.359Z
 realtor.com,E-commerce & Marketplaces,False,429,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:57.900Z
 revolut.com,"EU, DACH & CZ Tech",False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:59.838Z
+sedo.com,Global Top-1K Web (Tranco),False,503,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T18:33:03.967Z
+skype.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:42.015Z
+slideshare.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.298Z
+smartadserver.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:56.211Z
 snowflake.com,B2B SaaS,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:55.065Z
+spamhaus.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:43.095Z
+statcounter.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:56.725Z
+statuspage.io,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:42.420Z
+steamcommunity.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:41.505Z
 stockx.com,E-commerce & Marketplaces,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:58.114Z
+taobao.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:44.493Z
+telegram.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:47.158Z
+telekom.net,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:48.060Z
+tnaflix.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:58.915Z
+tplinkcloud.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.773Z
+triplinkintl.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.323Z
 uber.com,E-commerce & Marketplaces,False,406,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:57.290Z
+un.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:58.505Z
+unrulymedia.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.437Z
+ups.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.644Z
+userapi.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:33:02.113Z
+viber.com,Global Top-1K Web (Tranco),True,202,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:02.144Z
+vivoglobal.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:45.054Z
+vk.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:48.366Z
 vultr.com,Cloud & Security,False,403,25,False,0,0,False,True,True,0,,0,,9,False,2026-12-07T17:54:54.930Z
+w3.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:47.180Z
+washington.edu,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,True,2026-12-07T18:32:48.107Z
+wikimedia.org,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.896Z
+wiley.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,True,2026-12-07T18:32:54.685Z
+withgoogle.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.535Z
+youronlinechoices.com,Global Top-1K Web (Tranco),True,200,25,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:59.071Z
+cambridge.org,Global Top-1K Web (Tranco),False,403,24,False,0,0,False,True,True,0,,1,ChatGPT-User,8,False,2026-12-07T18:32:58.352Z
 capterra.com,Global Media & Knowledge,False,403,24,False,0,0,False,True,True,0,,1,Bytespider,8,False,2026-12-07T17:54:59.322Z
+tandfonline.com,Global Top-1K Web (Tranco),False,403,24,False,0,0,False,True,True,0,,1,GPTBot,8,False,2026-12-07T18:32:48.882Z
 axios.com,Global Media & Knowledge,False,403,23,False,0,0,False,True,True,0,,2,CCBot; Bytespider,7,False,2026-12-07T17:54:59.004Z
 trustpilot.com,Global Media & Knowledge,False,403,23,False,0,0,False,True,True,0,,2,anthropic-ai; Bytespider,7,False,2026-12-07T17:54:59.454Z
+unsplash.com,Global Top-1K Web (Tranco),False,401,23,False,0,0,False,True,True,0,,2,ClaudeBot; Bytespider,7,False,2026-12-07T18:32:41.102Z
+wp.pl,Global Top-1K Web (Tranco),True,200,23,False,0,0,False,True,False,0,,2,GPTBot; CCBot,7,True,2026-12-07T18:32:41.244Z
 medium.com,Global Media & Knowledge,False,403,22,False,0,0,False,True,True,0,,3,GPTBot; ClaudeBot; Bytespider,6,False,2026-12-07T17:54:58.845Z
+claude.ai,Global Top-1K Web (Tranco),False,403,21,False,0,0,False,True,True,0,,4,GPTBot; OAI-SearchBot; ChatGPT-User; Google-Extended,5,False,2026-12-07T18:32:39.577Z
+mercadolibre.com,Global Top-1K Web (Tranco),True,200,21,False,0,0,False,True,False,0,,4,GPTBot; ChatGPT-User; ClaudeBot; PerplexityBot,5,False,2026-12-07T18:32:58.760Z
+aliexpress.com,Global Top-1K Web (Tranco),False,,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,False,2026-12-07T18:32:43.990Z
 apnews.com,Global Media & Knowledge,False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot,4,False,2026-12-07T17:54:58.630Z
+bandcamp.com,Global Top-1K Web (Tranco),True,200,19,False,0,0,False,True,False,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,True,2026-12-07T18:33:00.582Z
 canva.com,B2B SaaS,False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; anthropic-ai; CCBot; Bytespider,4,False,2026-12-07T17:54:54.028Z
+pixabay.com,Global Top-1K Web (Tranco),False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,False,2026-12-07T18:32:42.977Z
 theguardian.com,Global Media & Knowledge,False,403,19,False,0,0,False,True,True,0,,5,ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,4,False,2026-12-07T17:54:58.061Z
 tripadvisor.com,E-commerce & Marketplaces,False,403,19,False,0,0,False,True,True,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,False,2026-12-07T17:54:57.146Z
 washingtonpost.com,Global Media & Knowledge,False,,19,False,0,0,False,True,True,0,,5,ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,4,False,2026-12-07T17:55:06.869Z
+academia.edu,Global Top-1K Web (Tranco),False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T18:32:42.590Z
+behance.net,Global Top-1K Web (Tranco),False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T18:32:49.283Z
 crunchbase.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:55:00.136Z
 ebay.com,E-commerce & Marketplaces,False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,3,False,2026-12-07T17:54:56.555Z
+ebay.de,Global Top-1K Web (Tranco),False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,3,False,2026-12-07T18:32:43.399Z
 forbes.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,3,False,2026-12-07T17:54:58.498Z
 ft.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:54:58.542Z
+hbr.org,Global Top-1K Web (Tranco),True,200,18,False,0,0,False,True,False,0,,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,3,True,2026-12-07T18:32:44.902Z
+people.com,Global Top-1K Web (Tranco),False,402,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T18:32:41.518Z
 theatlantic.com,Global Media & Knowledge,False,403,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:54:58.819Z
 wsj.com,Global Media & Knowledge,False,401,18,False,0,0,False,True,True,0,,6,ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,3,False,2026-12-07T17:54:58.365Z
+launchpad.net,Global Top-1K Web (Tranco),True,200,17,False,0,0,False,True,False,0,,7,GPTBot; OAI-SearchBot; ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,2,True,2026-12-07T18:32:55.362Z
 reuters.com,Global Media & Knowledge,False,401,17,False,0,0,False,True,True,0,,7,GPTBot; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,2,False,2026-12-07T17:54:58.337Z
+amazon.de,Global Top-1K Web (Tranco),True,200,16,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; PerplexityBot; Google-Extended; CCBot; Bytespider,1,False,2026-12-07T18:32:59.667Z
+sohu.com,Global Top-1K Web (Tranco),True,200,16,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot,1,False,2026-12-07T18:32:52.396Z
+baidu.com,Global Top-1K Web (Tranco),True,200,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:46.692Z
 bloomberg.com,Global Media & Knowledge,False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:58.300Z
 economist.com,Global Media & Knowledge,False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:58.361Z
+facebook.com,Global Top-1K Web (Tranco),True,200,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:40.833Z
+fb.com,Global Top-1K Web (Tranco),True,200,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:59.810Z
+hihonorcloud.com,Global Top-1K Web (Tranco),True,200,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:40.715Z
+imdb.com,Global Top-1K Web (Tranco),True,202,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:53.416Z
+netcraze.io,Global Top-1K Web (Tranco),True,200,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:53.199Z
 nytimes.com,Global Media & Knowledge,False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:58.216Z
+ouest-france.fr,Global Top-1K Web (Tranco),False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:56.063Z
+pimpbunny.com,Global Top-1K Web (Tranco),False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:42.486Z
+registrar-servers.com,Global Top-1K Web (Tranco),True,200,15,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:45.605Z
 zeit.de,"EU, DACH & CZ Tech",False,403,15,False,0,0,False,True,True,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:55:00.352Z
+1rx.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:39.898Z
+2mdn.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.706Z
+33across.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.615Z
+3gppnetwork.org,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.513Z
+a-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.007Z
+a2z.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.773Z
+aaplimg.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.140Z
+accuweather.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.035Z
+adgrx.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.734Z
 adidas.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.000Z
+adobe.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.589Z
+adobedc.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.571Z
+adobedtm.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.786Z
+agkn.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.849Z
+ailawandorder.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.367Z
+akam.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.891Z
 akamai.com,Cloud & Security,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:55.030Z
+akamai.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.035Z
+akamaihd.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.939Z
+akamaitech.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.943Z
+akamaized.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.309Z
+alibabadns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.047Z
+alipaydns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:00.449Z
+aliyuncs.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.244Z
+aliyuncsslbintl.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.024Z
+allaboutcookies.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.704Z
+allawnos.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.085Z
 allegro.pl,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:58.470Z
 alza.cz,"EU, DACH & CZ Tech",False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:55:01.003Z
+amazon-adsystem.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:03.097Z
+amazon.dev,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.150Z
+ancestry.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.901Z
+anydesk.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.756Z
+app-analytics-services-att.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.073Z
+app-analytics-services.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.153Z
+app-measurement.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.057Z
+apple-cloudkit.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:11.757Z
+arubanetworks.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.136Z
 autodesk.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.055Z
+avast.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.430Z
+aws.dev,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.418Z
+awsglobalaccelerator.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.524Z
+awswaf.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.582Z
+ax-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.548Z
+azure-devices.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.646Z
+azure-dns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.529Z
+azurefd.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.343Z
+azurewebsites.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.340Z
+bamgrid.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.166Z
+bdydns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.191Z
 bestbuy.com,E-commerce & Marketplaces,False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:55:14.006Z
+bidr.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.242Z
+bidswitch.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.705Z
+bodis.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:10.771Z
 bombas.com,E-commerce & Marketplaces,False,429,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:56.552Z
+browser-intake-datadoghq.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.702Z
+bunnyinfra.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.569Z
+bx-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.735Z
+bytedns1.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.508Z
+byteglb.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.360Z
+byteoversea.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.991Z
+capcutapi.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.573Z
+chinamobile.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:00.031Z
+cloudflarestorage.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.430Z
+cloudsink.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.465Z
+columbia.edu,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.643Z
+comcast.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.173Z
+comcast.net,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.647Z
+company-target.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.623Z
+contentsquare.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.842Z
+cookiedatabase.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.237Z
+cootlogix.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.055Z
+coupang.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.860Z
+crwdcntrl.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.321Z
+curseforge.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.264Z
+dashnxdomain.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.795Z
+dbankcloud.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:02.589Z
+ddns.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:09.481Z
+discogs.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.067Z
+dns-parking.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.308Z
+dnse0.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:00.148Z
+dnse2.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.719Z
+dnsowl.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.444Z
+dnspod.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:04.601Z
+domaincontrol.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.097Z
 doordash.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:57.625Z
+dotaplabs.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.341Z
 drata.com,Cloud & Security,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:55.511Z
+dual-s-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.601Z
+dyingbirds.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.415Z
+e2ro.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.460Z
+easebar.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.381Z
+ecosia.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:51.873Z
+edgekey.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.775Z
+edgesuite.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.640Z
+eeroup.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.180Z
+elasticbeanstalk.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:12.733Z
+epicgames.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.677Z
+eu-1-id5-sync.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.423Z
+exp-tas.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.714Z
+expireddomains.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:41.353Z
+ezviz7.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.033Z
+facebook.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.889Z
+fandom.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.075Z
+fbsbx.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.416Z
+featureassets.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.834Z
+firetvcaptiveportal.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.400Z
+flashtalking.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.314Z
+flipkart.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.956Z
+focus.de,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.731Z
+footprintdns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.734Z
+force.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.018Z
 freshworks.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.474Z
+gamepass.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.623Z
+gandi-ns.fr,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.668Z
+genius.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.968Z
+githubusercontent.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.771Z
+gnu.org,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.777Z
+go-mpulse.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.795Z
+godaddy.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.134Z
+googletagservices.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.149Z
+googleusercontent.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.277Z
+googlevideo.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.114Z
+googlezip.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:39.898Z
+goskope.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.922Z
+gpcloudservice.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.421Z
+grammarly.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.249Z
+gtm-a2b2.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:09.773Z
 gusto.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.404Z
+gvt1.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.496Z
+gvt2.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.889Z
+gwfb.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.115Z
+h264.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.403Z
+herokuapp.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.625Z
+herokudns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.498Z
+heytapdl.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.195Z
+heytapmobile.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.970Z
+hichina.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.867Z
+hicloudcam.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.057Z
+hm.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.797Z
+hostgator.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.269Z
+hstgr.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:00.311Z
+i18n-pglstatp.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.552Z
+ibyteimg.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.367Z
 idealista.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T17:54:57.640Z
+imcmdb.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:09.489Z
+immedia-semi.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.663Z
+impervadns.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.350Z
+imrworldwide.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.849Z
+incapdns.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:02.612Z
+indeed.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.392Z
+inkuai.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.155Z
+iso.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.274Z
+jamfcloud.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:39.895Z
+jomodns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.810Z
+jsdelivr.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:09.052Z
+kaspersky-labs.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.736Z
+kaspersky.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.774Z
+kohls.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.918Z
+konami.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.913Z
+kunluncan.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:15.085Z
+kwai-pro.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.159Z
+kwai.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.095Z
+leiniao.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.100Z
+lenovo.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.150Z
+liadm.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.833Z
+life360.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.260Z
+list-manage.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.442Z
+live.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.867Z
+livejournal.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.763Z
+ln-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.387Z
+lsrelayaccess.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.222Z
+macromedia.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:03.332Z
+manulife-sinochem.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:06.470Z
+mayoclinic.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.404Z
+mcafee.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.201Z
+mckinsey.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.277Z
+media-amazon.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.454Z
+microsoftonline.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.345Z
+microsoftpersonalcontent.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.845Z
+miwifi.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.618Z
+mobile.de,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:53.702Z
+moneycontrol.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.948Z
+msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:03.600Z
+msftauth.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.084Z
+msftconnecttest.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.455Z
+msftncsi.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.953Z
+msidentity.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.668Z
+mtgglobals.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.938Z
+my.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.462Z
+mynetname.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.824Z
+myqcloud.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.842Z
+myshopify.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.915Z
+name-services.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.411Z
+namebrightdns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.066Z
+ndtv.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.778Z
+nease.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:02.040Z
+netease.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.247Z
+nexusmods.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.260Z
+nflximg.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:03.556Z
+nflxso.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.508Z
+nflxvideo.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.687Z
+ngenix.net,Global Top-1K Web (Tranco),False,503,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.681Z
+nintendo.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.349Z
+nmrodam.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.715Z
+npr.org,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.190Z
+nstld.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.220Z
+office.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.144Z
+online-metrix.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.654Z
+openx.net,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.386Z
+opera-api.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:02.423Z
+oracle.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.824Z
+oraclecloud.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.490Z
 pandadoc.com,B2B SaaS,False,429,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:53.876Z
+pangle.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.696Z
 personio.de,"EU, DACH & CZ Tech",False,429,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:59.422Z
 pipedream.com,AI & DevTools,False,503,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:52.030Z
+playfabapi.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.110Z
+playstation.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.584Z
+presage.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.037Z
+princeton.edu,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:44.150Z
+privacy-mgmt.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.578Z
+prodregistryv2.org,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.816Z
+pvp.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.353Z
+px-cloud.net,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.918Z
+quizlet.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.765Z
+recaptcha.net,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:40.727Z
+researchgate.net,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:50.164Z
+ripn.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.685Z
+sagepub.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.451Z
+samsungapps.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:06.539Z
+samsungcloudsolution.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.161Z
+samsungcloudsolution.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.501Z
+samsungosp.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:39.906Z
+samsungqbe.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.326Z
+sc-gw.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.292Z
+sciencedirect.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.586Z
 seloger.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T17:54:57.822Z
+sendgrid.net,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.903Z
+sentinelone.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.529Z
+service-now.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.602Z
 servicenow.com,B2B SaaS,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:54.357Z
+sfdc.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.563Z
+shalltry.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.268Z
+share-dns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.142Z
+sharepoint.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.177Z
+shiabank.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:54.413Z
+shifen.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:06.130Z
+shopeemobile.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:16.603Z
+shopifysvc.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.975Z
+sl-reverse.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.464Z
+smaato.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.155Z
+sofascore.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.252Z
+spectrum.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:12.731Z
+spo-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.305Z
+spov-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.570Z
+squarespacedns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.925Z
+ssl-images-amazon.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.793Z
 stackoverflow.com,Global Media & Knowledge,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:59.071Z
+statsigapi.net,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.031Z
+steamserver.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.250Z
+steamstatic.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:40.111Z
+supertms.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.184Z
+t-mobile.com,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.051Z
+t-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.771Z
+t-s1-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.931Z
+tbcache.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:03.318Z
+tencent-cloud.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:43.625Z
+tencent.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.599Z
+tiktokv.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.451Z
+tm-azurefd.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:46.306Z
+trafficmanager.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.142Z
+transsion-os.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.577Z
+trueconf.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.937Z
+ttdns2.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.869Z
+ttvnw.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:50.403Z
+tubi.io,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:57.220Z
+turn.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.956Z
+twc.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.194Z
+typekit.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:16.469Z
+ui-dns.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:56.654Z
+umich.edu,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:56.859Z
+usgovcloudapi.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.705Z
+usgovtrafficmanager.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.277Z
+vercel-dns-016.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.474Z
+vercel-dns-017.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.068Z
+vercel-dns-3.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:53.697Z
+vidaahub.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.636Z
+virginm.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:45.387Z
+vkuser.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:08.387Z
+volcgslb.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:44.539Z
+vtwenty.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.531Z
+w2rt6byl5nf1opmc-a.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:41.780Z
+wac-msedge.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:52.952Z
 warbyparker.com,E-commerce & Marketplaces,False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T17:54:56.686Z
+wbx2.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:00.540Z
+weforum.org,Global Top-1K Web (Tranco),False,403,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:58.814Z
+whecloud.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:48.823Z
+windows.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:42.271Z
+wixsite.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.514Z
+worldnic.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.473Z
+wsdvs.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:49.888Z
+xiaomi.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.478Z
+yahoodns.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:33:01.823Z
+yandexcloud.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:51.026Z
+youtube-nocookie.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:47.593Z
+ys7.com,Global Top-1K Web (Tranco),False,404,10,False,0,0,False,True,False,0,,0,,9,False,2026-12-07T18:32:52.173Z
+zijieapi.com,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:59.499Z
+zpath.net,Global Top-1K Web (Tranco),False,,10,False,0,0,False,False,False,0,,0,,9,False,2026-12-07T18:32:55.033Z
+as.com,Global Top-1K Web (Tranco),False,403,6,False,0,0,False,True,False,0,,4,ClaudeBot; PerplexityBot; CCBot; Bytespider,5,False,2026-12-07T18:33:00.927Z
+elpais.com,Global Top-1K Web (Tranco),False,403,6,False,0,0,False,True,False,0,,4,ClaudeBot; PerplexityBot; CCBot; Bytespider,5,False,2026-12-07T18:32:58.181Z
+pexels.com,Global Top-1K Web (Tranco),False,403,6,False,0,0,False,True,False,0,,4,GPTBot; ClaudeBot; CCBot; Bytespider,5,False,2026-12-07T18:32:41.978Z
+letterboxd.com,Global Top-1K Web (Tranco),False,403,4,False,0,0,False,True,False,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,4,False,2026-12-07T18:32:56.846Z
 quora.com,Global Media & Knowledge,False,403,1,False,0,0,False,True,False,0,,8,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; CCBot; Bytespider,1,False,2026-12-07T17:54:59.222Z
+adform.net,Global Top-1K Web (Tranco),False,403,0,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:41.891Z
+btloader.com,Global Top-1K Web (Tranco),False,403,0,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:32:50.425Z
 reddit.com,Global Media & Knowledge,False,403,0,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T17:54:59.102Z
+yelp.com,Global Top-1K Web (Tranco),False,403,0,False,0,0,False,True,False,0,,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,0,False,2026-12-07T18:33:02.684Z
