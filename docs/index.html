@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ForgeCrawl Open Data Benchmarks — 9,042 Live Records (Dec 2026)</title>
+  <meta name="description" content="Interactive open-data benchmarks powered by ForgeCrawl Labs Apify Actors: Central European real estate rental yields, AI Readiness & llms.txt adoption across 289 websites, 5,000 SaaS/AI iOS reviews, 1,981 live ATS roles & EU B2B tech stacks.">
+  <style>
+    :root {
+      --bg-light: #f8fafc;
+      --bg-dark: #0b1120;
+      --surface-light: #ffffff;
+      --surface-dark: #111a2e;
+      --surface-alt-light: #f1f5f9;
+      --surface-alt-dark: #19253f;
+      --text-light: #0f172a;
+      --text-dark: #e2e8f0;
+      --muted-light: #475569;
+      --muted-dark: #94a3b8;
+      --border-light: #cbd5e1;
+      --border-dark: #253352;
+      --accent-light: #0284c7;
+      --accent-dark: #38bdf8;
+      --accent-2-light: #059669;
+      --accent-2-dark: #34d399;
+      --warn-light: #dc2626;
+      --warn-dark: #fb7185;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-alt: var(--surface-alt-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+      --accent-2: var(--accent-2-light);
+      --warn: var(--warn-light);
+
+      color-scheme: light dark;
+      accent-color: var(--accent);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-alt: var(--surface-alt-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+        --accent-2: var(--accent-2-dark);
+        --warn: var(--warn-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-alt: light-dark(var(--surface-alt-light), var(--surface-alt-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-2: light-dark(var(--accent-2-light), var(--accent-2-dark));
+        --warn: light-dark(var(--warn-light), var(--warn-dark));
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-block-end: 1.5rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-block-end: 0.4rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.2; }
+    .subtitle { margin: 0 0 1.25rem; color: var(--muted); max-width: 72ch; }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.55rem 1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #041320;
+      border-color: transparent;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:focus-visible, button:focus-visible, input:focus-visible, .table-wrapper:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+      margin-block-end: 1.5rem;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+    }
+    .kpi-num { font-size: 1.55rem; font-weight: 800; color: var(--accent); line-height: 1.15; }
+    .kpi-label { font-size: 0.82rem; color: var(--muted); margin-block-start: 0.2rem; }
+
+    nav.tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-block-end: 1.25rem;
+    }
+    .tab-btn {
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--accent);
+      color: #041320;
+      border-color: transparent;
+    }
+
+    .panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+    .panel.active { display: block; }
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-block-end: 1.25rem;
+    }
+    .panel-head h2 { margin: 0 0 0.25rem; font-size: 1.3rem; }
+    .panel-head p { margin: 0; color: var(--muted); font-size: 0.92rem; max-width: 66ch; }
+
+    .bars {
+      display: grid;
+      gap: 0.6rem;
+      margin-block-end: 1.25rem;
+      padding: 1rem;
+      background: var(--surface-alt);
+      border-radius: 12px;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: minmax(130px, 210px) 1fr auto;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+    }
+    .bar-track {
+      height: 12px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+    .bar-fill.green { background: var(--accent-2); }
+    .bar-fill.warn { background: var(--warn); }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-block-end: 0.85rem;
+    }
+    .search-input {
+      padding: 0.5rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      min-width: 240px;
+    }
+
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(540px, 72vh);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      container-type: inline-size;
+    }
+    table {
+      width: 100%;
+      min-inline-size: 620px;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.88rem;
+    }
+    caption {
+      text-align: left;
+      padding: 0.65rem 0.9rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--surface-alt);
+    }
+    th, td {
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+    th:has(> button) { padding: 0; }
+    th > button {
+      width: 100%;
+      min-height: 36px;
+      padding: 0.6rem 0.8rem;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      font-weight: 700;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.35rem;
+    }
+    th > button::after {
+      content: "↕";
+      opacity: 0.4;
+      font-size: 0.78rem;
+    }
+    th[aria-sort="ascending"] > button::after { content: "▲"; opacity: 1; color: var(--accent); }
+    th[aria-sort="descending"] > button::after { content: "▼"; opacity: 1; color: var(--accent); }
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background: var(--surface);
+      font-weight: 600;
+    }
+    tbody tr:hover td, tbody tr:hover th { background: var(--surface-alt); }
+
+    .badge {
+      display: inline-block;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--surface-alt);
+    }
+    .badge.good { color: var(--accent-2); }
+    .badge.bad { color: var(--warn); }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    footer {
+      margin-block-start: 2rem;
+      padding-block-start: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="eyebrow">ForgeCrawl Labs · Open Data Observatory · Dec 2026</span>
+      <h1>Live Market, AI Readiness &amp; SaaS Benchmarks</h1>
+      <p class="subtitle">
+        <strong id="hero-total">9,042</strong> freshly extracted public records across 5 reproducible studies — generated with HTTP-first Apify Actors (<code>$0.30–$3.00/1k</code>, <code>$0</code> start fee) and ready for n8n, Make &amp; Apify MCP.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://apify.com/forgecrawl" target="_blank" rel="noopener">Explore All 35 Apify Actors →</a>
+        <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates" target="_blank" rel="noopener">Free n8n Workflows (5 JSONs)</a>
+        <a class="btn" href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">GitHub Repo &amp; Raw CSVs</a>
+      </div>
+    </header>
+
+    <section class="kpis" aria-label="Dataset overview metrics">
+      <div class="kpi"><div class="kpi-num" id="kpi-total">9,042</div><div class="kpi-label">Live Records (Dec 2026)</div></div>
+      <div class="kpi"><div class="kpi-num">3.18% – 5.37%</div><div class="kpi-label">CE Gross Rental Yields (5 Cities)</div></div>
+      <div class="kpi"><div class="kpi-num">48.4%</div><div class="kpi-label">Top Sites with /llms.txt (289 Audited)</div></div>
+      <div class="kpi"><div class="kpi-num">40.3%</div><div class="kpi-label">1–2★ Share in 5,000 Top iOS Reviews</div></div>
+      <div class="kpi"><div class="kpi-num">15.1%</div><div class="kpi-label">Explicit Remote Share (1,981 ATS Roles)</div></div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Benchmark studies">
+      <button class="tab-btn" role="tab" aria-selected="true" data-tab="realestate">🏠 CE Real Estate &amp; Yield %</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="ai">🤖 AI Readiness &amp; llms.txt</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="appstore">📱 5,000 iOS App Pain Points</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="ats">💼 1,981 Live Tech ATS Roles</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="b2b">🇪🇺 EU B2B Stack &amp; Impressum</button>
+    </nav>
+
+    <div id="sort-status" class="sr-only" role="status" aria-live="polite"></div>
+
+    <!-- PANEL 1: REAL ESTATE -->
+    <section class="panel active" id="panel-realestate" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>Central European Real Estate Price/m² &amp; Gross Rental Yield (1,648 Listings)</h2>
+          <p>Praha (€7,180/m²) now costs more to buy than Wien (€6,420/m²) while yielding just 3.18% gross vs. Warszawa's 5.37%. Normalized at 1 EUR = 25.2 CZK = 4.28 PLN.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/sreality-cz-scraper" target="_blank" rel="noopener">Run Sreality ($0.60/1k)</a>
+          <a class="btn" href="https://apify.com/forgecrawl/willhaben-at-scraper" target="_blank" rel="noopener">Willhaben ($0.60/1k)</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ce-real-estate-index-2026-12.csv" target="_blank" rel="noopener">Download CSV</a>
+        </div>
+      </div>
+      <div class="bars" id="bars-realestate"></div>
+      <div tabindex="0" role="region" aria-labelledby="cap-re" class="table-wrapper">
+        <table id="tbl-re">
+          <caption id="cap-re">Sales vs. Rentals &amp; Gross Annual Yield by City (click any column header to sort)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">City</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Country</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Sale Sample</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Median Sale (€/m²)</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Rent Sample</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Median Rent (€/m²/mo)</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Gross Yield %</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-re" command="--sort" aria-description="Sortable">Payback (yrs)</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 2: AI READINESS -->
+    <section class="panel" id="panel-ai" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>AI Search Readiness, /llms.txt &amp; AI Bot Blocking (289 Global Websites)</h2>
+          <p>RFC 9309 robots.txt &amp; /llms.txt audit across 6 sectors: AI &amp; DevTools lead at 73.3% /llms.txt adoption, while 75.0% of Global Media sites block AI crawlers.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/ai-readiness-auditor" target="_blank" rel="noopener">Audit Your Domains ($3.00/1k)</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-benchmark-2026-12.csv" target="_blank" rel="noopener">Download CSV</a>
+        </div>
+      </div>
+      <div class="bars" id="bars-ai"></div>
+      <div class="controls">
+        <input class="search-input" type="search" id="search-ai" placeholder="Filter 289 domains or sectors (e.g. stripe, Media, CZ)..." aria-label="Filter AI Readiness domains">
+        <span id="count-ai" style="color:var(--muted);font-size:.85rem;"></span>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="cap-ai" class="table-wrapper">
+        <table id="tbl-ai">
+          <caption id="cap-ai">All 289 Audited Websites (RFC 9309 robots.txt, /llms.txt &amp; JSON-LD)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">Domain</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">Sector</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">GEO Score</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">/llms.txt</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">/llms-full</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">Blocked Bots</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-ai" command="--sort" aria-description="Sortable">JSON-LD</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 3: APP STORE -->
+    <section class="panel" id="panel-appstore" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>Top 25 AI &amp; SaaS iOS Apps — 5,000 Customer Reviews (40.3% are 1–2★)</h2>
+          <p>Headline store averages mask sharp recent dissatisfaction: Evernote (82% 1–2★), LinkedIn (79.5% 1–2★), and Figma (73% 1–2★) lead recent complaints.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/appstore-reviews-apps-scraper" target="_blank" rel="noopener">Scrape App Store ($0.30/1k)</a>
+          <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/appstore-1star-competitor-review-miner.json" target="_blank" rel="noopener">Free n8n Miner</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/saas-ai-ios-reviews-5000-2026-12.csv" target="_blank" rel="noopener">Download CSV</a>
+        </div>
+      </div>
+      <div class="bars" id="bars-appstore"></div>
+      <div tabindex="0" role="region" aria-labelledby="cap-app" class="table-wrapper">
+        <table id="tbl-app">
+          <caption id="cap-app">Headline Store Rating vs. Recent 200-Review Reality Across 25 Apps</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-app" command="--sort" aria-description="Sortable">App</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-app" command="--sort" aria-description="Sortable">Category</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-app" command="--sort" aria-description="Sortable">Headline ★</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-app" command="--sort" aria-description="Sortable">Recent Avg ★</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-app" command="--sort" aria-description="Sortable">1–2★ Share %</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 4: ATS HIRING -->
+    <section class="panel" id="panel-ats" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>Live Tech Hiring Signals — 1,981 Open ATS Roles Across 28 Companies</h2>
+          <p>Pulled directly from Greenhouse, Lever &amp; Ashby boards in 5.1 seconds: only 15.1% of sampled openings explicitly list Remote work.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/ats-jobs-scraper" target="_blank" rel="noopener">Scrape ATS Boards ($0.80/1k)</a>
+          <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-hiring-signal-eu-enricher.json" target="_blank" rel="noopener">Free n8n B2B Flow</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/tech-ats-hiring-index-2026-12.csv" target="_blank" rel="noopener">Download CSV</a>
+        </div>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="cap-ats" class="table-wrapper">
+        <table id="tbl-ats">
+          <caption id="cap-ats">Sampled Open Roles &amp; Explicit Remote Share per Company (max 80/board)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-ats" command="--sort" aria-description="Sortable">Company</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-ats" command="--sort" aria-description="Sortable">ATS</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-ats" command="--sort" aria-description="Sortable">Sampled Roles</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-ats" command="--sort" aria-description="Sortable">Remote Roles</button></th>
+              <th scope="col" data-type="number"><button type="button" commandfor="tbl-ats" command="--sort" aria-description="Sortable">Remote %</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 5: EU B2B -->
+    <section class="panel" id="panel-b2b" role="tabpanel">
+      <div class="panel-head">
+        <div>
+          <h2>European B2B Tech Stack, Impressum &amp; DNS MX Study (124 Companies)</h2>
+          <p>Flat per-domain enrichment across DE, AT, CH, CZ, SK, PL &amp; EU tech companies: 52.4% expose legal Impressum pages, 41.1% expose MX-verified emails, led by Cloudflare &amp; Next.js.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apify.com/forgecrawl/eu-contact-impressum-enricher" target="_blank" rel="noopener">Enrich EU Domains ($0.80/1k)</a>
+          <a class="btn" href="https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/eu-b2b-techstack-impressum-2026-12.csv" target="_blank" rel="noopener">Download CSV</a>
+        </div>
+      </div>
+      <div class="bars" id="bars-b2b"></div>
+      <div class="controls">
+        <input class="search-input" type="search" id="search-b2b" placeholder="Filter 124 EU domains, country (DE/CZ/AT), or tech..." aria-label="Filter EU B2B companies">
+        <span id="count-b2b" style="color:var(--muted);font-size:.85rem;"></span>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="cap-b2b" class="table-wrapper">
+        <table id="tbl-b2b">
+          <caption id="cap-b2b">124 Enriched European Companies (Impressum, MX Emails, Legal IDs &amp; Tech Stack)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-b2b" command="--sort" aria-description="Sortable">Domain</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-b2b" command="--sort" aria-description="Sortable">Country</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-b2b" command="--sort" aria-description="Sortable">Impressum</button></th>
+              <th scope="col" data-type="number" aria-sort="descending"><button type="button" commandfor="tbl-b2b" command="--sort" aria-description="Sortable">MX Emails</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-b2b" command="--sort" aria-description="Sortable">VAT / IČO</button></th>
+              <th scope="col" data-type="text"><button type="button" commandfor="tbl-b2b" command="--sort" aria-description="Sortable">Detected Tech Stack</button></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span>Data refreshed <strong>2026-12-07</strong> via <a href="https://apify.com/forgecrawl" target="_blank" rel="noopener">ForgeCrawl Labs</a> (MIT Open Data).</span>
+      <span>Need custom automation? <a href="https://github.com/barcuchj/forgecrawl-n8n-templates" target="_blank" rel="noopener">Free n8n Templates</a> · <a href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">Source Repository</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+    const statusEl = document.getElementById('sort-status');
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function wireSortable(table) {
+      const sortBy = (button) => {
+        const th = button.closest('th');
+        const tbody = table.tBodies[0];
+        if (!th || !tbody) return;
+        const direction = th.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending';
+        for (const h of table.tHead.rows[0].cells) h.removeAttribute('aria-sort');
+        th.setAttribute('aria-sort', direction);
+
+        const idx = th.cellIndex;
+        const type = th.dataset.type || 'text';
+        const factor = direction === 'ascending' ? 1 : -1;
+        const rows = [...tbody.rows];
+        const keyed = rows.map(r => ({
+          row: r,
+          val: r.cells[idx]?.dataset.value ?? r.cells[idx]?.textContent.trim() ?? ''
+        }));
+        keyed.sort((a, b) => factor * (type === 'number' ? Number(a.val) - Number(b.val) : collator.compare(a.val, b.val)));
+        for (const k of keyed) {
+          if (typeof tbody.moveBefore === 'function') tbody.moveBefore(k.row, null);
+          else tbody.appendChild(k.row);
+        }
+        statusEl.textContent = `Sorted by ${button.textContent.trim()}, ${direction}, ${rows.length} rows`;
+      };
+
+      table.addEventListener('command', (e) => {
+        if (e.command === '--sort' && e.source) sortBy(e.source);
+      });
+      if (!('commandForElement' in HTMLButtonElement.prototype)) {
+        for (const btn of table.tHead.querySelectorAll('button[command="--sort"]')) {
+          btn.addEventListener('click', () => sortBy(btn));
+        }
+      }
+    }
+
+    function renderBars(el, items, cls = '') {
+      el.innerHTML = items.map(it => `
+        <div class="bar-row">
+          <strong>${esc(it.label)}</strong>
+          <div class="bar-track"><div class="bar-fill ${cls}" style="width:${Math.min(100, Math.max(2, it.pct))}%"></div></div>
+          <span>${esc(it.text)}</span>
+        </div>
+      `).join('');
+    }
+
+    // Tabs
+    for (const btn of document.querySelectorAll('.tab-btn')) {
+      btn.addEventListener('click', () => {
+        for (const b of document.querySelectorAll('.tab-btn')) b.setAttribute('aria-selected', 'false');
+        for (const p of document.querySelectorAll('.panel')) p.classList.remove('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+      });
+    }
+
+    fetch('./data.json')
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById('hero-total').textContent = data.totalRows.toLocaleString();
+        document.getElementById('kpi-total').textContent = data.totalRows.toLocaleString();
+
+        // 1. Real Estate
+        const maxYield = Math.max(...data.realestate.map(x => x.grossYieldPct), 6);
+        renderBars(document.getElementById('bars-realestate'), data.realestate.map(x => ({
+          label: `${x.city} (${x.country})`,
+          pct: (x.grossYieldPct / maxYield) * 100,
+          text: `${x.grossYieldPct.toFixed(2)}% yield · €${x.medianSaleEur.toLocaleString()}/m² sale`
+        })), 'green');
+        document.querySelector('#tbl-re tbody').innerHTML = data.realestate.map(x => `
+          <tr>
+            <th scope="row">${esc(x.city)}</th>
+            <td>${esc(x.country)}</td>
+            <td data-value="${x.saleCount}">${x.saleCount}</td>
+            <td data-value="${x.medianSaleEur}">€${x.medianSaleEur.toLocaleString()}</td>
+            <td data-value="${x.rentCount}">${x.rentCount}</td>
+            <td data-value="${x.medianRentEur}">€${x.medianRentEur.toFixed(2)}</td>
+            <td data-value="${x.grossYieldPct}"><span class="badge ${x.grossYieldPct >= 4.2 ? 'good' : ''}">${x.grossYieldPct.toFixed(2)}%</span></td>
+            <td data-value="${x.paybackYears}">${x.paybackYears.toFixed(1)} yrs</td>
+          </tr>
+        `).join('');
+
+        // 2. AI Readiness
+        renderBars(document.getElementById('bars-ai'), data.aiSectors.map(s => ({
+          label: s.sector,
+          pct: s.llmsPct,
+          text: `${s.llmsPct}% /llms.txt · ${s.blockPct}% block bots`
+        })));
+        const aiTbody = document.querySelector('#tbl-ai tbody');
+        const renderAiRows = (q = '') => {
+          const term = q.trim().toLowerCase();
+          const filtered = term ? data.aiTable.filter(r => r.domain.toLowerCase().includes(term) || r.sector.toLowerCase().includes(term)) : data.aiTable;
+          document.getElementById('count-ai').textContent = `Showing ${filtered.length} of ${data.aiTable.length} websites`;
+          aiTbody.innerHTML = filtered.map(r => `
+            <tr>
+              <th scope="row">${esc(r.domain)}</th>
+              <td>${esc(r.sector)}</td>
+              <td data-value="${r.score}"><span class="badge ${r.score >= 80 ? 'good' : (r.score < 40 ? 'bad' : '')}">${r.score}</span></td>
+              <td data-value="${r.llmsTxt ? 1 : 0}">${r.llmsTxt ? '✅ Yes' : '—'}</td>
+              <td data-value="${r.llmsFull ? 1 : 0}">${r.llmsFull ? '✅ Yes' : '—'}</td>
+              <td data-value="${r.blockedBots}">${r.blockedBots > 0 ? `<span class="badge bad">${r.blockedBots}</span>` : '0'}</td>
+              <td data-value="${r.jsonLd}">${r.jsonLd}</td>
+            </tr>
+          `).join('');
+        };
+        renderAiRows();
+        document.getElementById('search-ai').addEventListener('input', e => renderAiRows(e.target.value));
+
+        // 3. App Store
+        renderBars(document.getElementById('bars-appstore'), data.appSummary.slice(0, 8).map(a => ({
+          label: a.app.slice(0, 26),
+          pct: a.lowStarPct,
+          text: `${a.lowStarPct}% 1–2★ (recent ${a.recentAvg.toFixed(2)}★ vs ${a.storeRating.toFixed(2)}★)`
+        })), 'warn');
+        document.querySelector('#tbl-app tbody').innerHTML = data.appSummary.map(a => `
+          <tr>
+            <th scope="row">${esc(a.app)}</th>
+            <td>${esc(a.category)}</td>
+            <td data-value="${a.storeRating}">${a.storeRating.toFixed(2)}★</td>
+            <td data-value="${a.recentAvg}">${a.recentAvg.toFixed(2)}★</td>
+            <td data-value="${a.lowStarPct}"><span class="badge ${a.lowStarPct >= 50 ? 'bad' : 'good'}">${a.lowStarPct.toFixed(1)}%</span></td>
+          </tr>
+        `).join('');
+
+        // 4. ATS
+        document.querySelector('#tbl-ats tbody').innerHTML = data.atsSummary.map(c => `
+          <tr>
+            <th scope="row">${esc(c.company)}</th>
+            <td>${esc(c.ats)}</td>
+            <td data-value="${c.roles}">${c.roles}</td>
+            <td data-value="${c.remoteRoles}">${c.remoteRoles}</td>
+            <td data-value="${c.remotePct}">${c.remotePct.toFixed(1)}%</td>
+          </tr>
+        `).join('');
+
+        // 5. EU B2B
+        const maxTech = Math.max(...data.b2bTopTech.map(t => t.count), 1);
+        renderBars(document.getElementById('bars-b2b'), data.b2bTopTech.slice(0, 8).map(t => ({
+          label: t.tech,
+          pct: (t.count / maxTech) * 100,
+          text: `${t.count} companies (${t.pct}%)`
+        })));
+        const b2bTbody = document.querySelector('#tbl-b2b tbody');
+        const renderB2bRows = (q = '') => {
+          const term = q.trim().toLowerCase();
+          const filtered = term ? data.b2bTable.filter(r =>
+            r.domain.toLowerCase().includes(term) || r.country.toLowerCase().includes(term) || r.techStack.toLowerCase().includes(term)
+          ) : data.b2bTable;
+          document.getElementById('count-b2b').textContent = `Showing ${filtered.length} of ${data.b2bTable.length} EU companies`;
+          b2bTbody.innerHTML = filtered.map(r => `
+            <tr>
+              <th scope="row">${esc(r.domain)}</th>
+              <td>${esc(r.country)}</td>
+              <td data-value="${r.impressum ? 1 : 0}">${r.impressum ? '✅ Yes' : '—'}</td>
+              <td data-value="${r.mxEmails}">${r.mxEmails}</td>
+              <td data-value="${r.vatOrIco ? 1 : 0}">${r.vatOrIco ? '✅ Yes' : '—'}</td>
+              <td>${esc(r.techStack)}</td>
+            </tr>
+          `).join('');
+        };
+        renderB2bRows();
+        document.getElementById('search-b2b').addEventListener('input', e => renderB2bRows(e.target.value));
+
+        for (const t of document.querySelectorAll('table')) wireSortable(t);
+      });
+  </script>
+</body>
+</html>

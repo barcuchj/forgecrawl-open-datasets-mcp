@@ -1,0 +1,125 @@
+domain,country,companyTitle,impressumFound,impressumUrl,validMxEmailsCount,allEmailsCount,phonesCount,managingDirectorsCount,vatIds,ico,techStack,linkedinUrl
+personio.de,DE,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,
+hetzner.com,DE,403 Forbidden,False,,0,0,0,0,,,,
+celonis.com,DE,Enterprise AI powered by Celonis,False,,0,0,0,0,,,,
+n26.com,DE,ERROR: The request could not be satisfied,False,,0,0,0,0,,,,
+teamviewer.com,DE,TeamViewer,False,,0,0,1,0,,,Cloudflare; Google Tag Manager,
+heise.de,DE,"heise online - IT-News, Nachrichten und Hintergründe | heise online",True,https://www.heise.de/impressum.html,9,9,0,2,,,,https://de.linkedin.com/company/heiseonline
+deliveryhero.com,DE,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+sap.com,DE,SAP Software Solutions | Business Applications and Technology,True,https://www.sap.com/about/legal/impressum.html,0,0,0,0,,,,https://www.linkedin.com/company/sap
+deepl.com,DE,"DeepL AI Platform: Translation, Voice & API",True,https://www.deepl.com/en/teams/legal,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/deepl
+siemens.com,DE,Siemens home | Siemens,False,,1,1,0,0,,,,
+hellofresh.de,DE,HelloFresh™ - Bis zu 120€ Rabatt,True,https://www.hellofresh.de/about/impressum,1,2,0,2,DE301496358,,Cloudflare; Next.js; Vercel,
+zalando.de,DE,"Shop Shoes, Fashion & Accessories Online | Zalando",True,https://en.zalando.de/legal-notice/,3,3,0,0,DE260543043,,React,
+stepstone.de,DE,Jobs sind unser Job: Die Jobbörse mit 150.000+ Jobs | Stepstone,False,,0,0,0,0,,,,
+contentful.com,DE,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,
+flixbus.de,DE,FlixBus: Convenient and affordable bus travel in the US,True,https://www.flixbus.com/general-terms-business-and-booking-conditions,0,0,0,0,,,,https://de.linkedin.com/company/flixbus
+adjust.com,DE,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,
+idealo.de,DE,idealo – Die Nr. 1 im Preisvergleich,True,https://www.idealo.de/legal/agb,13,14,1,1,DE813070905,,Next.js,
+xing.com,DE,Find the right job for you. Or get found!,False,,0,0,0,0,,,,
+aboutyou.de,DE,,True,https://en.aboutyou.de/imprint,0,0,0,0,,,Cloudflare,
+trade-republic.com,DE,,False,,0,0,0,0,,,,
+check24.de,DE,CHECK24 | Das Vergleichsportal,True,https://www.check24.de/unternehmen/impressum/,45,45,1,10,DE308470788; DE813100700; DE316268462; DE282422494; DE315034240; DE815741213; DE327434056; DE251576657; DE310935572; DE310935564; DE309206619; DE815028689; DE815026237; DE308584416; DE292281898; DE340309541; DE323019360; DE314106280; DE319871041; DE340048038; DE264041669; DE340048046; DE358735228; DE301225206; DE298621580; DE815785095; DE262019013; DE815733213; DE365538601; DE256070123; DE242220727; DE308470770; DE330020439; DE340048011; DE465805362; DE324881890; DE340048054; DE342221805,,,
+staffbase.com,DE,Staffbase | AI-native Intranet and Employee Experience Platform,True,https://staffbase.com/legal/privacy-policy,4,6,0,0,DE297548466,,,https://www.linkedin.com/company/9223407
+clark.de,DE,403 Forbidden,False,,0,0,0,0,,,,
+forto.com,DE,Forto | Global shipping made easy,True,https://forto.com/en/imprint/,0,0,1,0,DE348812473; DE306034628,,Cloudflare; Cookiebot; WordPress,https://www.linkedin.com/company/fortocompany
+sennder.com,DE,Digital Freight Forwarder | sennder Technologies GmbH,True,https://www.sennder.com/imprint,3,8,16,0,DE348190767; PL5252781755; NL859288961B01; NL866889899B01,,Nuxt.js; Vue.js,https://de.linkedin.com/company/sennder
+jimdo.com,DE,,False,,0,0,0,0,,,,
+usercentrics.com,DE,Usercentrics | Leading in Data Privacy & Compliance,True,https://usercentrics.com/legal-notice/,2,3,1,0,DE318857096,,Cloudflare; Magento; Shopware; WordPress,https://www.linkedin.com/company/usercentrics
+n8n.io,DE,AI Workflow Automation Platform - n8n,True,https://n8n.io/imprint/,0,0,0,0,,,Cloudflare; Google Tag Manager; Nuxt.js; Vue.js,https://www.linkedin.com/company/n8n
+wefox.com,DE,Home | wefox,True,https://www.wefox.com/imprint,1,1,0,0,CHE-375.651.476,,Cloudflare; React; Wix,
+langfuse.com,DE,Langfuse: Open Source Agent Evals & Observability,True,https://langfuse.com/terms,1,1,0,0,,,Cloudflare; LinkedIn Insight Tag; Next.js; Vercel,https://www.linkedin.com/company/langfuse
+ionos.de,DE,,False,,0,0,0,0,,,,
+shopware.com,DE,The ecommerce platform to power your online business | Shopware,True,https://www.shopware.com/en/legal-notice/,4,5,1,0,,,Magento; Nuxt.js; Shopware; Vue.js,https://www.linkedin.com/company/shopware-ag
+raisin.com,DE,"High-Yield Savings, CDs & Up to $1,000 Bonus | Raisin",True,https://www.raisin.com/en-us/legal/,2,6,2,0,,,Next.js,https://www.linkedin.com/in/alastair-wood-218880113
+commercetools.com,DE,The Digital Commerce AI Company | commercetools,True,https://commercetools.com/imprint,1,1,1,0,,,Cloudflare; HubSpot; Webflow,https://www.linkedin.com/company/commercetools
+checkmk.com,DE,Full-Stack Monitoring and Observability for Hybrid IT | Checkmk,True,https://checkmk.com/imprint,6,6,5,0,DE253181382,,HubSpot,https://www.linkedin.com/company/checkmk
+dynatrace.com,AT,Dynatrace | Observability built for the age of AI,False,,0,0,0,0,,,Google Tag Manager; Nuxt.js,
+camunda.com,DE,Agentic Orchestration Platform | Camunda,True,https://camunda.com/legal/imprint/,1,3,2,0,,,HubSpot; Next.js; Vercel,
+bitpanda.com,AT,Bitpanda - Start investing today,True,https://www.bitpanda.com/en/legal/bitpanda-public-policy,0,0,0,0,DE342310022,,Cloudflare; Next.js; Vercel,https://www.linkedin.com/company/bitpanda
+prisma.io,DE,Prisma | Agent Infrastructure for TypeScript,True,https://www.prisma.io/legal,3,10,0,0,,,Next.js; Vercel,https://linkedin.com/company/prisma-io
+tado.com,DE,Save energy with smart heating control on our app | tado°,True,https://www.tado.com/en/legal/imprint,2,3,2,0,DE280012558,,Cloudflare; Intercom; Webflow,https://www.linkedin.com/company/tadogmbh
+spryker.com,DE,,False,,0,0,0,0,,,,
+storyblok.com,AT,Storyblok — Headless CMS with Visual Editor | Storyblok,True,https://www.storyblok.com/legal/privacy-policy,5,7,1,0,,,,https://www.linkedin.com/company/storyblok
+willhaben.at,AT,willhaben.at,False,,0,0,0,0,,,Cloudflare,
+enpal.de,DE,"Energielösungen von Enpal: Einfach, unabhängig und zukunftssicher",True,https://www.enpal.de/impressum,4,5,3,4,,,Cloudflare; Webflow,https://www.linkedin.com/company/enpal/mycompany
+geizhals.at,AT,Sichere Verbindung wird überprüft,False,,0,0,0,0,,,Cloudflare,
+karriere.at,AT,karriere.at: Jobs - Jobsuche - Jobbörse - Stellenangebote,False,,0,0,0,0,,,,
+derstandard.at,AT,derStandard.at,False,,0,0,0,0,,,,
+planradar.com,AT,Construction and real estate management software - PlanRadar,True,https://www.planradar.com/us/imprint/,0,0,11,0,ATU68109325,,Cloudflare; HubSpot; WordPress,https://www.linkedin.com/company/planradar
+waterdrop.com,AT,waterdrop® Microdrink - Drink More Water | waterdrop®,True,https://www.waterdrop.com/pages/terms-of-use,0,0,0,0,,,Cloudflare; Shopify,https://www.linkedin.com/company/waterdrop-official
+tttech.com,AT,Navigating tomorrow safely - TTTech,True,https://tttech.com/legals,3,8,4,0,,,,https://www.linkedin.com/company/tttech
+frontify.com,CH,,False,,0,0,0,0,,,,
+on-running.com,CH,On | Swiss Performance Running Shoes & Clothing,True,https://www.on.com/en-us/company-information,0,0,0,0,,,Cloudflare; Nuxt.js,https://www.linkedin.com/company/on-ag/mycompany
+proton.me,CH,Proton: Privacy by default,True,https://proton.me/legal/privacy,1,3,0,0,,,,https://www.linkedin.com/company/protonprivacy
+getyourguide.com,CH,GetYourGuide – Error,False,,0,0,0,0,,,Cloudflare,
+galaxus.ch,CH,galaxus.ch – fast alles für fast jede*n,True,https://www.galaxus.ch/de/guide/47,4,5,0,0,,,Next.js,https://www.linkedin.com/company/digitec-galaxus-ag
+gostudent.org,AT,Nachhilfe online und vor Ort mit 93 % Erfolgsquote | GoStudent,True,https://www.gostudent.org/de-de/impressum/,2,2,1,1,,,Next.js,https://www.linkedin.com/company/gostudent-gmbh
+digitec.ch,CH,digitec.ch – der Onlineshop für alles Digitale,True,https://www.digitec.ch/de/guide/47,4,5,0,0,,,Next.js,https://www.linkedin.com/company/digitec-galaxus-ag
+scandit.com,CH,Smart Data Capture on Smart Devices,False,,1,1,2,0,,,Vercel,https://www.linkedin.com/company/scandit
+logitech.com,CH,Logitech United States,True,https://www.logitech.com/en-us/shop/deals,2,2,0,0,,,Vercel,
+sonarcloud.io,CH,SonarQube Cloud | Cloud-Native Code Quality & Security | Sonar,True,https://www.sonarsource.com/integrations/azure/,1,1,0,0,,,React,https://www.linkedin.com/company/sonarsource
+refurbed.at,AT,"refurbed Österreich – iPhones, Laptops & mehr bis zu 40 % günstiger*",True,https://www.refurbed.at/imprint/,2,2,2,1,ATU79334819,,,https://www.linkedin.com/company/refurbed
+beehive.ch,CH,,False,,0,0,0,0,,,,
+rohlik.cz,CZ,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+kiwi.com,CZ,Client Challenge,False,,0,0,0,0,,,,
+nexthink.com,CH,Digital Employee Experience Management Software | Nexthink,False,,0,0,0,0,,,Cloudflare; Next.js; Vercel,
+make.com,CZ,AI Workflow Automation Software & Tools | Make,True,https://www.make.com/terms-and-conditions,0,0,0,0,,,Cloudflare; Webflow,https://www.linkedin.com/company/itsmakehq
+jetbrains.com,CZ,JetBrains: Essential tools for software developers and teams,True,https://www.jetbrains.com/devops/,10,21,1,0,,,,https://www.linkedin.com/company/jetbrains
+ava.me,CH,Professional & AI-Based Captions for Deaf & HoH | Ava,True,https://www.ava.me/terms,2,4,0,0,,,Cloudflare; Hotjar; HubSpot; Intercom; LinkedIn Insight Tag; Meta Pixel; Webflow,
+mews.com,CZ,Mews: The Hospitality Management Software of the Future,True,https://www.mews.com/en/legal/privacy-policy,0,0,10,0,,,Google Tag Manager; HubSpot; Next.js; Vercel,https://www.linkedin.com/company/mewssystems
+shoptet.cz,CZ,Založte svůj vlastní e-shop na 30 dní zdarma a podnikejte jednoduše!,True,https://www.shoptet.cz/obchodni-podminky/,5,10,4,0,,,Next.js; Shoptet,https://www.linkedin.com/company/shoptet
+gooddata.com,CZ,"GoodData.AI | Analytics, AI, and agents on one data serving plane",True,https://www.gooddata.ai/legal/,0,0,0,0,,,HubSpot,https://www.linkedin.com/company/gooddata
+seznam.cz,CZ,"Seznam – najdu tam, co neznám",False,,0,0,0,0,,,,
+heureka.cz,CZ,Checking security,False,,0,0,0,0,,,Cloudflare,
+rossum.ai,CZ,AI Document Processing For Transactional Workflows,True,https://rossum.ai/terms/,0,0,0,0,,,Cloudflare; WordPress,https://www.linkedin.com/company/rossum
+apify.com,CZ,,False,,0,0,0,0,,,,
+prusa3d.com,CZ,Original Prusa 3D printers directly from Josef Prusa,True,https://www.prusa3d.com/page/general-terms-and-conditions_231236/,0,0,3,0,,,Cloudflare; Next.js; React; WordPress,
+keboola.com,CZ,Keboola — AI-ready data foundation for finance,True,https://www.keboola.com/legal,6,12,0,0,,,Next.js; Vercel,https://www.linkedin.com/company/keboola
+jobs.cz,CZ,"Jobs.cz – skvělá šance na skvělý job – nabídka práce, volná pracovní místa, brigády i vzdělávání a r",False,,0,0,0,0,,,,
+kentico.com,CZ,"CMS, Digital Marketing & Commerce DXP | Kentico",False,,1,1,1,0,,,,https://www.linkedin.com/company/kenticosoftware
+smartlook.com,CZ,The Future of Smartlook | Smartlook,False,,1,1,0,0,,,WordPress,
+bezrealitky.cz,CZ,Bezrealitky - prodej a pronájem nemovitostí bez provize,False,,1,2,2,0,,,Next.js,
+cdn77.com,CZ,Content Delivery Network (CDN) | CDN77.com,True,https://www.cdn77.com/legal/trust,4,7,0,0,,,Google Tag Manager; Next.js,https://www.linkedin.com/company/cdn77-com
+productboard.com,CZ,The Agentic Product Management System | Productboard,True,https://www.productboard.com/customers/,2,2,0,0,,,Google Tag Manager; Next.js; Vercel; WordPress,https://www.linkedin.com/company/productboard
+sygic.com,SK,403 Forbidden,False,,0,0,0,0,,,,
+exponea.com,SK,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+livesport.cz,CZ,"Livesport.cz: Fotbal online, fotbalové live výsledky, livescore",True,https://www.livesport.cz/impressum/,1,2,1,0,CZ2743372295,,,
+slido.com,SK,Home | Slido - Audience Interaction Made Easy,True,https://www.slido.com/terms,2,2,1,0,SK2023838806,,Next.js,https://www.linkedin.com/company/slido
+sreality.cz,CZ,Sreality.cz • reality a nemovitosti z celé ČR,False,,0,0,0,0,,,Hotjar; Next.js,
+docplanner.com,PL,Docplanner Group,False,,0,0,0,0,,,Nuxt.js,
+booksy.com,PL,"Booksy - hair stylists, barbers, beauticians... book appointments online!",True,https://booksy.com/en-us/p/terms,2,6,0,0,,,Nuxt.js; Vue.js,
+allegro.pl,PL,,False,,0,0,0,0,,,,
+brainly.com,PL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+inpost.pl,PL,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+pipedrive.com,EU,Sales CRM & Pipeline Management Software | Pipedrive,True,https://www.pipedrive.com/en/terms-of-service,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/pipedrive
+olx.pl,PL,ERROR: The request could not be satisfied,False,,0,0,0,0,,,,
+elevenlabs.io,PL,Free AI Voice Generator & Voice Agents Platform | ElevenLabs,True,https://elevenlabs.io/terms-of-use,4,4,0,0,,,Cookiebot; Next.js,https://www.linkedin.com/company/elevenlabsio
+smartsupp.com,CZ,"Smartsupp | Increase sales with Live chat, Chatbot and AI tools",False,,0,0,0,0,,,Cookiebot; Magento; Next.js; Shopware,
+eset.com,SK,"ESET Cybersecurity | Enterprise, Business and Home Solutions | ESET",False,,1,1,4,0,,,,https://www.linkedin.com/company/esetnorthamerica
+cdprojekt.com,PL,CD PROJEKT RED | Relacje Inwestorskie,False,,13,13,1,0,,,Cookiebot; Google Analytics 4; WordPress,https://www.linkedin.com/company/cd-projekt-sa
+bazos.cz,CZ,"Inzerce, inzeráty, bazar - Bazos.cz",False,,0,0,0,0,,,Google Analytics 4,
+otodom.pl,PL,"Otodom: Nieruchomości, Mieszkania, Domy, Działki",False,,0,0,0,0,,,Next.js,https://www.linkedin.com/company/otodom
+lovable.dev,EU,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+spotify.com,EU,Spotify – Web Player,False,,0,0,0,0,,,,
+livechat.com,PL,Live Chat Software with AI by Text | LiveChat.com,True,https://www.livechat.com/legal/,1,1,0,0,,,WooCommerce; WordPress,https://www.linkedin.com/company/livechat
+mollie.com,EU,Mollie – the platform for online and in-person payments,True,https://www.mollie.com/legal/impressum,1,11,1,0,,,WordPress,https://nl.linkedin.com/company/molliepayments
+doctolib.fr,EU,,False,,0,0,0,0,,,,
+qonto.com,EU,Manage all your finances from your Qonto business account,False,,0,0,0,0,,,,https://www.linkedin.com/company/qonto
+alan.com,EU,Alan | Le nouveau standard de l’assurance prévention : la santé n’attend pas,False,,0,0,0,0,,,Cloudflare,https://www.linkedin.com/company/avec-alan
+adyen.com,EU,Adyen: Fintech platform for enterprises - Adyen,True,https://www.adyen.com/legal,0,0,0,0,NL817154243B01,,Magento; Nuxt.js; Shopware; Vue.js; WooCommerce,https://www.linkedin.com/company/adyen
+mistral.ai,EU,Mistral | #1 in Sovereign AI: Frontier Open Models You Own,True,https://mistral.ai/legal/,2,4,0,0,,,Cloudflare,https://www.linkedin.com/company/mistralai
+revolut.com,EU,Just a quick security check | Revolut,False,,0,0,0,0,,,Cloudflare,
+klarna.com,EU,"Klarna US - A secure, flexible way to manage your money",False,,0,0,0,0,,,,
+pennylane.com,EU,Pennylane | Plateforme tout-en-un de gestion financière et comptabilité. | Pennylane,True,https://www.pennylane.com/fr/legal/mentions-legales,2,4,0,0,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/pennylaneaccounting
+payfit.com,EU,Payroll software UK & managed payroll services | Payfit,True,https://payfit.com/legal-notice/,1,2,0,0,,,,https://www.linkedin.com/company/payfit
+wise.com,EU,Wise: The international account | Money without borders | Wise United States,True,https://wise.com/terms-and-conditions,0,0,0,0,,,Cloudflare; Next.js; WooCommerce,https://uk.linkedin.com/company/wiseaccount
+nordvpn.com,EU,Just a moment...,False,,0,0,0,0,,,Cloudflare,
+algolia.com,EU,,False,,0,0,0,0,,,,
+datadoghq.com,EU,,False,,0,0,0,0,,,,
+brevo.com,EU,"Brevo: Email & SMS Marketing, CRM & Automation Platform",True,https://www.brevo.com/legal-notice/,0,0,0,0,,,Cloudflare; Magento; Next.js; Shopware; WooCommerce; WordPress,https://www.linkedin.com/company/brevo
+hostinger.com,EU,Hostinger: AI-Powered Platform for Your Business Growth,True,https://www.hostinger.com/legal/hosting-agreement,2,3,0,0,,,Cloudflare; Google Tag Manager; Nuxt.js; Vue.js; WooCommerce,https://www.linkedin.com/company/hostinger
+monzo.com,EU,Monzo | Open a Free Account,True,https://monzo.com/legal/terms-and-conditions,2,5,0,0,,,Next.js,https://www.linkedin.com/company/monzo-bank
+bolt.eu,EU,Explore Bolt services | The all-in-one mobility app | Bolt,True,https://bolt.eu/en/blog/e-invoicing-company-details/,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/bolt-eu
+vinted.com,EU,,False,,0,0,0,0,,,,
+typeform.com,EU,Form Builder with AI Automation | Typeform,True,https://www.typeform.com/legal,0,1,0,0,,,Cloudflare; Webflow,https://www.linkedin.com/company/typeform-com
