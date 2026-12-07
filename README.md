@@ -46,12 +46,13 @@ Add any ForgeCrawl tool directly to your AI coding assistant using `@apify/actor
 
 ---
 
-## 3. Included Open Datasets & Studies
+## 3. Included Open Datasets & Studies (Dec 2026 — 7,884 Live Rows)
 
-- **[NEW — Dec 2026 Benchmark] [`studies/ai-readiness-llms-txt-benchmark-dec-2026.md`](./studies/ai-readiness-llms-txt-benchmark-dec-2026.md)** + **[`datasets/ai-readiness-benchmark-2026-12.csv`](./datasets/ai-readiness-benchmark-2026-12.csv)** — Live RFC 9309 `/llms.txt` & AI crawler audit of **289 top global SaaS, AI, Cloud, E-commerce, Media & EU/CZ websites** across 6 sectors (73.3% AI/DevTools adoption vs. 75.0% Global Media blocking)
-- [`studies/AI_READINESS_MINI_STUDY.md`](./studies/AI_READINESS_MINI_STUDY.md) — Mini `/llms.txt` & AI crawler snapshot of 10 tech/SaaS domains
-- [`studies/CZ_PRAGUE_BRNO_REAL_ESTATE_STUDY.md`](./studies/CZ_PRAGUE_BRNO_REAL_ESTATE_STUDY.md) + [`datasets/bezrealitky_prague_brno_sample.csv`](./datasets/bezrealitky_prague_brno_sample.csv) — 150 Prague no-commission apartment listings with median CZK/m² by disposition
-- [`studies/PL_WARSAW_OTODOM_STUDY.md`](./studies/PL_WARSAW_OTODOM_STUDY.md) + [`datasets/otodom_warsaw_sample.csv`](./datasets/otodom_warsaw_sample.csv) — 100 Warsaw apartment listings with median PLN/m² by district
+- **[AI Readiness & `llms.txt` Benchmark — 289 Global Websites](./studies/ai-readiness-llms-txt-benchmark-dec-2026.md)** + **[CSV](./datasets/ai-readiness-benchmark-2026-12.csv)** — RFC 9309 `/llms.txt` & AI crawler blocking across 6 sectors (73.3% AI/DevTools adoption vs. 75.0% Global Media blocking)
+- **[Top 25 AI & SaaS iOS Apps — 5,000 Customer Reviews & 1–2★ Pain-Point Corpus](./studies/saas-ai-ios-reviews-pain-points-dec-2026.md)** + **[CSV](./datasets/saas-ai-ios-reviews-5000-2026-12.csv)** — 40.3% of recent reviews are 1–2★ despite 4.6★ headline ratings (Evernote 82%, LinkedIn 79.5%, Figma 73%)
+- **[Central European Real Estate Price/m² Index — 614 Live Listings](./studies/central-europe-real-estate-index-dec-2026.md)** + **[CSV](./datasets/ce-real-estate-index-2026-12.csv)** — Normalized EUR/m² across Praha, Brno (Sreality vs. Bezrealitky -12.6%), Ostrava & Warszawa
+- **[Live Tech Hiring Signals Index — 1,981 Open ATS Roles (28 Companies)](./studies/tech-ats-hiring-signals-dec-2026.md)** + **[CSV](./datasets/tech-ats-hiring-index-2026-12.csv)** — Greenhouse, Lever & Ashby hiring breakdown (15.1% explicit remote share, 442 Sales/GTM, 238 AI/ML)
+- *Earlier snapshots:* [`AI_READINESS_MINI_STUDY.md`](./studies/AI_READINESS_MINI_STUDY.md) | [`CZ_PRAGUE_BRNO_REAL_ESTATE_STUDY.md`](./studies/CZ_PRAGUE_BRNO_REAL_ESTATE_STUDY.md) | [`PL_WARSAW_OTODOM_STUDY.md`](./studies/PL_WARSAW_OTODOM_STUDY.md)
 
 ---
 

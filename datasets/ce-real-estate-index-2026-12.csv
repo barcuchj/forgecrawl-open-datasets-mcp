@@ -1,0 +1,615 @@
+city,portal,country,title,disposition,areaSqm,priceEur,eurPerSqm,localPerSqm,url
+Praha,Sreality,CZ,Prodej bytu 2+kk 55 m²,2+kk,55,396786,7214,181800,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-praha-sobi/904597580
+Praha,Sreality,CZ,Prodej bytu 3+kk 100 m²,3+kk,100,541667,5417,136500,https://www.sreality.cz/detail/prodej/byt/3+kk/praha-vysocany-kabesova/3072663628
+Praha,Sreality,CZ,Prodej bytu 3+1 68 m²,3+1,68,333333,4902,123529,https://www.sreality.cz/detail/prodej/byt/3+1/praha-prosek-litvinovska/3109171276
+Praha,Sreality,CZ,Prodej bytu 3+kk 63 m²,3+kk,63,460119,7303,184048,https://www.sreality.cz/detail/prodej/byt/3+kk/praha-zizkov-hartigova/1057857612
+Praha,Sreality,CZ,Prodej bytu 2+kk 63 m²,2+kk,63,456151,7240,182460,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-zizkov-hartigova/469573708
+Praha,Sreality,CZ,Prodej bytu 2+kk 63 m²,2+kk,63,475794,7552,190317,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-vinohrady-/727322700
+Praha,Sreality,CZ,Prodej bytu 3+kk 74 m²,3+kk,74,681460,9209,232065,https://www.sreality.cz/detail/prodej/byt/3+kk/praha-smichov-siklove/2437342028
+Praha,Sreality,CZ,Prodej bytu 2+kk 44 m²,2+kk,44,287579,6536,164705,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-smichov-na-plzence/840565324
+Praha,Sreality,CZ,Prodej bytu 4+kk 103 m²,4+kk,103,749603,7278,183398,https://www.sreality.cz/detail/prodej/byt/4+kk/praha-vysocany-pechmanovych/3964481612
+Praha,Sreality,CZ,Prodej bytu 1+kk 38 m²,1+kk,38,285317,7508,189211,https://www.sreality.cz/detail/prodej/byt/1+kk/praha-strizkov-makedonska/1637457996
+Praha,Sreality,CZ,Prodej bytu 1+kk 31 m²,1+kk,31,291667,9409,237097,https://www.sreality.cz/detail/prodej/byt/1+kk/praha-vysocany-podkovarska/3663601740
+Praha,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,195238,7810,196800,https://www.sreality.cz/detail/prodej/byt/1+kk/praha-zizkov-hartigova/3175075916
+Praha,Sreality,CZ,Prodej bytu 3+1 66 m²,3+1,66,426587,6463,162879,https://www.sreality.cz/detail/prodej/byt/3+1/praha-strasnice-secska/2042703948
+Praha,Sreality,CZ,Prodej bytu 2+kk 57 m²,2+kk,57,442460,7762,195614,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-veleslavin-pod-dvorem/733376588
+Praha,Sreality,CZ,Prodej bytu 2+kk 49 m²,2+kk,49,567460,11581,291837,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-praha-2-/4203438156
+Praha,Sreality,CZ,Prodej bytu 2+kk 51 m²,2+kk,51,370107,7257,182876,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-stodulky-klausova/1768906828
+Praha,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,317063,7046,177556,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-kobylisy-frydlantska/759459916
+Praha,Sreality,CZ,Prodej bytu 2+kk 44 m²,2+kk,44,297222,6755,170227,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-stodulky-klukovicka/2353160268
+Praha,Sreality,CZ,Prodej bytu 3+kk 67 m²,3+kk,67,327381,4886,123134,https://www.sreality.cz/detail/prodej/byt/3+kk/praha-strizkov-k-lipam/2599092300
+Praha,Sreality,CZ,Prodej bytu 4+kk 99 m²,4+kk,99,535317,5407,136263,https://www.sreality.cz/detail/prodej/byt/4+kk/praha-vinor-semtinska/2450636876
+Praha,Sreality,CZ,Prodej bytu 3+kk 92 m²,3+kk,92,555159,6034,152065,https://www.sreality.cz/detail/prodej/byt/3+kk/praha-ruzyne-stochovska/3554873420
+Praha,Sreality,CZ,Prodej bytu 1+1 57 m²,1+1,57,337302,5918,149123,https://www.sreality.cz/detail/prodej/byt/1+1/praha-vinohrady-na-folimance/567369804
+Praha,Sreality,CZ,Prodej bytu 2+kk 57 m²,2+kk,57,408333,7164,180526,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-ruzyne-stochovska/2330136652
+Praha,Sreality,CZ,Prodej bytu 4+kk 137 m²,4+kk,137,975794,7123,179489,https://www.sreality.cz/detail/prodej/byt/4+kk/praha-smichov-na-laurove/3519221836
+Praha,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,249603,4992,125800,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-liben-vosmikovych/2920484940
+Praha,Sreality,CZ,Prodej bytu 2+kk 51 m²,2+kk,51,221825,4350,109608,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-liben-vosmikovych/236130380
+Praha,Sreality,CZ,Prodej bytu 2+kk 47 m²,2+kk,47,265476,5648,142340,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-liben-vosmikovych/1225986124
+Praha,Sreality,CZ,Prodej bytu 2+kk 40 m²,2+kk,40,309127,7728,194750,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-holesovice-bubenska/2469003340
+Praha,Sreality,CZ,Prodej bytu 2+kk 49 m²,2+kk,49,269444,5499,138571,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-liben-vosmikovych/3772977228
+Praha,Sreality,CZ,Prodej bytu 2+kk 54 m²,2+kk,54,416270,7709,194259,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-holesovice-delnicka/3245084748
+Praha,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,273413,5468,137800,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-liben-vosmikovych/2430799948
+Praha,Sreality,CZ,Prodej bytu 6 pokojů a více 257 m²,6 a více,257,1438889,5599,141089,https://www.sreality.cz/detail/prodej/byt/6-a-vice/praha-nove-mesto-vojtesska/2970251340
+Praha,Sreality,CZ,Prodej bytu 2+kk 53 m²,2+kk,53,418651,7899,199057,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-hrdlorezy-v-tresnovce/79306828
+Praha,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,229762,5106,128667,https://www.sreality.cz/detail/prodej/byt/2+kk/praha-nusle-rovnobezna/1544581196
+Praha,Sreality,CZ,Prodej bytu 4+1 75 m²,4+1,75,392063,5228,131733,https://www.sreality.cz/detail/prodej/byt/4+1/praha-kamyk-otradovicka/2548195404
+Praha,Sreality,CZ,Prodej bytu 2+1 60 m²,2+1,60,309127,5152,129833,https://www.sreality.cz/detail/prodej/byt/2+1/praha-zabehlice-holcovicka/1184718924
+Brno,Sreality,CZ,Prodej bytu 1+1 34 m²,1+1,34,210317,6186,155882,https://www.sreality.cz/detail/prodej/byt/1+1/brno-bystrc-lastuvkova/4060745804
+Brno,Sreality,CZ,Prodej bytu 2+kk 55 m²,2+kk,55,313492,5700,143636,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-kralovo-pole-palackeho-trida/617701452
+Brno,Sreality,CZ,Prodej bytu 1+1 33 m²,1+1,33,167460,5075,127879,https://www.sreality.cz/detail/prodej/byt/1+1/brno-bystrc-vondrakova/3548209228
+Brno,Sreality,CZ,Prodej bytu 3+kk 102 m²,3+kk,102,475794,4665,117549,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-lesna-kosatcova/3068432460
+Brno,Sreality,CZ,Prodej bytu 2+kk 65 m²,2+kk,65,359785,5535,139486,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/906719308
+Brno,Sreality,CZ,Prodej bytu 2+kk 60 m²,2+kk,60,323764,5396,135981,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/3322638412
+Brno,Sreality,CZ,Prodej bytu 4+kk 132 m²,4+kk,132,705503,5345,134687,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-zabrdovice-bratislavska/3070980172
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/889942092
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,140583,5858,147612,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2877816908
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,141167,5882,148225,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3632791628
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,140000,5833,147000,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1233649740
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,166278,5734,144490,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1049100364
+Brno,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,259504,5767,145322,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/745078860
+Brno,Sreality,CZ,Prodej bytu 4+kk 126 m²,4+kk,126,676795,5371,135359,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-zabrdovice-bratislavska/2785767500
+Brno,Sreality,CZ,Prodej bytu 2+kk 60 m²,2+kk,60,323764,5396,135981,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/604729420
+Brno,Sreality,CZ,Prodej bytu 1+kk 41 m²,1+kk,41,243242,5933,149505,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2483777612
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1426813004
+Brno,Sreality,CZ,Prodej bytu 2+kk 47 m²,2+kk,47,268135,5705,143766,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1704460364
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,137083,5712,143938,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1753743436
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,139417,5809,146388,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2978480204
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,144083,5763,145236,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3515351116
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,215794,7193,181267,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1971847244
+Brno,Sreality,CZ,Prodej bytu 2+1 58 m²,2+1,58,269444,4646,117069,https://www.sreality.cz/detail/prodej/byt/2+1/brno-styrice-renneska-trida/77844556
+Brno,Sreality,CZ,Prodej bytu 4+1 76 m²,4+1,76,317063,4172,105132,https://www.sreality.cz/detail/prodej/byt/4+1/brno-bohunice-vedlejsi/1946161228
+Brno,Sreality,CZ,Prodej bytu 3+kk 70 m²,3+kk,70,297222,4246,107000,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zebetin-kohoutovicka/1528561740
+Brno,Sreality,CZ,Prodej bytu 2+kk 48 m²,2+kk,48,221825,4621,116458,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zidenice-gajdosova/3713757260
+Brno,Sreality,CZ,Prodej bytu 2+kk 62 m²,2+kk,62,249603,4026,101452,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zidenice-gajdosova/3797643340
+Brno,Sreality,CZ,Prodej bytu 2+1 64 m²,2+1,64,237698,3714,93594,https://www.sreality.cz/detail/prodej/byt/2+1/brno-zidenice-stara-osada/1064202316
+Brno,Sreality,CZ,Prodej bytu 3+1 98 m²,3+1,98,454365,4636,116837,https://www.sreality.cz/detail/prodej/byt/3+1/brno-veveri-kotlarska/1976004684
+Brno,Sreality,CZ,Prodej bytu 3+kk 70 m²,3+kk,70,297222,4246,107000,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zidenice-bubenickova/262500428
+Brno,Sreality,CZ,Prodej bytu 2+kk 63 m²,2+kk,63,261508,4151,104603,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-komarov-dornych/3603718220
+Brno,Sreality,CZ,Prodej bytu 2+1 57 m²,2+1,57,265476,4657,117368,https://www.sreality.cz/detail/prodej/byt/2+1/brno-zidenice-svatoplukova/2244829260
+Brno,Sreality,CZ,Prodej bytu 3+kk 115 m²,3+kk,115,628260,5463,137671,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-komarov-komarovska/3231805516
+Brno,Sreality,CZ,Prodej bytu 4+kk 82 m²,4+kk,82,432540,5275,132927,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-stranice-havlickova/232383308
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,152817,6367,160458,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-husovice-netusilova/2245881932
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,171392,6592,166118,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-husovice-netusilova/3939332172
+Brno,Sreality,CZ,Prodej bytu 2+kk 40 m²,2+kk,40,237210,5930,149442,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-husovice-netusilova/2597154892
+Brno,Sreality,CZ,Prodej bytu 2+kk 44 m²,2+kk,44,260349,5917,149109,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-husovice-netusilova/2060283980
+Brno,Sreality,CZ,Prodej bytu 2+kk 44 m²,2+kk,44,305154,6935,174770,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-husovice-netusilova/2882367564
+Brno,Sreality,CZ,Prodej bytu 3+kk 56 m²,3+kk,56,276339,4935,124353,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-husovice-netusilova/3302846540
+Brno,Sreality,CZ,Prodej bytu 2+1 59 m²,2+1,59,313492,5313,133898,https://www.sreality.cz/detail/prodej/byt/2+1/brno-stare-brno-anenska/1653678156
+Brno,Sreality,CZ,Prodej bytu 4+kk 86 m²,4+kk,86,515000,5988,150907,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-kralovo-pole-/404754508
+Brno,Sreality,CZ,Prodej bytu 2+kk 52 m²,2+kk,52,331367,6372,160586,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-stary-liskovec-/934634316
+Brno,Sreality,CZ,Prodej bytu 1+1 34 m²,1+1,34,198016,5824,146765,https://www.sreality.cz/detail/prodej/byt/1+1/brno-zidenice-kamenacky/552861772
+Brno,Sreality,CZ,Prodej bytu 3+kk 68 m²,3+kk,68,356349,5240,132059,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-cerna-pole-merhautova/3000574028
+Brno,Sreality,CZ,Prodej bytu 2+kk 63 m²,2+kk,63,325397,5165,130159,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-stare-brno-pekarska/1943609420
+Brno,Sreality,CZ,Prodej bytu 2+kk 64 m²,2+kk,64,450397,7037,177344,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zidenice-jilkova/2515935308
+Brno,Sreality,CZ,Prodej bytu 3+1 116 m²,3+1,116,551587,4755,119828,https://www.sreality.cz/detail/prodej/byt/3+1/brno-stare-brno-hlinky/551288908
+Brno,Sreality,CZ,Prodej bytu 3+kk 92 m²,3+kk,92,567063,6164,155326,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabovresky-minska/3202048076
+Brno,Sreality,CZ,Prodej bytu 4+kk 123 m²,4+kk,123,793254,6449,162520,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-zabovresky-minska/3738918988
+Brno,Sreality,CZ,Prodej bytu 2+kk 63 m²,2+kk,63,448413,7118,179365,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-bohunice-netroufalky/1274966092
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,169754,5854,147510,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2525495372
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3867672652
+Brno,Sreality,CZ,Prodej bytu 1+kk 35 m²,1+kk,35,207365,5925,149303,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/931659852
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,215794,7193,181267,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/126353484
+Brno,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,255000,5667,142800,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1468530764
+Brno,Sreality,CZ,Prodej bytu 1+kk 42 m²,1+kk,42,283492,6750,170095,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2810708044
+Brno,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,175298,6492,163611,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3347578956
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/344457292
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,159921,6397,161200,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3028811852
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2223505484
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,166687,6411,161558,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3565682764
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,159921,6397,161200,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2508718156
+Brno,Sreality,CZ,Prodej bytu 1+kk 41 m²,1+kk,41,276548,6745,169976,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3850895436
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/985137228
+Brno,Sreality,CZ,Prodej bytu 1+kk 28 m²,1+kk,28,178373,6370,160536,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/179830860
+Brno,Sreality,CZ,Prodej bytu 4+kk 126 m²,4+kk,126,769464,6107,153893,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-zabrdovice-bratislavska/2826502220
+Brno,Sreality,CZ,Prodej bytu 3+kk 116 m²,3+kk,116,649524,5599,141103,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabrdovice-bratislavska/4286120012
+Brno,Sreality,CZ,Prodej bytu 2+kk 80 m²,2+kk,80,452897,5661,142662,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1886978124
+Brno,Sreality,CZ,Prodej bytu 2+kk 65 m²,2+kk,65,409048,6293,158585,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/2709061708
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1751711820
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,137083,5712,143938,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2926116940
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,170377,6553,165135,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1634271308
+Brno,Sreality,CZ,Prodej bytu 1+kk 35 m²,1+kk,35,207365,5925,149303,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/74715212
+Brno,Sreality,CZ,Prodej bytu 1+kk 42 m²,1+kk,42,255198,6076,153119,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-lisen-holzova/1303692108
+Brno,Sreality,CZ,Prodej bytu 1+kk 35 m²,1+kk,35,212639,6075,153100,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-lisen-holzova/3551839052
+Brno,Sreality,CZ,Prodej bytu 1+kk 35 m²,1+kk,35,204702,5849,147386,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-lisen-holzova/3315974988
+Brno,Sreality,CZ,Prodej bytu 1+kk 42 m²,1+kk,42,247262,5887,148357,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-lisen-holzova/735429452
+Brno,Sreality,CZ,Prodej bytu 3+kk 86 m²,3+kk,86,447560,5204,131145,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-lisen-holzova/3268789068
+Brno,Sreality,CZ,Prodej bytu 1+kk 31 m²,1+kk,31,193036,6227,156919,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-lisen-holzova/2262156108
+Brno,Sreality,CZ,Prodej bytu 3+kk 153 m²,3+kk,153,537262,3512,88490,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-lisen-holzova/1002816332
+Brno,Sreality,CZ,Prodej bytu 1+kk 31 m²,1+kk,31,193036,6227,156919,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-lisen-holzova/1776665420
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,150694,6028,151900,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2258108492
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,156845,6032,152019,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3600285772
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,154385,6175,155620,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/664272972
+Brno,Sreality,CZ,Prodej bytu 1+kk 31 m²,1+kk,31,188214,6071,153000,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2006450252
+Brno,Sreality,CZ,Prodej bytu 1+kk 36 m²,1+kk,36,217508,6042,152256,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1201143884
+Brno,Sreality,CZ,Prodej bytu 2+kk 46 m²,2+kk,46,263333,5725,144261,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/3885498444
+Brno,Sreality,CZ,Prodej bytu 1+kk 28 m²,1+kk,28,180833,6458,162750,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/882376780
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,164226,6569,165540,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1419247692
+Brno,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,172222,6379,160741,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2761424972
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,164226,6569,165540,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/4103602252
+Brno,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,175913,6515,164185,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3298295884
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,183909,6342,159810,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/362283084
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,145833,5833,147000,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2241331276
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,141750,5906,148838,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/713556044
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,147000,5880,148176,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2055733324
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,145250,5810,146412,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1250426956
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,173230,5774,145513,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2592604236
+Brno,Sreality,CZ,Prodej bytu 1+kk 35 m²,1+kk,35,207365,5925,149303,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3934781516
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,215794,7193,181267,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/998768716
+Brno,Sreality,CZ,Prodej bytu 1+kk 42 m²,1+kk,42,283492,6750,170095,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1535639628
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/4219994188
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2290614348
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,215794,7193,181267,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2038956108
+Brno,Sreality,CZ,Prodej bytu 1+kk 41 m²,1+kk,41,277341,6764,170463,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3918004300
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/243793996
+Brno,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,258889,5753,144978,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/310902860
+Brno,Sreality,CZ,Prodej bytu 1+kk 28 m²,1+kk,28,177758,6348,159982,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1653080140
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,162381,6495,163680,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2995257420
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,169147,6506,163942,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3532128332
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,162381,6495,163680,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/596115532
+Brno,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,172837,6401,161315,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1938292812
+Brno,Sreality,CZ,Prodej bytu 2+kk 65 m²,2+kk,65,409048,6293,158585,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/2475163724
+Brno,Sreality,CZ,Prodej bytu 2+kk 46 m²,2+kk,46,263532,5729,144370,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/8912972
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,140000,5833,147000,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/4035444812
+Brno,Sreality,CZ,Prodej bytu 2+kk 60 m²,2+kk,60,368095,6135,154600,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/3230138444
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,143500,5740,144648,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/294125644
+Brno,Sreality,CZ,Prodej bytu 4+kk 132 m²,4+kk,132,802103,6077,153129,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-zabrdovice-bratislavska/1636302924
+Brno,Sreality,CZ,Prodej bytu 2+kk 60 m²,2+kk,60,368095,6135,154600,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/2173173836
+Brno,Sreality,CZ,Prodej bytu 1+kk 41 m²,1+kk,41,276548,6745,169976,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/646447180
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,142917,5717,144060,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1988624460
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1183318092
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,181142,6038,152159,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/4111167564
+Brno,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,147149,5450,137339,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3644551244
+Brno,Sreality,CZ,Prodej bytu 1+kk 42 m²,1+kk,42,249350,5937,149610,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/775647308
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,134241,5370,135315,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2117824588
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1312518220
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,139920,5382,135615,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2654695500
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3996872780
+Brno,Sreality,CZ,Prodej bytu 1+kk 26 m²,1+kk,26,143018,5501,138618,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/255553612
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,181142,6038,152159,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1597730892
+Brno,Sreality,CZ,Prodej bytu 1+kk 28 m²,1+kk,28,149730,5348,134757,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/4282085452
+Brno,Sreality,CZ,Prodej bytu 1+kk 41 m²,1+kk,41,243242,5933,149505,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3476779084
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,118009,4917,123909,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/473657420
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,115071,4795,120824,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3158011980
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1815834700
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2352705612
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,118498,4937,124423,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3694882892
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,181142,6038,152159,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/758870092
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,117519,4897,123395,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2101047372
+Brno,Sreality,CZ,Prodej bytu 1+kk 42 m²,1+kk,42,249350,5937,149610,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1295741004
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,139577,4813,121288,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2637918284
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3980095564
+Brno,Sreality,CZ,Prodej bytu 1+kk 35 m²,1+kk,35,174067,4973,125328,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/842756172
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/37449804
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,181142,6038,152159,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1379627084
+Brno,Sreality,CZ,Prodej bytu 1+kk 41 m²,1+kk,41,243940,5950,149934,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3258675276
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1664839756
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3007017036
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,180609,6020,151712,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2201710668
+Brno,Sreality,CZ,Prodej bytu 2+kk 77 m²,2+kk,77,446555,5799,146145,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1882943564
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,177411,6118,154164,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1077637196
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,180609,6020,151712,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2419814476
+Brno,Sreality,CZ,Prodej bytu 3+kk 116 m²,3+kk,116,571299,4925,124110,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabrdovice-bratislavska/3761991756
+Brno,Sreality,CZ,Prodej bytu 2+kk 76 m²,2+kk,76,381774,5023,126588,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/825978956
+Brno,Sreality,CZ,Prodej bytu 2+kk 80 m²,2+kk,80,398353,4979,125481,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/20672588
+Brno,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,224289,4984,125602,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/3899785292
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,134241,5370,135315,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3430023244
+Brno,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,228251,5072,127821,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/2490499148
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,115071,4795,120824,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1298268236
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2727870540
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,215159,7172,180733,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/328728652
+Brno,Sreality,CZ,Prodej bytu 2+kk 77 m²,2+kk,77,507698,6593,166156,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1670905932
+Brno,Sreality,CZ,Prodej bytu 1+kk 29 m²,1+kk,29,211349,7288,183655,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/2207776844
+Brno,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,215159,7172,180733,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/546832460
+Brno,Sreality,CZ,Prodej bytu 2+kk 76 m²,2+kk,76,434048,5711,143921,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1889009740
+Brno,Sreality,CZ,Prodej bytu 2+kk 78 m²,2+kk,78,441984,5666,142795,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/1083703372
+Brno,Sreality,CZ,Prodej bytu 2+kk 78 m²,2+kk,78,445456,5711,143917,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/2425880652
+Brno,Sreality,CZ,Prodej bytu 3+kk 104 m²,3+kk,104,561944,5403,136163,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabrdovice-bratislavska/832045132
+Brno,Sreality,CZ,Prodej bytu 2+kk 48 m²,2+kk,48,265556,5532,139417,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/26738764
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,151310,6052,152520,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/1368916044
+Brno,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,155615,6225,156860,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/3063414860
+Brno,Sreality,CZ,Prodej bytu 4+kk 109 m²,4+kk,109,622296,5709,143870,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-cernovice-charbulova/3305672780
+Brno,Sreality,CZ,Prodej bytu 4+kk 113 m²,4+kk,113,615040,5443,137159,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-trnita-fuchsova/4092257100
+Brno,Sreality,CZ,Prodej bytu 2+kk 54 m²,2+kk,54,357103,6613,166648,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-cerna-pole-koliste/3651174476
+Brno,Sreality,CZ,Prodej bytu 1+1 47 m²,1+1,47,309524,6586,165957,https://www.sreality.cz/detail/prodej/byt/1+1/brno-malomerice-pod-kavkami/821846092
+Brno,Sreality,CZ,Prodej bytu 4+1 79 m²,4+1,79,444444,5626,141772,https://www.sreality.cz/detail/prodej/byt/4+1/brno-zabovresky-marie-steyskalove/2560061516
+Brno,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,245238,4541,114444,https://www.sreality.cz/detail/prodej/byt/2+1/brno-slatina-rousinovska/4196032588
+Brno,Sreality,CZ,Prodej bytu 2+1 50 m²,2+1,50,317063,6341,159800,https://www.sreality.cz/detail/prodej/byt/2+1/brno-zabovresky-bochorakova/3885330508
+Brno,Sreality,CZ,Prodej bytu 3+kk 78 m²,3+kk,78,297222,3811,96026,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabrdovice-cejl/3884126284
+Brno,Sreality,CZ,Prodej bytu 1+kk 37 m²,1+kk,37,263889,7132,179730,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zidenice-vancurova/2911203404
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,165873,6911,174167,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-zabrdovice-bratislavska/34234444
+Brno,Sreality,CZ,Prodej bytu 3+kk 84 m²,3+kk,84,551548,6566,165464,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-cerna-pole-koliste/3357966412
+Brno,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,229762,4255,107222,https://www.sreality.cz/detail/prodej/byt/2+1/brno-zidenice-krasneho/4045369420
+Brno,Sreality,CZ,Prodej bytu 3+1 76 m²,3+1,76,333294,4385,110513,https://www.sreality.cz/detail/prodej/byt/3+1/brno-cerna-pole-babickova/734728268
+Brno,Sreality,CZ,Prodej bytu 1+kk 45 m²,1+kk,45,295635,6570,165556,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-veveri-lidicka/116088908
+Brno,Sreality,CZ,Prodej bytu 2+kk 54 m²,2+kk,54,321429,5952,150000,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-bystrc-markuvky/3676987468
+Brno,Sreality,CZ,Prodej bytu 2+kk 46 m²,2+kk,46,301190,6548,165000,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-cerna-pole-rysankova/2195349580
+Brno,Sreality,CZ,Prodej bytu 2+kk 56 m²,2+kk,56,281746,5031,126786,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-bohunice-cenka-ruzicky/1931370572
+Brno,Sreality,CZ,Prodej bytu 2+1 58 m²,2+1,58,285675,4925,124121,https://www.sreality.cz/detail/prodej/byt/2+1/brno-bystrc-jakuba-obrovskeho/982519884
+Brno,Sreality,CZ,Prodej bytu 2+1 57 m²,2+1,57,287302,5040,127018,https://www.sreality.cz/detail/prodej/byt/2+1/brno-zidenice-chudobova/1016557644
+Brno,Sreality,CZ,Prodej bytu 3+1 62 m²,3+1,62,283730,4576,115323,https://www.sreality.cz/detail/prodej/byt/3+1/brno-lisen-strnadova/824270924
+Brno,Sreality,CZ,Prodej bytu 2+kk 57 m²,2+kk,57,340873,5980,150702,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-komin-branka/3376504908
+Brno,Sreality,CZ,Prodej bytu 2+kk 47 m²,2+kk,47,285317,6071,152979,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-brno-jihlavska/1343374156
+Brno,Sreality,CZ,Prodej bytu 3+kk 76 m²,3+kk,76,428175,5634,141974,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-brno-jihlavska/315638604
+Brno,Sreality,CZ,Prodej bytu 1+kk 24 m²,1+kk,24,198016,8251,207917,https://www.sreality.cz/detail/prodej/byt/1+kk/brno-brno-jihlavska/727060556
+Brno,Sreality,CZ,Prodej bytu 4+kk 122 m²,4+kk,122,602381,4938,124426,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-komin-branka/1900109900
+Brno,Sreality,CZ,Prodej bytu 3+1 99 m²,3+1,99,469841,4746,119596,https://www.sreality.cz/detail/prodej/byt/3+1/brno-komin-branka/3917373516
+Brno,Sreality,CZ,Prodej bytu 4+kk 143 m²,4+kk,143,583333,4079,102797,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-kohoutovice-jirovcova/1125367884
+Brno,Sreality,CZ,Prodej bytu 3+1 79 m²,3+1,79,392460,4968,125190,https://www.sreality.cz/detail/prodej/byt/3+1/brno-bystrc-ecerova/423129164
+Brno,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,252500,4676,117833,https://www.sreality.cz/detail/prodej/byt/2+1/brno-slatina-bucovicka/4179484748
+Brno,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,251984,5040,127000,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-francouzska/1486491724
+Brno,Sreality,CZ,Prodej bytu atypický 62 m²,Atypický,62,99206,1600,40323,https://www.sreality.cz/detail/prodej/byt/atypicky/brno-zidenice-rokycanova/4174651468
+Brno,Sreality,CZ,Prodej bytu 3+kk 73 m²,3+kk,73,555556,7610,191781,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-trnita-trnita/4175110220
+Brno,Sreality,CZ,Prodej bytu 2+kk 62 m²,2+kk,62,339286,5472,137903,https://www.sreality.cz/detail/prodej/byt/2+kk/brno-cernovice-stolcova/7954508
+Brno,Sreality,CZ,Prodej bytu 3+1 71 m²,3+1,71,297619,4192,105634,https://www.sreality.cz/detail/prodej/byt/3+1/brno-bohunice-svermova/2684903500
+Brno,Sreality,CZ,Prodej bytu 4+kk 100 m²,4+kk,100,436111,4361,109900,https://www.sreality.cz/detail/prodej/byt/4+kk/brno-zabovresky-stranskeho/2576248908
+Brno,Sreality,CZ,Prodej bytu 3+kk 100 m²,3+kk,100,436111,4361,109900,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabovresky-stranskeho/4253970508
+Brno,Sreality,CZ,Prodej bytu 3+kk 72 m²,3+kk,72,400713,5565,140250,https://www.sreality.cz/detail/prodej/byt/3+kk/brno-zabrdovice-plynarenska/991653964
+Brno,Sreality,CZ,Prodej bytu 3+1 70 m²,3+1,70,305556,4365,110000,https://www.sreality.cz/detail/prodej/byt/3+1/brno-bystrc-kachlikova/1922195532
+Ostrava,Sreality,CZ,Prodej bytu 2+1 62 m²,2+1,62,158690,2560,64500,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-poruba-lvovska/3058180172
+Ostrava,Sreality,CZ,Prodej bytu 3+1 63 m²,3+1,63,166667,2646,66667,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-poruba-alzirska/1652490316
+Ostrava,Sreality,CZ,Prodej bytu 3+1 63 m²,3+1,63,138492,2198,55397,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-dubina-jana-skody/115945548
+Ostrava,Sreality,CZ,Prodej bytu 1+1 38 m²,1+1,38,114683,3018,76053,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-poruba-vietnamska/742064204
+Ostrava,Sreality,CZ,Prodej bytu 1+1 39 m²,1+1,39,116667,2991,75385,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-vyskovice-vyskovicka/3849961548
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 62 m²,3+kk,62,265742,4286,108011,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-zabreh-stredoskolska/4143579212
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 97 m²,3+kk,97,344841,3555,89588,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-slezska-ostrava-na-buncaku/3306229836
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,216101,4322,108915,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-zabreh-stredoskolska/3702153292
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 165 m²,3+kk,165,356746,2162,54485,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-slezska-ostrava-na-buncaku/1913720908
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 85 m²,3+kk,85,336905,3964,99882,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-slezska-ostrava-na-buncaku/3194261580
+Ostrava,Sreality,CZ,Prodej bytu 3+1 64 m²,3+1,64,156746,2449,61719,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-dubina-jana-skody/730714188
+Ostrava,Sreality,CZ,Prodej bytu 2+1 56 m²,2+1,56,117063,2090,52679,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-hrabuvka-aviatiku/2261315660
+Ostrava,Sreality,CZ,Prodej bytu 3+1 58 m²,3+1,58,116270,2005,50517,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-hrabuvka-oracova/1449209932
+Ostrava,Sreality,CZ,Prodej bytu 2+1 61 m²,2+1,61,130556,2140,53934,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-pavlovova/2729951308
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 61 m²,2+kk,61,291429,4778,120393,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-ostrcilova/1919325004
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 47 m²,2+kk,47,260187,5536,139504,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-stodolni/4274803532
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 61 m²,2+kk,61,415286,6808,171561,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-ostrcilova/2871828556
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 61 m²,2+kk,61,428238,7020,176911,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-ostrcilova/616407116
+Ostrava,Sreality,CZ,Prodej bytu 1+1 32 m²,1+1,32,97222,3038,76562,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-poruba-ivana-sekaniny/3516461132
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 54 m²,2+kk,54,265675,4920,123981,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-hrabuvka-/3090550860
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 65 m²,3+kk,65,297222,4573,115231,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-hrabuvka-/3037073484
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 49 m²,2+kk,49,209921,4284,107959,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-hrabuvka-/4145635404
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,126984,4703,118519,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-hrabuvka-/2957729868
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 52 m²,2+kk,52,213095,4098,103269,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-hrabuvka-provaznicka/1341743180
+Ostrava,Sreality,CZ,Prodej bytu 3+1 75 m²,3+1,75,126984,1693,42667,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-moravska-ostrava-nadrazni/4053205068
+Ostrava,Sreality,CZ,Prodej bytu 2+1 60 m²,2+1,60,170238,2837,71500,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-namesti-gen-svobody/1960927308
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 54 m²,2+kk,54,256970,4759,119919,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-stodolni/575123532
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 62 m²,3+kk,62,266405,4297,108281,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-zabreh-stredoskolska/922353740
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 54 m²,2+kk,54,258086,4779,120440,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-stodolni/960999500
+Ostrava,Sreality,CZ,Prodej bytu 4+kk 79 m²,4+kk,79,237698,3009,75823,https://www.sreality.cz/detail/prodej/byt/4+kk/ostrava-poruba-alzirska/970727500
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,138889,2778,70000,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-dubina-antonina-polednika/753999948
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 57 m²,2+kk,57,305317,5356,134982,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-slezska-ostrava-mastneho/2396852300
+Ostrava,Sreality,CZ,Prodej bytu 2+1 56 m²,2+1,56,164683,2941,74107,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-poruba-bulharska/2522968140
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 84 m²,3+kk,84,202381,2409,60714,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-marianske-hory-ludmilina/3266408524
+Ostrava,Sreality,CZ,Prodej bytu 4+kk 84 m²,4+kk,84,202381,2409,60714,https://www.sreality.cz/detail/prodej/byt/4+kk/ostrava-marianske-hory-ludmilina/1488023628
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 62 m²,3+kk,62,168651,2720,68548,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-hrabuvka-provaznicka/2143645772
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 97 m²,3+kk,97,263889,2721,68557,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-poruba-u-soudu/1858035788
+Ostrava,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,170635,3160,79630,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-moravska-ostrava-zeniskova/1134886988
+Ostrava,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,130556,2418,60926,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-poruba-mongolska/1451913292
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 45 m²,2+kk,45,197679,4393,110700,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-zabreh-stredoskolska/2281308236
+Ostrava,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,124167,2299,57944,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-hrabuvka-krestova/1673838668
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 27 m²,1+kk,27,128477,4758,119912,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-zabreh-stredoskolska/347471948
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 33 m²,1+kk,33,73373,2223,56030,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-privoz-kristanova/4261486668
+Ostrava,Sreality,CZ,Prodej bytu 2+1 44 m²,2+1,44,118254,2688,67727,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-hrabuvka-horni/4081578060
+Ostrava,Sreality,CZ,Prodej bytu 3+1 72 m²,3+1,72,190476,2646,66667,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-moravska-ostrava-gen-janouska/2725339212
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,140450,4682,117978,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-zabreh-stredoskolska/2773876812
+Ostrava,Sreality,CZ,Prodej bytu 4+kk 99 m²,4+kk,99,440476,4449,112121,https://www.sreality.cz/detail/prodej/byt/4+kk/ostrava-ostrava-u-hrubku/376901708
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 41 m²,2+kk,41,158333,3862,97317,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-slezska-ostrava-na-janske/1453731916
+Ostrava,Sreality,CZ,Prodej bytu 2+1 59 m²,2+1,59,130952,2220,55932,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-hrabuvka-heritesova/1195536460
+Ostrava,Sreality,CZ,Prodej bytu 4+kk 96 m²,4+kk,96,412302,4295,108229,https://www.sreality.cz/detail/prodej/byt/4+kk/ostrava-moravska-ostrava-biskupska/413750092
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 51 m²,2+kk,51,178814,3506,88355,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-moravska-ostrava-cihelni/1100669004
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 63 m²,3+kk,63,264579,4200,105832,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-slezska-ostrava-u-hajenky/2582052940
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 78 m²,3+kk,78,326833,4190,105592,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-slezska-ostrava-u-hajenky/459669580
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,169841,3397,85600,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-hrabuvka-krakovska/3706662988
+Ostrava,Sreality,CZ,Prodej bytu 3+1 123 m²,3+1,123,344841,2804,70650,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-moravska-ostrava-partyzanske-namesti/1321590860
+Ostrava,Sreality,CZ,Prodej bytu 3+1 74 m²,3+1,74,162302,2193,55270,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-hrabuvka-holasova/1249411148
+Ostrava,Sreality,CZ,For sale apartment 4+1 84 m²,4+1,84,198016,2357,59405,https://www.sreality.cz/detail/prodej/byt/4%2B1/ostrava-zabreh-horymirova/446763084
+Ostrava,Sreality,CZ,For sale apartment 2+1 58 m²,2+1,58,132143,2278,57414,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-hrabuvka-cholevova/1621848140
+Ostrava,Sreality,CZ,For sale apartment unusual 203 m²,Unusual,203,617024,3040,76596,https://www.sreality.cz/detail/prodej/byt/unusual/ostrava-moravska-ostrava-tyrsova/1297952844
+Ostrava,Sreality,CZ,For sale apartment 4+1 117 m²,4+1,117,336905,2880,72564,https://www.sreality.cz/detail/prodej/byt/4%2B1/ostrava-moravska-ostrava-postovni/853590860
+Ostrava,Sreality,CZ,For sale apartment unusual 115 m²,Unusual,115,386905,3364,84783,https://www.sreality.cz/detail/prodej/byt/unusual/ostrava-moravska-ostrava-tyrsova/3242438732
+Ostrava,Sreality,CZ,For sale apartment 3+1 67 m²,3+1,67,198016,2955,74478,https://www.sreality.cz/detail/prodej/byt/3%2B1/ostrava-poruba-podrouzkova/1758199884
+Ostrava,Sreality,CZ,For sale apartment 3+1 74 m²,3+1,74,174206,2354,59324,https://www.sreality.cz/detail/prodej/byt/3%2B1/ostrava-zabreh-zajcevova/608174156
+Ostrava,Sreality,CZ,For sale apartment 2+1 50 m²,2+1,50,166667,3333,84000,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-poruba-oty-synka/1567035468
+Ostrava,Sreality,CZ,For sale apartment 1+1 36 m²,1+1,36,106944,2971,74861,https://www.sreality.cz/detail/prodej/byt/1%2B1/ostrava-zabreh-krasnoarmejcu/2592305228
+Ostrava,Sreality,CZ,For sale apartment 2+1 49 m²,2+1,49,115079,2349,59184,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-hrabuvka-jubilejni/3761365068
+Ostrava,Sreality,CZ,For sale apartment 3+1 69 m²,3+1,69,132937,1927,48551,https://www.sreality.cz/detail/prodej/byt/3%2B1/ostrava-zabreh/3425595468
+Ostrava,Sreality,CZ,For sale apartment 3+kt 78 m²,3+kt,78,202341,2594,65372,https://www.sreality.cz/detail/prodej/byt/3%2Bkt/ostrava-marianske-hory-gen-hrusky/2222854220
+Ostrava,Sreality,CZ,For sale apartment 2+1 54 m²,2+1,54,123810,2293,57778,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-hrabuvka-frantiska-hajdy/3309953100
+Ostrava,Sreality,CZ,For sale apartment 1+1 38 m²,1+1,38,123016,3237,81579,https://www.sreality.cz/detail/prodej/byt/1%2B1/ostrava-poruba-ivana-sekaniny/3326529612
+Ostrava,Sreality,CZ,For sale apartment 2+1 52 m²,2+1,52,123016,2366,59615,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-hrabuvka-odborarska/3836633164
+Ostrava,Sreality,CZ,For sale apartment 2+1 52 m²,2+1,52,119048,2289,57692,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-poruba-ckalovova/3141308492
+Ostrava,Sreality,CZ,For sale apartment 3+1 62 m²,3+1,62,128968,2080,52419,https://www.sreality.cz/detail/prodej/byt/3%2B1/ostrava-dubina-jana-maluchy/1123418188
+Ostrava,Sreality,CZ,For sale apartment 3+kt 113 m²,3+kt,113,336905,2981,75133,https://www.sreality.cz/detail/prodej/byt/3%2Bkt/ostrava-slezska-ostrava-na-janske/3890856012
+Ostrava,Sreality,CZ,For sale apartment 2+1 54 m²,2+1,54,144841,2682,67593,https://www.sreality.cz/detail/prodej/byt/2%2B1/ostrava-zabreh-svazacka/1778217036
+Ostrava,Sreality,CZ,For sale apartment 3+1 70 m²,3+1,70,208333,2976,75000,https://www.sreality.cz/detail/prodej/byt/3%2B1/ostrava-moravska-ostrava-nedbalova/2264821836
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 50 m²,2+kk,50,198016,3960,99800,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-hrabuvka-/425009228
+Ostrava,Sreality,CZ,Prodej bytu 1+1 37 m²,1+1,37,107143,2896,72973,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-hrabuvka-cholevova/2742362188
+Ostrava,Sreality,CZ,Prodej bytu 2+1 49 m²,2+1,49,150794,3077,77551,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-moravska-ostrava-petra-kricky/1414733900
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 109 m²,3+kk,109,424603,3895,98165,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-moravska-ostrava-preslova/1236516940
+Ostrava,Sreality,CZ,Prodej bytu 4+1 78 m²,4+1,78,204365,2620,66026,https://www.sreality.cz/detail/prodej/byt/4+1/ostrava-poruba-oty-synka/2202497100
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 30 m²,1+kk,30,116144,3871,97561,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-moravska-ostrava-cihelni/847962188
+Ostrava,Sreality,CZ,Prodej bytu 3+1 74 m²,3+1,74,233730,3159,79595,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-marianske-hory-simackova/1977622604
+Ostrava,Sreality,CZ,Prodej bytu 4+kk 85 m²,4+kk,85,237698,2796,70471,https://www.sreality.cz/detail/prodej/byt/4+kk/ostrava-hrabova-paskovska/2072145996
+Ostrava,Sreality,CZ,Prodej bytu 3+1 67 m²,3+1,67,162698,2428,61194,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-moravska-ostrava-havirska/3889954892
+Ostrava,Sreality,CZ,Prodej bytu 3+1 71 m²,3+1,71,198373,2794,70408,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-belsky-les-zdenka-vavrika/3354943564
+Ostrava,Sreality,CZ,Prodej bytu 1+1 38 m²,1+1,38,87302,2297,57895,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-hrabuvka-cholevova/3446304844
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 88 m²,3+kk,88,249960,2840,71580,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-moravska-ostrava-tyrsova/2514227276
+Ostrava,Sreality,CZ,Prodej bytu 1+1 48 m²,1+1,48,130556,2720,68542,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-marianske-hory-28-rijna/370831436
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 67 m²,3+kk,67,236885,3536,89097,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-moravska-ostrava-cihelni/1466556492
+Ostrava,Sreality,CZ,Prodej bytu 2+1 54 m²,2+1,54,153968,2851,71852,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-marianske-hory-emila-filly/3807535180
+Ostrava,Sreality,CZ,Prodej bytu 2+1 58 m²,2+1,58,138492,2388,60172,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-poruba-madarska/695283788
+Ostrava,Sreality,CZ,Prodej bytu 2+1 61 m²,2+1,61,130159,2134,53770,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-vyskovice-lumirova/684986444
+Ostrava,Sreality,CZ,Prodej bytu 4+kk 119 m²,4+kk,119,459921,3865,97395,https://www.sreality.cz/detail/prodej/byt/4+kk/ostrava-moravska-ostrava-na-pradle/2593853516
+Ostrava,Sreality,CZ,Prodej bytu 1+1 37 m²,1+1,37,75000,2027,51081,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-hrabuvka-dr-martinka/208560204
+Ostrava,Sreality,CZ,Prodej bytu 1+1 41 m²,1+1,41,85278,2080,52415,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-privoz-palackeho/1353310284
+Ostrava,Sreality,CZ,Prodej bytu 3+1 64 m²,3+1,64,146429,2288,57656,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-hrabuvka-krakovska/2517459020
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 61 m²,3+kk,61,189881,3113,78443,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-vyskovice-srbska/1440243788
+Ostrava,Sreality,CZ,Prodej bytu 2+1 55 m²,2+1,55,121032,2201,55455,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-poruba-nalepkova/108208204
+Ostrava,Sreality,CZ,Prodej bytu 2+1 59 m²,2+1,59,116667,1977,49831,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-moravska-ostrava-manesova/1164341324
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 32 m²,1+kk,32,117063,3658,92188,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-moravska-ostrava-30-dubna/631926860
+Ostrava,Sreality,CZ,Prodej bytu 2+1 44 m²,2+1,44,94841,2155,54318,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-dubina-jana-maluchy/3447849036
+Ostrava,Sreality,CZ,Prodej bytu 3+1 64 m²,3+1,64,150397,2350,59219,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-zabreh-pisecna/3270246476
+Ostrava,Sreality,CZ,Prodej bytu 2+1 50 m²,2+1,50,128968,2579,65000,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-hrabuvka-josefa-kotase/1679556684
+Ostrava,Sreality,CZ,Prodej bytu 2+1 62 m²,2+1,62,118651,1914,48226,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-dubina-vaclava-jirikovskeho/4089188428
+Ostrava,Sreality,CZ,Prodej bytu 1+1 39 m²,1+1,39,88095,2259,56923,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-vyskovice-srbska/822026316
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 45 m²,3+kk,45,182540,4056,102222,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-poruba-miroslava-bajera/2987470924
+Ostrava,Sreality,CZ,Prodej bytu 2+1 44 m²,2+1,44,102778,2336,58864,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-dubina-vaclava-jirikovskeho/3328127052
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 31 m²,1+kk,31,75357,2431,61258,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-zabreh-cujkovova/148516940
+Ostrava,Sreality,CZ,Prodej bytu 2+1 53 m²,2+1,53,137698,2598,65472,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-vyskovice-jicinska/1985663052
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 62 m²,3+kk,62,213492,3443,86774,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-zabreh-dolni/40210508
+Ostrava,Sreality,CZ,Prodej bytu 1+1 36 m²,1+1,36,98413,2734,68889,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-zabreh-volgogradska/1726111820
+Ostrava,Sreality,CZ,Prodej bytu 2+1 45 m²,2+1,45,126587,2813,70889,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-horymirova/478703692
+Ostrava,Sreality,CZ,Prodej bytu 2+1 58 m²,2+1,58,142460,2456,61897,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-jugoslavska/3245670476
+Ostrava,Sreality,CZ,Prodej bytu 1+1 36 m²,1+1,36,122619,3406,85833,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-marianske-hory-jiriho-trnky/2742157388
+Ostrava,Sreality,CZ,Prodej bytu 2+1 43 m²,2+1,43,110714,2575,64884,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-dubina-jaromira-matuska/1494155340
+Ostrava,Sreality,CZ,Prodej bytu 3+1 68 m²,3+1,68,128968,1897,47794,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-vyskovice-lumirova/2587557964
+Ostrava,Sreality,CZ,Prodej bytu 2+1 58 m²,2+1,58,150397,2593,65345,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-za-skolou/1950879820
+Ostrava,Sreality,CZ,Prodej bytu 2+1 55 m²,2+1,55,150397,2734,68909,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-jizni/4067954764
+Ostrava,Sreality,CZ,Prodej bytu 2+1 44 m²,2+1,44,130556,2967,74773,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-markova/3262648396
+Ostrava,Sreality,CZ,Prodej bytu 2+1 55 m²,2+1,55,150397,2734,68909,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-hrabuvka-dr-martinka/1485377612
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 36 m²,2+kk,36,107143,2976,75000,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-hrabuvka-dr-martinka/2151559244
+Ostrava,Sreality,CZ,Prodej bytu 2+1 44 m²,2+1,44,116667,2652,66818,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-dubina-emanuela-podgorneho/4131270732
+Ostrava,Sreality,CZ,Prodej bytu 2+1 58 m²,2+1,58,138492,2388,60172,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-marianske-hory-korunni/3759202380
+Ostrava,Sreality,CZ,Prodej bytu 2+1 45 m²,2+1,45,111111,2469,62222,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-belsky-les-ladislava-hosaka/1502675020
+Ostrava,Sreality,CZ,Prodej bytu 3+1 63 m²,3+1,63,154365,2450,61746,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-poruba-podrouzkova/1819095116
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 32 m²,1+kk,32,178175,5568,140312,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-moravska-ostrava-stodolni/1623875660
+Ostrava,Sreality,CZ,Prodej bytu 3+kk 95 m²,3+kk,95,297619,3133,78947,https://www.sreality.cz/detail/prodej/byt/3+kk/ostrava-poruba-hlavni-trida/1968599116
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 32 m²,1+kk,32,141012,4407,111047,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-zabreh-stredoskolska/2359976012
+Ostrava,Sreality,CZ,Prodej bytu 2+kk 61 m²,2+kk,61,216270,3545,89344,https://www.sreality.cz/detail/prodej/byt/2+kk/ostrava-poruba-porubska/453140556
+Ostrava,Sreality,CZ,Prodej bytu 1+1 37 m²,1+1,37,121032,3271,82432,https://www.sreality.cz/detail/prodej/byt/1+1/ostrava-vyskovice-vyskovicka/3449094220
+Ostrava,Sreality,CZ,Prodej bytu 2+1 70 m²,2+1,70,158333,2262,57000,https://www.sreality.cz/detail/prodej/byt/2+1/ostrava-zabreh-rodimcevova/1022632012
+Ostrava,Sreality,CZ,Prodej bytu 3+1 83 m²,3+1,83,150794,1817,45783,https://www.sreality.cz/detail/prodej/byt/3+1/ostrava-muglinov-u-kaplicky/495747148
+Ostrava,Sreality,CZ,Prodej bytu 1+kk 25 m²,1+kk,25,62698,2508,63200,https://www.sreality.cz/detail/prodej/byt/1+kk/ostrava-privoz-palackeho/2723622988
+Brno,Bezrealitky,CZ,,DISP_4_KK,66,342103,5183,130621,https://www.bezrealitky.cz/nemovitosti-byty-domy/1092523-nabidka-prodej-bytu-havlenova-brno
+Brno,Bezrealitky,CZ,,DISP_1_1,35,218254,6236,157143,https://www.bezrealitky.cz/nemovitosti-byty-domy/1097320-nabidka-prodej-bytu-pradlacka-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,51,376587,7384,186078,https://www.bezrealitky.cz/nemovitosti-byty-domy/1096153-nabidka-prodej-bytu-sochorova-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,60,356746,5946,149833,https://www.bezrealitky.cz/nemovitosti-byty-domy/1096512-nabidka-prodej-bytu-sochorova-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,36,257937,7165,180556,https://www.bezrealitky.cz/nemovitosti-byty-domy/1096846-nabidka-prodej-bytu-kumpostova-brno
+Brno,Bezrealitky,CZ,,DISP_1_1,38,230159,6057,152632,https://www.bezrealitky.cz/nemovitosti-byty-domy/1094865-nabidka-prodej-bytu-jana-uhra-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,26,178175,6853,172692,https://www.bezrealitky.cz/nemovitosti-byty-domy/1087531-nabidka-prodej-bytu-horacke-namesti-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,46,238095,5176,130435,https://www.bezrealitky.cz/nemovitosti-byty-domy/1015506-nabidka-prodej-bytu-purkynova-brno
+Brno,Bezrealitky,CZ,,DISP_5_KK,84,333333,3968,100000,https://www.bezrealitky.cz/nemovitosti-byty-domy/1005332-nabidka-prodej-bytu-blatnicka-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,75,392857,5238,132000,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078095-nabidka-prodej-bytu-havlisova-brno
+Brno,Bezrealitky,CZ,,DISP_2_1,61,325000,5328,134262,https://www.bezrealitky.cz/nemovitosti-byty-domy/1085342-nabidka-prodej-bytu-foltynova-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,65,356151,5479,138077,https://www.bezrealitky.cz/nemovitosti-byty-domy/1096069-nabidka-prodej-bytu-drevarska-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,33,160714,4870,122727,https://www.bezrealitky.cz/nemovitosti-byty-domy/1084858-nabidka-prodej-bytu-cejl-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,58,301190,5193,130862,https://www.bezrealitky.cz/nemovitosti-byty-domy/1092231-nabidka-prodej-bytu-krehlikova-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,67,337302,5034,126866,https://www.bezrealitky.cz/nemovitosti-byty-domy/1084883-nabidka-prodej-bytu-merhautova-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,54,271825,5034,126852,https://www.bezrealitky.cz/nemovitosti-byty-domy/1095712-nabidka-prodej-bytu-namesti-snp-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,88,459921,5226,131705,https://www.bezrealitky.cz/nemovitosti-byty-domy/1095327-nabidka-prodej-bytu-botanicka-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,73,317421,4348,109575,https://www.bezrealitky.cz/nemovitosti-byty-domy/945213-nabidka-prodej-bytu-voriskova-brno
+Brno,Bezrealitky,CZ,,DISP_2_1,55,303571,5519,139091,https://www.bezrealitky.cz/nemovitosti-byty-domy/1082136-nabidka-prodej-bytu-opavska-brno
+Brno,Bezrealitky,CZ,,DISP_2_1,50,265873,5317,134000,https://www.bezrealitky.cz/nemovitosti-byty-domy/1094580-nabidka-prodej-bytu-videnska-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,78,297579,3815,96141,https://www.bezrealitky.cz/nemovitosti-byty-domy/1002295-nabidka-prodej-bytu-mirova-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,40,205952,5149,129750,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078454-nabidka-prodej-bytu-jizni-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,47,242063,5150,129787,https://www.bezrealitky.cz/nemovitosti-byty-domy/1083583-nabidka-prodej-bytu-boreticka-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,45,228968,5088,128222,https://www.bezrealitky.cz/nemovitosti-byty-domy/1082874-nabidka-prodej-bytu-elplova-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,36,229960,6388,160972,https://www.bezrealitky.cz/nemovitosti-byty-domy/1069903-nabidka-prodej-bytu-bohunicka-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,27,150397,5570,140370,https://www.bezrealitky.cz/nemovitosti-byty-domy/1055084-nabidka-prodej-bytu-videnska-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,45,237698,5282,133111,https://www.bezrealitky.cz/nemovitosti-byty-domy/1092938-nabidka-prodej-bytu-karlova-brno
+Brno,Bezrealitky,CZ,,DISP_1_1,37,196429,5309,133784,https://www.bezrealitky.cz/nemovitosti-byty-domy/1092564-nabidka-prodej-bytu-jilkova-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,74,386905,5228,131757,https://www.bezrealitky.cz/nemovitosti-byty-domy/1090865-nabidka-prodej-bytu-vystavni-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,61,301587,4944,124590,https://www.bezrealitky.cz/nemovitosti-byty-domy/1092208-nabidka-prodej-bytu-uvoz-brno
+Brno,Bezrealitky,CZ,,DISP_4_1,90,392857,4365,110000,https://www.bezrealitky.cz/nemovitosti-byty-domy/1060261-nabidka-prodej-bytu-turgenevova-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,32,168254,5258,132500,https://www.bezrealitky.cz/nemovitosti-byty-domy/1092279-nabidka-prodej-bytu-spodni-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,80,356746,4459,112375,https://www.bezrealitky.cz/nemovitosti-byty-domy/1087520-nabidka-prodej-bytu-teyschlova-brno
+Brno,Bezrealitky,CZ,,DISP_4_KK,130,396825,3052,76923,https://www.bezrealitky.cz/nemovitosti-byty-domy/1091949-nabidka-prodej-bytu-slamova-brno
+Brno,Bezrealitky,CZ,,DISP_4_1,83,396429,4776,120361,https://www.bezrealitky.cz/nemovitosti-byty-domy/1086146-nabidka-prodej-bytu-gabriely-preissove-brno
+Brno,Bezrealitky,CZ,,DISP_1_KK,41,218254,5323,134146,https://www.bezrealitky.cz/nemovitosti-byty-domy/1091663-nabidka-prodej-bytu-havrani-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,78,317460,4070,102564,https://www.bezrealitky.cz/nemovitosti-byty-domy/1058151-nabidka-prodej-bytu-gruzinska-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,60,328968,5483,138167,https://www.bezrealitky.cz/nemovitosti-byty-domy/1080741-nabidka-prodej-bytu-arbesova-brno
+Brno,Bezrealitky,CZ,,DISP_4_1,82,321032,3915,98659,https://www.bezrealitky.cz/nemovitosti-byty-domy/1083596-nabidka-prodej-bytu-prusanecka-brno
+Brno,Bezrealitky,CZ,,DISP_2_1,90,423810,4709,118667,https://www.bezrealitky.cz/nemovitosti-byty-domy/1091242-nabidka-prodej-bytu-koliste-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,73,307540,4213,106164,https://www.bezrealitky.cz/nemovitosti-byty-domy/1080007-nabidka-prodej-bytu-videnska-brno
+Brno,Bezrealitky,CZ,,DISP_1_1,41,204365,4985,125610,https://www.bezrealitky.cz/nemovitosti-byty-domy/1090808-nabidka-prodej-bytu-foltynova-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,78,364683,4675,117821,https://www.bezrealitky.cz/nemovitosti-byty-domy/1090426-nabidka-prodej-bytu-spitalka-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,60,301190,5020,126500,https://www.bezrealitky.cz/nemovitosti-byty-domy/1090419-nabidka-prodej-bytu-vitezslavy-kapralove-brno
+Brno,Bezrealitky,CZ,,DISP_2_1,60,297222,4954,124833,https://www.bezrealitky.cz/nemovitosti-byty-domy/1086089-nabidka-prodej-bytu-absolonova-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,75,305159,4069,102533,https://www.bezrealitky.cz/nemovitosti-byty-domy/1079326-nabidka-prodej-bytu-jasanova-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,65,329167,5064,127615,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078923-nabidka-prodej-bytu-nove-namesti-brno
+Brno,Bezrealitky,CZ,,DISP_4_KK,95,503968,5305,133684,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078922-nabidka-prodej-bytu-tylova-brno
+Brno,Bezrealitky,CZ,,DISP_4_KK,80,408730,5109,128750,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078919-nabidka-prodej-bytu-tylova-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,44,285714,6493,163636,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078915-nabidka-prodej-bytu-tylova-brno
+Brno,Bezrealitky,CZ,,DISP_3_KK,72,376587,5230,131806,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078871-nabidka-prodej-bytu-drevarska-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,33,257937,7816,196970,https://www.bezrealitky.cz/nemovitosti-byty-domy/1087537-nabidka-prodej-bytu-chalabalova-brno
+Brno,Bezrealitky,CZ,,DISP_4_1,139,499603,3594,90576,https://www.bezrealitky.cz/nemovitosti-byty-domy/1078082-nabidka-prodej-bytu-trzni-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,77,332937,4324,108961,https://www.bezrealitky.cz/nemovitosti-byty-domy/1086560-nabidka-prodej-bytu-rerychova-brno
+Brno,Bezrealitky,CZ,,DISP_4_KK,96,392857,4092,103125,https://www.bezrealitky.cz/nemovitosti-byty-domy/1084896-nabidka-prodej-bytu-popelakova-brno
+Brno,Bezrealitky,CZ,,DISP_3_1,68,337302,4960,125000,https://www.bezrealitky.cz/nemovitosti-byty-domy/1082533-nabidka-prodej-bytu-vlcnovska-brno
+Brno,Bezrealitky,CZ,,DISP_1_1,41,313492,7646,192683,https://www.bezrealitky.cz/nemovitosti-byty-domy/1059537-nabidka-prodej-bytu-zednikova-brno
+Brno,Bezrealitky,CZ,,DISP_2_KK,43,257897,5998,151140,https://www.bezrealitky.cz/nemovitosti-byty-domy/922373-nabidka-prodej-bytu-ricanska-brno
+Brno,Bezrealitky,CZ,,DISP_2_1,54,281746,5218,131481,https://www.bezrealitky.cz/nemovitosti-byty-domy/1063850-nabidka-prodej-bytu-kvapilova-brno
+Brno,Bezrealitky,CZ,,DISP_5_KK,122,1063492,8717,219672,https://www.bezrealitky.cz/nemovitosti-byty-domy/1077939-nabidka-prodej-bytu-nad-prehradou-brno
+Warszawa,Otodom,PL,3 pokoje | 2 ogródki 71 m² | 2 miejsca parkingowe | Wawer,THREE rooms,65.61,249766,3807,16293,https://www.otodom.pl/pl/oferta/3-pokoje-2-ogrodki-71-m-2-miejsca-parkingowe-wawer-ID4EjMp
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 41m2 + ogródek Bez Prowizji,TWO rooms,41.52,231308,5571,23844,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-41m2-ogrodek-bez-prowizji-ID4uoeV
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 59m2 + balkon Bez Prowizji,TWO rooms,59.03,259766,4401,18834,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-59m2-balkon-bez-prowizji-ID4umeX
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 48m2 + balkon Bez Prowizji,TWO rooms,48.86,194207,3975,17012,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-48m2-balkon-bez-prowizji-ID4umDe
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 108m2 + ogródek Bezpośrednio,FOUR rooms,108.28,678015,6262,26800,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-108m2-ogrodek-bezposrednio-ID4D00V
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 45m2 + ogródek,TWO rooms,45.15,181249,4014,17182,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-45m2-ogrodek-ID4A4Sl
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 38m2 + balkon Bez Prowizji,TWO rooms,38.03,135060,3551,15200,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-38m2-balkon-bez-prowizji-ID4BWi8
+Warszawa,Otodom,PL,"Idealne dla rodziny, blisko Park Szczęśliwicki, duży balkon, garaż",FIVE rooms,111.5,350467,3143,13453,https://www.otodom.pl/pl/oferta/idealne-dla-rodziny-blisko-park-szczesliwicki-duzy-balkon-garaz-ID4Dlz9
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 36m2 + 2 ogródki,TWO rooms,36.63,134782,3680,15748,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-36m2-2-ogrodki-ID4A6bV
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 40m2 + ogródek Bezpośrednio,TWO rooms,40.2,173951,4327,18520,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-40m2-ogrodek-bezposrednio-ID4uyK1
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 57m2 + 2 loggie,THREE rooms,57.24,186854,3264,13972,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-57m2-2-loggie-ID4upa7
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 36m2 + balkon,TWO rooms,36.53,157045,4299,18400,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-36m2-balkon-ID4C9Mj
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 55m2 Bez Prowizji,THREE rooms,55.4,157916,2850,12200,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-55m2-bez-prowizji-ID4A3Xg
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 50m2 + balkon,THREE rooms,50.41,187271,3715,15900,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-50m2-balkon-ID4CjO6
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 35m2 + loggia Bez Prowizji,TWO rooms,35.95,232667,6472,27700,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-35m2-loggia-bez-prowizji-ID4CjEm
+Warszawa,Otodom,PL,1-pokojowe mieszkanie 26m2 + balkon Bezpośrednio,ONE rooms,26.61,208279,7827,33500,https://www.otodom.pl/pl/oferta/1-pokojowe-mieszkanie-26m2-balkon-bezposrednio-ID4CjMx
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 40m2 + balkon Bezpośrednio,TWO rooms,40.69,147834,3633,15550,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-40m2-balkon-bezposrednio-ID4CkNc
+Warszawa,Otodom,PL,"Kamienica - 3 pokoje - 80,57m2 - Grójecka",THREE rooms,80.57,385467,4784,20477,https://www.otodom.pl/pl/oferta/kamienica-3-pokoje-80-57m2-grojecka-ID4CoNu
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 83m2 + taras Bez Pośredników,FOUR rooms,83.02,452804,5454,23344,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-83m2-taras-bez-posrednikow-ID4uooV
+Warszawa,Otodom,PL,Penthouse Sadyba strona Jeziorka taras 100m2,SIX rooms,175,852804,4873,20857,https://www.otodom.pl/pl/oferta/penthouse-sadyba-strona-jeziorka-taras-100m2-ID4DAmW
+Warszawa,Otodom,PL,"Komfortowe ,ciche ,blisko metra Wilanowska",THREE rooms,62.19,361916,5820,24908,https://www.otodom.pl/pl/oferta/komfortowe-ciche-blisko-metra-wilanowska-ID4EgBS
+Warszawa,Otodom,PL,Nietuzinkowe mieszkanie z antresolą na Żoliborzu,THREE rooms,81.4,245327,3014,12899,https://www.otodom.pl/pl/oferta/nietuzinkowe-mieszkanie-z-antresola-na-zoliborzu-ID4EhJv
+Warszawa,Otodom,PL,WYJĄTKOWA OFERTA INWESTYCYJNA NA WOLI,TWO rooms,38,233645,6149,26316,https://www.otodom.pl/pl/oferta/wyjatkowa-oferta-inwestycyjna-na-woli-ID4E1q4
+Warszawa,Otodom,PL,1-pokojowe mieszkanie 36m2 + loggia Bez Prowizji,ONE rooms,36.68,168831,4603,19700,https://www.otodom.pl/pl/oferta/1-pokojowe-mieszkanie-36m2-loggia-bez-prowizji-ID4BIU0
+Warszawa,Otodom,PL,Luksus nad Wisłą - Apartament we Flisac Powiśle,TWO rooms,63.66,607243,9539,40826,https://www.otodom.pl/pl/oferta/luksus-nad-wisla-apartament-we-flisac-powisle-ID4BWIC
+Warszawa,Otodom,PL,Artystyczny zakątek na styku Bielan i Żoliborza,THREE rooms,67.18,397115,5911,25300,https://www.otodom.pl/pl/oferta/artystyczny-zakatek-na-styku-bielan-i-zoliborza-ID4EjLY
+Warszawa,Otodom,PL,Nowoczesna Kawalerka 27 m2/ BEZPOŚREDNIO/ NOWE/ Metro Młociny,ONE rooms,27,161215,5971,25556,https://www.otodom.pl/pl/oferta/nowoczesna-kawalerka-27-m2-bezposrednio-nowe-metro-mlociny-ID4DRVR
+Warszawa,Otodom,PL,3-pokojowe mieszkanie na Pradze Południe,THREE rooms,47,175701,3738,16000,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-na-pradze-poludnie-ID4EjLW
+Warszawa,Otodom,PL,5-pokojowe mieszkanie 85m2 + balkon Bez Prowizji,FIVE rooms,85.22,319575,3750,16050,https://www.otodom.pl/pl/oferta/5-pokojowe-mieszkanie-85m2-balkon-bez-prowizji-ID4CkBr
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 52m2 + balkon,THREE rooms,52.42,172080,3283,14050,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-52m2-balkon-ID4Ckra
+Warszawa,Otodom,PL,1-pokojowe mieszkanie 30m2 + balkon Bez Prowizji,ONE rooms,30.55,137047,4486,19200,https://www.otodom.pl/pl/oferta/1-pokojowe-mieszkanie-30m2-balkon-bez-prowizji-ID4Ckvc
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 54m2 + balkon,THREE rooms,54.61,250083,4579,19600,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-54m2-balkon-ID4Ck59
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 65m2 + balkon Bezpośrednio,FOUR rooms,65.69,242500,3692,15800,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-65m2-balkon-bezposrednio-ID4CkHA
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 74m2 + ogródek Bez Prowizji,FOUR rooms,74.31,250015,3364,14400,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-74m2-ogrodek-bez-prowizji-ID4CQXS
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 55m2 + balkon Bezpośrednio,THREE rooms,55.7,285007,5117,21900,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-55m2-balkon-bezposrednio-ID4CjPx
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 65m2 + loggia,THREE rooms,65.34,255584,3912,16742,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-65m2-loggia-ID4zGT3
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 127m2 + taras Bezpośrednio,FOUR rooms,127.99,881815,6890,29488,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-127m2-taras-bezposrednio-ID4AKVy
+Warszawa,Otodom,PL,3 niezależne pokoje | Po remoncie | Metro Imielin | Ursynów,THREE rooms,59,214953,3643,15593,https://www.otodom.pl/pl/oferta/3-niezalezne-pokoje-po-remoncie-metro-imielin-ursynow-ID4EjLO
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 36m2 + balkon Bez Prowizji,TWO rooms,36.31,120468,3318,14200,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-36m2-balkon-bez-prowizji-ID4C4Fh
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 60m2 + balkon Bez Prowizji,THREE rooms,60.96,217918,3575,15300,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-60m2-balkon-bez-prowizji-ID4xBrH
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 37m2 + balkon,TWO rooms,37.02,128878,3481,14900,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-37m2-balkon-ID4A5tM
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 75m2 + 2 balkony,FOUR rooms,75.92,424299,5589,23920,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-75m2-2-balkony-ID4BURN
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 97m2 + balkon Bez Prowizji,FOUR rooms,97.18,788634,8115,34733,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-97m2-balkon-bez-prowizji-ID4wFB5
+Warszawa,Otodom,PL,3-pokojowe mieszkanie - Metro Wilanowska!,THREE rooms,80.15,433411,5408,23144,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-metro-wilanowska-ID4DwfU
+Warszawa,Otodom,PL,Apartament z ogrodem 46 m2 |METRO 6min |Garaż i komórka|*BEZ PROWIZJI*,TWO rooms,43,286192,6656,28486,https://www.otodom.pl/pl/oferta/apartament-z-ogrodem-46-m2-metro-6min-garaz-i-komorka-bez-prowizji-ID4EjLl
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 86m2 + 2 balkony,FOUR rooms,86.86,302386,3481,14900,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-86m2-2-balkony-ID4EhfZ
+Warszawa,Otodom,PL,✅ Ciche- Taras- Parter- 2 pokoje- Osiedle zamknięte,TWO rooms,51,210047,4119,17627,https://www.otodom.pl/pl/oferta/white-check-mark-ciche-taras-parter-2-pokoje-osiedle-zamkniete-ID4EjLi
+Warszawa,Otodom,PL,"Komfortowe mieszkanie 53,5 m2 w Warszawie+parking",TWO rooms,53.7,148832,2772,11862,https://www.otodom.pl/pl/oferta/komfortowe-mieszkanie-53-5-m2-w-warszawie-parking-ID4A90Z
+Warszawa,Otodom,PL,"Przestronne 2 pokoje, gotowe do wprowadzenia, basen dla mieszkańców",TWO rooms,60,210047,3501,14983,https://www.otodom.pl/pl/oferta/przestronne-2-pokoje-gotowe-do-wprowadzenia-basen-dla-mieszkancow-ID4DktK
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 41m2 + balkon,TWO rooms,41.5,252297,6079,26020,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-41m2-balkon-ID4CuA6
+Warszawa,Otodom,PL,"⚡cisza, wygoda i metro na wyciągnięcie ręki⚡",TWO rooms,49.7,149533,3009,12877,https://www.otodom.pl/pl/oferta/zapcisza-wygoda-i-metro-na-wyciagniecie-rekizap-ID4EjL4
+Warszawa,Otodom,PL,"3-pokoje| wysoki parter | Ochota, ul. Grzeszczyka 8",THREE rooms,46.5,151636,3261,13957,https://www.otodom.pl/pl/oferta/3-pokoje-wysoki-parter-ochota-ul-grzeszczyka-8-ID4EjL1
+Warszawa,Otodom,PL,Posagu 7 Panien | 4 pokoje | promocja na miejsca postojowe,FOUR rooms,59.72,207243,3470,14853,https://www.otodom.pl/pl/oferta/posagu-7-panien-4-pokoje-promocja-na-miejsca-postojowe-ID4EejA
+Warszawa,Otodom,PL,Przytulne mieszkanie 27m2 idealnie zlokalizowane z piwnicą,ONE rooms,27,125000,4630,19815,https://www.otodom.pl/pl/oferta/przytulne-mieszkanie-27m2-idealnie-zlokalizowane-z-piwnica-ID4DPmD
+Warszawa,Otodom,PL,3 POKOJE | MIESZKANIE 2023 | GOTOWE DO WPROWADZENIA|MOKOTÓW,THREE rooms,54,313084,5798,24815,https://www.otodom.pl/pl/oferta/3-pokoje-mieszkanie-2023-gotowe-do-wprowadzeniamokotow-ID4EeFP
+Warszawa,Otodom,PL,"Mieszkanie 36,2 m2, WYSOKIE SUFITY, plac HALLERA.",TWO rooms,36.2,161215,4453,19061,https://www.otodom.pl/pl/oferta/mieszkanie-36-2-m2-wysokie-sufity-plac-hallera-ID4E9uq
+Warszawa,Otodom,PL,4-pokojowe mieszkanie 59m2 Bezpośrednio,FOUR rooms,59.72,274531,4597,19675,https://www.otodom.pl/pl/oferta/4-pokojowe-mieszkanie-59m2-bezposrednio-ID4x1v9
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 58m2 + balkon Bezpośrednio,THREE rooms,58.31,232968,3995,17100,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-58m2-balkon-bezposrednio-ID4DeP8
+Warszawa,Otodom,PL,Wyjątkowy apartament przy Parku Krasińskich,TWO rooms,55.8,455607,8165,34946,https://www.otodom.pl/pl/oferta/wyjatkowy-apartament-przy-parku-krasinskich-ID4CRvm
+Warszawa,Otodom,PL,Mieszkanie w kameralnej inwestycji w Wilanowie Królewskim,THREE rooms,72.08,436185,6051,25900,https://www.otodom.pl/pl/oferta/mieszkanie-w-kameralnej-inwestycji-w-wilanowie-krolewskim-ID4EciX
+Warszawa,Otodom,PL,"Mieszkanie 82 m², 3 pokoje, wysoki standard, garaż",THREE rooms,82,771028,9403,40244,https://www.otodom.pl/pl/oferta/mieszkanie-82-m-3-pokoje-wysoki-standard-garaz-ID4EhZN
+Warszawa,Otodom,PL,Mieszkanie w kameralnej inwestycji w Wilanowie Królewskim,FIVE rooms,158.7,960357,6051,25900,https://www.otodom.pl/pl/oferta/mieszkanie-w-kameralnej-inwestycji-w-wilanowie-krolewskim-ID4EciU
+Warszawa,Otodom,PL,Mieszkanie w kameralnej inwestycji w Wilanowie Królewskim,THREE rooms,93.42,565322,6051,25900,https://www.otodom.pl/pl/oferta/mieszkanie-w-kameralnej-inwestycji-w-wilanowie-krolewskim-ID4EciW
+Warszawa,Otodom,PL,ZŁota 44 | Kompaktowy 3-pokojowy apartament,THREE rooms,92.4,1320093,14287,61147,https://www.otodom.pl/pl/oferta/zlota-44-kompaktowy-3-pokojowy-apartament-ID4rnPb
+Warszawa,Otodom,PL,Studio w sercu Warszawy z MIEJSCEM PARKINGOWYM,ONE rooms,25.55,210280,8230,35225,https://www.otodom.pl/pl/oferta/studio-w-sercu-warszawy-z-miejscem-parkingowym-ID4z5vb
+Warszawa,Otodom,PL,Stara Ochota | Filtry | Kolonia Lubeckiego | 90 m² | Balkon,THREE rooms,90,488318,5426,23222,https://www.otodom.pl/pl/oferta/stara-ochota-filtry-kolonia-lubeckiego-90-m-balkon-ID4ChKH
+Warszawa,Otodom,PL,Ostatnie Piętro | 3 pokoje | Kamienica Birnbauma,THREE rooms,109,675234,6195,26514,https://www.otodom.pl/pl/oferta/ostatnie-pietro-3-pokoje-kamienica-birnbauma-ID4DKVf
+Warszawa,Otodom,PL,Wyjątkowy apartament z tarasem na ostatnim piętrze,THREE rooms,86.2,628505,7291,31206,https://www.otodom.pl/pl/oferta/wyjatkowy-apartament-z-tarasem-na-ostatnim-pietrze-ID4EbGH
+Warszawa,Otodom,PL,Penthouse w zrewitalizowanej kamienicy,FIVE rooms,159.75,1103972,6911,29577,https://www.otodom.pl/pl/oferta/penthouse-w-zrewitalizowanej-kamienicy-ID4EbGI
+Warszawa,Otodom,PL,Jasne 2-pokoje | klimatyzacja | zamknięte osiedle | Ursus,TWO rooms,48.28,191355,3963,16964,https://www.otodom.pl/pl/oferta/jasne-2-pokoje-klimatyzacja-zamkniete-osiedle-ursus-ID4Dm58
+Warszawa,Otodom,PL,Apartament z Prywatnym Tarasem Nad Wodą | Fort Cze,FOUR rooms,168.71,2219626,13156,56310,https://www.otodom.pl/pl/oferta/apartament-z-prywatnym-tarasem-nad-woda-fort-cze-ID4Cfcz
+Warszawa,Otodom,PL,Saska Kępa | Nowe Budownictwo | 15 Min. Od Ul. Francuskiej,THREE rooms,62.64,441589,7050,30172,https://www.otodom.pl/pl/oferta/saska-kepa-nowe-budownictwo-15-min-od-ul-francuskiej-ID4DdZl
+Warszawa,Otodom,PL,ZAMIESZKAJ LUB ZAINWESTUJ NA MOKOTOWIE | 3 POKOJE,THREE rooms,67.48,230189,3411,14600,https://www.otodom.pl/pl/oferta/zamieszkaj-lub-zainwestuj-na-mokotowie-3-pokoje-ID4DsA6
+Warszawa,Otodom,PL,"Nowoczesne, klimatyzowane, balkon, garaż, kom.lok,",TWO rooms,37.75,233411,6183,26464,https://www.otodom.pl/pl/oferta/nowoczesne-klimatyzowane-balkon-garaz-kom-lok-ID4DsVW
+Warszawa,Otodom,PL,"Elegancki apartament przy Parku Szczęśliwickim | 49,2 m²",TWO rooms,50,315421,6308,27000,https://www.otodom.pl/pl/oferta/elegancki-apartament-przy-parku-szczesliwickim-49-2-m-ID4DyBQ
+Warszawa,Otodom,PL,2-pokojowe mieszkanie z balkonem na Białołęce,TWO rooms,38.63,139019,3599,15403,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-z-balkonem-na-bialolece-ID4EjKm
+Warszawa,Otodom,PL,Garderoba| Zabudowy na wymiar| Duża piwnica,THREE rooms,56,209112,3734,15982,https://www.otodom.pl/pl/oferta/garderoba-zabudowy-na-wymiar-duza-piwnica-ID4DDei
+Warszawa,Otodom,PL,Apartament na Browarach Warszawskich Industrialny Design Widok na Plac,TWO rooms,49.63,463785,9345,39996,https://www.otodom.pl/pl/oferta/apartament-na-browarach-warszawskich-industrialny-design-widok-na-plac-ID4DqFG
+Warszawa,Otodom,PL,2 pokoje z dużym balkonem | Bemowo | 9 min do stacji Lazurowa,TWO rooms,44.4,189019,4257,18221,https://www.otodom.pl/pl/oferta/2-pokoje-z-duzym-balkonem-bemowo-9-min-do-stacji-lazurowa-ID4Eikr
+Warszawa,Otodom,PL,"3 pokoje + Widna Kuchnia z oknem + Hala Garażowa, METRO WIERZBNO",THREE rooms,53.04,231463,4364,18678,https://www.otodom.pl/pl/oferta/3-pokoje-widna-kuchnia-z-oknem-hala-garazowa-metro-wierzbno-ID4EjKe
+Warszawa,Otodom,PL,Mieszkanie z jedną sypialnią przy metrze Szwedzka,TWO rooms,44.78,216346,4831,20678,https://www.otodom.pl/pl/oferta/mieszkanie-z-jedna-sypialnia-przy-metrze-szwedzka-ID4sNF0
+Warszawa,Otodom,PL,Widok na Wisłę | 14. piętro | Górnośląska | 38 m2,TWO rooms,38.24,151636,3965,16972,https://www.otodom.pl/pl/oferta/widok-na-wisle-14-pietro-gornoslaska-38-m2-ID4DEZ7
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 57m2 + ogródek,THREE rooms,57.25,191534,3346,14319,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-57m2-ogrodek-ID4zX9l
+Warszawa,Otodom,PL,4-pokoje | prywatny ogród 230 m² | kameralne osiedle,FOUR rooms,84,285047,3393,14524,https://www.otodom.pl/pl/oferta/4-pokoje-prywatny-ogrod-230-m-kameralne-osiedle-ID4DMCo
+Warszawa,Otodom,PL,Południowa ekspozycja | Loggia | Garaż podziemny,TWO rooms,40.6,233411,5749,24606,https://www.otodom.pl/pl/oferta/poludniowa-ekspozycja-loggia-garaz-podziemny-ID4DR6X
+Warszawa,Otodom,PL,Mieszkanie 3-pokojowe | ostatnie piętro i dwa balkony | Marywilska,THREE rooms,61.1,232477,3805,16285,https://www.otodom.pl/pl/oferta/mieszkanie-3-pokojowe-ostatnie-pietro-i-dwa-balkony-marywilska-ID4DWQo
+Warszawa,Otodom,PL,MIeszkanie | taras z widokiem na zieleń | Gotowe,THREE rooms,64,291822,4560,19516,https://www.otodom.pl/pl/oferta/mieszkanie-taras-z-widokiem-na-zielen-gotowe-ID4DWQO
+Warszawa,Otodom,PL,RYTM MOKOTOWA | DWUSTRONNE | GOTOWE DO ODBIORU,THREE rooms,67.49,230140,3410,14595,https://www.otodom.pl/pl/oferta/rytm-mokotowa-dwustronne-gotowe-do-odbioru-ID4DVUB
+Warszawa,Otodom,PL,Do własnej aranżacji | Parkiet | Duże możliwości,THREE rooms,56.5,184579,3267,13982,https://www.otodom.pl/pl/oferta/do-wlasnej-aranzacji-parkiet-duze-mozliwosci-ID4DWQQ
+Warszawa,Otodom,PL,Apartament | Panoramiczny widok na Warszawę | Mokotów,THREE rooms,65.17,385514,5916,25318,https://www.otodom.pl/pl/oferta/apartament-panoramiczny-widok-na-warszawe-mokotow-ID4E1NI
+Warszawa,Otodom,PL,Stary Żoliborz | Kamienica | Pełna własność | Prestiżowy adres,TWO rooms,34,196028,5766,24676,https://www.otodom.pl/pl/oferta/stary-zoliborz-kamienica-pelna-wlasnosc-prestizowy-adres-ID4E1AI
+Warszawa,Otodom,PL,Oddzielna kuchnia | spokojna i cicha okolica | Szeligi,THREE rooms,82.07,373832,4555,19496,https://www.otodom.pl/pl/oferta/oddzielna-kuchnia-spokojna-i-cicha-okolica-szeligi-ID4E7up
+Warszawa,Otodom,PL,SGGW | Metro Stokłosy | KW | Balkon | Oddzielna kuchnia,TWO rooms,42.1,151869,3607,15439,https://www.otodom.pl/pl/oferta/sggw-metro-stoklosy-kw-balkon-oddzielna-kuchnia-ID4E5VE
+Warszawa,Otodom,PL,Rondo Wiatraczna| Klimatyzacja| Oddzielna kuchnia,THREE rooms,62.5,198364,3174,13584,https://www.otodom.pl/pl/oferta/rondo-wiatraczna-klimatyzacja-oddzielna-kuchnia-ID4Ebgg
+Warszawa,Otodom,PL,WYKOŃCZONE | NOWE | 4 PIĘTRO | PRZY FORCIE,THREE rooms,49,217523,4439,19000,https://www.otodom.pl/pl/oferta/wykonczone-nowe-4-pietro-przy-forcie-ID4Ecpe
+Warszawa,Otodom,PL,"Apartament 145 m² w Rezydencji Emilii Plater | Śródmieście, Warszawa",FOUR rooms,144.76,2242991,15495,66317,https://www.otodom.pl/pl/oferta/apartament-145-m-w-rezydencji-emilii-plater-srodmiescie-warszawa-ID4Edic
+Warszawa,Otodom,PL,Towarowa Towers| 15. piętro| Loggia| Garaż,TWO rooms,37,345794,9346,40000,https://www.otodom.pl/pl/oferta/towarowa-towers-15-pietro-loggia-garaz-ID4EgI5
+Warszawa,Otodom,PL,"3 pokoje | 70,7 m² | Balkon na niemal całą długość mieszkania",THREE rooms,70.7,302570,4280,18317,https://www.otodom.pl/pl/oferta/3-pokoje-70-7-m-balkon-na-niemal-cala-dlugosc-mieszkania-ID4EepL
+Warszawa,Otodom,PL,Idealna przestrzeń do życia | 6 piętro | CityFlow,THREE rooms,51,256776,5035,21549,https://www.otodom.pl/pl/oferta/idealna-przestrzen-do-zycia-6-pietro-cityflow-ID4EgxA
+Warszawa,Otodom,PL,3-pokojowe mieszkanie z balkonem na Pradze-Południe,THREE rooms,56.6,211449,3736,15989,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-z-balkonem-na-pradze-poludnie-ID4Cqn2
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 75m2 + loggia Bez Prowizji,THREE rooms,75.91,517181,6813,29160,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-75m2-loggia-bez-prowizji-ID4BrIl
+Warszawa,Otodom,PL,"Apartamentowiec Flare w samym centrum | A1 42| 38,67 m2",ONE rooms,38.67,334297,8645,37000,https://www.otodom.pl/pl/oferta/apartamentowiec-flare-w-samym-centrum-a1-42-38-67-m2-ID4EbNE
+Warszawa,Otodom,PL,"Nowe GOTOWE od dewelopera, z opcją wykończenia - OBEJRZYJ!",THREE rooms,56.52,162150,2869,12279,https://www.otodom.pl/pl/oferta/nowe-gotowe-od-dewelopera-z-opcja-wykonczenia-obejrzyj-ID4CXVd
+Warszawa,Otodom,PL,"2 POKOJE Z OGRÓDKIEM - NOWE OSIEDLE, WYSOKI STANDARD, CICHE, WOLA 32m2",TWO rooms,32,172897,5403,23125,https://www.otodom.pl/pl/oferta/2-pokoje-z-ogrodkiem-nowe-osiedle-wysoki-standard-ciche-wola-32m2-ID4E63m
+Warszawa,Otodom,PL,"GOTOWE od dewelopera, z opcją wykończenia - OBEJRZYJ!",TWO rooms,35,107477,3071,13143,https://www.otodom.pl/pl/oferta/gotowe-od-dewelopera-z-opcja-wykonczenia-obejrzyj-ID4E2ck
+Warszawa,Otodom,PL,1-pokojowe mieszkanie 29m2 Bez Pośredników,ONE rooms,29.23,144784,4953,21200,https://www.otodom.pl/pl/oferta/1-pokojowe-mieszkanie-29m2-bez-posrednikow-ID4uSki
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 101m2 + 2 tarasy,THREE rooms,101.88,763309,7492,32067,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-101m2-2-tarasy-ID4uoaO
+Warszawa,Otodom,PL,Powiśle-inwestycja doskonała 108m2 w kamienicy z 1929 r. widok na park,FOUR rooms,108,595794,5517,23611,https://www.otodom.pl/pl/oferta/powisle-inwestycja-doskonala-108m2-w-kamienicy-z-1929-r-widok-na-park-ID4EjIR
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 42m2 Bezpośrednio,TWO rooms,42.54,246847,5803,24836,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-42m2-bezposrednio-ID4vrR6
+Warszawa,Otodom,PL,"4 pokoje blisko Skm, parking, balkon, duża piwnica",FOUR rooms,72.2,210047,2909,12452,https://www.otodom.pl/pl/oferta/4-pokoje-blisko-skm-parking-balkon-duza-piwnica-ID4DFzN
+Warszawa,Otodom,PL,3 pokoje mieszkanie z garażem podziemnym w cenie,THREE rooms,68.87,251168,3647,15609,https://www.otodom.pl/pl/oferta/3-pokoje-mieszkanie-z-garazem-podziemnym-w-cenie-ID4DTFe
+Warszawa,Otodom,PL,Mieszkanie w kamienicy w sercu Warszawy!,THREE rooms,95,698598,7354,31474,https://www.otodom.pl/pl/oferta/mieszkanie-w-kamienicy-w-sercu-warszawy-ID4EjIZ
+Warszawa,Otodom,PL,"CITYZEN MOKOTÓW | ELEGANCKI APARTAMENT 109,3 m² | 4 POKOJE | 2 BALKONY",FIVE rooms,109.3,560748,5130,21958,https://www.otodom.pl/pl/oferta/cityzen-mokotow-elegancki-apartament-109-3-m-4-pokoje-2-balkony-ID4EjJ0
+Warszawa,Otodom,PL,Osiedle Wilno | Nowe designerskie | Widok,TWO rooms,54.12,257009,4749,20325,https://www.otodom.pl/pl/oferta/osiedle-wilno-nowe-designerskie-widok-ID4AanX
+Warszawa,Otodom,PL,"3-pokojowe mieszkanie z balkonem, bezpośrednio– Ursus Niedźwiadek",THREE rooms,67.1,198598,2960,12668,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-z-balkonem-bezposrednio-ursus-niedzwiadek-ID4Dnh8
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 40m2 + loggia,TWO rooms,40.5,326460,8061,34500,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-40m2-loggia-ID4uoqZ
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 52m2 + balkon Bezpośrednio,TWO rooms,52.21,289107,5537,23700,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-52m2-balkon-bezposrednio-ID4E0f5
+Warszawa,Otodom,PL,Perełka w apartamentowcu na Starym Żoliborzu,ONE rooms,30.7,209813,6834,29251,https://www.otodom.pl/pl/oferta/perelka-w-apartamentowcu-na-starym-zoliborzu-ID4EjIB
+Warszawa,Otodom,PL,49 m² | Balkon z widokiem | Śródmieście,TWO rooms,49,348131,7105,30408,https://www.otodom.pl/pl/oferta/49-m-balkon-z-widokiem-srodmiescie-ID4D2qc
+Warszawa,Otodom,PL,Apartament 4 pokoje | Ursynów | 1.8 mln | Balkon na Tor Służewiec,FOUR rooms,81.61,420561,5153,22056,https://www.otodom.pl/pl/oferta/apartament-4-pokoje-ursynow-1-8-mln-balkon-na-tor-sluzewiec-ID4DMyY
+Warszawa,Otodom,PL,"Przestronne mieszkanie dla rodziny na zielonym, kameralnym osiedlu",FOUR rooms,81,312056,3853,16489,https://www.otodom.pl/pl/oferta/przestronne-mieszkanie-dla-rodziny-na-zielonym-kameralnym-osiedlu-ID4EjIe
+Warszawa,Otodom,PL,76m² przy lesie (Białołęka),THREE rooms,76,218224,2871,12289,https://www.otodom.pl/pl/oferta/76m-przy-lesie-bialoleka-ID4DEBT
+Warszawa,Otodom,PL,Nowe 2-pokojowe  mieszkanie w świetnej lokalizacji,TWO rooms,33,147150,4459,19085,https://www.otodom.pl/pl/oferta/nowe-2-pokojowe-mieszkanie-w-swietnej-lokalizacji-ID4BYhI
+Warszawa,Otodom,PL,3 pokoje | 50 m² | Umeblowane | Po remoncie | Gotowe do zamieszkania,THREE rooms,49.9,202103,4050,17335,https://www.otodom.pl/pl/oferta/3-pokoje-50-m-umeblowane-po-remoncie-gotowe-do-zamieszkania-ID4E43v
+Warszawa,Otodom,PL,14 piętro - Duża sypialnia - Garderoba,TWO rooms,48.01,198364,4132,17684,https://www.otodom.pl/pl/oferta/14-pietro-duza-sypialnia-garderoba-ID4E8vT
+Warszawa,Otodom,PL,Miła Kawalerka blisko Lasu Bielańskiego,ONE rooms,25,110981,4439,19000,https://www.otodom.pl/pl/oferta/mila-kawalerka-blisko-lasu-bielanskiego-ID4EjHV
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 69m2 + taras Bez Prowizji,TWO rooms,69.05,251418,3641,15584,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-69m2-taras-bez-prowizji-ID4zHK1
+Warszawa,Otodom,PL,Towarowa Towers | Quiet Luxury | 3-pok. apartament w wieżowcu | Metro,THREE rooms,82,651869,7950,34024,https://www.otodom.pl/pl/oferta/towarowa-towers-quiet-luxury-3-pok-apartament-w-wiezowcu-metro-ID4EjHR
+Warszawa,Otodom,PL,Wyremontowane mieszkanie w kamienicy z windą - 3.5m wysokości,THREE rooms,72,390187,5419,23194,https://www.otodom.pl/pl/oferta/wyremontowane-mieszkanie-w-kamienicy-z-winda-3-5m-wysokosci-ID4DZkl
+Warszawa,Otodom,PL,Czteropokojowe mieszkanie na Starych Bielanach,FOUR rooms,64.8,182243,2812,12037,https://www.otodom.pl/pl/oferta/czteropokojowe-mieszkanie-na-starych-bielanach-ID4EjHK
+Warszawa,Otodom,PL,Ciche mieszkanie 60 m2 z oddzielną kuchnią i dużym balkonem,THREE rooms,60,186682,3111,13317,https://www.otodom.pl/pl/oferta/ciche-mieszkanie-60-m2-z-oddzielna-kuchnia-i-duzym-balkonem-ID4EjH8
+Warszawa,Otodom,PL,Metro Politechnika | Plac Zbawiciela | wysoki standard,TWO rooms,36.89,202103,5479,23448,https://www.otodom.pl/pl/oferta/metro-politechnika-plac-zbawiciela-wysoki-standard-ID4E465
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 58m2 + loggia Bezpośrednio,THREE rooms,58.01,295282,5090,21786,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-58m2-loggia-bezposrednio-ID4umX4
+Warszawa,Otodom,PL,Śródmieście Południowe| kamienica lata 50-te| na start lub inwestycja,ONE rooms,32.95,177336,5382,23035,https://www.otodom.pl/pl/oferta/srodmiescie-poludniowe-kamienica-lata-50-te-na-start-lub-inwestycja-ID4EjHr
+Warszawa,Otodom,PL,Mieszkania gotowe do odbioru | Warszawa Wawer | Osiedle Poematu,THREE rooms,65.69,189393,2883,12340,https://www.otodom.pl/pl/oferta/mieszkania-gotowe-do-odbioru-warszawa-wawer-osiedle-poematu-ID4EhuA
+Warszawa,Otodom,PL,"Przestronne 3-pokojowe mieszkanie 80,4 m² | Białołęka | Balkon | Garaż",THREE rooms,80.4,233411,2903,12425,https://www.otodom.pl/pl/oferta/przestronne-3-pokojowe-mieszkanie-80-4-m-bialoleka-balkon-garaz-ID4DOlh
+Warszawa,Otodom,PL,"Słoneczne, dwustronne mieszkanie na Bielanach",THREE rooms,48,172430,3592,15375,https://www.otodom.pl/pl/oferta/sloneczne-dwustronne-mieszkanie-na-bielanach-ID4EjHm
+Warszawa,Otodom,PL,"Dwupoziomowe 121 m², 4 pokoje, przy Forcie Bema",FOUR rooms,121.49,408879,3366,14404,https://www.otodom.pl/pl/oferta/dwupoziomowe-121-m-4-pokoje-przy-forcie-bema-ID4Eau5
+Warszawa,Otodom,PL,2 pokoje | Nowe wykończenie | Balkon | Bez prowizji,TWO rooms,41,179673,4382,18756,https://www.otodom.pl/pl/oferta/2-pokoje-nowe-wykonczenie-balkon-bez-prowizji-ID4EjHi
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 38m2 + loggia,TWO rooms,38.61,250785,6495,27800,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-38m2-loggia-ID4CjEi
+Warszawa,Otodom,PL,Niezwykle jasne mieszkanie z miejscem parkingowym w garażu podziemnym,TWO rooms,43.85,178738,4076,17446,https://www.otodom.pl/pl/oferta/niezwykle-jasne-mieszkanie-z-miejscem-parkingowym-w-garazu-podziemnym-ID4DkNJ
+Warszawa,Otodom,PL,Mieszkanie w sercu zielonego Muranowa.,TWO rooms,53,226636,4276,18302,https://www.otodom.pl/pl/oferta/mieszkanie-w-sercu-zielonego-muranowa-ID4DUoP
+Warszawa,Otodom,PL,"Kawalerka 30,5 m² z balkonem i piwnicą – ul. Rembielińska",ONE rooms,31,102570,3309,14161,https://www.otodom.pl/pl/oferta/kawalerka-30-5-m-z-balkonem-i-piwnica-ul-rembielinska-ID4EjGk
+Warszawa,Otodom,PL,"Duże 3 pok, 67m2, Osobna kuchnia, Gotowe do wprowadzenia, Nowe osiedle",THREE rooms,67.4,293224,4351,18620,https://www.otodom.pl/pl/oferta/duze-3-pok-67m2-osobna-kuchnia-gotowe-do-wprowadzenia-nowe-osiedle-ID4Ear1
+Warszawa,Otodom,PL,GOTOWE Z POZWOLENIEM NA UŻYTKOWANIE. ZAPRASZAM NA PREZENTACJĘ,FOUR rooms,52.35,147196,2812,12034,https://www.otodom.pl/pl/oferta/gotowe-z-pozwoleniem-na-uzytkowanie-zapraszam-na-prezentacje-ID4CmTi
+Warszawa,Otodom,PL,"Wyremontowane, park, blisko Wisły.",TWO rooms,40,209813,5245,22450,https://www.otodom.pl/pl/oferta/wyremontowane-park-blisko-wisly-ID4E1PF
+Warszawa,Otodom,PL,"Ścisłe Centrum, rozkładowe, do remontu.",THREE rooms,49.5,166355,3361,14384,https://www.otodom.pl/pl/oferta/scisle-centrum-rozkladowe-do-remontu-ID4D8bz
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 54m2 + loggia,THREE rooms,54.48,336497,6177,26436,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-54m2-loggia-ID4uodl
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 58m2 + balkon Bez Prowizji,TWO rooms,58.34,209720,3595,15386,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-58m2-balkon-bez-prowizji-ID4umfZ
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 67m2 + taras Bezpośrednio,THREE rooms,67.5,320382,4746,20315,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-67m2-taras-bezposrednio-ID4unFS
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 46m2 + balkon Bez Prowizji,TWO rooms,46.53,211994,4556,19500,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-46m2-balkon-bez-prowizji-ID4Ac6C
+Warszawa,Otodom,PL,Lokal D.6 | Wiązana Residence – domowy komfort w nowoczesnym wydaniu,FIVE rooms,124.77,303738,2434,10419,https://www.otodom.pl/pl/oferta/lokal-d-6-wiazana-residence-domowy-komfort-w-nowoczesnym-wydaniu-ID4AsXU
+Warszawa,Otodom,PL,"37,5 m2 | 2 pokoje | balkon | przy metrze Bródno",TWO rooms,37.5,152991,4080,17461,https://www.otodom.pl/pl/oferta/37-5-m2-2-pokoje-balkon-przy-metrze-brodno-ID4EjFX
+Warszawa,Otodom,PL,"3 Pokoje | 83,69 m² | Duży Taras | 2 Miejsca | KW",THREE rooms,83.69,408879,4886,20910,https://www.otodom.pl/pl/oferta/3-pokoje-83-69-m-duzy-taras-2-miejsca-kw-ID4DoQ6
+Warszawa,Otodom,PL,Osiedle Mozaika| Rozkładowe 3-Pokoje|ciche| Balkon,THREE rooms,82.39,352804,4282,18327,https://www.otodom.pl/pl/oferta/osiedle-mozaika-rozkladowe-3-pokojeciche-balkon-ID4Eeq0
+Warszawa,Otodom,PL,Po remoncie generalnym| Polin| Metro|  do umeblowania,ONE rooms,25,123598,4944,21160,https://www.otodom.pl/pl/oferta/po-remoncie-generalnym-polin-metro-do-umeblowania-ID4Dpul
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 55m2 + balkon Bez Prowizji,THREE rooms,55.1,189889,3446,14750,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-55m2-balkon-bez-prowizji-ID4BWii
+Warszawa,Otodom,PL,6-pokojowe mieszkanie 138m2 + taras Bez Prowizji,SIX rooms,138.8,856150,6168,26400,https://www.otodom.pl/pl/oferta/6-pokojowe-mieszkanie-138m2-taras-bez-prowizji-ID4D016
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 54m2 + 2 balkony,THREE rooms,54.73,223922,4091,17511,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-54m2-2-balkony-ID4A2aG
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 65m2 + ogródek,THREE rooms,65.94,285358,4328,18522,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-65m2-ogrodek-ID4xxJD
+Warszawa,Otodom,PL,49 m2 l 2 pokoje | balkon | parking | komórka | do zamieszkania,TWO rooms,49,175000,3571,15286,https://www.otodom.pl/pl/oferta/49-m2-l-2-pokoje-balkon-parking-komorka-do-zamieszkania-ID4EjFA
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 57m2 + 2 loggie Bez Prowizji,THREE rooms,57.23,185485,3241,13872,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-57m2-2-loggie-bez-prowizji-ID4upbl
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 40m2 + balkon Bez Prowizji,TWO rooms,40.91,167272,4089,17500,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-40m2-balkon-bez-prowizji-ID4C9NS
+Warszawa,Otodom,PL,Najwyższe rabaty na koniec roku - 2 pokoje + Metro Wierzbno,TWO rooms,39.02,175178,4489,19215,https://www.otodom.pl/pl/oferta/najwyzsze-rabaty-na-koniec-roku-2-pokoje-metro-wierzbno-ID4EjFr
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 53m2 + balkon Bezpośrednio,THREE rooms,53.27,200385,3762,16100,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-53m2-balkon-bezposrednio-ID4CjOO
+Warszawa,Otodom,PL,1-pokojowe mieszkanie 45m2 + loggia Bezpośrednio,ONE rooms,45.35,344363,7593,32500,https://www.otodom.pl/pl/oferta/1-pokojowe-mieszkanie-45m2-loggia-bezposrednio-ID4CjMk
+Warszawa,Otodom,PL,2-pokojowe mieszkanie 37m2 + balkon,TWO rooms,37.53,136353,3633,15550,https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-37m2-balkon-ID4CkOh
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 56m2 + balkon Bezpośrednio,THREE rooms,56.4,218748,3879,16600,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-56m2-balkon-bezposrednio-ID4Cky2
+Warszawa,Otodom,PL,3-pokojowe mieszkanie 53m2 + balkon Bez Prowizji,THREE rooms,53.24,180991,3400,14550,https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-53m2-balkon-bez-prowizji-ID4Ckqk
+Warszawa,Otodom,PL,5-pokojowe mieszkanie 99m2 + loggia Bezpośrednio,FIVE rooms,99.25,438277,4416,18900,https://www.otodom.pl/pl/oferta/5-pokojowe-mieszkanie-99m2-loggia-bezposrednio-ID4Ck7F
+Warszawa,Otodom,PL,Nowe 2 pokoje + 15min do CENTRUM + Umów DNI OTWARTE +GARAŻ/BOX,TWO rooms,38.7,135542,3502,14990,https://www.otodom.pl/pl/oferta/nowe-2-pokoje-15min-do-centrum-umow-dni-otwarte-garaz-box-ID4EjFe
+Warszawa,Otodom,PL,"79,5m 3-pokoje 2 miejsca postojowe + schowek 2005",THREE rooms,79.45,343458,4323,18502,https://www.otodom.pl/pl/oferta/79-5m-3-pokoje-2-miejsca-postojowe-schowek-2005-ID4DtvV
+Warszawa,Otodom,PL,Nowe Najtańsze 3 pokoje pod INWESTYCJE+ GARAŻ/KOMÓRKA+Umów DNI OTWARTE,THREE rooms,48.29,169159,3503,14993,https://www.otodom.pl/pl/oferta/nowe-najtansze-3-pokoje-pod-inwestycje-garaz-komorka-umow-dni-otwarte-ID4EjEU
