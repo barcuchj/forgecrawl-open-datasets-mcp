@@ -1,0 +1,9 @@
+{
+  "status": "operational",
+  "probesTotal": 14,
+  "probesPassed": 14,
+  "probesWarned": 0,
+  "probesFailed": 0,
+  "durationSec": 35.04,
+  "checkedAt": "2026-12-08T14:36:44Z"
+}
