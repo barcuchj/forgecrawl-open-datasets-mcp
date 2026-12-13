@@ -1,15 +1,289 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><meta name="description" content="Interactive examples for 35 ForgeCrawl Actors. Explore sample results locally without an account or paid runs."><title>Explore 35 data workflows | ForgeCrawl Labs</title><link rel="canonical" href="https://barcuchj.github.io/forgecrawl-open-datasets-mcp/workflows/">
-<style>
-:root{color-scheme:light;--bg:#f4f3ed;--paper:#fffefa;--ink:#172a27;--muted:#465a54;--line:#cbd2c8;--accent:#155b49;--soft:#e1eee6;--code:#142b25;--code-ink:#e0f3e7;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:3px}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #3475a5;outline-offset:3px}[hidden]{display:none!important}.wrap{width:min(1170px,calc(100% - 36px));margin:auto}.top{border-bottom:1px solid var(--line);background:var(--paper)}.bar{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:770;letter-spacing:-.02em;color:var(--ink);text-decoration:none}.brand span{display:inline-grid;place-items:center;background:var(--accent);color:white;width:30px;height:30px;border-radius:8px;margin-right:8px;font:700 14px var(--mono)}.bar a:last-child{font-size:.87rem}.intro{padding:42px 0 29px;display:flex;justify-content:space-between;align-items:end;gap:24px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,6vw,4.35rem);line-height:1.04;letter-spacing:-.075em}h2{font-size:clamp(1.35rem,3vw,2rem);line-height:1.22;letter-spacing:-.04em}.intro p{margin-top:11px;color:var(--muted);max-width:48ch}.numbers{text-align:right;white-space:nowrap;font:.82rem var(--mono);color:var(--muted);padding-bottom:4px}.work{display:grid;grid-template-columns:264px minmax(0,1fr);gap:18px;align-items:start}.aside,.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;min-width:0}.aside{padding:15px}.panel{padding:clamp(15px,3vw,24px)}label,.caption{font-size:.78rem;color:var(--muted);font-weight:730}input,select{border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:8px;min-height:42px;max-width:100%}.aside input,.aside select{display:block;width:100%;margin:4px 0 10px}.list{overflow:auto;max-height:490px;padding:4px 2px 6px;display:grid;gap:2px}.list button,.cases button{border:1px solid transparent;text-align:left;background:none;color:var(--ink);border-radius:7px;padding:8px;min-height:42px}.list button[aria-pressed=true],.cases button[aria-pressed=true]{background:var(--soft);border-color:#9cbdad;font-weight:700;color:#174e3d}.list button:hover,.cases button:hover{border-color:var(--line)}.category{font:.78rem var(--mono);color:var(--muted);margin:0 0 7px}.panelhead{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:16px}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 11px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:670}.btn:hover{border-color:var(--accent)}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:6px 0 15px}.cases button{border-color:var(--line);line-height:1.24;font-size:.88rem}.note{font-size:.88rem;color:var(--muted);border-left:3px solid #aebfb4;padding:1px 0 1px 10px;margin-bottom:14px}.outHead{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:8px}.outHead label{display:flex;align-items:center;gap:7px}.outHead label select{font-size:.84rem;padding:4px 8px}.output{background:var(--code);color:var(--code-ink);padding:12px;border-radius:10px;min-height:150px;overflow:auto}.output pre{margin:0;font:14px/1.57 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}.output table{width:100%;border-collapse:collapse;font:13px/1.5 var(--mono)}.output th,.output td{padding:6px 8px;border-bottom:1px solid #416056;text-align:left;overflow-wrap:anywhere;vertical-align:top}.output th{width:42%;color:#badcc8}.status{min-height:26px;margin-top:7px;font-size:.82rem;color:var(--muted)}.extras{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;margin-top:8px}.extraControls{padding-bottom:12px;display:flex;align-items:center;gap:8px}.extraControls input,.extraControls select{width:auto}.extraControls input{width:110px}.warning{margin-top:12px;font-size:.84rem;color:var(--muted)}footer{font-size:.81rem;color:var(--muted);margin:18px 0 25px;border-top:1px solid var(--line);padding-top:12px}@media(max-width:750px){.work{grid-template-columns:minmax(0,1fr);gap:12px}.list{display:flex;max-height:none;overflow:auto;white-space:nowrap}.list button{border-color:var(--line)}.aside{padding:11px}.intro{padding:25px 0 18px;display:block}.numbers{text-align:left;margin-top:10px}.panelhead{flex-wrap:wrap}.cases{grid-template-columns:1fr}.cases button{min-height:40px}.wrap{width:calc(100% - 24px)}}@media(prefers-reduced-motion:no-preference){.btn,.list button{transition:background .12s,border-color .12s}}
-.showcase{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 19px}.showcase a{display:block;border:1px solid var(--line);background:var(--paper);padding:12px;border-radius:10px;text-decoration:none}.showcase a:hover{border-color:var(--accent)}.showcase small{display:block;margin-top:6px;color:var(--muted)}@media(max-width:750px){.showcase{grid-template-columns:repeat(2,minmax(0,1fr))}}</style></head><body>
-<header class="top"><div class="wrap bar"><a class="brand" href="./"><span aria-hidden="true">F</span>ForgeCrawl Labs</a><a href="https://barcuchj.github.io/forgecrawl-open-datasets-mcp/">Open Data Observatory ↗</a></div></header>
-<main class="wrap"><section class="intro"><div><h1>From source to decision.</h1><p>See how ForgeCrawl turns listings, catalogues, reviews, job boards and web pages into data you can act on.</p></div><p class="numbers" id="totals">35 Actor guides · 105 examples</p></section><nav class="showcase" aria-label="Featured workflows"><a href="cases/willhaben-at-scraper/index.html"><strong>Vienna rental benchmark</strong><small>Willhaben · DE / EN</small></a><a href="cases/sreality-cz-scraper/index.html"><strong>Český nájemní atlas</strong><small>Sreality · CS / EN</small></a><a href="cases/shopify-products-fast-scraper/index.html"><strong>Audit discounts and stock</strong><small>Shopify · EN</small></a><a href="cases/appstore-reviews-apps-scraper/index.html"><strong>Spot a release warning</strong><small>App Store · EN</small></a></nav>
-<div class="work"><aside class="aside" aria-label="Browse Actors"><label for="search">Find an Actor or use case</label><input id="search" type="search" placeholder="Try Vienna or Markdown"><label for="group">Category</label><select id="group"><option value="">All categories</option></select><div class="caption" id="count" aria-live="polite"></div><div class="list" id="list"></div></aside>
-<section class="panel" aria-labelledby="actorName"><div class="panelhead"><div><div class="category" id="category"></div><h2 id="actorName"></h2></div><a class="btn primary" id="actorLink" href="https://apify.com/forgecrawl">Open in Apify ↗</a></div><div class="caption">Choose a use case</div><div class="cases" role="group" aria-label="Use cases" id="cases"></div><p class="note" id="mode"></p><div id="interactive"></div>
-<div class="outHead"><label for="format">Sample output <select id="format"><option value="table">Table</option><option value="json">JSON</option><option value="csv">CSV</option></select></label><div class="actions"><a id="openGuide" class="btn" href="cases/willhaben-at-scraper/index.html">Read use case →</a><button type="button" class="btn" id="save">Download JSON</button><button type="button" class="btn" id="copyLink">Copy example link</button></div></div><div class="output" id="output" aria-live="polite"></div><div class="status" id="status" role="status"></div><div class="extras" id="extras"></div></section></div>
-<footer>Interactive playback uses sample data. This page does not run Actors, send requests to source sites, or bill your account. Fields illustrate workflows, not the exact Actor response schemas.</footer></main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#080f1c">
+<meta name="description" content="Compare rent budgets, audit Shopify discounts and spot App Store review shifts. Explore 35 ForgeCrawl Actors and 105 interactive examples without running a job.">
+<title>Explore 35 data workflows | ForgeCrawl Labs</title><link rel="canonical" href="https://barcuchj.github.io/forgecrawl-open-datasets-mcp/workflows/">
+<style>:root {
+  color-scheme:dark; --base:#080f1c;--panel:#0d192a;--edge:#283b53;--subtle:#112238;--ink:#f2f7ff;
+  --muted:#a9bbd4;--dim:#89a3c2;--sky:#79d3ff;--sky2:#a9e3ff;--violet:#aaa5fc;--dark:#071523;
+  --mono:ui-monospace,SFMono-Regular,Consolas,monospace;--rule:1px solid var(--edge);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:#6490b6}
+button,a,input,select{-webkit-tap-highlight-color:transparent}
+a:hover{color:var(--sky2)}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,.list:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.13;text-wrap:pretty}h2,h3{font-weight:725;letter-spacing:-.043em}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}h3{font-size:clamp(1.32rem,1.9vw,1.55rem)}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip:focus{clip-path:none;overflow:visible;width:auto;height:auto;top:15px;left:15px;padding:10px;background:var(--panel);z-index:5}
+.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}
+.icon{width:1.18em;height:1.18em;flex:none;display:inline-block;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em}
+.mast{border-bottom:var(--rule)}
+.nav,.navaside,.brand,.heroActions,.btn,.read,.storyLinks,.filters,.panelhead,.actions,.outHead,.extras,.extraControls,.catalogHead,.figureHead,.budget,.cities .name,.folio,.foot{display:flex;align-items:center}
+.nav{justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;letter-spacing:-.047em;font-size:1.38rem;gap:.22em;line-height:1;font-weight:420}
+.brand strong{font-weight:760}.brand span{color:var(--sky)}
+.navaside{gap:clamp(20px,3vw,39px);font-size:.92rem;font-weight:580}
+.navaside a{text-decoration:none}.navaside .icon{width:14px;height:14px;vertical-align:-2px;margin-left:4px}
+.hero{display:grid;grid-template-columns:45% minmax(0,1fr);align-items:center;padding:clamp(32px,3.45vw,55px) 0}
+.lead{padding-right:clamp(22px,3vw,54px);min-width:0}
+h1{font-size:clamp(2.84rem,5.08vw,4.2rem);font-weight:765;line-height:1.038;letter-spacing:-.074em}
+h1 em{font-style:normal;color:var(--sky)}
+.lead p{margin:22px 0 29px;color:#c4d2e6;font-size:clamp(1rem,1.31vw,1.13rem);max-width:44ch;letter-spacing:-.011em;line-height:1.57;text-wrap:pretty}
+.heroActions,.actions,.storyLinks,.extras{flex-wrap:wrap}
+.heroActions{gap:14px clamp(16px,2.25vw,30px)}
+.btn,.read{display:inline-flex;justify-content:center;text-decoration:none;gap:8px;font-size:.88rem;font-weight:640;line-height:1.28;min-height:44px}
+.btn{padding:9px 13px;border:var(--rule);border-radius:8px;background:var(--panel);text-align:center}
+.btn:hover,.cases button:hover,.list button:hover{border-color:var(--sky);color:var(--sky2)}
+.btn.primary{background:var(--sky);border-color:var(--sky);color:var(--dark);padding:13px 19px;font-size:.95rem;letter-spacing:-.018em;font-weight:740;min-height:50px;gap:13px}
+.btn.primary:hover{background:#a7e5ff}
+.read{color:var(--ink);font-size:.95rem;letter-spacing:-.015em}
+.read .icon,.storyLink .icon{color:var(--sky)}
+.figure{border-left:var(--rule);padding-left:clamp(24px,3.4vw,47px);min-width:0}
+.figureHead{justify-content:space-between;gap:14px}
+.kicker,.stamp,.category,.eyebrow{font:650 .73rem/1.45 var(--mono);letter-spacing:.125em;text-transform:uppercase}
+.kicker,.eyebrow{color:var(--sky2)}.stamp{color:var(--muted);letter-spacing:.04em;font-weight:470}
+.drawing{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:stretch;gap:8px;margin:6px 0 13px}
+.art{display:block;width:100%;height:auto;align-self:center;overflow:visible}
+.cities{display:grid;grid-template-rows:repeat(2,1fr);align-items:center}
+.city{min-width:0;padding:8px 0}
+.cities .name{font-size:1.13rem;line-height:1.3;font-weight:640;letter-spacing:-.025em;gap:12px}
+.plane{color:var(--sky)}.plane.vi{color:var(--violet)}
+.share{font-size:clamp(2rem,4vw,3.4rem);line-height:1.08;letter-spacing:-.063em;font-weight:680;display:block;font-variant-numeric:tabular-nums;margin:4px 0;color:var(--sky)}
+.city.vi .share{color:#bbb8ff}
+.numbers{font-size:.87rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.budget{gap:10px 20px;justify-content:space-between;flex-wrap:wrap;padding-top:13px;border-top:var(--rule)}
+.budgetLabel{font-size:.86rem;font-weight:670}
+.switch{display:inline-flex;align-items:stretch;border:1px solid #354c68;border-radius:8px;overflow:hidden}
+.switch button{border:0;border-left:1px solid var(--edge);background:none;padding:7px 12px;min-height:39px;font-size:.84rem;font-weight:570;letter-spacing:-.018em;font-variant-numeric:tabular-nums;color:#c4d7ed}
+.switch button:first-child{border:0}.switch button:hover{background:#153149}
+.switch button[aria-pressed=true]{background:#193953;color:#abebff;box-shadow:inset 0 -2px 0 var(--sky);font-weight:730}
+.switch button:focus-visible{outline-offset:-3px}
+.legend{color:var(--muted);font-size:.83rem;margin-top:10px;line-height:1.45;text-wrap:pretty}
+.edition{display:grid;grid-template-columns:.51fr repeat(3,minmax(0,1fr));border-block:1px solid #3b5069;padding:24px 0 27px;align-items:stretch}
+.folio{align-items:flex-start;flex-direction:column;gap:8px;padding:3px 14px 0 0}
+.folio .eyebrow{font-size:.75rem;color:#dbe8f9;letter-spacing:.12em}
+.folio .stamp{font-size:.72rem}
+.story{min-width:0;border-left:var(--rule);padding:1px clamp(16px,2.15vw,32px) 3px;display:flex;flex-direction:column;align-items:start}
+.story:last-child{padding-right:0}
+.storyIndex{font:600 .8rem/1.5 var(--mono);color:#89a3c2;letter-spacing:.04em}
+.story h3{margin:5px 0 9px;line-height:1.22}.storyLink{text-decoration:none;display:inline-flex;align-items:center;gap:12px}
+.storyLink .icon{width:17px;height:17px}
+.story p{font-size:.92rem;color:#c1d0e4;line-height:1.51;margin-bottom:12px;max-width:36ch;letter-spacing:-.006em;text-wrap:pretty}
+.storyLinks{gap:4px 16px;margin-top:auto;font-size:.78rem;color:var(--sky2);font-weight:580}
+.storyLinks a{text-decoration:none;display:inline-block;padding-block:4px}
+.storyLinks a:hover,.extras a:hover{text-decoration:underline}
+.library{padding:44px 0 24px}
+.catalogHead{justify-content:space-between;align-items:baseline;gap:9px 22px;flex-wrap:wrap}
+.catalogHead p{color:var(--muted);font-size:.93rem}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,25%);gap:10px;margin:23px 0 18px}
+.searchWrap{position:relative}
+.searchWrap .icon{position:absolute;top:50%;left:17px;transform:translateY(-50%);pointer-events:none;color:var(--muted);width:20px;height:20px}
+input,select{min-height:44px;max-width:100%;padding:8px 12px;border:1px solid #37506d;background:var(--panel);border-radius:8px}
+input::placeholder{color:var(--muted);opacity:1}.filters input,.filters select{min-height:51px;width:100%}
+.filters select{padding-inline:13px 28px}.filters input{padding-left:49px}
+.work{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px;align-items:start}
+.aside,.panel{min-width:0}
+.aside{padding:9px 12px 0 0}
+.caption,.extraControls label,.outHead label{font-size:.83rem;font-weight:640;color:#bbcee6}
+#count{margin:0 8px 10px}
+.list{display:grid;gap:4px;max-height:530px;overflow:auto;scrollbar-color:#385674 transparent;scrollbar-width:thin;padding:4px 7px 5px 4px;overscroll-behavior:contain}
+.list button,.cases button{display:block;text-align:left;background:none;border:1px solid transparent;color:#c7d7e9;padding:11px 12px;border-radius:8px;line-height:1.35;font-size:.905rem;min-height:44px}
+.list button[aria-pressed=true],.cases button[aria-pressed=true]{color:var(--sky2);background:#152e47;border-color:#376486;font-weight:640}
+.list p{color:var(--muted);padding:6px;font-size:.94rem;white-space:normal}
+.panel{padding:clamp(16px,2.2vw,30px);border:var(--rule);border-radius:17px;background:var(--panel)}
+.panelhead{align-items:start;gap:14px;justify-content:space-between;margin-bottom:22px}
+.category{font-size:.69rem;color:var(--sky2);margin-bottom:7px}
+.panelhead h3{font-size:clamp(1.55rem,2.4vw,2rem)}
+#actorLink{color:var(--sky2);border-color:#375978;flex-shrink:0}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:8px 0 13px}
+.cases button{border-color:#324b68;padding:11px 13px}
+.note{font-size:.85rem;color:var(--muted);margin:0 0 17px;text-wrap:pretty}
+.extraControls{padding-bottom:18px;gap:10px 13px;flex-wrap:wrap}
+.extraControls select,.extraControls input,.outHead select{background:#091523}
+.extraControls input{width:116px}
+.outHead,.outHead label,.actions{gap:8px;flex-wrap:wrap}
+.outHead{justify-content:space-between;margin-bottom:10px}
+.outHead label{display:flex;align-items:center}
+.outHead select{font-size:.88rem;font-weight:510;padding-inline:9px}
+.outHead .btn{font-size:.83rem;padding-inline:11px}
+#openGuide{color:var(--sky2)}
+.output{border:1px solid #213854;border-radius:9px;background:#07101e;color:#e3efff;min-height:132px;padding:12px 15px;overflow:auto}
+.output pre{font:14px/1.62 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.output table{width:100%;border-collapse:collapse;table-layout:fixed;font:13px/1.52 var(--mono)}
+.output th,.output td{text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:7px 10px;border-bottom:1px solid #1d314b}
+.output tr:last-child>*{border-bottom:none}.output th{width:42%;color:var(--sky2);font-weight:550}
+.status{color:var(--muted);font-size:.84rem;padding:7px 0 0;min-height:28px;overflow-wrap:anywhere}
+.extras{gap:6px 20px;font-size:.84rem;color:var(--sky2)}.extras a{text-decoration:none}
+.foot{border-top:var(--rule);padding:19px 0 30px;justify-content:space-between;align-items:start;gap:12px;color:var(--muted);font-size:.83rem}
+.foot p{max-width:90ch}.foot a{white-space:nowrap}
+@media(min-width:971px) and (max-width:1150px){
+  .hero{grid-template-columns:44% minmax(0,1fr)}h1{font-size:4.85vw}.heroActions{gap:14px}.lead p{margin:18px 0 23px}.lead{padding-right:20px}
+  .figure{padding-left:25px}.switch button{padding-inline:8px}.edition{grid-template-columns:.43fr repeat(3,minmax(0,1fr))}
+  .budget{gap:10px}.work{grid-template-columns:243px minmax(0,1fr)}.panel{padding:20px}
+}
+@media(max-width:970px){
+  .hero{grid-template-columns:42% minmax(0,1fr)}
+  h1{font-size:clamp(2.2rem,4.7vw,2.95rem)}.lead{padding-right:22px}.lead p{font-size:1rem;margin:18px 0 21px}
+  .heroActions{gap:7px 16px}.heroActions .btn,.read{font-size:.87rem}.btn.primary{padding:12px 15px;min-height:46px}
+  .figure{padding-left:24px}.figureHead{gap:6px}.drawing{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin:12px 0}
+  .numbers{font-size:.76rem}.cities .name{font-size:1rem}
+  .switch{display:flex;flex:1;min-width:100%}.switch button{flex:1;padding-inline:5px}
+  .stamp,.kicker{font-size:.68rem}
+  .edition{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:18px}
+  .folio{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;padding:0 0 16px}
+  .story{padding-inline:18px}.story:nth-child(2){padding-left:0;border-left:0}
+  .work{grid-template-columns:213px minmax(0,1fr);gap:8px}.list button,.cases button{font-size:.85rem}
+  .panelhead{flex-wrap:wrap}.aside{padding-right:3px}.cases button{padding-inline:9px}
+}
+@media(max-width:780px){
+  .wrap{width:calc(100% - 36px)}.nav{min-height:60px}.brand{font-size:1.15rem}.navaside{font-size:.84rem;gap:18px}
+  .hero{grid-template-columns:minmax(0,1fr);padding:36px 0 25px;gap:30px}
+  .lead{padding-right:0}.lead p{max-width:54ch;margin:16px 0 21px}.heroActions{gap:13px 24px}
+  h1{font-size:clamp(2rem,10.8vw,4rem);line-height:1.03;letter-spacing:-.071em}
+  .figure{border-left:none;border-top:var(--rule);padding:22px 0 0}
+  .drawing{max-width:520px;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);margin:12px auto;gap:9px}
+  .share{font-size:clamp(1.7rem,8vw,2.74rem);margin-block:2px}.cities .name{font-size:1rem}.numbers{font-size:.79rem}
+  .budget{padding-top:11px;gap:8px 15px}.switch button{font-size:.85rem;min-height:43px}.legend{margin-top:9px}
+  .library{padding:30px 0 18px}.catalogHead{gap:7px}.catalogHead p{font-size:.87rem}
+  .filters{grid-template-columns:minmax(0,1fr) 205px;margin:16px 0 9px}.filters input,.filters select{min-height:46px}
+  .work{grid-template-columns:minmax(0,1fr);gap:11px}.aside{padding:4px 0 0}#count{margin:0 2px 4px}
+  .list{display:flex;max-height:none;white-space:nowrap;padding:5px 3px 8px;gap:7px;overscroll-behavior-x:contain;overscroll-behavior-y:auto}
+  .list button{border-color:var(--edge);flex:0 0 auto}.list p{margin:auto 0}
+  .outHead select,.extraControls input,.extraControls select{font-size:1rem}
+  .panelhead{margin-bottom:18px}.foot{flex-wrap:wrap}.outHead .btn{padding-inline:10px}
+  .extraControls input{width:105px}.output{padding:9px}.output th,.output td{padding-inline:6px}
+}
+@media(max-width:650px){
+  .edition{display:block;padding:18px 0 4px}.folio{padding-bottom:6px}.story{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0;padding:16px 0;border:none;border-bottom:var(--rule)}.story:last-child{border-bottom:none}
+  .storyIndex{grid-row:1/4;padding:3px 0}.story h3{margin:0 0 7px}.story p{max-width:none;margin-bottom:7px}.storyLinks{gap:4px 19px}
+  .storyLinks a{padding:7px 0}.filters{grid-template-columns:1fr;gap:8px}.cases{grid-template-columns:1fr;gap:5px}
+}
+@media(max-width:500px){
+  .brand{font-size:1.09rem}.navaside{gap:13px;font-size:.79rem}.navaside .icon{margin-left:0;width:12px;height:12px}
+  .btn.primary{font-size:.88rem;gap:9px}.heroActions{gap:10px 18px}.read{gap:5px}.lead p{font-size:.966rem}
+  .switch button{font-size:.8rem}.action .btn{font-size:.8rem}.panel{padding:16px 13px}.outHead .actions{gap:6px}
+}
+@media(max-width:375px){
+  .wrap{width:calc(100% - 28px)}.navaside a:first-child{display:none}.brand{font-size:1.12rem}
+  .btn.primary{padding-inline:11px}.heroActions{gap:8px 12px}.heroActions .btn,.heroActions .read{font-size:.815rem}
+  .legend{font-size:.76rem}.drawing{grid-template-columns:1.48fr 1fr}.numbers{font-size:.72rem}
+  .switch button{font-size:.77rem;padding-inline:3px}.switch{white-space:nowrap}.kicker,.stamp{font-size:.64rem}
+}
+@media(prefers-reduced-motion:no-preference){
+  .btn,a,.switch button,.cases button,.list button{transition:background .16s,border-color .16s,color .16s}
+  .dot{transition:fill .26s ease-out,opacity .26s ease-out}
+  .read .icon,.storyLink .icon{transition:transform .23s}.read:hover .icon,.storyLink:hover .icon{transform:translateX(3px)}
+}
+@media(forced-colors:active){button[aria-pressed=true]{border:2px solid Highlight!important}.dot{forced-color-adjust:none}}
+</style>
+</head>
+<body id="top">
+<a class="skip sr" href="#workflows">Skip to workflows</a>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m7-7-7 7-7-7"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.4 15.4 5.2 5.2"/></symbol>
+</svg>
+<header class="mast"><nav class="wrap nav" aria-label="Main">
+  <a class="brand" href="./"><strong>ForgeCrawl</strong> <span>Labs</span></a>
+  <div class="navaside"><a href="#workflows">Workflows</a><a href="https://barcuchj.github.io/forgecrawl-open-datasets-mcp/">Observatory <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></div>
+</nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="headline">
+  <div class="lead">
+    <h1 id="headline">Turn public data<br>into <em>decisions</em>.</h1>
+    <p>Compare rents, flag sold-out offers and spot shifts in app reviews. Explore the findings, then try the ForgeCrawl Actors behind them.</p>
+    <div class="heroActions"><a class="btn primary" href="#workflows">Explore workflows <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a><a class="read" href="reports/ForgeCrawl-Rent-Atlas-en.html">Open rent atlas <svg class="icon" aria-hidden="true"><use href="#right"/></svg></a></div>
+  </div>
+  <figure class="figure" aria-labelledby="atlasTitle" aria-describedby="key">
+    <figcaption class="figureHead"><h2 class="kicker" id="atlasTitle">Rent budget atlas</h2><span class="stamp">Snapshot · <time datetime="2026-12-07">7 Dec 2026</time></span></figcaption>
+    <div class="drawing">
+      <svg class="art" viewBox="0 0 360 311" aria-hidden="true" focusable="false">
+        <defs>
+          <g id="deck">
+            <path fill="#0b1626" stroke="currentColor" stroke-opacity=".42" stroke-width=".8" d="M15 89v7l120 51 175-75v-7L135 140Z"/>
+            <path fill="currentColor" fill-opacity=".08" d="M135 140v7l175-75v-7Z"/>
+            <path fill="#0c1a2e" stroke="currentColor" stroke-width="1" stroke-opacity=".76" d="m15 89 175-75 120 51-175 75Z"/>
+            <path d="m15 89 120 51 175-75M135 140v7" stroke="currentColor" stroke-width="1" fill="none"/>
+            <path fill="none" stroke="currentColor" stroke-opacity=".78" d="M314 65h40"/>
+            <circle cx="314" cy="65" r="2" fill="currentColor"/>
+          </g>
+          <filter id="halo" x="-35%" y="-50%" width="170%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.1"/></filter>
+        </defs>
+        <g stroke="#456482" fill="none" stroke-dasharray="2 4" stroke-width=".85"><path d="M15 95v150M135 143v153M310 68v153M190 117v53"/></g>
+        <g class="plane vi" transform="translate(0 157)">
+          <use href="#deck"/><use href="#ve" filter="url(#halo)" opacity=".34"/><g id="ve"></g>
+        </g>
+        <g class="plane"><use href="#deck"/><use href="#pr" filter="url(#halo)" opacity=".34"/><g id="pr"></g></g>
+      </svg>
+      <div class="cities" aria-live="polite" aria-atomic="true">
+        <span class="sr" id="budgetReadout">Advertised rents up to €1,000 per month</span>
+        <div class="city"><h3 class="name">Prague</h3><span class="share" id="prPct">54%</span><p class="numbers" id="prCount">63 of 117 listings</p></div>
+        <div class="city vi"><h3 class="name">Vienna</h3><span class="share" id="vePct">30%</span><p class="numbers" id="veCount">37 of 125 listings</p></div>
+      </div>
+    </div>
+    <div class="budget"><span class="budgetLabel" id="monthly">Monthly budget</span>
+      <div class="switch" id="rentLimits" role="group" aria-labelledby="monthly">
+        <button type="button" aria-pressed="false">€600</button><button type="button" aria-pressed="false">€800</button><button type="button" aria-pressed="true">€1,000</button><button type="button" aria-pressed="false">€1,200</button><button type="button" aria-pressed="false">€1,500</button>
+      </div>
+    </div>
+    <p class="legend" id="key">Each dot is one 45–70 m² listing. Lit dots show asking rents within budget.</p>
+  </figure>
+</section>
+<section class="edition" aria-labelledby="editionHeading">
+  <div class="folio"><h2 id="editionHeading" class="eyebrow">In this edition</h2><span class="stamp">Dec 2026</span></div>
+  <article class="story">
+    <span class="storyIndex" aria-hidden="true">01</span>
+    <h3><a class="storyLink" href="reports/ForgeCrawl-Rent-Atlas-en.html">Rent budget atlas <svg class="icon" aria-hidden="true"><use href="#right"/></svg></a></h3>
+    <p>Which cities fit the same budget? Compare 1,196 rental listings across 14 cities, all for 45–70 m² apartments.</p>
+    <div class="storyLinks"><a href="cases/willhaben-at-scraper/index.html" hreflang="de">Willhaben · DE</a><a href="cases/sreality-cz-scraper/index.html" hreflang="cs">Sreality · CS</a></div>
+  </article>
+  <article class="story">
+    <span class="storyIndex" aria-hidden="true">02</span>
+    <h3><a class="storyLink" href="cases/shopify-products-fast-scraper/index.html">Discount integrity <svg class="icon" aria-hidden="true"><use href="#right"/></svg></a></h3>
+    <p>Of 721 discounted products with a single variant, 113 were marked unavailable. One store accounted for 61 of them.</p>
+    <div class="storyLinks"><a href="cases/shopify-products-fast-scraper/index.html">Shopify Products · EN</a></div>
+  </article>
+  <article class="story">
+    <span class="storyIndex" aria-hidden="true">03</span>
+    <h3><a class="storyLink" href="cases/appstore-reviews-apps-scraper/index.html">Release radar <svg class="icon" aria-hidden="true"><use href="#right"/></svg></a></h3>
+    <p>In 200 US reviews of one app, the share of one- and two-star reviews was 9% for version 12.x and 55% for 13.x.</p>
+    <div class="storyLinks"><a href="cases/appstore-reviews-apps-scraper/index.html">App Store Reviews · EN</a></div>
+  </article>
+</section>
+<section class="library" id="workflows" aria-labelledby="libraryHeading">
+  <div class="catalogHead"><h2 id="libraryHeading">Workflow catalog</h2><p id="totals">35 Actor guides · 105 interactive examples</p></div>
+  <noscript>Enable JavaScript to filter Actors, change budgets and test sample data. The reports above work as direct links.</noscript>
+  <div class="filters">
+    <div class="searchWrap"><label class="sr" for="search">Find an Actor or use case</label><svg class="icon" aria-hidden="true"><use href="#find"/></svg><input id="search" type="search" placeholder="Search Actors and examples" autocomplete="off"></div>
+    <label class="sr" for="group">Category</label><select id="group"><option value="">All categories</option></select>
+  </div>
+  <div class="work" id="playback">
+    <aside class="aside" aria-label="Browse Actors"><p class="caption" id="count" aria-live="polite"></p><div class="list" id="list"></div></aside>
+    <section class="panel" aria-labelledby="actorName">
+      <div class="panelhead"><div><div class="category" id="category"></div><h3 id="actorName"></h3></div><a class="btn" id="actorLink" href="https://apify.com/forgecrawl">Open in Apify <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a></div>
+      <div class="caption">Choose a use case</div><div class="cases" role="group" aria-label="Use cases" id="cases"></div>
+      <p class="note" id="mode"></p><div id="interactive"></div>
+      <div class="outHead">
+        <label for="format">Sample output <select id="format"><option value="table">Table</option><option value="json">JSON</option><option value="csv">CSV</option></select></label>
+        <div class="actions"><a id="openGuide" class="btn" href="cases/willhaben-at-scraper/index.html">Read use case →</a><button type="button" class="btn" id="save">Download JSON</button><button type="button" class="btn" id="copyLink">Copy example link</button></div>
+      </div>
+      <div class="output" id="output" aria-live="polite"></div><div class="status" id="status" role="status"></div><div class="extras" id="extras"></div>
+    </section>
+  </div>
+</section>
+<footer class="foot"><p>Examples use fictional data and illustrative fields, not exact Actor responses. This page never runs an Actor or bills your account. Running an Actor on Apify may cost money.</p><a href="#top">Back to top ↑</a></footer>
+</main>
 <script type="application/json" id="catalog">[{"id":"willhaben-at-scraper","name":"Willhaben Austria","group":"Property & classifieds","sc":[{"title":"Vienna rent benchmark","fields":{"district":"Leopoldstadt","rentEur":960,"areaM2":60,"eurPerM2":16}},{"title":"Track asking-price cuts","fields":{"listingId":"demo-vie-22","previousEur":1040,"currentEur":960,"changePct":-7.69}},{"title":"Distinguish no changes from a failed check","fields":{"successfulCheck":"no changes","sourceError":"incomplete","alertsSent":0}}]},{"id":"sreality-cz-scraper","name":"Sreality.cz","group":"Property & classifieds","sc":[{"title":"Compare asking prices by size","fields":{"areaM2":68,"priceCzk":6200000,"czkPerM2":91176}},{"title":"Watch a Brno rental search","fields":{"city":"Brno","rooms":"2+kk","rentCzk":21000}},{"title":"Track a listing price cut","fields":{"listingId":"demo-sr-15","previousCzk":6500000,"currentCzk":6200000}}]},{"id":"bezrealitky-scraper","name":"Bezrealitky","group":"Property & classifieds","sc":[{"title":"Find owner-listed rentals","fields":{"city":"Praha","rooms":"2+kk","rentCzk":23500}},{"title":"Compare similar flats","fields":{"sizeBandM2":"45–60","sampleSize":12,"medianRentCzk":22900}},{"title":"Track changes without duplicate alerts","fields":{"listingId":"demo-br-5","event":"price changed","differenceCzk":-1000}}]},{"id":"otodom-pl-scraper","name":"Otodom Poland","group":"Property & classifieds","sc":[{"title":"Filter Kraków flats by rooms","fields":{"city":"Kraków","rooms":3,"areaM2":61}},{"title":"Compare district price per m²","fields":{"district":"Podgórze","pricePln":950000,"plnPerM2":15574}},{"title":"Watch new rental offers","fields":{"city":"Gdańsk","rentPln":3100,"event":"new listing"}}]},{"id":"olx-pl-scraper","name":"OLX Poland","group":"Property & classifieds","sc":[{"title":"Find used photo gear","fields":{"category":"cameras","pricePln":740,"city":"Łódź"}},{"title":"Track a classifieds price drop","fields":{"listingId":"demo-olx-19","previousPln":850,"currentPln":740}},{"title":"Group offers by city","fields":{"query":"office chair","city":"Wrocław","matchedOffers":9}}]},{"id":"bazos-classifieds-scraper","name":"Bazoš Classifieds","group":"Property & classifieds","sc":[{"title":"Watch used EV offers","fields":{"query":"Enyaq iV 80","odometerKm":82000,"askingPriceCzk":559000}},{"title":"Catch a lower asking price","fields":{"listingId":"demo-bz-31","previousCzk":575000,"currentCzk":559000}},{"title":"Separate equipment offers from whole vehicles","fields":{"query":"Enyaq","classifiedAs":"accessory","listingTitle":"Roof bars for Enyaq"}}]},{"id":"product-jsonld-extractor","name":"Product JSON-LD","group":"Commerce","sc":[{"title":"Extract structured product data","fields":{"product":"Demo binoculars","sku":"OPT-825","price":79,"currency":"EUR"}},{"title":"Track price changes","fields":{"sku":"OPT-825","previous":89,"current":79,"currency":"EUR"}},{"title":"Monitor stock status","fields":{"sku":"OPT-825","before":"OutOfStock","after":"InStock"}}]},{"id":"shopify-products-fast-scraper","name":"Shopify Products","group":"Commerce","sc":[{"title":"Export a merchant's authorized catalogue","fields":{"product":"Canvas backpack","handle":"canvas-backpack","currency":"EUR"}},{"title":"Compare variants and stock","fields":{"variant":"Olive / 22 L","price":68,"available":true}},{"title":"Spot items in a new collection","fields":{"collection":"Autumn gear","product":"Trail pouch","variantCount":3}}]},{"id":"appstore-reviews-apps-scraper","name":"App Store Reviews & Apps","group":"Commerce","sc":[{"title":"Track review feedback by storefront","fields":{"app":"Example Habit Tracker","storefront":"de","rating":2,"theme":"sync delay"}},{"title":"Compare app metadata by market","fields":{"storefront":"cz","category":"Productivity","version":3.2}},{"title":"Prepare a release-feedback report","fields":{"version":3.2,"reviewCount":18,"oneStarCount":3}}]},{"id":"jobs-cz-scraper","name":"Jobs.cz","group":"Jobs","sc":[{"title":"Watch junior jobs in Prague","fields":{"role":"Junior data analyst","region":"Praha","salary":"not disclosed"}},{"title":"Build a weekly hiring summary","fields":{"region":"Jihomoravský kraj","query":"network engineer","matchingJobs":7}},{"title":"Separate an empty search from a source problem","fields":{"successfulSearch":"0 results","blockedSource":"failed","safeToReportComplete":false}}]},{"id":"ats-jobs-scraper","name":"ATS Job Boards","group":"Jobs","sc":[{"title":"Combine Greenhouse, Lever and Ashby boards","fields":{"company":"Sample Studio","platform":"Greenhouse","title":"Data engineer"}},{"title":"Compare hiring activity day to day","fields":{"platform":"Ashby","opened":3,"closed":1}},{"title":"Check coverage per employer","fields":{"board":"sample-lever","fetched":8,"coverage":"successful"}}]},{"id":"job-posting-extractor","name":"Job Posting Extractor","group":"Jobs","sc":[{"title":"Normalize a careers-page posting","fields":{"title":"Backend engineer","company":"Sample Studio","employmentType":"FULL_TIME"}},{"title":"Make published salary comparable","fields":{"salaryMin":65000,"salaryMax":82000,"currency":"EUR","period":"YEAR"}},{"title":"Detect a URL that is not a job detail","fields":{"pageType":"generic careers page","validPosting":false,"reason":"structured job absent"}}]},{"id":"tech-remote-jobs-scraper","name":"Tech Remote Jobs","group":"Jobs","sc":[{"title":"Create a remote engineering digest","fields":{"title":"Platform engineer","source":"Sample board","workMode":"remote"}},{"title":"Filter for region eligibility","fields":{"workMode":"remote","eligibleRegion":"EU","listing":"Platform engineer"}},{"title":"Check recent listings only","fields":{"role":"Backend engineer","ageDays":2,"publishedDate":"2026-12-11"}}]},{"id":"fast-markdown-extractor","name":"Fast Markdown","group":"Content & data","sc":[{"title":"Prepare docs for a knowledge base","fields":{"path":"/docs/getting-started","format":"markdown","words":340}},{"title":"Build a searchable help-centre index","fields":{"path":"/help/billing","heading":"Billing","indexed":true}},{"title":"Inspect source and final URL after redirects","fields":{"requestedPath":"/old-guide","finalPath":"/docs/guide","httpStatus":200}}]},{"id":"spa-content-markdown-crawler","name":"SPA Content Markdown","group":"Content & data","sc":[{"title":"Read a JS-rendered help centre","fields":{"path":"/help/share","renderedHeading":"Sharing permissions","format":"markdown"}},{"title":"Compare static and rendered content","fields":{"staticWords":18,"renderedWords":284,"path":"/guide"}},{"title":"Capture a product docs route","fields":{"route":"/docs/configuration","renderedHeading":"Configuration","contentPresent":true}}]},{"id":"html-table-extractor","name":"HTML Table Extractor","group":"Content & data","sc":[{"title":"Turn a public tariff table into rows","fields":{"plan":"Basic","monthlyPriceEur":19,"includedUnits":1000}},{"title":"Prepare CSV for a market report","fields":{"product":"Reference index","month":"2026-11","value":103.2}},{"title":"Inspect a page with several tables","fields":{"table":"Regional summary","columns":4,"rows":18}}]},{"id":"fast-sitemap-extractor","name":"Fast Sitemap Extractor","group":"Content & data","sc":[{"title":"List URLs before a migration","fields":{"url":"https://example.com/help","section":"help"}},{"title":"Inventory a docs subtree","fields":{"url":"https://example.com/docs/setup","section":"docs","lastModified":"2026-11-26"}},{"title":"Find recently updated URLs","fields":{"url":"https://example.com/pricing","lastModified":"2026-12-10","source":"sitemap"}}]},{"id":"universal-feed-reader","name":"Universal Feed Reader","group":"Content & data","sc":[{"title":"Combine RSS and Atom updates","fields":{"feed":"Engineering blog","title":"December release","format":"Atom"}},{"title":"Build a changelog digest","fields":{"feed":"Product releases","title":"Version 1.4","category":"release"}},{"title":"Avoid repeats across feed imports","fields":{"entryId":"demo-release-14","firstSeen":"2026-12-12","duplicate":false}}]},{"id":"news-keyword-monitor","name":"News Keyword Monitor","group":"Content & data","sc":[{"title":"Watch trade-news keywords","fields":{"keyword":"heat pump","source":"Example industry journal","title":"New efficiency report"}},{"title":"Create a two-source morning brief","fields":{"topic":"public transit","matchingSources":2,"headlines":4}},{"title":"Track an emerging topic in a time window","fields":{"keyword":"grid storage","windowHours":24,"matches":6}}]},{"id":"youtube-video-transcript-scraper","name":"YouTube Transcripts","group":"Content & data","sc":[{"title":"Index an authorized training video","fields":{"video":"Training introduction","language":"en","segmentStartSec":24,"text":"Open the settings menu"}},{"title":"Build timestamped course notes","fields":{"lesson":"First steps","segmentStartSec":72,"note":"Configure the project"}},{"title":"Show whether subtitles are available","fields":{"requestedLanguage":"cs","transcriptAvailable":false,"metadataAvailable":true}}]},{"id":"reddit-ai-research-scraper","name":"Reddit AI Research","group":"Content & data","sc":[{"title":"Scout community discussion themes","fields":{"theme":"model deployment","postsInSample":5,"sourceType":"illustration"}},{"title":"Separate recent observations from archive data","fields":{"retrievedVia":"archive","postDate":"2025-11-14","liveVerified":false}},{"title":"Collect broad user feedback topics","fields":{"topic":"local inference","theme":"memory footprint","personalIdentifiers":"omitted"}}]},{"id":"huggingface-hub-scraper","name":"Hugging Face Hub","group":"Content & data","sc":[{"title":"Shortlist models by licence","fields":{"model":"demo/text-model","license":"apache-2.0","task":"text-generation"}},{"title":"Follow new model publications","fields":{"model":"demo/image-model","task":"image-classification","firstSeen":"2026-12-12"}},{"title":"Compare datasets for a project","fields":{"dataset":"demo/test-corpus","language":"cs","license":"cc-by-4.0"}}]},{"id":"webpage-screenshot-pdf","name":"Webpage Screenshot & PDF","group":"Web & QA","sc":[{"title":"Capture an owned landing page for review","fields":{"page":"https://example.com","artifactType":"PNG","viewport":"1440×900"}},{"title":"Attach a PDF to a design handoff","fields":{"page":"https://example.com/help","artifactType":"PDF","paper":"A4"}},{"title":"Collect a mobile baseline","fields":{"page":"https://example.com/pricing","artifactType":"PNG","viewport":"390×844"}}]},{"id":"og-metadata-extractor","name":"Open Graph Metadata","group":"Web & QA","sc":[{"title":"Preview social sharing cards","fields":{"page":"https://example.com/blog","ogTitle":"Product update","ogImage":"present"}},{"title":"Check for a missing share image","fields":{"page":"https://example.com/pricing","ogTitle":"Pricing","ogImage":"missing"}},{"title":"Review canonical URLs after a refresh","fields":{"path":"/guide","canonical":"https://example.com/docs/guide","status":"review"}}]},{"id":"url-redirect-auditor","name":"URL Redirect Auditor","group":"Web & QA","sc":[{"title":"Validate redirects after an owned-site migration","fields":{"start":"/old-guide","final":"/docs/guide","finalStatus":200}},{"title":"Identify unnecessary redirect hops","fields":{"start":"/old-pricing","hops":3,"decision":"consolidate"}},{"title":"Check intended permanent or temporary redirects","fields":{"start":"/campaign","firstStatus":302,"decision":"expected temporary redirect"}}]},{"id":"domain-intel-profiler","name":"Domain Intel Profiler","group":"Web & QA","sc":[{"title":"Inventory owned domains","fields":{"domain":"example.com","dns":"present","tls":"managed"}},{"title":"Document an approved site handover","fields":{"domain":"example.com","requestedRecord":"MX","outcome":"no record"}},{"title":"Distinguish missing data from timeout","fields":{"domain":"example.com","check":"DNS","outcome":"timeout"}}]},{"id":"ai-readiness-auditor","name":"AI Readiness Auditor","group":"Web & QA","sc":[{"title":"Review an owned docs site's public signals","fields":{"domain":"example.com","sitemap":"found","llmsTxt":"missing"}},{"title":"Compare readiness after publishing a docs index","fields":{"path":"/llms.txt","before":"missing","after":"declared"}},{"title":"Prepare an agency audit checklist","fields":{"domain":"example.com","robots":"reviewed","summary":"2 items to verify"}}]},{"id":"playwright-api-sniffer","name":"Playwright Network Inspector","group":"Web & QA","sc":[{"title":"Inspect your own app's requests during QA","fields":{"route":"/catalog","method":"GET","status":200}},{"title":"Check if an expected request occurred","fields":{"test":"load search results","expectedPath":"/api/search","observed":true}},{"title":"Review response codes after a release","fields":{"environment":"authorized staging","path":"/api/catalog","status":503}}]},{"id":"openapi-endpoint-auditor","name":"OpenAPI Contract Auditor","group":"Web & QA","sc":[{"title":"Inventory routes from your OpenAPI contract","fields":{"method":"GET","path":"/items","operation":"listItems"}},{"title":"Document response coverage for QA","fields":{"operation":"listItems","declaredResponses":"200 and 400","scope":"contract only"}},{"title":"Identify missing descriptions before handoff","fields":{"operation":"createItem","descriptionPresent":false,"scope":"contract only"}}]},{"id":"github-repo-intel","name":"GitHub Repo Intel","group":"Web & QA","sc":[{"title":"Follow releases from public repositories","fields":{"repository":"example/demo","release":"v2.1","prerelease":false}},{"title":"Summarize repository metadata","fields":{"repository":"example/demo","primaryLanguage":"TypeScript","licence":"MIT"}},{"title":"Maintain an open-source watchlist","fields":{"repository":"example/demo","release":"v2.1","watchGroup":"build tools"}}]},{"id":"pkg-cve-auditor","name":"Package CVE Auditor","group":"Web & QA","sc":[{"title":"Review dependencies in your own inventory","fields":{"dependency":"demo-package","installedVersion":"1.2.0","triage":"review advisory"}},{"title":"Prioritize patch follow-ups","fields":{"dependency":"demo-package","installedVersion":"1.2.0","illustrativeFixedVersion":"1.2.3"}},{"title":"Keep source failures separate from clean results","fields":{"advisoryLookup":"unavailable","findingCount":"unknown","cleanBillOfHealth":false}}]},{"id":"brand-contact-extractor","name":"Brand Contact Extractor","group":"Business data","sc":[{"title":"Audit your own brand contact pages","fields":{"organization":"Example Studio","contactPage":"https://example.com/contact","businessEmail":"hello@example.com"}},{"title":"Track where a contact is published","fields":{"channel":"support","sourcePage":"https://example.com/help","disclosedBy":"organization"}},{"title":"Check consistency across owned sites","fields":{"expectedEmail":"support@example.com","observedEmail":"help@example.com","status":"review"}}]},{"id":"local-business-extractor","name":"Local Business Extractor","group":"Business data","sc":[{"title":"Standardize an owned branch directory","fields":{"branch":"Central showroom","city":"Brno","hours":"Mon–Fri 09:00–17:00"}},{"title":"Check website hours against internal records","fields":{"branch":"Example depot","websiteClosing":"18:00","internalClosing":"17:00"}},{"title":"Collect branch location data for a site migration","fields":{"branch":"North showroom","country":"CZ","site":"https://example.com/branches/north"}}]},{"id":"eu-contact-impressum-enricher","name":"EU Contact & Impressum","group":"Business data","sc":[{"title":"Document a legal notice for vendor review","fields":{"organization":"Example GmbH","legalNotice":"https://example.com/impressum","country":"DE"}},{"title":"Match an organization's official domain","fields":{"organization":"Example GmbH","domain":"example.com","source":"legal notice"}},{"title":"Build a traceable company master record","fields":{"organization":"Example s.r.o.","provenance":"https://example.com/contact","verification":"manual review"}}]},{"id":"bulk-email-mx-validator","name":"Bulk Email MX Validator","group":"Business data","sc":[{"title":"Validate domains in a consented mailing list","fields":{"domain":"example.com","check":"MX","status":"review"}},{"title":"Flag a domain that explicitly rejects mail","fields":{"domain":"no-mail.example","mxType":"Null MX","mailAccepted":false}},{"title":"Distinguish temporary DNS failure from invalid mail","fields":{"domain":"temp.example","dnsStatus":"SERVFAIL","decision":"retry later"}}]}]</script>
 <script>
 "use strict";
@@ -62,12 +336,54 @@ function render(){
  list();const a=catalog[selected];$("openGuide").href="cases/"+a.id+"/index.html";$("category").textContent=a.group;$("actorName").textContent=a.name;$("actorLink").href="https://apify.com/forgecrawl/"+a.id;$("cases").replaceChildren();
  for(const [i,s] of a.sc.entries()){const b=el("button",s.title);b.type="button";b.setAttribute("aria-pressed",i===scenario);b.onclick=()=>{go(selected,i);$("cases").children[i].focus({preventScroll:true});};$("cases").append(b)}
  $("mode").textContent=a.id==="willhaben-at-scraper"&&scenario===0?"Sample playback · Median computed here from three fictional rentals. This is not a market estimate.":"Sample playback · Fictional data and illustrative fields. This is not a live Actor response.";
- $("status").textContent="";const more=$("extras");more.replaceChildren();const tasks=el("a","View prepared Apify task ↗");tasks.href="https://apify.com/forgecrawl/"+a.id+"/examples";more.append(tasks);if(benchmarks[a.id]){const aLink=el("a","View a past benchmark ↗");aLink.href=observatory+"#"+benchmarks[a.id];more.append(aLink)}
- if(a.id==="product-jsonld-extractor"){const aLink=el("a","View the test product ↗");aLink.href="https://scrapeme.live/shop/Bulbasaur/";more.append(aLink);if(scenario===0)$("mode").textContent+=" A separate test on 13 Dec 2026 extracted Bulbasaur (SKU 4391) at GBP 63, InStock, via JSON-LD.";}
- interactive();makePayload();
+ $("status").textContent="";const more=$("extras");more.replaceChildren();const tasks=el("a","View prepared Apify task");tasks.href="https://apify.com/forgecrawl/"+a.id+"/examples";more.append(tasks);if(benchmarks[a.id]){const aLink=el("a","View a past benchmark");aLink.href=observatory+"#"+benchmarks[a.id];more.append(aLink)}
+ if(a.id==="product-jsonld-extractor"){const aLink=el("a","View the test product");aLink.href="https://scrapeme.live/shop/Bulbasaur/";more.append(aLink);if(scenario===0)$("mode").textContent+=" A separate test on 13 Dec 2026 extracted Bulbasaur (SKU 4391) at GBP 63, InStock, via JSON-LD.";}
+ for(const link of more.children)link.append(document.createTextNode(" "),$("actorLink").querySelector("svg").cloneNode(true)); interactive();makePayload();
 }
 $("search").oninput=list;$("group").onchange=list;$("format").onchange=draw;
 $("save").onclick=()=>{const c=$("format").value==="csv",url=URL.createObjectURL(new Blob([c?csv():JSON.stringify(payload,null,2)+"\n"],{type:c?"text/csv;charset=utf-8":"application/json"})),a=el("a");a.href=url;a.download=catalog[selected].id+"-example-"+(scenario+1)+(c?".csv":".json");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);$("status").textContent="Sample download started.";};
-$("copyLink").onclick=async()=>{try{await navigator.clipboard.writeText(shareURL());$("status").textContent="Example link copied."}catch{$("status").textContent="Copy this link from the address bar: "+shareURL();}};
-addEventListener("hashchange",()=>{fromHash();render()});fromHash();render();
-</script></body></html>
+$("copyLink").onclick=async()=>{try{await navigator.clipboard.writeText(shareURL());$("status").textContent="Example link copied."}catch{$("status").textContent="Copy this link: "+shareURL();}};
+function loadLink(){
+  const fragment=location.hash.slice(1).split("/")[0], isExample=catalog.some(a=>a.id===fragment);
+  if(!isExample && $("cases").children.length)return;
+  if(isExample){$("search").value="";$("group").value=""}
+  fromHash();render();
+  if(isExample){
+    const row=$("list").querySelector('[aria-pressed="true"]');
+    if(row)row.scrollIntoView({block:"nearest",inline:"nearest"});
+    $("playback").scrollIntoView({block:"start"});
+  }
+}
+addEventListener("hashchange",loadLink);loadLink();
+
+// Published aggregate rent counts for 45–70 m², from the linked 7 Dec 2026 atlas.
+const rentCities={"pr":{"n":117,"counts":[1,20,63,90,107],"columns":13},"ve":{"n":125,"counts":[0,5,37,63,98],"columns":14}};
+const limits=Array.from($("rentLimits").children);
+for(const [id,{n,columns}] of Object.entries(rentCities)){
+  const svg=$(id);
+  for(let i=0;i<n;i++){
+    const dot=document.createElementNS("http://www.w3.org/2000/svg","ellipse");
+    const u=(Math.floor(i/9)+.5)/columns,v=(i%9+.5)/9;
+    dot.setAttribute("class","dot");
+    dot.setAttribute("cx",(15+175*u+120*v).toFixed(2));
+    dot.setAttribute("cy",(89-75*u+51*v).toFixed(2));
+    dot.setAttribute("rx","5.45");dot.setAttribute("ry","2.85");
+    dot.style.transitionDelay=Math.floor(i/9)*12+"ms";
+    svg.append(dot);
+  }
+}
+function drawRents(choice){
+  for(const [id,{n,counts}] of Object.entries(rentCities)){
+    const count=counts[choice],grid=$(id);
+    $(id+"Pct").textContent=Math.round(100*count/n)+"%";
+    $(id+"Count").textContent=count+" of "+n+" listings";
+    Array.from(grid.children).forEach((dot,i)=>dot.setAttribute("fill",i<count?"currentColor":"#374b67"));
+  }
+  $("budgetReadout").textContent="Advertised rents up to "+limits[choice].textContent+" per month";
+  limits.forEach((b,i)=>b.setAttribute("aria-pressed",i===choice));
+}
+limits.forEach((b,i)=>b.onclick=()=>drawRents(i));drawRents(2);
+
+</script>
+</body>
+</html>
