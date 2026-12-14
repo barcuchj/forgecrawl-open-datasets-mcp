@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>ForgeCrawl Open Data Observatory — Live Monthly Market, AI Readiness &amp; RAG Benchmarks</title>
-  <meta name="description" content="The largest open monthly MIT-licensed benchmark across 7 live studies: 10,000 websites audited for /llms.txt &amp; AI bot blocks, 16 Central European real estate markets, 100+ iOS apps, 100+ tech ATS boards, Shopify D2C holiday markdowns, EU B2B tech stacks &amp; multi-million-word YouTube AI RAG corpus.">
+  <title>ForgeCrawl Open Data Observatory | Studies, Actor examples and datasets</title>
+  <meta name="theme-color" content="#080f1c">
+  <meta name="description" content="Compare rent budgets, Shopify discounts and app reviews. Try sample workflows for 35 Apify Actors or filter and download seven benchmark datasets.">
   <style>
     :root {
       --bg-light: #f8fafc;
@@ -78,26 +79,93 @@
       line-height: 1.5;
     }
 
-    .container { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
-
-    header.hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-      margin-block-end: 1.4rem;
+    /* Follow the gallery's navy/azure masthead; keep the dashboard's light/dark theme. */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+    .hero {
+      --edge: #30455f;
+      --sky: #79d3ff;
+      background: #080f1c;
+      color: #f2f7ff;
     }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin-block-end: 0.4rem;
+    .hero .container { padding-bottom: 0; }
+    .hero a { color: inherit; text-decoration: none; }
+    .hero a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
+    .mast, .dashboard-head, .file-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .6rem 1rem;
     }
-    h1 { margin: 0 0 0.5rem; font-size: clamp(1.55rem, 3.2vw, 2.35rem); line-height: 1.18; }
-    .subtitle { margin: 0 0 1.25rem; color: var(--muted); max-width: 78ch; font-size: 0.98rem; }
+    .mast { min-height: 4.5rem; border-bottom: 1px solid var(--edge); }
+    .mast .brand { font-size: 1.45rem; line-height: 1; letter-spacing: -.05em; }
+    .brand span, .hero em, .mast .jump, .paths .arrow { color: var(--sky); font-style: normal; }
+    .mast .jump, .back {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      min-height: 44px;
+      font-weight: 600;
+      font-size: .95rem;
+    }
+    .arrow { display: inline-block; line-height: 1; font-weight: 500; font-size: 1.2em; }
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.3vw, 4.45rem);
+      line-height: 1.05;
+      letter-spacing: -.055em;
+      margin: 0;
+      padding: clamp(1.6rem, 3.2vw, 2.7rem) 0;
+      font-weight: 760;
+    }
+    .paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 1.7rem 0 2rem; border-top: 1px solid var(--edge); }
+    .paths a { display: block; padding: 0 clamp(1.3rem, 2.6vw, 2.25rem); }
+    .paths a:first-child { padding-left: 0; }
+    .paths a:last-child { padding-right: 0; }
+    .paths a + a { border-left: 1px solid var(--edge); }
+    .paths strong { display: flex; align-items: center; justify-content: space-between; gap: .6rem; font-size: clamp(1.14rem, 1.8vw, 1.47rem); line-height: 1.2; letter-spacing: -.035em; }
+    .paths .hint { display: block; margin-top: .55rem; max-width: 36ch; font-size: 1rem; letter-spacing: -.01em; color: #b6c8df; text-wrap: pretty; }
+    .hero a:hover strong, .hero .jump:hover { color: #a9e3ff; }
+    .hero a:hover strong, .hero .jump:hover, .back:hover { text-decoration: underline; text-underline-offset: .22em; }
+    #dashboard, #data-and-downloads { padding-top: 2rem; }
+    .dashboard-head h2, .file-head h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.1; letter-spacing: -.045em; margin: 0; }
+    .overview { margin-bottom: .85rem; }
+    .overview summary { cursor: pointer; color: var(--muted); font-size: .94rem; font-weight: 550; width: fit-content; padding: .55rem 0; min-height: 44px; }
+    .overview summary:focus-visible, .back:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .overview p { margin: .25rem 0 .75rem; color: var(--muted); }
+    .back { color: var(--text); text-decoration: none; }
+    #data-and-downloads { margin-top: 2.25rem; border-top: 1px solid var(--border); }
+    #data-and-downloads p { color: var(--muted); margin: .5rem 0 1rem; }
+    .notice { padding: .85rem; border-left: 3px solid var(--warn); background: var(--surface-alt); }
+    .notice a { color: inherit; }
+    @media (max-width: 880px) {
+      .paths { grid-template-columns: 1fr; padding: 0; }
+      .paths a { padding: 1.1rem 0; }
+      .paths a + a { border-left: none; border-top: 1px solid var(--edge); }
+      .paths .hint { max-width: none; margin-top: .3rem; font-size: .95rem; }
+      .mast { min-height: 3.9rem; }
+      .mast .brand { font-size: 1.24rem; }
+      .mast .jump { font-size: .9rem; }
+      #dashboard { padding-top: 1.2rem; }
+    }
+    @media (max-width: 540px) {
+      .container { padding-inline: 1rem; }
+      .hero h1 { font-size: clamp(2.25rem, 11vw, 3rem); padding-block: 1.45rem; }
+      .hero em { display: block; }
+      .mast .jump .long { display: none; }
+      .paths a { padding: .8rem 0; }
+      .paths .hint { line-height: 1.4; font-size: .9rem; }
+      .overview summary { font-size: .87rem; }
+      .back { font-size: .88rem; }
+      .panel.active { padding: 1rem; }
+      .panel .panel-head h2 { font-size: 1.16rem; }
+      .panel .bars { padding: .8rem; }
+      .panel .bar-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); overflow-wrap: anywhere; gap: .2rem .6rem; }
+      .panel .bar-row span { text-align: right; }
+      .panel .bar-track { grid-row: 2; grid-column: 1 / -1; height: 7px; }
+      .panel .controls-left, .panel .controls-right, .panel input, .panel select { min-width: 0; max-width: 100%; }
+      .panel input, .panel select { font-size: 1rem; width: 100%; }
+      .panel button.btn, .panel a.btn, .panel input, .panel select { min-height: 44px; }
+    }
 
     .cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
     .btn {
@@ -139,25 +207,35 @@
     .kpi-label { font-size: 0.8rem; color: var(--muted); margin-block-start: 0.25rem; }
 
     nav.tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-block-end: 1.2rem;
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: .5rem;
+      margin-block-end: 1rem;
     }
     .tab-btn {
-      padding: 0.58rem 0.95rem;
-      border-radius: 10px;
+      min-width: 0;
+      min-height: 44px;
+      padding: .65rem .6rem;
+      text-align: left;
+      border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-weight: 600;
-      font-size: 0.88rem;
+      line-height: 1.2;
+      font-family: inherit;
+      font-size: .92rem;
+      font-weight: 660;
       cursor: pointer;
     }
-    .tab-btn[aria-selected="true"] {
-      background: var(--accent);
-      color: #041320;
-      border-color: transparent;
+    .tab-btn small { display: block; margin-top: .26rem; font-size: .79rem; font-weight: 450; color: var(--muted); }
+    .tab-btn:hover { border-color: var(--accent); }
+    .tab-btn[aria-selected="true"] { background: #132d47; border-color: #132d47; color: white; box-shadow: inset 0 -3px #79d3ff; }
+    .tab-btn[aria-selected="true"] small { color: #bde8ff; }
+    @media (max-width: 1050px) { nav.tabs { grid-template-columns: repeat(4, minmax(0,1fr)); } }
+    @media (max-width: 640px) {
+      nav.tabs { grid-template-columns: repeat(2, minmax(0,1fr)); gap: .45rem; }
+      .tab-btn { padding: .55rem .7rem; }
+      .tab-btn small { margin-top: .18rem; }
     }
 
     .panel {
@@ -181,7 +259,7 @@
 
     .bars-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
       gap: 1rem;
       margin-block-end: 1.2rem;
     }
@@ -330,47 +408,66 @@
     footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
-<body>
-  <div class="container">
-    <header class="hero">
-      <span class="eyebrow">ForgeCrawl Labs · Open Data Observatory · Monthly MIT Benchmark</span>
-      <h1>The Open Monthly Market, AI Search Readiness &amp; RAG Benchmark</h1>
-      <p class="subtitle">
-        <strong id="hero-total">Loading…</strong> freshly extracted public records + <strong id="hero-words">…</strong> YouTube RAG transcript words across <strong>7 reproducible studies</strong> — generated with HTTP-first Apify Actors (<code>$0.30–$3.00/1k</code>, <code>$0</code> start fee) and ready for n8n, Make &amp; Apify MCP.
-      </p>
-      <div class="cta-row">
-        <a class="btn primary" href="https://apify.com/forgecrawl" target="_blank" rel="noopener">Explore All 35 Apify Actors →</a>
-        <a class="btn" href="./workflows/">Explore 35 data workflows →</a>
-        <a class="btn" href="https://huggingface.co/ForgeCrawl" target="_blank" rel="noopener">🤗 All 7 Datasets on Hugging Face</a>
-        <a class="btn" href="https://github.com/barcuchj/forgecrawl-n8n-templates" target="_blank" rel="noopener">Free n8n Workflows (5 JSONs)</a>
-        <a class="btn" href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">GitHub Repo &amp; Raw CSVs/JSONL</a>
-        <a class="btn" href="./llms.txt" target="_blank" rel="noopener">/llms.txt Index</a>
+<body id="top">
+  <header class="hero">
+    <div class="container">
+      <div class="mast">
+        <a class="brand" href="./"><strong>ForgeCrawl</strong> <span>Labs</span></a>
+        <a class="jump" href="#dashboard"><span><span class="long">Benchmark </span>Dashboard</span><span class="arrow" aria-hidden="true">↓</span></a>
       </div>
-    </header>
+      <h1>Open Data <em>Observatory</em></h1>
+      <nav class="paths" aria-label="Explore ForgeCrawl">
+        <a href="./workflows/#editionHeading">
+          <strong>Interactive studies <span class="arrow" aria-hidden="true">→</span></strong>
+          <span class="hint">Compare rents, check Shopify discounts or see how app reviews changed.</span>
+        </a>
+        <a href="./workflows/#workflows">
+          <strong>Actor examples <span class="arrow" aria-hidden="true">→</span></strong>
+          <span class="hint">Browse 35 Apify Actors and try 105 examples with sample data.</span>
+        </a>
+        <a href="#data-and-downloads">
+          <strong>Datasets &amp; downloads <span class="arrow" aria-hidden="true">↓</span></strong>
+          <span class="hint">Get CSV and JSONL files on GitHub or browse datasets on Hugging Face.</span>
+        </a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="kpis" aria-label="Dataset overview metrics">
-      <div class="kpi"><div class="kpi-num" id="kpi-total">…</div><div class="kpi-label">Live MIT Records (7 Studies)</div></div>
-      <div class="kpi"><div class="kpi-num" id="kpi-ai">…</div><div class="kpi-label" id="kpi-ai-lbl">Top Global Sites with /llms.txt</div></div>
-      <div class="kpi"><div class="kpi-num" id="kpi-re">…</div><div class="kpi-label" id="kpi-re-lbl">CE Gross Rental Yields</div></div>
-      <div class="kpi"><div class="kpi-num" id="kpi-app">…</div><div class="kpi-label" id="kpi-app-lbl">1–2★ Share in iOS App Reviews</div></div>
-      <div class="kpi"><div class="kpi-num" id="kpi-yt">…</div><div class="kpi-label" id="kpi-yt-lbl">YouTube RAG Corpus Words</div></div>
-      <div class="kpi"><div class="kpi-num" id="kpi-sh">…</div><div class="kpi-label" id="kpi-sh-lbl">Shopify D2C SKUs On Sale</div></div>
+  <main class="container">
+    <section id="dashboard" aria-labelledby="dashboard-title">
+      <div class="dashboard-head">
+        <h2 id="dashboard-title">Browse by topic</h2>
+        <a class="back" href="#top">Back to top <span class="arrow" aria-hidden="true">↑</span></a>
+      </div>
+      <details class="overview">
+        <summary>Snapshot: <time id="snapshot-date">…</time> · Summary metrics</summary>
+        <p><strong id="hero-total">…</strong> records across seven datasets, including <strong id="hero-words">…</strong> words in YouTube transcripts.</p>
+        <section class="kpis" aria-label="Dataset overview metrics">
+          <div class="kpi"><div class="kpi-num" id="kpi-total">…</div><div class="kpi-label">Records in this snapshot</div></div>
+          <div class="kpi"><div class="kpi-num" id="kpi-ai">…</div><div class="kpi-label" id="kpi-ai-lbl">Top Global Sites with /llms.txt</div></div>
+          <div class="kpi"><div class="kpi-num" id="kpi-re">…</div><div class="kpi-label" id="kpi-re-lbl">CE Gross Rental Yields</div></div>
+          <div class="kpi"><div class="kpi-num" id="kpi-app">…</div><div class="kpi-label" id="kpi-app-lbl">1–2★ Share in iOS App Reviews</div></div>
+          <div class="kpi"><div class="kpi-num" id="kpi-yt">…</div><div class="kpi-label" id="kpi-yt-lbl">YouTube RAG Corpus Words</div></div>
+          <div class="kpi"><div class="kpi-num" id="kpi-sh">…</div><div class="kpi-label" id="kpi-sh-lbl">Shopify D2C SKUs On Sale</div></div>
+        </section>
+      </details>
+      <noscript>Enable JavaScript for filters and exports, or open <a href="#data-and-downloads">datasets and downloads</a>.</noscript>
+      <p class="notice" role="status" id="summary-warning" hidden>Summary unavailable. You can still select a topic or <a href="#data-and-downloads">download the files</a>.</p>
+      <nav class="tabs" role="tablist" aria-label="Benchmark topics">
+        <button class="tab-btn" role="tab" id="tab-ai" aria-controls="panel-ai" aria-selected="true" tabindex="0" data-tab="ai">AI search<small><span id="tc-ai">…</span> websites</small></button>
+        <button class="tab-btn" role="tab" id="tab-realestate" aria-controls="panel-realestate" aria-selected="false" tabindex="-1" data-tab="realestate">Property &amp; rents<small><span id="tc-re">…</span> listings</small></button>
+        <button class="tab-btn" role="tab" id="tab-appstore" aria-controls="panel-appstore" aria-selected="false" tabindex="-1" data-tab="appstore">iOS reviews<small><span id="tc-app">…</span> reviews</small></button>
+        <button class="tab-btn" role="tab" id="tab-ats" aria-controls="panel-ats" aria-selected="false" tabindex="-1" data-tab="ats">Tech jobs<small><span id="tc-ats">…</span> roles</small></button>
+        <button class="tab-btn" role="tab" id="tab-shopify" aria-controls="panel-shopify" aria-selected="false" tabindex="-1" data-tab="shopify">Shopify deals<small><span id="tc-sh">…</span> SKUs</small></button>
+        <button class="tab-btn" role="tab" id="tab-youtube" aria-controls="panel-youtube" aria-selected="false" tabindex="-1" data-tab="youtube">YouTube talks<small><span id="tc-yt">…</span> videos</small></button>
+        <button class="tab-btn" role="tab" id="tab-b2b" aria-controls="panel-b2b" aria-selected="false" tabindex="-1" data-tab="b2b">EU companies<small><span id="tc-b2b">…</span> domains</small></button>
+      </nav>
     </section>
-
-    <nav class="tabs" role="tablist" aria-label="Benchmark studies">
-      <button class="tab-btn" role="tab" aria-selected="true" data-tab="ai">🤖 AI Readiness (<span id="tc-ai">…</span>)</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="realestate">🏠 CE Real Estate (<span id="tc-re">…</span>)</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="appstore">📱 iOS App Reviews (<span id="tc-app">…</span>)</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="ats">💼 Tech ATS Roles (<span id="tc-ats">…</span>)</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="shopify">🛍️ Shopify D2C (<span id="tc-sh">…</span>)</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="youtube">🎬 YouTube RAG (<span id="tc-yt">…</span>)</button>
-      <button class="tab-btn" role="tab" aria-selected="false" data-tab="b2b">🇪🇺 EU B2B Stack (<span id="tc-b2b">…</span>)</button>
-    </nav>
 
     <div id="sort-status" class="sr-only" role="status" aria-live="polite"></div>
 
     <!-- PANEL 1: AI READINESS -->
-    <section class="panel active" id="panel-ai" role="tabpanel">
+    <section class="panel active" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai">
       <div class="panel-head">
         <div>
           <h2 id="h-ai">AI Search Readiness, /llms.txt &amp; AI Bot Blocking</h2>
@@ -422,7 +519,7 @@
     </section>
 
     <!-- PANEL 2: REAL ESTATE -->
-    <section class="panel" id="panel-realestate" role="tabpanel">
+    <section class="panel" id="panel-realestate" role="tabpanel" aria-labelledby="tab-realestate">
       <div class="panel-head">
         <div>
           <h2 id="h-re">Central European Real Estate Price/m² &amp; Gross Rental Yield</h2>
@@ -454,7 +551,7 @@
           <tbody></tbody>
         </table>
       </div>
-      <h3 class="subhead">Live Listings Explorer (Filter by City, Country, Sale/Rent or Disposition)</h3>
+      <h3 class="subhead">Listings Explorer (Filter by City, Country, Sale/Rent or Disposition)</h3>
       <div class="controls">
         <div class="controls-left">
           <input class="search-input" type="search" id="search-re" placeholder="Search title, city or disposition (e.g. 2+kk, Wien)..." aria-label="Filter real estate listings">
@@ -492,7 +589,7 @@
     </section>
 
     <!-- PANEL 3: APP STORE -->
-    <section class="panel" id="panel-appstore" role="tabpanel">
+    <section class="panel" id="panel-appstore" role="tabpanel" aria-labelledby="tab-appstore">
       <div class="panel-head">
         <div>
           <h2 id="h-app">Top AI, SaaS &amp; Consumer iOS Apps — Customer Pain-Point Index</h2>
@@ -537,10 +634,10 @@
     </section>
 
     <!-- PANEL 4: ATS HIRING -->
-    <section class="panel" id="panel-ats" role="tabpanel">
+    <section class="panel" id="panel-ats" role="tabpanel" aria-labelledby="tab-ats">
       <div class="panel-head">
         <div>
-          <h2 id="h-ats">Live Tech Hiring Signals — Greenhouse, Lever &amp; Ashby Boards</h2>
+          <h2 id="h-ats">Tech Hiring Signals — Greenhouse, Lever &amp; Ashby Boards</h2>
           <p id="p-ats">Open roles by function, company hiring velocity, and explicit remote work share across leading US &amp; EU tech companies.</p>
         </div>
         <div class="cta-row">
@@ -574,7 +671,7 @@
           <tbody></tbody>
         </table>
       </div>
-      <h3 class="subhead">Live Open Roles Search</h3>
+      <h3 class="subhead">Search Job Listings</h3>
       <div class="controls">
         <div class="controls-left">
           <input class="search-input" type="search" id="search-ats-jobs" placeholder="Search role title, company or location (e.g. LLM, Staff, Remote)..." aria-label="Search open jobs">
@@ -590,7 +687,7 @@
       </div>
       <div tabindex="0" role="region" aria-labelledby="cap-ats-jobs" class="table-wrapper">
         <table id="tbl-ats-jobs">
-          <caption id="cap-ats-jobs">Searchable Live Tech Roles (click role title to open ATS listing)</caption>
+          <caption id="cap-ats-jobs">Tech Roles in the Snapshot (click role title to open ATS listing)</caption>
           <thead>
             <tr>
               <th scope="col" data-type="text"><button type="button" commandfor="tbl-ats-jobs" command="--sort" aria-description="Sortable">Role Title</button></th>
@@ -607,11 +704,11 @@
     </section>
 
     <!-- PANEL 5: SHOPIFY D2C -->
-    <section class="panel" id="panel-shopify" role="tabpanel">
+    <section class="panel" id="panel-shopify" role="tabpanel" aria-labelledby="tab-shopify">
       <div class="panel-head">
         <div>
           <h2 id="h-sh">Shopify D2C Holiday Discounts &amp; Stockouts</h2>
-          <p id="p-sh">Live compare-at markdown rates and stockouts across major Shopify D2C brands.</p>
+          <p id="p-sh">Sampled compare-at markdown rates and stockouts across major Shopify D2C brands.</p>
         </div>
         <div class="cta-row">
           <a class="btn primary" href="https://apify.com/forgecrawl/shopify-products-fast-scraper" target="_blank" rel="noopener">Scrape Shopify ($0.40/1k)</a>
@@ -637,7 +734,7 @@
           <tbody></tbody>
         </table>
       </div>
-      <h3 class="subhead">Live Discounted SKUs Explorer</h3>
+      <h3 class="subhead">Discounted SKUs Explorer</h3>
       <div class="controls">
         <div class="controls-left">
           <input class="search-input" type="search" id="search-sh" placeholder="Filter discounted SKUs by store or product..." aria-label="Filter discounted Shopify SKUs">
@@ -650,7 +747,7 @@
       </div>
       <div tabindex="0" role="region" aria-labelledby="cap-sh-deals" class="table-wrapper">
         <table id="tbl-sh-deals">
-          <caption id="cap-sh-deals">Live Discounted Shopify Products (compareAtPrice &gt; price)</caption>
+          <caption id="cap-sh-deals">Discounted Shopify Products (compareAtPrice &gt; price)</caption>
           <thead>
             <tr>
               <th scope="col" data-type="text"><button type="button" commandfor="tbl-sh-deals" command="--sort" aria-description="Sortable">Product</button></th>
@@ -668,7 +765,7 @@
     </section>
 
     <!-- PANEL 6: YOUTUBE RAG -->
-    <section class="panel" id="panel-youtube" role="tabpanel">
+    <section class="panel" id="panel-youtube" role="tabpanel" aria-labelledby="tab-youtube">
       <div class="panel-head">
         <div>
           <h2 id="h-yt">Open YouTube AI &amp; Developer Talks RAG Corpus</h2>
@@ -713,7 +810,7 @@
     </section>
 
     <!-- PANEL 7: EU B2B -->
-    <section class="panel" id="panel-b2b" role="tabpanel">
+    <section class="panel" id="panel-b2b" role="tabpanel" aria-labelledby="tab-b2b">
       <div class="panel-head">
         <div>
           <h2 id="h-b2b">European B2B Tech Stack, Impressum &amp; DNS MX Study</h2>
@@ -757,11 +854,23 @@
       <div class="pager" id="pager-b2b"></div>
     </section>
 
+    <section id="data-and-downloads" aria-labelledby="downloads-title">
+      <div class="file-head">
+        <h2 id="downloads-title">Datasets &amp; downloads</h2>
+        <a href="#dashboard" class="back">Dashboard <span class="arrow" aria-hidden="true">↑</span></a>
+      </div>
+      <p>For the complete files, open GitHub or Hugging Face. To export selected rows, filter a topic in the dashboard and use its CSV button.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp/tree/main/datasets">CSV &amp; JSONL on GitHub <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a class="btn" href="https://huggingface.co/ForgeCrawl">Datasets on Hugging Face <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+    </section>
+
     <footer>
-      <span>Data refreshed <strong id="foot-date">2026-12-07</strong> via <a href="https://apify.com/forgecrawl" target="_blank" rel="noopener">ForgeCrawl Labs</a> (MIT Open Data · Auto-refreshed monthly).</span>
+      <span>Data snapshot: <strong id="foot-date">…</strong> · <a href="https://apify.com/forgecrawl" target="_blank" rel="noopener">ForgeCrawl Actors on Apify</a></span>
       <span><a href="./llms.txt" target="_blank" rel="noopener">/llms.txt</a> · <a href="https://github.com/barcuchj/forgecrawl-n8n-templates" target="_blank" rel="noopener">Free n8n Templates</a> · <a href="https://github.com/barcuchj/forgecrawl-open-datasets-mcp" target="_blank" rel="noopener">Source Repository</a></span>
     </footer>
-  </div>
+  </main>
 
   <script>
     const PAGE_SIZE = 50;
@@ -863,7 +972,10 @@
       if (loadedTabs.has(tabId)) return;
       loadedTabs.add(tabId);
       const res = await fetch(`./data/${tabId}.json`);
+      if (!res.ok) throw new Error('Dataset unavailable');
       const d = await res.json();
+      const downloads = document.getElementById('data-and-downloads');
+      const keepDownloads = location.hash === '#data-and-downloads' && downloads.getBoundingClientRect().top < innerHeight;
 
       if (tabId === 'ai') {
         document.getElementById('h-ai').textContent = `AI Search Readiness, /llms.txt & AI Bot Blocking (${d.summary.total.toLocaleString()} Global Websites)`;
@@ -1010,7 +1122,7 @@
       }
 
       else if (tabId === 'ats') {
-        document.getElementById('h-ats').textContent = `Live Tech Hiring Signals — ${d.totals.roles.toLocaleString()} Open Roles Across ${d.totals.companies} Companies (${d.totals.remotePct}% Remote)`;
+        document.getElementById('h-ats').textContent = `Tech Hiring Signals — ${d.totals.roles.toLocaleString()} Open Roles Across ${d.totals.companies} Companies (${d.totals.remotePct}% Remote)`;
         const maxCat = Math.max(...d.categories.map(c => c.pct), 1);
         renderBars(document.getElementById('bars-ats'), 'Open Roles by Job Function', d.categories.map(c => ({
           label: c.category, pct: (c.pct / maxCat) * 100, text: `${c.count.toLocaleString()} roles (${c.pct}%)`
@@ -1064,8 +1176,8 @@
       }
 
       else if (tabId === 'shopify') {
-        document.getElementById('h-sh').textContent = `Shopify D2C Holiday Discounts & Stockouts — ${d.summary.skus.toLocaleString()} Live SKUs Across ${d.summary.brands} Brands`;
-        document.getElementById('p-sh').textContent = `${d.summary.onSalePct}% (${d.summary.onSale.toLocaleString()} / ${d.summary.skus.toLocaleString()}) of sampled SKUs carry active holiday compare-at markdowns.`;
+        document.getElementById('h-sh').textContent = `Shopify D2C Holiday Discounts & Stockouts — ${d.summary.skus.toLocaleString()} SKUs Across ${d.summary.brands} Brands`;
+        document.getElementById('p-sh').textContent = `${d.summary.onSalePct}% (${d.summary.onSale.toLocaleString()} / ${d.summary.skus.toLocaleString()}) of sampled SKUs showed holiday compare-at markdowns.`;
         renderBars(document.getElementById('bars-shopify'), 'Top Holiday Discounting Brands (% of Catalog On Sale)', d.brands.slice(0, 10).map(b => ({
           label: b.store, pct: b.onSalePct, text: `${b.onSalePct}% on sale (${b.onSale}/${b.skus} · avg -${b.avgDiscountPct}%)`
         })), 'warn');
@@ -1147,7 +1259,7 @@
 
       else if (tabId === 'b2b') {
         document.getElementById('h-b2b').textContent = `European B2B Tech Stack, Impressum & DNS MX Study (${d.totals.domains.toLocaleString()} Companies · ${d.totals.countries} Markets)`;
-        document.getElementById('p-b2b').textContent = `${d.totals.impressumPct}% expose legal Impressum pages and ${d.totals.mxPct}% expose live DNS MX-verified contact emails.`;
+        document.getElementById('p-b2b').textContent = `${d.totals.impressumPct}% expose legal Impressum pages and ${d.totals.mxPct}% listed contact emails on domains with MX records.`;
         const maxTech = Math.max(...d.topTech.map(t => t.count), 1);
         renderBars(document.getElementById('bars-b2b'), 'Top Detected Technologies', d.topTech.slice(0, 8).map(t => ({
           label: t.tech, pct: (t.count / maxTech) * 100, text: `${t.count} (${t.pct}%)`
@@ -1183,27 +1295,65 @@
         });
         render();
       }
+      if (keepDownloads) downloads.scrollIntoView();
     }
+
+    // Only the seven existing tab IDs are data routes. Other fragments are page landmarks.
+    const tabs = Array.from(document.querySelectorAll('.tab-btn'));
+    const dashboard = document.getElementById('dashboard');
+    const topic = id => tabs.find(btn => btn.dataset.tab === id);
 
     function activateTab(tabId, updateHash = true) {
-      const targetBtn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+      const targetBtn = topic(tabId);
       const targetPanel = document.getElementById('panel-' + tabId);
       if (!targetBtn || !targetPanel) return;
-      for (const b of document.querySelectorAll('.tab-btn')) b.setAttribute('aria-selected', 'false');
-      for (const p of document.querySelectorAll('.panel')) p.classList.remove('active');
-      targetBtn.setAttribute('aria-selected', 'true');
-      targetPanel.classList.add('active');
+      for (const b of tabs) {
+        b.setAttribute('aria-selected', String(b === targetBtn));
+        b.tabIndex = b === targetBtn ? 0 : -1;
+      }
+      for (const p of document.querySelectorAll('.panel')) p.classList.toggle('active', p === targetPanel);
       if (updateHash && location.hash !== '#' + tabId) history.replaceState(null, '', '#' + tabId);
-      loadTabData(tabId);
+      // On a phone the chosen panel can sit below the fold. Keep the topic switcher in reach.
+      if (updateHash && targetPanel.getBoundingClientRect().top > innerHeight - 180) {
+        const start = targetPanel.offsetTop - dashboard.offsetTop < innerHeight - 180 ? dashboard : targetBtn.parentElement;
+        start.scrollIntoView({ block: 'start' });
+      }
+      targetPanel.querySelector('.notice')?.remove();
+      loadTabData(tabId).catch(() => {
+        loadedTabs.delete(tabId);
+        const warning = document.createElement('p');
+        warning.className = 'notice';
+        warning.setAttribute('role', 'status');
+        warning.textContent = 'This dataset did not load. Select the topic again to retry or open Datasets & downloads.';
+        targetPanel.prepend(warning);
+      });
     }
 
-    for (const btn of document.querySelectorAll('.tab-btn')) {
+    for (const [i, btn] of tabs.entries()) {
       btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+      btn.addEventListener('keydown', e => {
+        let next;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i + tabs.length - 1) % tabs.length;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = tabs.length - 1;
+        else return;
+        e.preventDefault();
+        tabs[next].focus();
+        activateTab(tabs[next].dataset.tab);
+      });
     }
-    window.addEventListener('hashchange', () => {
-      if (location.hash) activateTab(location.hash.slice(1), false);
-    });
+
+    function followTopicLink() {
+      const requested = topic(location.hash.slice(1));
+      if (!requested) return;
+      activateTab(requested.dataset.tab, false);
+      dashboard.scrollIntoView({ block: 'start' });
+    }
+    window.addEventListener('hashchange', followTopicLink);
     for (const t of document.querySelectorAll('table')) wireSortable(t);
+    if (topic(location.hash.slice(1))) followTopicLink();
+    else activateTab('ai', false);
 
     fetch('./data/summary.json')
       .then(r => r.json())
@@ -1233,9 +1383,12 @@
         document.getElementById('tc-yt').textContent = s.counts.youtube.toLocaleString();
         document.getElementById('tc-b2b').textContent = s.counts.b2b.toLocaleString();
         document.getElementById('foot-date').textContent = s.updatedAt;
-
-        const initialTab = location.hash ? location.hash.slice(1) : 'ai';
-        activateTab(document.getElementById('panel-' + initialTab) ? initialTab : 'ai', false);
+        const stamp = document.getElementById('snapshot-date');
+        stamp.dateTime = s.updatedAt;
+        stamp.textContent = new Date(s.updatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+      })
+      .catch(() => {
+        document.getElementById('summary-warning').hidden = false;
       });
   </script>
 </body>
