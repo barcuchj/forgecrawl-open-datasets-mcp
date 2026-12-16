@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-16T08:12:12Z",
+  "generatedAt": "2026-12-16T09:18:10Z",
   "actorCount": 35,
   "standbyCount": 6,
   "completedBenchmarks": 35,
   "totalActorRows": 3137,
+  "deepMarketRows": 10962,
   "megaStudiesRows": 53604,
-  "totalCombinedRows": 56741,
+  "totalCombinedRows": 67703,
   "totalBenchmarkCostUsd": 0.0927,
   "actors": [
     {
@@ -13,6 +14,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$0.60/1k",
+      "saas": {
+        "replaces": "AirDNA / PriceHubble",
+        "saasPrice": "$34–$170+/mo",
+        "sourceUrl": "https://www.airdna.co/pricing",
+        "en": "Replaces AirDNA Market Research ($34–$125/mo)",
+        "cs": "Nahradí AirDNA Market Research ($34–$125/měs.)",
+        "de": "Ersetzt AirDNA Market Research ($34–$125/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/willhaben-at-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://n8n.io/workflows/25045",
@@ -42,6 +51,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$0.60/1k",
+      "saas": {
+        "replaces": "Valuo API / PriceHubble",
+        "saasPrice": "$22–$110+/mo",
+        "sourceUrl": "https://valuo.cz/valuo-api",
+        "en": "Replaces Valuo API (500–2,500 CZK/mo)",
+        "cs": "Nahradí Valuo API (500–2 500 Kč/měs.)",
+        "de": "Ersetzt Valuo API (500–2.500 CZK/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/sreality-cz-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://n8n.io/workflows/25045",
@@ -71,6 +88,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$1.50/1k",
+      "saas": {
+        "replaces": "Valuo API / Mashvisor",
+        "saasPrice": "$18–$110/mo",
+        "sourceUrl": "https://valuo.cz/valuo-api",
+        "en": "Replaces Valuo API / Mashvisor ($18–$110/mo)",
+        "cs": "Nahradí Valuo API / Mashvisor (od 500 Kč/měs.)",
+        "de": "Ersetzt Valuo API / Mashvisor ($18–$110/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/bezrealitky-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://n8n.io/workflows/25045",
@@ -100,6 +125,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$0.80/1k",
+      "saas": {
+        "replaces": "AirDNA / PriceHubble",
+        "saasPrice": "$34–$170+/mo",
+        "sourceUrl": "https://www.airdna.co/pricing",
+        "en": "Replaces AirDNA Market Research ($34–$125/mo)",
+        "cs": "Nahradí AirDNA Market Research ($34–$125/měs.)",
+        "de": "Ersetzt AirDNA Market Research ($34–$125/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/otodom-pl-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://n8n.io/workflows/25045",
@@ -129,6 +162,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$0.50/1k",
+      "saas": {
+        "replaces": "Octoparse / Browse AI",
+        "saasPrice": "$19–$299/mo",
+        "sourceUrl": "https://www.octoparse.com/pricing",
+        "en": "Replaces Octoparse Cloud ($69–$299/mo)",
+        "cs": "Nahradí Octoparse Cloud ($69–$299/měs.)",
+        "de": "Ersetzt Octoparse Cloud ($69–$299/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/bazos-classifieds-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-classifieds-arbitrage-valuation-agent.json",
@@ -158,6 +199,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$0.60/1k",
+      "saas": {
+        "replaces": "Browse AI / Octoparse",
+        "saasPrice": "$19–$299/mo",
+        "sourceUrl": "https://www.browse.ai/pricing",
+        "en": "Replaces Browse AI ($19–$69+/mo)",
+        "cs": "Nahradí Browse AI ($19–$69+/měs.)",
+        "de": "Ersetzt Browse AI ($19–$69+/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/olx-pl-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-classifieds-arbitrage-valuation-agent.json",
@@ -187,6 +236,14 @@
       "category": "realestate",
       "standby": false,
       "price": "$1.50/1k",
+      "saas": {
+        "replaces": "BrightLocal",
+        "saasPrice": "$39–$200+/mo",
+        "sourceUrl": "https://www.brightlocal.com/pricing/",
+        "en": "Replaces BrightLocal ($39–$200+/mo)",
+        "cs": "Nahradí BrightLocal ($39–$200+/měs.)",
+        "de": "Ersetzt BrightLocal ($39–$200+/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/local-business-extractor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
@@ -216,6 +273,14 @@
       "category": "jobs",
       "standby": false,
       "price": "$0.80/1k",
+      "saas": {
+        "replaces": "TheirStack / PredictLeads",
+        "saasPrice": "$40–$155+/mo",
+        "sourceUrl": "https://theirstack.com/en/pricing",
+        "en": "Replaces TheirStack Hiring Signals ($49–$155/mo)",
+        "cs": "Nahradí TheirStack Hiring Signals ($49–$155/měs.)",
+        "de": "Ersetzt TheirStack Hiring Signals ($49–$155/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/ats-jobs-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-hiring-signal-eu-enricher.json",
@@ -245,6 +310,14 @@
       "category": "jobs",
       "standby": false,
       "price": "$0.50/1k",
+      "saas": {
+        "replaces": "TheirStack / Payscale",
+        "saasPrice": "$49–$1,000+/mo",
+        "sourceUrl": "https://theirstack.com/en/pricing",
+        "en": "Replaces TheirStack ($49–$155/mo)",
+        "cs": "Nahradí TheirStack ($49–$155/měs.)",
+        "de": "Ersetzt TheirStack ($49–$155/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/jobs-cz-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
@@ -273,7 +346,15 @@
       "slug": "tech-remote-jobs-scraper",
       "category": "jobs",
       "standby": false,
-      "price": "FREE",
+      "price": "$0.40/1k",
+      "saas": {
+        "replaces": "TheirStack / PredictLeads",
+        "saasPrice": "$19–$155/mo",
+        "sourceUrl": "https://theirstack.com/en/pricing",
+        "en": "Replaces TheirStack ($19–$155/mo)",
+        "cs": "Nahradí TheirStack ($19–$155/měs.)",
+        "de": "Ersetzt TheirStack ($19–$155/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/tech-remote-jobs-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
@@ -287,15 +368,15 @@
       "costUsd": 0.0001,
       "en": {
         "name": "Tech & Remote Jobs (RemoteOK & HN)",
-        "useCase": "Developers & staffing agencies: free unified feed of remote engineering roles and transparent salary ranges from RemoteOK and Hacker News."
+        "useCase": "Developers & staffing agencies: unified feed of remote engineering roles and transparent salary ranges from RemoteOK and Hacker News."
       },
       "cs": {
         "name": "Tech & Remote Jobs (RemoteOK & HN)",
-        "useCase": "Vývojáři a IT agentury: bezplatný sjednocený zdroj remote IT pozic s transparentními mzdami z RemoteOK a Hacker News."
+        "useCase": "Vývojáři a IT agentury: sjednocený zdroj remote IT pozic s transparentními mzdami z RemoteOK a Hacker News."
       },
       "de": {
         "name": "Tech & Remote Jobs (RemoteOK & HN)",
-        "useCase": "Entwickler & IT-Recruiter: kostenloser Feed für Remote-Tech-Stellen mit Gehaltsangaben von RemoteOK und Hacker News."
+        "useCase": "Entwickler & IT-Recruiter: einheitlicher Feed für Remote-Tech-Stellen mit Gehaltsangaben von RemoteOK und Hacker News."
       }
     },
     {
@@ -303,6 +384,14 @@
       "category": "jobs",
       "standby": false,
       "price": "$1.50/1k",
+      "saas": {
+        "replaces": "PredictLeads / TheirStack",
+        "saasPrice": "$40–$155+/mo",
+        "sourceUrl": "https://predictleads.com/pricing",
+        "en": "Replaces PredictLeads Jobs API ($40+/mo)",
+        "cs": "Nahradí PredictLeads Jobs API (od $40/měs.)",
+        "de": "Ersetzt PredictLeads Jobs API (ab $40/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/job-posting-extractor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
@@ -332,6 +421,14 @@
       "category": "b2b",
       "standby": false,
       "price": "$0.80/1k",
+      "saas": {
+        "replaces": "BuiltWith / Apollo.io",
+        "saasPrice": "$49–$495/mo",
+        "sourceUrl": "https://builtwith.com/plans",
+        "en": "Replaces BuiltWith ($295–$495/mo)",
+        "cs": "Nahradí BuiltWith ($295–$495/měs.)",
+        "de": "Ersetzt BuiltWith ($295–$495/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/eu-contact-impressum-enricher",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-hiring-signal-eu-enricher.json",
@@ -361,6 +458,14 @@
       "category": "b2b",
       "standby": false,
       "price": "$2.50/1k",
+      "saas": {
+        "replaces": "Apollo.io / Lusha / Hunter.io",
+        "saasPrice": "$34–$149/mo",
+        "sourceUrl": "https://www.apollo.io/pricing",
+        "en": "Replaces Apollo.io ($49–$149/seat/mo)",
+        "cs": "Nahradí Apollo.io ($49–$149/uživ./měs.)",
+        "de": "Ersetzt Apollo.io ($49–$149/Nutzer/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/brand-contact-extractor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
@@ -390,6 +495,14 @@
       "category": "b2b",
       "standby": true,
       "price": "$0.20/1k",
+      "saas": {
+        "replaces": "NeverBounce / ZeroBounce",
+        "saasPrice": "$49–$249/mo",
+        "sourceUrl": "https://www.neverbounce.com/pricing",
+        "en": "Replaces NeverBounce Growth ($49–$249/mo)",
+        "cs": "Nahradí NeverBounce Growth ($49–$249/měs.)",
+        "de": "Ersetzt NeverBounce Growth ($49–$249/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/bulk-email-mx-validator",
       "standbyUrl": "https://forgecrawl--bulk-email-mx-validator.apify.actor/",
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
@@ -419,6 +532,14 @@
       "category": "ecom",
       "standby": false,
       "price": "$0.40/1k",
+      "saas": {
+        "replaces": "Prisync / Price2Spy",
+        "saasPrice": "$99–$399/mo",
+        "sourceUrl": "https://prisync.com/compare-plans/",
+        "en": "Replaces Prisync ($99–$399/mo)",
+        "cs": "Nahradí Prisync ($99–$399/měs.)",
+        "de": "Ersetzt Prisync ($99–$399/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/shopify-products-fast-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/shopify-competitor-price-stock-alerts.json",
@@ -448,6 +569,14 @@
       "category": "ecom",
       "standby": true,
       "price": "$2.50/1k",
+      "saas": {
+        "replaces": "Prisync / Omnia Retail",
+        "saasPrice": "$99–$430+/mo",
+        "sourceUrl": "https://prisync.com/compare-plans/",
+        "en": "Replaces Prisync ($99–$399/mo)",
+        "cs": "Nahradí Prisync ($99–$399/měs.)",
+        "de": "Ersetzt Prisync ($99–$399/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/product-jsonld-extractor",
       "standbyUrl": "https://forgecrawl--product-jsonld-extractor.apify.actor/",
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
@@ -477,6 +606,14 @@
       "category": "seo",
       "standby": true,
       "price": "$3.00/1k",
+      "saas": {
+        "replaces": "Otterly.AI / Semrush One",
+        "saasPrice": "$29–$489/mo",
+        "sourceUrl": "https://otterly.ai/pricing",
+        "en": "Replaces Otterly.AI ($29–$489/mo)",
+        "cs": "Nahradí Otterly.AI ($29–$489/měs.)",
+        "de": "Ersetzt Otterly.AI ($29–$489/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/ai-readiness-auditor",
       "standbyUrl": "https://forgecrawl--ai-readiness-auditor.apify.actor/",
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
@@ -506,6 +643,14 @@
       "category": "security",
       "standby": true,
       "price": "$0.40/1k",
+      "saas": {
+        "replaces": "SecurityTrails / UpGuard",
+        "saasPrice": "$500–$1,750+/mo",
+        "sourceUrl": "https://www.upguard.com/pricing",
+        "en": "Replaces SecurityTrails ($500+/mo) & UpGuard ($1,750/mo)",
+        "cs": "Nahradí SecurityTrails ($500+/měs.) & UpGuard ($1 750/měs.)",
+        "de": "Ersetzt SecurityTrails ($500+/Mo) & UpGuard ($1.750/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/domain-intel-profiler",
       "standbyUrl": "https://forgecrawl--domain-intel-profiler.apify.actor/",
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
@@ -535,6 +680,14 @@
       "category": "seo",
       "standby": false,
       "price": "$0.80/1k",
+      "saas": {
+        "replaces": "Sitebulb / Screaming Frog",
+        "saasPrice": "$23–$125/mo",
+        "sourceUrl": "https://sitebulb.com/subscriptions/pricing/index/",
+        "en": "Replaces Sitebulb Pro/Cloud ($35–$125/mo)",
+        "cs": "Nahradí Sitebulb Pro/Cloud ($35–$125/měs.)",
+        "de": "Ersetzt Sitebulb Pro/Cloud ($35–$125/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/url-redirect-auditor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
@@ -564,6 +717,14 @@
       "category": "seo",
       "standby": false,
       "price": "$0.80/1k",
+      "saas": {
+        "replaces": "Semrush / Sitebulb",
+        "saasPrice": "$35–$299/mo",
+        "sourceUrl": "https://www.semrush.com/pricing/seo-ai-search/",
+        "en": "Replaces Semrush Site Audit ($139–$299/mo)",
+        "cs": "Nahradí Semrush Site Audit ($139–$299/měs.)",
+        "de": "Ersetzt Semrush Site Audit ($139–$299/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/og-metadata-extractor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
@@ -592,7 +753,15 @@
       "slug": "fast-sitemap-extractor",
       "category": "seo",
       "standby": false,
-      "price": "FREE",
+      "price": "$0.20/1k",
+      "saas": {
+        "replaces": "Sitebulb / Screaming Frog",
+        "saasPrice": "$18–$125/mo",
+        "sourceUrl": "https://sitebulb.com/subscriptions/pricing/index/",
+        "en": "Replaces Sitebulb / Screaming Frog ($18–$125/mo)",
+        "cs": "Nahradí Sitebulb / Screaming Frog ($18–$125/měs.)",
+        "de": "Ersetzt Sitebulb / Screaming Frog ($18–$125/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/fast-sitemap-extractor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
@@ -605,16 +774,16 @@
       "durationSec": 2.5,
       "costUsd": 0.0011,
       "en": {
-        "name": "Fast Recursive Sitemap Extractor (FREE)",
-        "useCase": "SEO engineers & RAG builders: free recursive unpacking of nested `sitemap_index.xml` and `robots.txt` with `lastmod` dates."
+        "name": "Fast Recursive Sitemap Extractor",
+        "useCase": "SEO engineers & RAG builders: recursive unpacking of nested `sitemap_index.xml` and `robots.txt` with `lastmod` dates at $0.20/1k."
       },
       "cs": {
-        "name": "Rychlý rekurzivní extraktor sitemap (ZDARMA)",
-        "useCase": "SEO specialisté a AI vývojáři: bezplatné rekurzivní rozbalení vnořených `sitemap_index.xml` včetně dat `lastmod`."
+        "name": "Rychlý rekurzivní extraktor sitemap",
+        "useCase": "SEO specialisté a AI vývojáři: rekurzivní rozbalení vnořených `sitemap_index.xml` včetně dat `lastmod` za $0.20/1k."
       },
       "de": {
-        "name": "Schneller rekursiver Sitemap-Extraktor (KOSTENLOS)",
-        "useCase": "SEO-Engineers & RAG-Entwickler: kostenloses rekursives Auslesen verschachtelter `sitemap_index.xml`-Dateien inkl. `lastmod`."
+        "name": "Schneller rekursiver Sitemap-Extraktor",
+        "useCase": "SEO-Engineers & RAG-Entwickler: rekursives Auslesen verschachtelter `sitemap_index.xml`-Dateien inkl. `lastmod` für $0.20/1k."
       }
     },
     {
@@ -622,6 +791,14 @@
       "category": "security",
       "standby": false,
       "price": "$0.35/1k",
+      "saas": {
+        "replaces": "Snyk / Socket.dev",
+        "saasPrice": "$25–$125+/mo",
+        "sourceUrl": "https://snyk.io/plans/",
+        "en": "Replaces Snyk Team ($125+/mo) / Socket.dev ($25/seat/mo)",
+        "cs": "Nahradí Snyk Team (od $125/měs.) / Socket.dev ($25/výv.)",
+        "de": "Ersetzt Snyk Team (ab $125/Mo) / Socket.dev ($25/Dev)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/pkg-cve-auditor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
@@ -651,6 +828,14 @@
       "category": "security",
       "standby": false,
       "price": "$1.00/1k",
+      "saas": {
+        "replaces": "SwaggerHub / ReadMe",
+        "saasPrice": "$19–$250/mo",
+        "sourceUrl": "https://readme.com/pricing",
+        "en": "Replaces SwaggerHub / ReadMe Pro ($19–$250/mo)",
+        "cs": "Nahradí SwaggerHub / ReadMe Pro ($19–$250/měs.)",
+        "de": "Ersetzt SwaggerHub / ReadMe Pro ($19–$250/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/openapi-endpoint-auditor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
@@ -680,6 +865,14 @@
       "category": "security",
       "standby": false,
       "price": "$0.45/1k",
+      "saas": {
+        "replaces": "GitHub Enterprise / LinearB",
+        "saasPrice": "$21–$1,450+/mo",
+        "sourceUrl": "https://github.com/pricing",
+        "en": "Replaces GitHub Enterprise ($21/seat/mo) / LinearB",
+        "cs": "Nahradí GitHub Enterprise ($21/uživ./měs.) / LinearB",
+        "de": "Ersetzt GitHub Enterprise ($21/Nutzer/Mo) / LinearB"
+      },
       "actorUrl": "https://apify.com/forgecrawl/github-repo-intel",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
@@ -709,6 +902,14 @@
       "category": "security",
       "standby": false,
       "price": "$1.50/1k",
+      "saas": {
+        "replaces": "Browserless / Import.io",
+        "saasPrice": "$25–$249/mo",
+        "sourceUrl": "https://www.browserless.io/pricing",
+        "en": "Replaces Browserless / Import.io ($25–$249/mo)",
+        "cs": "Nahradí Browserless / Import.io ($25–$249/měs.)",
+        "de": "Ersetzt Browserless / Import.io ($25–$249/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/playwright-api-sniffer",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
@@ -738,6 +939,14 @@
       "category": "ai",
       "standby": true,
       "price": "$0.50/1k",
+      "saas": {
+        "replaces": "Supadata / Glasp",
+        "saasPrice": "$15–$47+/mo",
+        "sourceUrl": "https://supadata.ai/pricing",
+        "en": "Replaces Supadata Pro–Mega ($17–$47/mo)",
+        "cs": "Nahradí Supadata Pro–Mega ($17–$47/měs.)",
+        "de": "Ersetzt Supadata Pro–Mega ($17–$47/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/youtube-video-transcript-scraper",
       "standbyUrl": "https://forgecrawl--youtube-video-transcript-scraper.apify.actor/",
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/youtube-transcript-ai-summary-notion.json",
@@ -767,6 +976,14 @@
       "category": "ai",
       "standby": false,
       "price": "$0.30/1k",
+      "saas": {
+        "replaces": "Appfigures / Sensor Tower",
+        "saasPrice": "$45–$599+/mo",
+        "sourceUrl": "https://appfigures.com/platform/pricing",
+        "en": "Replaces Appfigures ($45–$599+/mo)",
+        "cs": "Nahradí Appfigures ($45–$599+/měs.)",
+        "de": "Ersetzt Appfigures ($45–$599+/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/appstore-reviews-apps-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/appstore-1star-competitor-review-miner.json",
@@ -795,7 +1012,15 @@
       "slug": "huggingface-hub-scraper",
       "category": "ai",
       "standby": false,
-      "price": "FREE",
+      "price": "$0.30/1k",
+      "saas": {
+        "replaces": "Hugging Face Team / Enterprise",
+        "saasPrice": "$20–$500/user/mo",
+        "sourceUrl": "https://huggingface.co/pricing",
+        "en": "Complements Hugging Face Team ($20/user/mo)",
+        "cs": "Doplňuje Hugging Face Team ($20/uživ./měs.)",
+        "de": "Ergänzt Hugging Face Team ($20/Nutzer/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/huggingface-hub-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
@@ -808,16 +1033,16 @@
       "durationSec": 2.8,
       "costUsd": 0.0001,
       "en": {
-        "name": "Hugging Face Models & Datasets (FREE)",
-        "useCase": "ML engineers & AI researchers: free daily tracking of trending open-weight models, MIT datasets, licenses, and Spaces."
+        "name": "Hugging Face Models & Datasets",
+        "useCase": "ML engineers & AI researchers: daily tracking of trending open-weight models, MIT datasets, licenses, and Spaces at $0.30/1k."
       },
       "cs": {
-        "name": "Hugging Face — Modely, datasety a Spaces (ZDARMA)",
-        "useCase": "ML inženýři a AI týmy: bezplatné sledování trendujících open-weight modelů, licencí, stažení a nových datasetů."
+        "name": "Hugging Face — Modely, datasety a Spaces",
+        "useCase": "ML inženýři a AI týmy: sledování trendujících open-weight modelů, licencí, stažení a nových datasetů za $0.30/1k."
       },
       "de": {
-        "name": "Hugging Face — Modelle, Datasets & Spaces (KOSTENLOS)",
-        "useCase": "ML-Engineers & AI-Forscher: kostenloses Tracking neuer Open-Weight-Modelle, Datensätze, Lizenzen und Spaces."
+        "name": "Hugging Face — Modelle, Datasets & Spaces",
+        "useCase": "ML-Engineers & AI-Forscher: Tracking neuer Open-Weight-Modelle, Datensätze, Lizenzen und Spaces für $0.30/1k."
       }
     },
     {
@@ -825,6 +1050,14 @@
       "category": "ai",
       "standby": false,
       "price": "$0.50/1k",
+      "saas": {
+        "replaces": "Syften / Octolens",
+        "saasPrice": "$30–$199/mo",
+        "sourceUrl": "https://octolens.com/pricing",
+        "en": "Replaces Syften ($30–$120/mo) / Octolens ($159+/mo)",
+        "cs": "Nahradí Syften ($30–$120/měs.) / Octolens ($159+/měs.)",
+        "de": "Ersetzt Syften ($30–$120/Mo) / Octolens ($159+/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/reddit-ai-research-scraper",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
@@ -854,6 +1087,14 @@
       "category": "ai",
       "standby": true,
       "price": "$0.40/1k",
+      "saas": {
+        "replaces": "Firecrawl / Diffbot",
+        "saasPrice": "$19–$299/mo",
+        "sourceUrl": "https://www.firecrawl.dev/pricing",
+        "en": "Replaces Firecrawl ($19–$99+/mo) / Diffbot ($299/mo)",
+        "cs": "Nahradí Firecrawl ($19–$99+/měs.) / Diffbot ($299/měs.)",
+        "de": "Ersetzt Firecrawl ($19–$99+/Mo) / Diffbot ($299/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/fast-markdown-extractor",
       "standbyUrl": "https://forgecrawl--fast-markdown-extractor.apify.actor/",
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
@@ -883,6 +1124,14 @@
       "category": "ai",
       "standby": false,
       "price": "$1.20/1k",
+      "saas": {
+        "replaces": "Firecrawl / Browserless",
+        "saasPrice": "$25–$399/mo",
+        "sourceUrl": "https://www.firecrawl.dev/pricing",
+        "en": "Replaces Firecrawl Standard–Growth ($99–$399/mo)",
+        "cs": "Nahradí Firecrawl Standard–Growth ($99–$399/měs.)",
+        "de": "Ersetzt Firecrawl Standard–Growth ($99–$399/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/spa-content-markdown-crawler",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
@@ -911,7 +1160,15 @@
       "slug": "html-table-extractor",
       "category": "utils",
       "standby": false,
-      "price": "FREE",
+      "price": "$0.30/1k",
+      "saas": {
+        "replaces": "Browse AI / Octoparse",
+        "saasPrice": "$19–$249/mo",
+        "sourceUrl": "https://www.browse.ai/pricing",
+        "en": "Replaces Browse AI ($19–$69/mo) / Octoparse",
+        "cs": "Nahradí Browse AI ($19–$69/měs.) / Octoparse",
+        "de": "Ersetzt Browse AI ($19–$69/Mo) / Octoparse"
+      },
       "actorUrl": "https://apify.com/forgecrawl/html-table-extractor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
@@ -924,16 +1181,16 @@
       "durationSec": 8.2,
       "costUsd": 0.0018,
       "en": {
-        "name": "HTML Table to JSON & CSV (FREE)",
-        "useCase": "Data analysts & finance teams: free zero-browser extraction of public HTML tables into clean normalized JSON and CSV rows."
+        "name": "HTML Table to JSON & CSV",
+        "useCase": "Data analysts & finance teams: zero-browser extraction of public HTML tables into clean normalized JSON and CSV rows at $0.30/1k."
       },
       "cs": {
-        "name": "HTML Table na JSON a CSV (ZDARMA)",
-        "useCase": "Datoví analytici a finance: bezplatný převod jakékoli veřejné HTML tabulky do čistého JSONu a CSV pro Excel/Sheets."
+        "name": "HTML Table na JSON a CSV",
+        "useCase": "Datoví analytici a finance: převod jakékoli veřejné HTML tabulky do čistého JSONu a CSV pro Excel/Sheets za $0.30/1k."
       },
       "de": {
-        "name": "HTML-Tabellen zu JSON & CSV (KOSTENLOS)",
-        "useCase": "Datenanalysten & Finance-Teams: kostenlose Extraktion öffentlicher HTML-Tabellen in sauberes JSON und CSV."
+        "name": "HTML-Tabellen zu JSON & CSV",
+        "useCase": "Datenanalysten & Finance-Teams: Extraktion öffentlicher HTML-Tabellen in sauberes JSON und CSV für $0.30/1k."
       }
     },
     {
@@ -941,6 +1198,14 @@
       "category": "utils",
       "standby": false,
       "price": "$0.30/1k",
+      "saas": {
+        "replaces": "Brand24 / Mention",
+        "saasPrice": "$199–$599/mo",
+        "sourceUrl": "https://brand24.com/prices/",
+        "en": "Replaces Brand24 ($199–$499/mo) / Mention ($599/mo)",
+        "cs": "Nahradí Brand24 ($199–$499/měs.) / Mention ($599/měs.)",
+        "de": "Ersetzt Brand24 ($199–$499/Mo) / Mention ($599/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/news-keyword-monitor",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
@@ -970,6 +1235,14 @@
       "category": "utils",
       "standby": false,
       "price": "$1.00/1k",
+      "saas": {
+        "replaces": "Inoreader Team / Visualping",
+        "saasPrice": "$10–$140/mo",
+        "sourceUrl": "https://www.inoreader.com/pricing",
+        "en": "Replaces Inoreader Team ($45–$65/mo) / Visualping",
+        "cs": "Nahradí Inoreader Team ($45–$65/měs.) / Visualping",
+        "de": "Ersetzt Inoreader Team ($45–$65/Mo) / Visualping"
+      },
       "actorUrl": "https://apify.com/forgecrawl/universal-feed-reader",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
@@ -999,6 +1272,14 @@
       "category": "utils",
       "standby": false,
       "price": "$1.00/1k",
+      "saas": {
+        "replaces": "Urlbox / Browserless",
+        "saasPrice": "$19–$99+/mo",
+        "sourceUrl": "https://urlbox.com/pricing",
+        "en": "Replaces Urlbox ($19–$99+/mo)",
+        "cs": "Nahradí Urlbox ($19–$99+/měs.)",
+        "de": "Ersetzt Urlbox ($19–$99+/Mo)"
+      },
       "actorUrl": "https://apify.com/forgecrawl/webpage-screenshot-pdf",
       "standbyUrl": null,
       "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",

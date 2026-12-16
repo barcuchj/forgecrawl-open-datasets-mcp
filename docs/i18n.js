@@ -19,31 +19,34 @@ window.I18N = {
     kpiRows: "Verified Open Data Rows",
     kpiStandby: "Standby APIs (<500ms)",
     kpiCost: "Total 35-Actor Benchmark Cost",
+    deepTitle: "Deep Market Flagship Studies (Dec 2026)",
+    deepDesc: "Large-scale multi-actor MIT datasets freshly collected on Apify — ready for content marketing, B2B targeting, and pricing intelligence.",
+    deepCta: "Preview Rows",
     hubTitle: "Quick Navigation by Domain",
     hubDesc: "Jump straight to the datasets and business use cases that match your workflow.",
     roiTitle: "Replace Expensive Analytics & Power Marketing Targeting",
     roiDesc: "How teams use these 35 lightweight HTTP Actors to replace $500–$2,500/mo SaaS subscriptions and uncover exact audience targeting, ad copy pain points, and B2B buying intent.",
     roiCards: [
       {
-        replaces: "Replaces Sensor Tower / Appfigures ($500–$1,500/mo)",
+        replaces: "Replaces Appfigures / Octolens ($75–$798/mo)",
         title: "Ad Copy & Churn Pain-Point Targeting",
         desc: "Mine 1–2★ competitor iOS reviews and live Reddit threads to see the exact bugs, pricing complaints, and missing features driving users away — then turn their own words into high-converting ads and comparison pages.",
         actors: ["appstore-reviews-apps-scraper", "reddit-ai-research-scraper"]
       },
       {
-        replaces: "Replaces ZoomInfo / Apollo EU + BuiltWith ($800–$2,000/mo)",
+        replaces: "Replaces TheirStack + BuiltWith + NeverBounce ($138–$899/mo)",
         title: "High-Intent B2B Account & Outreach Targeting",
         desc: "Detect companies actively expanding via Greenhouse/Lever/Ashby/Jobs.cz hiring spikes, enrich them with statutory EU Impressum/VAT data & tech stacks, and verify DNS MX before sending a single cold email.",
         actors: ["ats-jobs-scraper", "eu-contact-impressum-enricher", "bulk-email-mx-validator"]
       },
       {
-        replaces: "Replaces Semrush AI Visibility / Agency Audits ($400–$1,200/mo)",
+        replaces: "Replaces Otterly.AI + UpGuard + Semrush ($564–$2,500+/mo)",
         title: "AI Search (GEO) & Technical SEO Gap Analysis",
         desc: "Audit thousands of prospects for missing llms.txt, accidental GPTBot/ClaudeBot blocks, broken 301 chains, and missing OpenGraph cards — creating instant, personalized audit hooks for agency outbound.",
         actors: ["ai-readiness-auditor", "domain-intel-profiler", "og-metadata-extractor"]
       },
       {
-        replaces: "Replaces Price2Spy / Deloitte Regional Market Reports ($500–$2,500/mo)",
+        replaces: "Replaces Prisync + Valuo / AirDNA ($121–$569+/mo)",
         title: "Real-Time E-Commerce & CE Real Estate Pricing",
         desc: "Track competitor Shopify compare-at discounts & stockouts daily, or benchmark gross rental yields & >=3% price drops across Vienna, Prague, Brno, and Warsaw without browser bloat.",
         actors: ["shopify-products-fast-scraper", "willhaben-at-scraper", "sreality-cz-scraper"]
@@ -107,31 +110,34 @@ window.I18N = {
     kpiRows: "Ověřených řádků dat",
     kpiStandby: "Standby API (<500 ms)",
     kpiCost: "Celková cena 35 benchmarků",
+    deepTitle: "Velké Deep Market studie (12/2026)",
+    deepDesc: "Rozsáhlé multi-actor MIT datasety čerstvě posbírané přes Apify — ideální pro obsahový marketing, B2B cílení i cenové srovnání.",
+    deepCta: "Ukázka dat",
     hubTitle: "Rychlý rozcestník podle oboru",
     hubDesc: "Vyberte si oblast, která odpovídá vašemu projektu — od středoevropských realit až po B2B obchod a DevSecOps.",
     roiTitle: "Náhrada drahých analýz a přesné cílení marketingu",
     roiDesc: "Jak firmy nahrazují drahé SaaS nástroje (10 000–60 000 Kč/měs.) lehkými HTTP Actory za pár haléřů na běh — a získávají přesné podklady pro cílení reklam, copywriting i B2B obchod.",
     roiCards: [
       {
-        replaces: "Nahradí Sensor Tower / Appfigures (~15–35 tis. Kč/měs.)",
+        replaces: "Nahradí Appfigures / Octolens ($75–$798/měs.)",
         title: "Cílení reklam a copywriting z bolesti uživatelů",
         desc: "Vytěžte 1–2★ recenze konkurenčních iOS aplikací a Reddit vlákna. Zjistíte přesné bugy, výhrady k cenám a chybějící funkce, kvůli kterým zákazníci odcházejí — a jejich vlastní slova použijete v PPC kampaních.",
         actors: ["appstore-reviews-apps-scraper", "reddit-ai-research-scraper"]
       },
       {
-        replaces: "Nahradí ZoomInfo / Apollo EU + BuiltWith (~20–50 tis. Kč/měs.)",
+        replaces: "Nahradí TheirStack + BuiltWith + NeverBounce ($138–$899/měs.)",
         title: "B2B cílení podle nákupního signálu (Hiring Intent)",
         desc: "Zachyťte firmy, které právě masivně nabírají (Greenhouse, Lever, Ashby, Jobs.cz), obohaťte je o povinné EU Impressum / IČO / DIČ a tech stack, a před rozesílkou ověřte DNS MX bez bounce rate.",
         actors: ["ats-jobs-scraper", "eu-contact-impressum-enricher", "bulk-email-mx-validator"]
       },
       {
-        replaces: "Nahradí Semrush AI Visibility / agenturní audity (~10–30 tis. Kč/měs.)",
+        replaces: "Nahradí Otterly.AI + UpGuard + Semrush ($564–$2 500+/měs.)",
         title: "GEO / AI Search a technické SEO jako otvírák pro obchod",
         desc: "Hromadně otestujte stovky webů cílových klientů na chybějící llms.txt, blokaci GPTBot/ClaudeBot, rozbité 301 řetězce a chybějící OpenGraph karty — ideální personalizovaný důvod k oslovení.",
         actors: ["ai-readiness-auditor", "domain-intel-profiler", "og-metadata-extractor"]
       },
       {
-        replaces: "Nahradí Price2Spy / realitní reporty (~12–60 tis. Kč/měs.)",
+        replaces: "Nahradí Prisync + Valuo / AirDNA ($121–$569+/měs.)",
         title: "Cenový monitoring e-shopů a středoevropských realit",
         desc: "Denně sledujte slevy a vyprodané položky konkurence na Shopify, nebo hrubé nájemní výnosy a poklesy cen >=3 % ve Vídni, Praze, Brně a Varšavě bez drahých headless prohlížečů.",
         actors: ["shopify-products-fast-scraper", "willhaben-at-scraper", "sreality-cz-scraper"]
@@ -195,31 +201,34 @@ window.I18N = {
     kpiRows: "Verifizierte Datensätze",
     kpiStandby: "Standby APIs (<500 ms)",
     kpiCost: "Gesamtkosten 35 Benchmarks",
+    deepTitle: "Deep-Market-Flaggschiffstudien (12/2026)",
+    deepDesc: "Großformatige Multi-Actor-MIT-Datensätze frisch über Apify erhoben — bereit für Content-Marketing, B2B-Targeting und Preisanalysen.",
+    deepCta: "Datenvorschau",
     hubTitle: "Schnellnavigation nach Bereich",
     hubDesc: "Springen Sie direkt zu den Datensätzen und Use Cases, die zu Ihrem Anwendungsfall passen.",
     roiTitle: "Teure Analysen ersetzen & Marketing gezielt steuern",
     roiDesc: "Wie Teams teure SaaS-Abos ($500–$2.500/Monat) durch schnelle HTTP-Actors ersetzen — für präzises Zielgruppen-Targeting, Ad-Copy-Insights und B2B-Kaufsignale.",
     roiCards: [
       {
-        replaces: "Ersetzt Sensor Tower / Appfigures ($500–$1.500/Mo)",
+        replaces: "Ersetzt Appfigures / Octolens ($75–$798/Mo)",
         title: "Ad-Copy & Churn-Targeting aus Nutzer-Feedback",
         desc: "Analysieren Sie 1–2★ Wettbewerber-Reviews im App Store und Reddit-Threads, um Bugs, Preis-Einwände und Feature-Lücken zu erkennen — direkt nutzbar für performante Kampagnen.",
         actors: ["appstore-reviews-apps-scraper", "reddit-ai-research-scraper"]
       },
       {
-        replaces: "Ersetzt ZoomInfo / Apollo EU + BuiltWith ($800–$2.000/Mo)",
+        replaces: "Ersetzt TheirStack + BuiltWith + NeverBounce ($138–$899/Mo)",
         title: "B2B-Targeting nach Hiring-Intent & Impressum",
         desc: "Erkennen Sie wachsende Zielkunden über Greenhouse/Lever/Ashby-Stellen, reichern Sie DACH-Domains mit Impressum, USt-IdNr. & Tech-Stack an und prüfen Sie DNS-MX vor dem Versand.",
         actors: ["ats-jobs-scraper", "eu-contact-impressum-enricher", "bulk-email-mx-validator"]
       },
       {
-        replaces: "Ersetzt Semrush AI Visibility / Agentur-Audits ($400–$1.200/Mo)",
+        replaces: "Ersetzt Otterly.AI + UpGuard + Semrush ($564–$2.500+/Mo)",
         title: "GEO / AI-Search- & Technical-SEO-Lückenanalyse",
         desc: "Prüfen Sie hunderte Ziel-Websites automatisch auf fehlende llms.txt, GPTBot/ClaudeBot-Sperren, 301-Ketten und OpenGraph-Fehler als konkreten Gesprächseinstieg.",
         actors: ["ai-readiness-auditor", "domain-intel-profiler", "og-metadata-extractor"]
       },
       {
-        replaces: "Ersetzt Price2Spy / Immobilien-Marktberichte ($500–$2.500/Mo)",
+        replaces: "Ersetzt Prisync + Valuo / AirDNA ($121–$569+/Mo)",
         title: "Echtzeit-Preis- & Rendite-Monitoring (DACH & CEE)",
         desc: "Überwachen Sie Shopify-Rabatte & Restocks täglich oder vergleichen Sie Bruttomietrenditen & Preissenkungen (>=3 %) in Wien, Prag, Brünn und Warschau ohne Browser-Overhead.",
         actors: ["shopify-products-fast-scraper", "willhaben-at-scraper", "sreality-cz-scraper"]

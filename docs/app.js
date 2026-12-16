@@ -95,6 +95,7 @@
     });
 
     renderRoiCards();
+    if (state.deepStudies) renderDeepStudies();
     if (state.catalog) {
       renderKpis();
       renderHubTiles();
@@ -124,6 +125,77 @@
     set("kpi-rows", fmtNum(c.totalCombinedRows || c.totalActorRows));
     set("kpi-standby", `${c.standbyCount} / ${c.actorCount}`);
     set("kpi-cost", `$${Number(c.totalBenchmarkCostUsd || 0).toFixed(2)}`);
+  }
+
+  function renderDeepStudies() {
+    const grid = document.getElementById("deep-grid");
+    if (!grid || !state.deepStudies) return;
+    const RAW = "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets";
+    const metaById = {
+      re: {
+        icon: "🏙️",
+        en: { title: "CE Real Estate Yield Index (10 Cities)", sub: "Warsaw 6.09% yield • Vienna €6,393/m² (4.14%) vs Prague €6,844/m² (3.32%)" },
+        cs: { title: "CE Realitní výnosový index (10 měst)", sub: "Varšava výnos 6,09 % • Vídeň 6 393 €/m² (4,14 %) vs Praha 6 844 €/m² (3,32 %)" },
+        de: { title: "CEE-Immobilien-Renditeindex (10 Städte)", sub: "Warschau 6,09 % • Wien 6.393 €/m² (4,14 %) vs. Prag 6.844 €/m² (3,32 %)" },
+        csv: `${RAW}/deep-ce-real-estate-dec-2026.csv`
+      },
+      b2b: {
+        icon: "🎯",
+        en: { title: "EU B2B Hiring Intent + Impressum & GEO", sub: "1,858 ATS roles • 43.2% EU Impressum • 16.0% llms.txt adoption across 438 domains" },
+        cs: { title: "EU B2B Hiring Intent + Impressum & GEO", sub: "1 858 ATS rolí • 43,2 % EU Impressum • 16,0 % adopce llms.txt na 438 doménách" },
+        de: { title: "EU B2B Hiring-Intent + Impressum & GEO", sub: "1.858 ATS-Stellen • 43,2 % Impressum • 16,0 % llms.txt auf 438 Domains" },
+        csv: `${RAW}/deep-b2b-hiring-dec-2026.csv`
+      },
+      ecom: {
+        icon: "🛍️",
+        en: { title: "D2C Shopify Discounts + iOS App Churn", sub: "22 brands (22.9% discounted, 16.7% stockout) • 29 iOS apps (31.4% 1–2★ reviews)" },
+        cs: { title: "D2C Shopify slevy + iOS App Store Churn", sub: "22 značek (22,9 % ve slevě, 16,7 % vyprodáno) • 29 iOS appek (31,4 % 1–2★)" },
+        de: { title: "D2C-Shopify-Rabatte + iOS-App-Churn", sub: "22 Marken (22,9 % reduziert, 16,7 % ausverkauft) • 29 iOS-Apps (31,4 % 1–2★)" },
+        csv: `${RAW}/deep-shopify-pricing-dec-2026.csv`
+      }
+    };
+
+    grid.innerHTML = state.deepStudies
+      .map(({ id, data }) => {
+        const m = metaById[id];
+        const loc = m[state.lang] || m.en;
+        return `
+        <article class="actor-card">
+          <div class="actor-card-head">
+            <div>
+              <h3>${m.icon} ${esc(loc.title)}</h3>
+              <div class="actor-slug">${fmtNum(data.totalRows)} rows • $${Number(data.totalCostUsd || 0).toFixed(4)} Apify cost</div>
+            </div>
+          </div>
+          <p class="actor-usecase">${esc(loc.sub)}</p>
+          <div class="actor-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-open-deep="${id}">${esc(t("deepCta"))}</button>
+            <a class="btn btn-sm" href="${esc(m.csv)}" target="_blank" rel="noopener">${esc(t("btnCsv"))}</a>
+          </div>
+        </article>`;
+      })
+      .join("");
+
+    grid.querySelectorAll("[data-open-deep]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const found = state.deepStudies.find((s) => s.id === btn.dataset.openDeep);
+        if (!found) return;
+        const m = metaById[found.id];
+        const loc = m[state.lang] || m.en;
+        const dialog = document.getElementById("explorer-dialog");
+        document.getElementById("dialog-title").textContent = loc.title;
+        document.getElementById("dialog-sub").textContent = loc.sub;
+        document.getElementById("dialog-snippet").textContent = `curl -L "${m.csv}" -o ${found.id}-dec-2026.csv`;
+        const csvLink = document.getElementById("dialog-csv-link");
+        csvLink.href = m.csv;
+        csvLink.hidden = false;
+        document.getElementById("dialog-store-link").href = "https://apify.com/forgecrawl";
+        document.getElementById("dialog-search").value = "";
+        state.dialogRows = Array.isArray(found.data.sampleRows) ? found.data.sampleRows : [];
+        dialog.showModal();
+        renderDialogTable("");
+      });
+    });
   }
 
   function renderHubTiles() {
@@ -238,6 +310,7 @@
       .map((a) => {
         const loc = a[state.lang] || a.en;
         const isFree = a.price === "FREE";
+        const saasLabel = a.saas && (a.saas[state.lang] || a.saas.en);
         return `
         <article class="actor-card">
           <div class="actor-card-head">
@@ -250,6 +323,7 @@
               ${a.standby ? `<span class="badge badge-standby">⚡ Standby &lt;500ms</span>` : ""}
             </div>
           </div>
+          ${saasLabel ? `<div class="badges"><span class="badge badge-saas" title="${esc(a.saas.sourceUrl || "")}">${esc(saasLabel)}</span></div>` : ""}
           <p class="actor-usecase">${esc(loc.useCase)}</p>
           <div class="actor-metrics">
             <div><span>${esc(t("metricRows"))}</span><strong>${fmtNum(a.totalRows)}</strong></div>
@@ -514,11 +588,14 @@
 
     applyTranslations();
 
-    // Load live catalog + hourly canary health
+    // Load live catalog + hourly canary health + 3 Deep Market flagship JSONs
     try {
-      const [catRes, healthRes] = await Promise.all([
+      const [catRes, healthRes, reRes, b2bRes, ecomRes] = await Promise.all([
         fetch("data/catalog.json"),
-        fetch("health.json").catch(() => null)
+        fetch("health.json").catch(() => null),
+        fetch("data/deep_realestate.json").catch(() => null),
+        fetch("data/deep_b2b_geo.json").catch(() => null),
+        fetch("data/deep_ecom_churn.json").catch(() => null)
       ]);
       if (catRes.ok) {
         state.catalog = await catRes.json();
@@ -527,6 +604,14 @@
         renderPills();
         renderCards();
         renderBenchTable();
+      }
+      const deepStudies = [];
+      if (reRes && reRes.ok) deepStudies.push({ id: "re", data: await reRes.json() });
+      if (b2bRes && b2bRes.ok) deepStudies.push({ id: "b2b", data: await b2bRes.json() });
+      if (ecomRes && ecomRes.ok) deepStudies.push({ id: "ecom", data: await ecomRes.json() });
+      if (deepStudies.length) {
+        state.deepStudies = deepStudies;
+        renderDeepStudies();
       }
       if (healthRes && healthRes.ok) {
         const h = await healthRes.json();

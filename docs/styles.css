@@ -363,11 +363,16 @@ a:hover {
   color: var(--text-muted);
 }
 
-/* Marketing & Enterprise ROI Replacement Cards */
+/* Marketing & Enterprise ROI Replacement Cards — balanced 2x2 grid */
 .roi-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+}
+@media (max-width: 780px) {
+  .roi-grid {
+    grid-template-columns: 1fr;
+  }
 }
 .roi-card {
   background: var(--surface);
@@ -506,6 +511,10 @@ a:hover {
 .badge-standby {
   background: var(--purple-soft);
   color: var(--purple);
+}
+.badge-saas {
+  background: var(--amber-soft);
+  color: var(--amber);
 }
 .actor-usecase {
   margin: 0;

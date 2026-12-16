@@ -1,0 +1,571 @@
+source,domain,segmentOrCountry,url,httpStatus,reachable,titleOrCompany,impressumFound,impressumUrl,validMxEmailsCount,allEmailsCount,phonesCount,managingDirectorsCount,vatIds,ico,techStack,linkedinUrl,aiReadinessScore,llmsTxtFound,llmsTxtSizeChars,llmsFullTxtFound,robotsTxtFound,sitemapFound,jsonLdCount,schemaTypes,blockedAiBotsCount,blockedAiBots,gptBotBlocked,claudeBotBlocked,perplexityBotBlocked,allowedAiBotsCount,hasOpenGraph,timestamp
+eu-contact-impressum-enricher,personio.de,DE,https://personio.de,429,False,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,,,,,,,,,,,,,,,,,2026-12-16T08:52:20.069Z
+eu-contact-impressum-enricher,langfuse.com,DE,https://langfuse.com,200,True,Langfuse: Open Source Agent Evals & Observability,True,https://langfuse.com/terms,1,1,0,0,,,Cloudflare; LinkedIn Insight Tag; Next.js; Vercel,https://www.linkedin.com/company/langfuse,,,,,,,,,,,,,,,,2026-12-16T08:52:21.858Z
+eu-contact-impressum-enricher,celonis.com,DE,https://celonis.com,200,True,Enterprise AI powered by Celonis,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:52:22.069Z
+eu-contact-impressum-enricher,checkmk.com,DE,https://checkmk.com,200,True,Full-Stack Monitoring and Observability for Hybrid IT | Checkmk,True,https://checkmk.com/imprint,6,6,5,0,DE253181382,,HubSpot,https://www.linkedin.com/company/checkmk,,,,,,,,,,,,,,,,2026-12-16T08:52:23.328Z
+eu-contact-impressum-enricher,contentful.com,DE,https://contentful.com,200,True,Built for humans. Ready for agents. | Contentful,True,https://www.contentful.com/legal/,0,0,0,0,,,Next.js; Vercel,https://www.linkedin.com/company/contentful,,,,,,,,,,,,,,,,2026-12-16T08:52:23.320Z
+eu-contact-impressum-enricher,deepl.com,DE,https://deepl.com,200,True,"DeepL AI Platform: Translation, Voice & API",False,,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/deepl,,,,,,,,,,,,,,,,2026-12-16T08:52:24.124Z
+eu-contact-impressum-enricher,staffbase.com,DE,https://staffbase.com,200,True,Staffbase | AI-native Intranet and Employee Experience Platform,True,https://staffbase.com/legal/privacy-policy,3,4,0,0,,,,https://www.linkedin.com/company/9223407,,,,,,,,,,,,,,,,2026-12-16T08:52:24.422Z
+eu-contact-impressum-enricher,n8n.io,DE,https://n8n.io,200,True,AI Workflow Automation Platform - n8n,True,https://n8n.io/imprint/,0,0,0,0,,,Cloudflare; Google Tag Manager; Nuxt.js; Vue.js,https://www.linkedin.com/company/n8n,,,,,,,,,,,,,,,,2026-12-16T08:52:24.580Z
+eu-contact-impressum-enricher,adjust.com,DE,https://adjust.com,429,False,Vercel Security Checkpoint,False,,0,0,0,0,,,Vercel,,,,,,,,,,,,,,,,,2026-12-16T08:52:24.611Z
+eu-contact-impressum-enricher,usercentrics.com,DE,https://usercentrics.com,200,True,Usercentrics | Leading in Data Privacy & Compliance,True,https://usercentrics.com/legal-notice/,2,3,1,0,DE318857096,,Cloudflare; Magento; Shopware; WordPress,https://www.linkedin.com/company/usercentrics,,,,,,,,,,,,,,,,2026-12-16T08:52:35.386Z
+eu-contact-impressum-enricher,camunda.com,DE,https://camunda.com,200,True,Agentic Orchestration Platform | Camunda,True,https://camunda.com/legal/imprint/,1,3,2,0,,,HubSpot; Next.js; Vercel,,,,,,,,,,,,,,,,,2026-12-16T08:52:35.483Z
+eu-contact-impressum-enricher,sennder.com,DE,https://sennder.com,200,True,Digital Freight Forwarder | sennder Technologies GmbH,True,https://www.sennder.com/imprint,3,7,16,0,DE348190767; PL5252781755; NL859288961B01; NL866889899B01,,Nuxt.js; Vue.js,https://de.linkedin.com/company/sennder,,,,,,,,,,,,,,,,2026-12-16T08:52:38.582Z
+eu-contact-impressum-enricher,shopware.com,DE,https://shopware.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:52:48.982Z
+eu-contact-impressum-enricher,teamviewer.com,DE,https://teamviewer.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:52:47.988Z
+eu-contact-impressum-enricher,ionos.de,DE,https://ionos.de,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:52:58.098Z
+eu-contact-impressum-enricher,commercetools.com,DE,https://commercetools.com,200,True,The Digital Commerce AI Company | commercetools,True,https://commercetools.com/imprint,1,1,1,0,,,Cloudflare; HubSpot; Magento; Webflow,https://www.linkedin.com/company/commercetools,,,,,,,,,,,,,,,,2026-12-16T08:52:46.981Z
+eu-contact-impressum-enricher,heise.de,DE,https://heise.de,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:53:07.193Z
+eu-contact-impressum-enricher,strato.de,DE,https://strato.de,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:53:26.088Z
+eu-contact-impressum-enricher,spryker.com,DE,https://spryker.com,200,True,Spryker | Composable B2B Commerce Platform for Enterprises,True,https://spryker.com/imprint,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T08:53:39.383Z
+eu-contact-impressum-enricher,prisma.io,DE,https://prisma.io,200,True,Prisma | Agent Infrastructure for TypeScript,True,https://www.prisma.io/legal,0,9,0,0,,,Next.js; Vercel,https://linkedin.com/company/prisma-io,,,,,,,,,,,,,,,,2026-12-16T08:53:21.679Z
+eu-contact-impressum-enricher,e-recht24.de,DE,https://e-recht24.de,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:19.705Z
+eu-contact-impressum-enricher,forto.com,DE,https://forto.com,200,True,Forto | Global shipping made easy,True,https://forto.com/en/imprint/,0,0,1,0,DE348812473; DE306034628,,Cloudflare; Cookiebot; WordPress,https://www.linkedin.com/company/fortocompany,,,,,,,,,,,,,,,,2026-12-16T08:54:28.079Z
+eu-contact-impressum-enricher,trade-republic.com,DE,https://trade-republic.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:28.279Z
+eu-contact-impressum-enricher,adscale.de,DE,https://adscale.de,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:28.380Z
+eu-contact-impressum-enricher,hetzner.com,DE,https://hetzner.com,403,False,403 - Forbidden,True,https://www.hetzner.com/legal/legal-notice,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:28.686Z
+eu-contact-impressum-enricher,raisin.com,DE,https://raisin.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:28.482Z
+eu-contact-impressum-enricher,n26.com,DE,https://n26.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:28.579Z
+eu-contact-impressum-enricher,wefox.com,DE,https://wefox.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:28.782Z
+eu-contact-impressum-enricher,clark.de,DE,https://clark.de,403,False,403 Forbidden,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:31.284Z
+eu-contact-impressum-enricher,jimdo.com,DE,https://jimdo.com,200,True,Bring Your Business Online | Websites & More – Jimdo,True,https://www.jimdo.com/info/legal-notice/,0,0,0,0,,,Cloudflare; WordPress,,,,,,,,,,,,,,,,,2026-12-16T08:54:45.382Z
+eu-contact-impressum-enricher,united-domains.de,DE,https://united-domains.de,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:47.180Z
+eu-contact-impressum-enricher,tado.com,DE,https://tado.com,200,True,Save energy with smart heating control on our app | tado°,True,https://www.tado.com/en/legal/imprint,0,1,1,0,DE280012558,,Cloudflare; Intercom; Webflow,https://www.linkedin.com/company/tadogmbh,,,,,,,,,,,,,,,,2026-12-16T08:54:47.088Z
+eu-contact-impressum-enricher,sap.com,DE,https://sap.com,200,True,SAP Software Solutions | Business Applications and Technology,True,https://www.sap.com/about/legal/impressum.html,0,0,0,0,,,,https://www.linkedin.com/company/sap,,,,,,,,,,,,,,,,2026-12-16T08:54:48.082Z
+eu-contact-impressum-enricher,xing.com,DE,https://xing.com,200,True,Find the right job for you. Or get found!,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:54:51.185Z
+eu-contact-impressum-enricher,easybell.de,DE,https://easybell.de,200,True,Easybell - Telefon- und Internet-Anschlüsse | Easybell,True,https://www.easybell.de/impressum/,2,5,3,3,,,Matomo; TYPO3,https://www.linkedin.com/company/8692507,,,,,,,,,,,,,,,,2026-12-16T08:54:51.684Z
+eu-contact-impressum-enricher,gdatasecurity.de,DE,https://gdatasecurity.de,404,False,,False,,0,0,0,0,,,Matomo; Next.js,,,,,,,,,,,,,,,,,2026-12-16T08:54:56.185Z
+eu-contact-impressum-enricher,admatic.de,DE,https://admatic.de,200,True,AdMatic GmbH – AI-Driven Advertising | Human-Centric Results,True,https://admatic.de/imprint,0,0,0,0,DE368343824,,Cloudflare; WooCommerce; WordPress,https://www.linkedin.com/in/alicihanozsut,,,,,,,,,,,,,,,,2026-12-16T08:54:58.182Z
+eu-contact-impressum-enricher,enpal.de,DE,https://enpal.de,200,True,"Energielösungen von Enpal: Einfach, unabhängig und zukunftssicher",True,https://www.enpal.de/impressum,0,0,3,4,,,Cloudflare; Webflow,https://www.linkedin.com/company/enpal/mycompany,,,,,,,,,,,,,,,,2026-12-16T08:55:02.280Z
+eu-contact-impressum-enricher,alasco.de,DE,https://alasco.de,200,True,Alasco | Collaborative AI financial management for real estate projects,True,https://www.alasco.com/legal/imprint,1,1,2,0,DE319323603,,Cloudflare,https://www.linkedin.com/company/alasco-software,,,,,,,,,,,,,,,,2026-12-16T08:55:04.685Z
+eu-contact-impressum-enricher,webgo.de,DE,https://webgo.de,200,True,"Erstellen Sie Ihre schnelle Website! Webhosting, Server, Domains & mehr",True,https://webgo.de/impressum,2,7,3,1,DE296224196,,Shopware; WooCommerce,https://www.linkedin.com/company/12429742,,,,,,,,,,,,,,,,2026-12-16T08:55:08.979Z
+eu-contact-impressum-enricher,magicline.com,DE,https://magicline.com,200,True,The all-in-one platform for you and your gym to succeed | MAGICLINE,True,https://www.magicline.com/en/imprint/,1,1,0,0,DE284293227,,,https://www.linkedin.com/company/magicline,,,,,,,,,,,,,,,,2026-12-16T08:55:12.484Z
+eu-contact-impressum-enricher,demodesk.com,DE,https://demodesk.com,200,True,Demodesk: AI Meeting Assistant for Sales Teams,True,https://demodesk.ai/legal/privacy-policy,3,5,3,0,,,Next.js; Vercel,https://www.linkedin.com/company/demodesk,,,,,,,,,,,,,,,,2026-12-16T08:55:19.285Z
+eu-contact-impressum-enricher,dynatrace.com,AT,https://dynatrace.com,200,True,Dynatrace | Observability built for the age of AI,False,,0,0,0,0,,,Google Tag Manager; Nuxt.js,,,,,,,,,,,,,,,,,2026-12-16T08:55:27.679Z
+eu-contact-impressum-enricher,parloa.com,DE,https://parloa.com,200,True,AI Agents for Enterprise Customer Service | Parloa,True,https://www.parloa.com/imprint/,1,2,1,0,,,Next.js,https://www.linkedin.com/company/parloa,,,,,,,,,,,,,,,,2026-12-16T08:55:28.084Z
+eu-contact-impressum-enricher,tttech.com,AT,https://tttech.com,200,True,Navigating tomorrow safely - TTTech,False,,3,7,4,0,,,,https://www.linkedin.com/company/tttech,,,,,,,,,,,,,,,,2026-12-16T08:55:32.586Z
+eu-contact-impressum-enricher,gostudent.org,AT,https://gostudent.org,200,True,Nachhilfe online und vor Ort mit 93 % Erfolgsquote | GoStudent,True,https://www.gostudent.org/de-de/impressum/,3,3,2,1,,,Next.js,https://www.linkedin.com/company/gostudent-gmbh,,,,,,,,,,,,,,,,2026-12-16T08:55:36.082Z
+eu-contact-impressum-enricher,kriesi.at,AT,https://kriesi.at,200,True,Home - Kriesi.at - Premium WordPress Themes,True,https://kriesi.at/legal-information,0,0,0,1,ATU71352207,,Cloudflare; WordPress,,,,,,,,,,,,,,,,,2026-12-16T08:55:36.983Z
+eu-contact-impressum-enricher,bitpanda.com,AT,https://bitpanda.com,200,True,Bitpanda - Start investing today,True,https://www.bitpanda.com/en/legal/bitpanda-public-policy,0,0,0,0,,,Cloudflare; Next.js; Vercel,https://www.linkedin.com/company/bitpanda,,,,,,,,,,,,,,,,2026-12-16T08:55:41.785Z
+eu-contact-impressum-enricher,planradar.com,AT,https://planradar.com,200,True,Construction and real estate management software - PlanRadar,True,https://www.planradar.com/us/imprint/,0,0,11,0,ATU68109325,,Cloudflare; HubSpot; WordPress,https://www.linkedin.com/company/planradar,,,,,,,,,,,,,,,,2026-12-16T08:55:45.786Z
+eu-contact-impressum-enricher,flixbus.de,DE,https://flixbus.de,200,True,FlixBus: Convenient and affordable bus travel in the US,True,https://www.flixbus.com/general-terms-business-and-booking-conditions,0,0,0,0,,,,https://de.linkedin.com/company/flixbus,,,,,,,,,,,,,,,,2026-12-16T08:55:46.990Z
+eu-contact-impressum-enricher,zalando.de,DE,https://zalando.de,200,True,"Shop Shoes, Fashion & Accessories Online | Zalando",True,https://en.zalando.de/legal-notice/,2,2,0,0,DE260543043,,React,,,,,,,,,,,,,,,,,2026-12-16T08:55:49.580Z
+eu-contact-impressum-enricher,storyblok.com,AT,https://storyblok.com,200,True,Storyblok — Headless CMS with Visual Editor | Storyblok,True,https://www.storyblok.com/legal/privacy-policy,5,7,1,0,,,,https://www.linkedin.com/company/storyblok,,,,,,,,,,,,,,,,2026-12-16T08:55:52.280Z
+eu-contact-impressum-enricher,refurbed.at,AT,https://refurbed.at,502,False,502,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:55:52.580Z
+eu-contact-impressum-enricher,willhaben.at,AT,https://willhaben.at,403,False,willhaben.at,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T08:55:52.981Z
+eu-contact-impressum-enricher,karriere.at,AT,https://karriere.at,200,True,karriere.at: Jobs - Jobsuche - Jobbörse - Stellenangebote,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:55:53.784Z
+eu-contact-impressum-enricher,internex.at,AT,https://internex.at,200,True,Webhosting aus Österreich - Premium Managed Hosting,True,https://www.internex.at/de/impressum/,1,1,6,1,ATU65604535,,Cloudflare; Magento; Matomo; Shopware; WooCommerce,,,,,,,,,,,,,,,,,2026-12-16T08:55:55.880Z
+eu-contact-impressum-enricher,domaintechnik.at,AT,https://domaintechnik.at,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:55:58.580Z
+eu-contact-impressum-enricher,getyourguide.com,CH,https://getyourguide.com,403,False,GetYourGuide – Error,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T08:55:59.380Z
+eu-contact-impressum-enricher,proton.me,CH,https://proton.me,200,True,Proton: Privacy by default,False,,1,3,0,0,,,,https://www.linkedin.com/company/protonprivacy,,,,,,,,,,,,,,,,2026-12-16T08:56:05.384Z
+eu-contact-impressum-enricher,scandit.com,CH,https://scandit.com,200,True,Smart Data Capture on Smart Devices,False,,0,0,2,0,,,Vercel,https://www.linkedin.com/company/scandit,,,,,,,,,,,,,,,,2026-12-16T08:56:07.787Z
+eu-contact-impressum-enricher,exoscale.ch,CH,https://exoscale.ch,200,True,European cloud provider Exoscale for modern infrastructure,True,https://www.exoscale.com/terms/,4,4,1,0,CHE-423.524.322,,Matomo,https://www.linkedin.com/company/exoscale,,,,,,,,,,,,,,,,2026-12-16T08:56:09.979Z
+eu-contact-impressum-enricher,nexthink.com,CH,https://nexthink.com,200,True,Digital Employee Experience Management Software | Nexthink,False,,0,0,0,0,,,Cloudflare; Next.js; Vercel,,,,,,,,,,,,,,,,,2026-12-16T08:56:13.679Z
+eu-contact-impressum-enricher,threema.ch,CH,https://threema.ch,200,True,Threema – Sichere Kommunikation für Privatpersonen und Unternehmen,True,https://threema.com/de/impressum,0,0,0,0,,,,https://linkedin.com/company/threema,,,,,,,,,,,,,,,,2026-12-16T08:56:27.685Z
+eu-contact-impressum-enricher,hostpoint.ch,CH,https://hostpoint.ch,200,True,"Hostpoint | Domains, Webhosting, Managed Server, E-Mail und mehr!",True,https://www.hostpoint.ch/hostpoint/kontakt-agb.html,4,4,7,0,CHE-101.974.997; CHE-101.974.997MWST,,,https://ch.linkedin.com/company/hostpoint-ag,,,,,,,,,,,,,,,,2026-12-16T08:56:29.286Z
+eu-contact-impressum-enricher,apify.com,CZ,https://apify.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:56:37.783Z
+eu-contact-impressum-enricher,sonarcloud.io,CH,https://sonarcloud.io,200,True,SonarQube Cloud | Formerly SonarCloud | Code Quality & Security | Sonar,False,,1,1,0,0,,,React,https://www.linkedin.com/company/sonarsource,,,,,,,,,,,,,,,,2026-12-16T08:56:37.683Z
+eu-contact-impressum-enricher,frontify.com,CH,https://frontify.com,200,True,Frontify: Brand intelligence for the AI era,True,https://www.frontify.com/en/imprint,1,2,0,0,,,Cloudflare; Cookiebot; HubSpot; Webflow,https://www.linkedin.com/company/frontify,,,,,,,,,,,,,,,,2026-12-16T08:56:37.579Z
+eu-contact-impressum-enricher,webland.ch,CH,https://webland.ch,200,True,"Webland: Web Hosting, Domains & Cloud Services in Switzerland",True,https://www.webland.ch/en-us/terms-conditions/,4,7,2,0,CHE-112.417.413MWST,,Intercom; WordPress,https://www.linkedin.com/company/weblandch,,,,,,,,,,,,,,,,2026-12-16T08:56:39.082Z
+eu-contact-impressum-enricher,jetbrains.com,CZ,https://jetbrains.com,200,True,JetBrains: Essential tools for software developers and teams,False,,10,21,1,0,,,React,https://www.linkedin.com/company/jetbrains,,,,,,,,,,,,,,,,2026-12-16T08:56:44.182Z
+eu-contact-impressum-enricher,gooddata.com,CZ,https://gooddata.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:56:50.183Z
+eu-contact-impressum-enricher,ava.me,CH,https://ava.me,200,True,Professional & AI-Based Captions for Deaf & HoH | Ava,False,,1,1,0,0,,,Cloudflare; Hotjar; HubSpot; Intercom; LinkedIn Insight Tag; Meta Pixel; Webflow,,,,,,,,,,,,,,,,,2026-12-16T08:56:53.782Z
+eu-contact-impressum-enricher,hosttech.ch,CH,https://hosttech.ch,200,True,"Webhosting, Domains und Server aus der Schweiz – hosttech",True,https://www.hosttech.ch/impressum/,2,3,2,0,,,WooCommerce; WordPress,https://www.linkedin.com/company/hosttech,,,,,,,,,,,,,,,,2026-12-16T08:57:03.180Z
+eu-contact-impressum-enricher,metanet.ch,CH,https://metanet.ch,200,True,"Web, Mail & Server für die Schweiz",True,https://www.metanet.ch/de/ueber-metanet/ueber-uns,1,2,4,0,CHE-105.519.847,,,https://www.linkedin.com/company/metanet-ch,,,,,,,,,,,,,,,,2026-12-16T08:57:03.379Z
+eu-contact-impressum-enricher,rossum.ai,CZ,https://rossum.ai,200,True,AI Document Processing For Transactional Workflows,True,https://rossum.ai/terms/,0,0,0,0,,,Cloudflare; WordPress,https://www.linkedin.com/company/rossum,,,,,,,,,,,,,,,,2026-12-16T08:57:04.186Z
+eu-contact-impressum-enricher,productboard.com,CZ,https://productboard.com,200,True,The Agentic Product Management System | Productboard,True,https://www.productboard.com/customers/,0,0,0,0,,,Google Tag Manager; Next.js; Vercel; WordPress,https://www.linkedin.com/company/productboard,,,,,,,,,,,,,,,,2026-12-16T08:57:06.980Z
+eu-contact-impressum-enricher,make.com,CZ,https://make.com,200,True,AI Workflow Automation Software & Tools | Make,True,https://www.make.com/terms-and-conditions,0,0,0,0,,,Cloudflare; Webflow,https://www.linkedin.com/company/itsmakehq,,,,,,,,,,,,,,,,2026-12-16T08:57:11.880Z
+eu-contact-impressum-enricher,wedos.cz,CZ,https://wedos.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:57:16.082Z
+eu-contact-impressum-enricher,keboola.com,CZ,https://keboola.com,200,True,Keboola — AI-ready data foundation for finance,True,https://www.keboola.com/legal,1,2,0,0,,,Next.js; Vercel,https://www.linkedin.com/company/keboola,,,,,,,,,,,,,,,,2026-12-16T08:57:16.183Z
+eu-contact-impressum-enricher,kentico.com,CZ,https://kentico.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:57:17.680Z
+eu-contact-impressum-enricher,smartlook.com,CZ,https://smartlook.com,200,True,The Future of Smartlook | Smartlook,False,,1,1,0,0,,,WordPress,,,,,,,,,,,,,,,,,2026-12-16T08:57:41.006Z
+eu-contact-impressum-enricher,shoptet.cz,CZ,https://shoptet.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:58:07.484Z
+eu-contact-impressum-enricher,smartsupp.com,CZ,https://smartsupp.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:58:10.894Z
+eu-contact-impressum-enricher,forpsi.cz,CZ,https://forpsi.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:58:54.085Z
+eu-contact-impressum-enricher,cdn77.com,CZ,https://cdn77.com,200,True,Content Delivery Network (CDN) | CDN77.com,False,,1,2,0,0,,,Google Tag Manager; Next.js,https://www.linkedin.com/company/cdn77-com,,,,,,,,,,,,,,,,2026-12-16T08:58:54.483Z
+eu-contact-impressum-enricher,websupport.cz,CZ,https://websupport.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:58:54.781Z
+eu-contact-impressum-enricher,mews.com,CZ,https://mews.com,200,True,Mews: The Hospitality Management Software of the Future,False,,0,0,10,0,,,Google Tag Manager; HubSpot; Next.js; Vercel,https://www.linkedin.com/company/mewssystems,,,,,,,,,,,,,,,,2026-12-16T08:59:08.484Z
+eu-contact-impressum-enricher,active24.cz,CZ,https://active24.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:09.485Z
+eu-contact-impressum-enricher,sygic.com,SK,https://sygic.com,403,False,403 Forbidden,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:09.184Z
+eu-contact-impressum-enricher,alza.cz,CZ,https://alza.cz,403,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:09.898Z
+eu-contact-impressum-enricher,kiwi.com,CZ,https://kiwi.com,200,True,Client Challenge,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:10.179Z
+eu-contact-impressum-enricher,exponea.com,SK,https://exponea.com,403,False,Just a moment...,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T08:59:10.900Z
+eu-contact-impressum-enricher,blueboard.cz,CZ,https://blueboard.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:29.879Z
+eu-contact-impressum-enricher,acrobits.cz,CZ,https://acrobits.cz,200,True,Acrobits | Business Softphone Apps | Cloud Softphone | SDKs,True,https://acrobits.net/terms-of-services/,1,3,0,0,CZ28487923,,Next.js; Vercel,,,,,,,,,,,,,,,,,2026-12-16T08:59:29.580Z
+eu-contact-impressum-enricher,rohlik.cz,CZ,https://rohlik.cz,200,True,Online supermarket Rohlik.cz — nejrychlejší doručení ve městě,True,https://www.rohlik.cz/stranka/vseobecne-obchodni-podminky,1,2,1,0,,,Cloudflare; Next.js,,,,,,,,,,,,,,,,,2026-12-16T08:59:31.681Z
+eu-contact-impressum-enricher,docplanner.com,PL,https://docplanner.com,200,True,Docplanner Group,False,,0,0,0,0,,,Nuxt.js,,,,,,,,,,,,,,,,,2026-12-16T08:59:35.782Z
+eu-contact-impressum-enricher,r2b2.cz,CZ,https://r2b2.cz,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:46.688Z
+eu-contact-impressum-enricher,booksy.com,PL,https://booksy.com,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:47.886Z
+eu-contact-impressum-enricher,elevenlabs.io,PL,https://elevenlabs.io,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T08:59:47.981Z
+eu-contact-impressum-enricher,slido.com,SK,https://slido.com,200,True,Home | Slido - Audience Interaction Made Easy,True,https://www.slido.com/terms,2,2,1,0,SK2023838806,,Next.js,https://www.linkedin.com/company/slido,,,,,,,,,,,,,,,,2026-12-16T08:59:50.881Z
+eu-contact-impressum-enricher,thinline.cz,CZ,https://thinline.cz,200,True,"THINline s.r.o. - Vše, co potřebujete v on-line světě",False,,3,3,0,0,CZ26747359,26747359,,,,,,,,,,,,,,,,,,2026-12-16T08:59:50.887Z
+eu-contact-impressum-enricher,inpost.pl,PL,https://inpost.pl,403,False,Just a moment...,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T08:59:51.281Z
+eu-contact-impressum-enricher,home.pl,PL,https://home.pl,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T09:00:14.385Z
+eu-contact-impressum-enricher,zenbox.pl,PL,https://zenbox.pl,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T09:00:14.589Z
+eu-contact-impressum-enricher,prusa3d.com,CZ,https://prusa3d.com,200,True,Original Prusa 3D printers directly from Josef Prusa,False,,0,0,0,0,,,Cloudflare; Next.js; React; WordPress,,,,,,,,,,,,,,,,,2026-12-16T09:00:09.911Z
+eu-contact-impressum-enricher,eset.com,SK,https://eset.com,200,True,"ESET Cybersecurity | Enterprise, Business and Home Solutions | ESET",False,,1,1,2,0,,,,https://www.linkedin.com/company/esetnorthamerica,,,,,,,,,,,,,,,,2026-12-16T09:00:14.785Z
+eu-contact-impressum-enricher,cyberfolks.pl,PL,https://cyberfolks.pl,,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T09:00:14.882Z
+eu-contact-impressum-enricher,livechat.com,PL,https://livechat.com,200,True,Live Chat Software with AI by Text | LiveChat.com,True,https://www.livechat.com/legal/,0,0,0,0,,,WooCommerce; WordPress,https://www.linkedin.com/company/livechat,,,,,,,,,,,,,,,,2026-12-16T09:00:16.885Z
+eu-contact-impressum-enricher,websupport.sk,SK,https://websupport.sk,200,True,Websupport | Registrácia domén a najspoľahlivejší hosting,False,,3,3,2,0,SK2021869234,,WordPress,https://sk.linkedin.com/company/websupportsk,,,,,,,,,,,,,,,,2026-12-16T09:00:20.782Z
+eu-contact-impressum-enricher,rtbhouse.com,PL,https://rtbhouse.com,200,True,RTB House. The Next-generation Performance DSP,False,,1,2,1,0,,,Next.js,https://www.linkedin.com/company/rtb-house,,,,,,,,,,,,,,,,2026-12-16T09:00:31.881Z
+eu-contact-impressum-enricher,doctolib.fr,FR,https://doctolib.fr,403,False,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T09:12:05.300Z
+eu-contact-impressum-enricher,payfit.com,FR,https://payfit.com,200,True,Payroll software UK & managed payroll services | Payfit,True,https://payfit.com/legal-notice/,1,2,0,0,,,,https://www.linkedin.com/company/payfit,,,,,,,,,,,,,,,,2026-12-16T09:12:07.732Z
+eu-contact-impressum-enricher,nazwa.pl,PL,https://nazwa.pl,200,True,"nazwa.pl | Domeny za 0 zł, Nowoczesne usługi w chmurze, Hosting dla firm, Poczta biznesowa 10 TB, Email Marketing, SSL, Monitoring WWW",False,,2,2,0,0,,,TYPO3,,,,,,,,,,,,,,,,,2026-12-16T09:12:09.468Z
+eu-contact-impressum-enricher,algolia.com,FR,https://algolia.com,200,True,The AI search and retrieval platform - Agentic | Generative | Search,True,https://www.algolia.com/policies/terms,2,2,0,0,,,Cloudflare,https://www.linkedin.com/company/algolia,,,,,,,,,,,,,,,,2026-12-16T09:12:09.738Z
+eu-contact-impressum-enricher,mistral.ai,FR,https://mistral.ai,200,True,Mistral | #1 in Sovereign AI: Frontier Open Models You Own,False,,1,2,0,0,,,Cloudflare,https://www.linkedin.com/company/mistralai,,,,,,,,,,,,,,,,2026-12-16T09:12:09.735Z
+eu-contact-impressum-enricher,alan.com,FR,https://alan.com,200,True,Alan | Le nouveau standard de l’assurance prévention : la santé n’attend pas,False,,0,0,0,0,,,Cloudflare,https://www.linkedin.com/company/avec-alan,,,,,,,,,,,,,,,,2026-12-16T09:12:11.190Z
+eu-contact-impressum-enricher,qonto.com,FR,https://qonto.com,200,True,Manage all your finances from your Qonto business account,False,,0,0,0,0,,,,https://www.linkedin.com/company/qonto,,,,,,,,,,,,,,,,2026-12-16T09:12:11.354Z
+eu-contact-impressum-enricher,cloud86.nl,NL,https://cloud86.nl,200,True,"One moment, please...",False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T09:12:11.784Z
+eu-contact-impressum-enricher,pennylane.com,FR,https://pennylane.com,200,True,Pennylane | Plateforme tout-en-un de gestion financière et comptabilité. | Pennylane,True,https://www.pennylane.com/fr/legal/mentions-legales,1,2,0,0,,,Nuxt.js; Vue.js,https://www.linkedin.com/company/pennylaneaccounting,,,,,,,,,,,,,,,,2026-12-16T09:12:12.132Z
+eu-contact-impressum-enricher,lovable.dev,SE,https://lovable.dev,403,False,Just a moment...,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T09:12:12.417Z
+eu-contact-impressum-enricher,nordvpn.com,EU,https://nordvpn.com,403,False,Just a moment...,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T09:12:12.540Z
+eu-contact-impressum-enricher,lh.pl,PL,https://lh.pl,200,True,Hosting i Domeny • LH.pl • Zamów Teraz,False,,3,3,3,0,,,Magento; Shopware; WooCommerce,https://www.linkedin.com/company/lh.pl,,,,,,,,,,,,,,,,2026-12-16T09:12:14.421Z
+eu-contact-impressum-enricher,mollie.com,NL,https://mollie.com,200,True,Mollie – the platform for online and in-person payments,True,https://www.mollie.com/legal/impressum,0,9,1,0,,,WordPress,https://www.linkedin.com/company/mollie,,,,,,,,,,,,,,,,2026-12-16T09:12:17.915Z
+eu-contact-impressum-enricher,adyen.com,NL,https://adyen.com,200,True,Adyen: Fintech platform for enterprises - Adyen,False,,0,0,0,0,NL817154243B01,,Magento; Nuxt.js; Shopware; Vue.js; WooCommerce,https://www.linkedin.com/company/adyen,,,,,,,,,,,,,,,,2026-12-16T09:12:20.918Z
+eu-contact-impressum-enricher,hostinger.com,EU,https://hostinger.com,403,False,Just a moment...,False,,0,0,0,0,,,Cloudflare,,,,,,,,,,,,,,,,,2026-12-16T09:12:21.625Z
+eu-contact-impressum-enricher,typeform.com,EU,https://typeform.com,200,True,Form Builder with AI Automation | Typeform,True,https://www.typeform.com/legal,0,1,0,0,,,Cloudflare; Webflow,https://www.linkedin.com/company/typeform-com,,,,,,,,,,,,,,,,2026-12-16T09:12:23.019Z
+eu-contact-impressum-enricher,klarna.com,SE,https://klarna.com,202,True,,False,,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026-12-16T09:12:23.620Z
+eu-contact-impressum-enricher,brevo.com,FR,https://brevo.com,200,True,"Brevo: Email & SMS Marketing, CRM & Automation Platform",True,https://www.brevo.com/legal-notice/,0,0,0,0,,,Cloudflare; Magento; Next.js; Shopware; WooCommerce; WordPress,https://www.linkedin.com/company/brevo,,,,,,,,,,,,,,,,2026-12-16T09:12:24.923Z
+eu-contact-impressum-enricher,bolt.eu,EU,https://bolt.eu,200,True,Explore Bolt services | The all-in-one mobility app | Bolt,True,https://bolt.eu/en/blog/e-invoicing-company-details/,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/bolt-eu,,,,,,,,,,,,,,,,2026-12-16T09:12:27.219Z
+eu-contact-impressum-enricher,pipedrive.com,EU,https://pipedrive.com,200,True,Sales CRM & Pipeline Management Software | Pipedrive,True,https://www.pipedrive.com/en/terms-of-service,0,0,0,0,,,Cloudflare; Next.js,https://www.linkedin.com/company/pipedrive,,,,,,,,,,,,,,,,2026-12-16T09:12:32.326Z
+eu-contact-impressum-enricher,transip.nl,NL,https://transip.nl,200,True,Hosting Provider | Domeinen Webhosting VPS. Own it / TransIP,True,https://www.transip.nl/legal-and-security/,4,6,0,0,,,HubSpot; WooCommerce,https://www.linkedin.com/company/transip,,,,,,,,,,,,,,,,2026-12-16T09:12:39.415Z
+eu-contact-impressum-enricher,hostnet.nl,NL,https://hostnet.nl,200,True,"Hostnet | Domeinen, webhosting en websites voor ondernemers",False,,1,2,1,0,,,HubSpot; Next.js; WooCommerce,https://nl.linkedin.com/company/hostnet-bv,,,,,,,,,,,,,,,,2026-12-16T09:12:39.502Z
+eu-contact-impressum-enricher,wise.com,EU,https://wise.com,200,True,Wise: The international account | Money without borders | Wise United States,True,https://wise.com/terms-and-conditions,0,0,0,0,,,Cloudflare; Next.js; WooCommerce,https://uk.linkedin.com/company/wiseaccount,,,,,,,,,,,,,,,,2026-12-16T09:12:44.127Z
+ai-readiness-auditor,railway.com,AI & DevTools,https://railway.com/,200,True,Railway | The all-in-one intelligent cloud provider,,,,,,,,,,,90,True,7239,False,True,True,4,Organization; WebSite; SoftwareApplication; Service,0,,False,False,False,9,True,2026-12-16T08:52:17.696Z
+ai-readiness-auditor,perplexity.ai,AI & DevTools,https://www.perplexity.ai/,403,False,Just a moment...,,,,,,,,,,,25,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:17.763Z
+ai-readiness-auditor,huggingface.co,AI & DevTools,https://huggingface.co/,200,True,Hugging Face – The AI community building the future.,,,,,,,,,,,50,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:17.791Z
+ai-readiness-auditor,groq.com,AI & DevTools,https://groq.com/,200,True,"Groq | Fast, Secure, Reliable AI Infrastructure",,,,,,,,,,,40,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:17.796Z
+ai-readiness-auditor,fly.io,AI & DevTools,https://fly.io/,200,True,Fly.io | Deploy apps and agents on hardware-isolated VMs,,,,,,,,,,,100,True,7666,True,True,True,7,Organization; WebSite; SoftwareApplication; Service,0,,False,False,False,9,True,2026-12-16T08:52:17.937Z
+ai-readiness-auditor,cursor.com,AI & DevTools,https://cursor.com/,200,True,AI Coding Agent for Building Ambitious Software | Cursor,,,,,,,,,,,90,True,71904,False,True,True,2,Organization; WebSite,0,,False,False,False,9,True,2026-12-16T08:52:18.094Z
+ai-readiness-auditor,netlify.com,AI & DevTools,https://www.netlify.com/,200,True,Where apps come to life | Netlify,,,,,,,,,,,90,True,2887,False,True,True,1,Organization; WebSite; WebPage; BreadcrumbList; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:18.135Z
+ai-readiness-auditor,anthropic.com,AI & DevTools,https://www.anthropic.com/,200,True,Home \ Anthropic,,,,,,,,,,,65,False,0,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:18.159Z
+ai-readiness-auditor,fireworks.ai,AI & DevTools,https://fireworks.ai/,200,True,Own your specialized intelligence | Fireworks,,,,,,,,,,,90,True,5251,False,True,True,2,Organization; WebSite,0,,False,False,False,9,True,2026-12-16T08:52:18.176Z
+ai-readiness-auditor,vercel.com,AI & DevTools,https://vercel.com/,200,True,Agentic Infrastructure - Vercel,,,,,,,,,,,90,True,15118,False,True,True,3,Organization; Service; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:18.206Z
+ai-readiness-auditor,cohere.com,AI & DevTools,https://cohere.com/,200,True,"Enterprise AI: Private, Secure, Customizable | Cohere",,,,,,,,,,,90,True,4801,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:18.234Z
+ai-readiness-auditor,replicate.com,AI & DevTools,https://replicate.com/,200,True,Replicate - Run AI with an API,,,,,,,,,,,65,True,3406,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:18.238Z
+ai-readiness-auditor,mistral.ai,AI & DevTools,https://mistral.ai/,200,True,Mistral | #1 in Sovereign AI: Frontier Open Models You Own,,,,,,,,,,,90,True,11774,False,True,True,1,Organization; WebSite,0,,False,False,False,9,True,2026-12-16T08:52:18.251Z
+ai-readiness-auditor,github.com,AI & DevTools,https://github.com/,200,True,GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub,,,,,,,,,,,84,True,28650,True,True,True,0,,1,Bytespider,False,False,False,8,True,2026-12-16T08:52:18.282Z
+ai-readiness-auditor,openai.com,AI & DevTools,https://openai.com/,200,True,OpenAI | Research &amp; Deployment,,,,,,,,,,,50,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:18.358Z
+ai-readiness-auditor,deepmind.google,AI & DevTools,https://deepmind.google/,200,True,Google DeepMind,,,,,,,,,,,75,True,6927,True,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:18.370Z
+ai-readiness-auditor,together.ai,AI & DevTools,https://www.together.ai/,200,True,Together AI | The AI Native Cloud,,,,,,,,,,,79,True,12584,False,True,True,1,Organization; WebSite,1,Google-Extended,False,False,False,8,True,2026-12-16T08:52:18.610Z
+ai-readiness-auditor,linear.app,AI & DevTools,https://linear.app/,200,True,"Linear – Plan, build, and review software",,,,,,,,,,,75,True,18209,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:18.661Z
+ai-readiness-auditor,llamaindex.ai,AI & DevTools,https://www.llamaindex.ai/,200,True,LlamaIndex – Turn documents into AI-ready context,,,,,,,,,,,90,True,24423,False,True,True,1,Organization; WebSite,0,,False,False,False,9,True,2026-12-16T08:52:18.740Z
+ai-readiness-auditor,weaviate.io,AI & DevTools,https://weaviate.io/,200,True,The AI database developers love | Weaviate,,,,,,,,,,,90,True,32817,False,True,True,2,SoftwareApplication; ItemList; Organization; WebSite,0,,False,False,False,9,True,2026-12-16T08:52:18.773Z
+ai-readiness-auditor,stackblitz.com,AI & DevTools,https://stackblitz.com/,200,True,StackBlitz | Instant Dev Environments | Click. Code. Done.,,,,,,,,,,,35,False,0,False,False,False,0,,0,,False,False,False,9,True,2026-12-16T08:52:18.777Z
+ai-readiness-auditor,chromadb.com,AI & DevTools,https://chromadb.com/,200,True,,,,,,,,,,,,65,True,572,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:19.044Z
+ai-readiness-auditor,milvus.io,AI & DevTools,https://milvus.io/,200,True,Milvus | High-Performance Vector Database Built for Scale,,,,,,,,,,,100,True,22135,True,True,True,3,Organization; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:19.158Z
+ai-readiness-auditor,pinecone.io,AI & DevTools,https://www.pinecone.io/,200,True,The trusted AI knowledge company | Pinecone,,,,,,,,,,,90,True,32590,False,True,True,1,Organization; WebSite; WebApplication,0,,False,False,False,9,True,2026-12-16T08:52:19.166Z
+ai-readiness-auditor,cloudflare.com,AI & DevTools,https://www.cloudflare.com/,200,True,Cloudflare: Build for the agent era,,,,,,,,,,,100,True,17169,True,True,True,3,Organization; WebSite; WebPage,0,,False,False,False,9,True,2026-12-16T08:52:19.235Z
+ai-readiness-auditor,codesandbox.io,AI & DevTools,https://codesandbox.io/,200,True,CodeSandbox: Instant Cloud Development Environments,,,,,,,,,,,25,False,0,False,False,False,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.250Z
+ai-readiness-auditor,zapier.com,AI & DevTools,https://zapier.com/,200,True,"Zapier: Automate AI Workflows, Agents, and Apps",,,,,,,,,,,100,True,16462,True,True,True,2,Organization; WebSite; WebPage; SoftwareApplication; FAQPage,0,,False,False,False,9,True,2026-12-16T08:52:19.373Z
+ai-readiness-auditor,insomnia.rest,AI & DevTools,https://insomnia.rest/,200,True,The Collaborative API Development Platform - Insomnia,,,,,,,,,,,50,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.386Z
+ai-readiness-auditor,apify.com,AI & DevTools,https://apify.com/,200,True,Apify: Marketplace of ready-to-run tools for AI,,,,,,,,,,,90,True,18116,False,True,True,3,Organization; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:19.403Z
+ai-readiness-auditor,pipedream.com,AI & DevTools,https://pipedream.com/,200,True,Pipedream — The integration layer for AI agents,,,,,,,,,,,75,True,250000,False,False,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.420Z
+ai-readiness-auditor,qdrant.tech,AI & DevTools,https://qdrant.tech/,200,True,Qdrant - Vector Search Engine,,,,,,,,,,,75,True,28866,True,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.448Z
+ai-readiness-auditor,langchain.com,AI & DevTools,https://www.langchain.com/,200,True,LangChain: The open agent platform to own your intelligence,,,,,,,,,,,65,True,17843,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.455Z
+ai-readiness-auditor,render.com,AI & DevTools,https://render.com/,200,True,Render | The cloud for builders,,,,,,,,,,,100,True,35500,True,True,True,3,Organization; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:19.526Z
+ai-readiness-auditor,mintlify.com,AI & DevTools,https://www.mintlify.com/,200,True,Mintlify - The documentation platform for agents,,,,,,,,,,,100,True,7142,True,True,True,1,Organization; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:19.533Z
+ai-readiness-auditor,n8n.io,AI & DevTools,https://n8n.io/,200,True,AI Workflow Automation Platform - n8n,,,,,,,,,,,90,True,1154,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:19.659Z
+ai-readiness-auditor,turso.tech,AI & DevTools,https://turso.tech/,200,True,Turso - Millions of Databases. One Architecture.,,,,,,,,,,,100,True,12092,True,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:19.688Z
+ai-readiness-auditor,readme.com,AI & DevTools,https://readme.com/,200,True,ReadMe · Developer-friendly API documentation,,,,,,,,,,,65,True,61384,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.740Z
+ai-readiness-auditor,convex.dev,AI & DevTools,https://www.convex.dev/,200,True,"Convex | All gas, no breakages",,,,,,,,,,,90,True,35040,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:19.806Z
+ai-readiness-auditor,planetscale.com,AI & DevTools,https://planetscale.com/,200,True,"PlanetScale - the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres",,,,,,,,,,,90,True,29433,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:19.816Z
+ai-readiness-auditor,drizzle.team,AI & DevTools,https://drizzle.team/,200,True,Drizzle Team,,,,,,,,,,,25,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:52:19.826Z
+ai-readiness-auditor,bitbucket.org,AI & DevTools,https://bitbucket.org/,200,True,Bitbucket Home Page,,,,,,,,,,,25,False,0,False,True,False,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.885Z
+ai-readiness-auditor,upstash.com,AI & DevTools,https://upstash.com/,200,True,"Upstash: Serverless Data Platform - Redis, Vector, Search",,,,,,,,,,,100,True,8963,True,True,True,1,Organization; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:19.913Z
+ai-readiness-auditor,make.com,AI & DevTools,https://www.make.com/,200,True,AI Workflow Automation Software &amp; Tools | Make,,,,,,,,,,,80,True,14344,False,True,True,2,WebPage; WebSite; Organization,0,,False,False,False,9,True,2026-12-16T08:52:19.938Z
+ai-readiness-auditor,postman.com,AI & DevTools,https://www.postman.com/,200,True,API engineering for your agents,,,,,,,,,,,99,True,21327,True,True,True,1,Organization,1,Bytespider,False,False,False,8,True,2026-12-16T08:52:19.975Z
+ai-readiness-auditor,kubernetes.io,AI & DevTools,https://kubernetes.io/,200,True,Kubernetes,,,,,,,,,,,40,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:19.979Z
+ai-readiness-auditor,datadoghq.com,AI & DevTools,https://www.datadoghq.com/,200,True,Cloud Monitoring as a Service | Datadog,,,,,,,,,,,65,True,250000,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:20.092Z
+ai-readiness-auditor,slack.com,B2B SaaS,https://slack.com/,200,True,Slack | AI Work Platform &amp; Productivity Tools,,,,,,,,,,,75,True,40604,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:20.174Z
+ai-readiness-auditor,stripe.com,B2B SaaS,https://stripe.com/,200,True,Stripe | Financial Infrastructure to Grow Your Revenue,,,,,,,,,,,75,True,69770,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:20.262Z
+ai-readiness-auditor,resend.com,AI & DevTools,https://resend.com/,200,True,Resend · Email for developers,,,,,,,,,,,100,True,17024,True,True,True,1,Organization; WebSite; SoftwareApplication; WebPage; BreadcrumbList,0,,False,False,False,9,True,2026-12-16T08:52:20.275Z
+ai-readiness-auditor,docker.com,AI & DevTools,https://www.docker.com/,200,True,Docker | Secure Sandboxes for AI Agents,,,,,,,,,,,65,False,0,False,True,True,1,Corporation; WebSite; WebPage,0,,False,False,False,9,True,2026-12-16T08:52:20.297Z
+ai-readiness-auditor,gitbook.com,AI & DevTools,https://www.gitbook.com/,200,True,GitBook | The documentation platform for humans and AI,,,,,,,,,,,75,True,15105,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:20.417Z
+ai-readiness-auditor,replit.com,AI & DevTools,https://replit.com/,200,True,Transform your business and become a Self-Driving Company | Replit,,,,,,,,,,,100,True,20370,True,True,True,1,WebSite,0,,False,False,False,9,True,2026-12-16T08:52:23.412Z
+ai-readiness-auditor,pulumi.com,AI & DevTools,https://www.pulumi.com/,200,True,Infrastructure as code for humans and agents | Pulumi,,,,,,,,,,,90,True,25810,False,True,True,1,WebPage; Organization; Corporation; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:23.617Z
+ai-readiness-auditor,supabase.com,AI & DevTools,https://supabase.com/,200,True,Supabase | The Postgres Development Platform,,,,,,,,,,,90,True,98999,False,True,True,4,Organization; WebSite; SoftwareApplication; Service,0,,False,False,False,9,True,2026-12-16T08:52:23.814Z
+ai-readiness-auditor,neon.tech,AI & DevTools,https://neon.com/,200,True,Neon — Postgres backends for apps and agents,,,,,,,,,,,90,True,31876,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:23.854Z
+ai-readiness-auditor,prisma.io,AI & DevTools,https://www.prisma.io/,200,True,Prisma | Agent Infrastructure for TypeScript,,,,,,,,,,,100,True,45941,True,True,True,1,Organization; WebSite,0,,False,False,False,9,True,2026-12-16T08:52:24.058Z
+ai-readiness-auditor,notion.so,B2B SaaS,https://www.notion.com/,200,True,A shared brain for your team and agents | Notion,,,,,,,,,,,90,True,6776,False,True,True,1,Organization; WebSite; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T08:52:24.091Z
+ai-readiness-auditor,posthog.com,AI & DevTools,https://posthog.com/,200,True,,,,,,,,,,,,75,True,33352,True,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:24.221Z
+ai-readiness-auditor,freshworks.com,B2B SaaS,https://www.freshworks.com/,403,False,Just a moment...,,,,,,,,,,,50,True,10111,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:24.227Z
+ai-readiness-auditor,airtable.com,B2B SaaS,https://www.airtable.com/,200,True,"Airtable: Build Enterprise-ready AI Workflows, Apps &amp; Agents | Airtable",,,,,,,,,,,50,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:24.313Z
+ai-readiness-auditor,coda.io,B2B SaaS,https://coda.io/,200,True,Coda: Your all-in-one collaborative workspace.,,,,,,,,,,,50,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:24.426Z
+ai-readiness-auditor,trello.com,B2B SaaS,https://trello.com/,200,True,"Capture, organize, and tackle your to-dos from anywhere",,,,,,,,,,,80,True,4477,False,True,True,2,Organization; WebSite,0,,False,False,False,9,False,2026-12-16T08:52:24.605Z
+ai-readiness-auditor,loom.com,B2B SaaS,https://www.loom.com/,200,True,Free screen recorder for Mac and PC | Loom,,,,,,,,,,,79,True,908,False,True,True,1,Corporation,1,GPTBot,True,False,False,8,True,2026-12-16T08:52:24.617Z
+ai-readiness-auditor,clickup.com,B2B SaaS,https://clickup.com/,200,True,"ClickUp™ | Maximize productivity • Software, AI, and humans converge",,,,,,,,,,,75,True,9142,True,True,True,0,,0,,False,False,False,9,True,2026-12-16T08:52:24.656Z
+ai-readiness-auditor,basecamp.com,B2B SaaS,https://basecamp.com/,200,True,Basecamp,,,,,,,,,,,65,False,0,False,True,True,4,WebPage; WebSite; ItemList; Organization,0,,False,False,False,9,True,2026-12-16T08:52:24.684Z
+ai-readiness-auditor,salesforce.com,B2B SaaS,https://www.salesforce.com/?bc=DB,200,True,Salesforce: The #1 AI CRM,,,,,,,,,,,90,True,250000,False,True,True,1,WebSite,0,,False,False,False,9,True,2026-12-16T08:52:24.718Z
+ai-readiness-auditor,typeform.com,B2B SaaS,https://www.typeform.com/,200,True,Form Builder with AI Automation | Typeform,,,,,,,,,,,80,True,4720,False,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T08:52:24.743Z
+ai-readiness-auditor,gitlab.com,AI & DevTools,https://about.gitlab.com/,200,True,GitLab - Speed with control for agentic software engineering,,,,,,,,,,,50,False,0,False,True,False,1,WebSite; WebPage; Organization; Corporation,0,,False,False,False,9,True,2026-12-16T08:52:25.324Z
+ai-readiness-auditor,sentry.io,AI & DevTools,https://sentry.io,,False,,,,,,,,,,,,50,True,10354,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:29.447Z
+ai-readiness-auditor,grafana.com,AI & DevTools,https://grafana.com,,False,,,,,,,,,,,,50,True,843,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:31.750Z
+ai-readiness-auditor,hashicorp.com,AI & DevTools,https://hashicorp.com/,429,False,Vercel Security Checkpoint,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:52:33.848Z
+ai-readiness-auditor,modal.com,AI & DevTools,https://modal.com/,200,True,Modal: The platform for production AI,,,,,,,,,,,89,True,32407,False,True,True,1,Organization; WebSite,1,Bytespider,False,False,False,8,True,2026-12-16T08:52:34.352Z
+ai-readiness-auditor,atlassian.com,B2B SaaS,https://atlassian.com,,False,,,,,,,,,,,,60,True,26567,True,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:42.548Z
+ai-readiness-auditor,zendesk.com,B2B SaaS,https://zendesk.com,,False,,,,,,,,,,,,25,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:49.856Z
+ai-readiness-auditor,intercom.com,B2B SaaS,https://intercom.com,,False,,,,,,,,,,,,50,True,21588,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:52:50.850Z
+ai-readiness-auditor,miro.com,B2B SaaS,https://miro.com,,False,,,,,,,,,,,,25,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:53:02.151Z
+ai-readiness-auditor,asana.com,B2B SaaS,https://asana.com,,False,,,,,,,,,,,,50,True,24683,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:53:02.746Z
+ai-readiness-auditor,monday.com,B2B SaaS,https://monday.com,,False,,,,,,,,,,,,50,True,9893,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:53:02.947Z
+ai-readiness-auditor,calendly.com,B2B SaaS,https://calendly.com,,False,,,,,,,,,,,,49,True,11889,False,True,True,0,,1,CCBot,False,False,False,8,False,2026-12-16T08:53:02.951Z
+ai-readiness-auditor,tally.so,B2B SaaS,https://tally.so,,False,,,,,,,,,,,,25,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:53:03.147Z
+ai-readiness-auditor,webflow.com,B2B SaaS,https://webflow.com,,False,,,,,,,,,,,,50,True,13258,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T08:53:03.747Z
+ai-readiness-auditor,figma.com,B2B SaaS,https://figma.com,,False,,,,,,,,,,,,4,False,0,False,True,False,0,,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,True,True,False,4,False,2026-12-16T08:53:05.050Z
+ai-readiness-auditor,hubspot.com,B2B SaaS,https://www.hubspot.com/,200,True,HubSpot | Software &amp; Tools for your Business - Homepage,,,,,,,,,,,75,True,35510,False,True,False,1,Organization; WebSite; WebPage; Product,0,,False,False,False,9,True,2026-12-16T08:53:05.254Z
+ai-readiness-auditor,dropbox.com,B2B SaaS,https://dropbox.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:13.346Z
+ai-readiness-auditor,zoom.us,B2B SaaS,https://zoom.us,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:13.652Z
+ai-readiness-auditor,box.com,B2B SaaS,https://box.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:14.051Z
+ai-readiness-auditor,framer.com,B2B SaaS,https://framer.com,,False,,,,,,,,,,,,10,False,0,False,True,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:14.450Z
+ai-readiness-auditor,wix.com,B2B SaaS,https://wix.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:14.750Z
+ai-readiness-auditor,squarespace.com,B2B SaaS,https://squarespace.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:14.947Z
+ai-readiness-auditor,mailchimp.com,B2B SaaS,https://mailchimp.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:15.053Z
+ai-readiness-auditor,klaviyo.com,B2B SaaS,https://klaviyo.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:15.548Z
+ai-readiness-auditor,brevo.com,B2B SaaS,https://brevo.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:15.755Z
+ai-readiness-auditor,activecampaign.com,B2B SaaS,https://activecampaign.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:16.055Z
+ai-readiness-auditor,pipedrive.com,B2B SaaS,https://pipedrive.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:16.148Z
+ai-readiness-auditor,apollo.io,B2B SaaS,https://apollo.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:16.452Z
+ai-readiness-auditor,clay.com,B2B SaaS,https://clay.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:16.846Z
+ai-readiness-auditor,gong.io,B2B SaaS,https://gong.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:16.988Z
+ai-readiness-auditor,outreach.io,B2B SaaS,https://outreach.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:17.159Z
+ai-readiness-auditor,docusign.com,B2B SaaS,https://docusign.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:22.951Z
+ai-readiness-auditor,pandadoc.com,B2B SaaS,https://pandadoc.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:23.348Z
+ai-readiness-auditor,canva.com,B2B SaaS,https://canva.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:23.748Z
+ai-readiness-auditor,adobe.com,B2B SaaS,https://adobe.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:29.650Z
+ai-readiness-auditor,autodesk.com,B2B SaaS,https://autodesk.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:30.049Z
+ai-readiness-auditor,workday.com,B2B SaaS,https://workday.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:36.349Z
+ai-readiness-auditor,servicenow.com,B2B SaaS,https://servicenow.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:37.249Z
+ai-readiness-auditor,snowflake.com,B2B SaaS,https://snowflake.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:39.749Z
+ai-readiness-auditor,databricks.com,B2B SaaS,https://databricks.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:40.248Z
+ai-readiness-auditor,amplitude.com,B2B SaaS,https://amplitude.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:40.448Z
+ai-readiness-auditor,mixpanel.com,B2B SaaS,https://mixpanel.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:40.670Z
+ai-readiness-auditor,segment.com,B2B SaaS,https://segment.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:40.848Z
+ai-readiness-auditor,twilio.com,B2B SaaS,https://twilio.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:41.049Z
+ai-readiness-auditor,plaid.com,B2B SaaS,https://plaid.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:41.246Z
+ai-readiness-auditor,brex.com,B2B SaaS,https://brex.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:41.447Z
+ai-readiness-auditor,ramp.com,B2B SaaS,https://ramp.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:41.650Z
+ai-readiness-auditor,gusto.com,B2B SaaS,https://gusto.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:42.047Z
+ai-readiness-auditor,rippling.com,B2B SaaS,https://rippling.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:42.549Z
+ai-readiness-auditor,deel.com,B2B SaaS,https://deel.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:42.848Z
+ai-readiness-auditor,remote.com,B2B SaaS,https://remote.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:43.047Z
+ai-readiness-auditor,greenhouse.io,B2B SaaS,https://greenhouse.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:51.348Z
+ai-readiness-auditor,lever.co,B2B SaaS,https://lever.co,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:52.546Z
+ai-readiness-auditor,digitalocean.com,B2B SaaS,https://digitalocean.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:53:53.447Z
+ai-readiness-auditor,okta.com,B2B SaaS,https://okta.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:10.748Z
+ai-readiness-auditor,auth0.com,B2B SaaS,https://auth0.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:15.767Z
+ai-readiness-auditor,clerk.com,B2B SaaS,https://clerk.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:16.156Z
+ai-readiness-auditor,snyk.io,B2B SaaS,https://snyk.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:16.350Z
+ai-readiness-auditor,vanta.com,B2B SaaS,https://vanta.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:16.447Z
+ai-readiness-auditor,drata.com,B2B SaaS,https://drata.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:16.758Z
+ai-readiness-auditor,mongodb.com,B2B SaaS,https://mongodb.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:17.084Z
+ai-readiness-auditor,redis.io,B2B SaaS,https://redis.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:17.254Z
+ai-readiness-auditor,elastic.co,B2B SaaS,https://elastic.co,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:17.450Z
+ai-readiness-auditor,clickhouse.com,B2B SaaS,https://clickhouse.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:17.760Z
+ai-readiness-auditor,newrelic.com,B2B SaaS,https://newrelic.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:17.851Z
+ai-readiness-auditor,pagerduty.com,B2B SaaS,https://pagerduty.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:18.077Z
+ai-readiness-auditor,launchdarkly.com,B2B SaaS,https://launchdarkly.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:18.249Z
+ai-readiness-auditor,tailscale.com,B2B SaaS,https://tailscale.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:18.355Z
+ai-readiness-auditor,shopify.com,E-commerce & Marketplaces,https://shopify.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:21.759Z
+ai-readiness-auditor,glossier.com,E-commerce & Marketplaces,https://glossier.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:25.447Z
+ai-readiness-auditor,casper.com,E-commerce & Marketplaces,https://casper.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:25.553Z
+ai-readiness-auditor,amazon.com,E-commerce & Marketplaces,https://amazon.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:25.749Z
+ai-readiness-auditor,ebay.com,E-commerce & Marketplaces,https://ebay.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:25.949Z
+ai-readiness-auditor,etsy.com,E-commerce & Marketplaces,https://etsy.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:26.246Z
+ai-readiness-auditor,walmart.com,E-commerce & Marketplaces,https://walmart.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:26.347Z
+ai-readiness-auditor,target.com,E-commerce & Marketplaces,https://target.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:26.647Z
+ai-readiness-auditor,awaytravel.com,E-commerce & Marketplaces,https://awaytravel.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:32.849Z
+ai-readiness-auditor,bestbuy.com,E-commerce & Marketplaces,https://bestbuy.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:33.147Z
+ai-readiness-auditor,ikea.com,E-commerce & Marketplaces,https://ikea.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:33.450Z
+ai-readiness-auditor,nike.com,E-commerce & Marketplaces,https://nike.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:33.748Z
+ai-readiness-auditor,adidas.com,E-commerce & Marketplaces,https://adidas.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:35.060Z
+ai-readiness-auditor,allbirds.com,E-commerce & Marketplaces,https://allbirds.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:35.248Z
+ai-readiness-auditor,gymshark.com,E-commerce & Marketplaces,https://gymshark.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:35.447Z
+ai-readiness-auditor,bombas.com,E-commerce & Marketplaces,https://bombas.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:35.647Z
+ai-readiness-auditor,warbyparker.com,E-commerce & Marketplaces,https://warbyparker.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:35.847Z
+ai-readiness-auditor,brooklinen.com,E-commerce & Marketplaces,https://brooklinen.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:35.948Z
+ai-readiness-auditor,everlane.com,E-commerce & Marketplaces,https://everlane.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:36.052Z
+ai-readiness-auditor,patagonia.com,E-commerce & Marketplaces,https://patagonia.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:36.149Z
+ai-readiness-auditor,expedia.com,E-commerce & Marketplaces,https://expedia.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:41.650Z
+ai-readiness-auditor,airbnb.com,E-commerce & Marketplaces,https://airbnb.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:42.147Z
+ai-readiness-auditor,booking.com,E-commerce & Marketplaces,https://booking.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:42.248Z
+ai-readiness-auditor,tripadvisor.com,E-commerce & Marketplaces,https://tripadvisor.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:42.446Z
+ai-readiness-auditor,uber.com,E-commerce & Marketplaces,https://uber.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:42.449Z
+ai-readiness-auditor,doordash.com,E-commerce & Marketplaces,https://doordash.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:42.750Z
+ai-readiness-auditor,instacart.com,E-commerce & Marketplaces,https://instacart.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:42.752Z
+ai-readiness-auditor,zillow.com,E-commerce & Marketplaces,https://zillow.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:43.864Z
+ai-readiness-auditor,redfin.com,E-commerce & Marketplaces,https://redfin.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:49.247Z
+ai-readiness-auditor,realtor.com,E-commerce & Marketplaces,https://realtor.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:49.347Z
+ai-readiness-auditor,rightmove.co.uk,E-commerce & Marketplaces,https://rightmove.co.uk,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:49.450Z
+ai-readiness-auditor,immobilienscout24.de,E-commerce & Marketplaces,https://immobilienscout24.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:52.547Z
+ai-readiness-auditor,idealista.com,E-commerce & Marketplaces,https://idealista.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:52.748Z
+ai-readiness-auditor,seloger.com,E-commerce & Marketplaces,https://seloger.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:52.850Z
+ai-readiness-auditor,funda.nl,E-commerce & Marketplaces,https://funda.nl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:53.049Z
+ai-readiness-auditor,zalando.de,E-commerce & Marketplaces,https://zalando.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:53.351Z
+ai-readiness-auditor,otto.de,E-commerce & Marketplaces,https://otto.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:53.453Z
+ai-readiness-auditor,allegro.pl,E-commerce & Marketplaces,https://allegro.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:53.747Z
+ai-readiness-auditor,vinted.com,E-commerce & Marketplaces,https://vinted.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:53.947Z
+ai-readiness-auditor,stockx.com,E-commerce & Marketplaces,https://stockx.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:54.147Z
+ai-readiness-auditor,chewy.com,E-commerce & Marketplaces,https://chewy.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:54.250Z
+ai-readiness-auditor,woocommerce.com,E-commerce & Marketplaces,https://woocommerce.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:57.150Z
+ai-readiness-auditor,bigcommerce.com,E-commerce & Marketplaces,https://bigcommerce.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:57.449Z
+ai-readiness-auditor,wayfair.com,E-commerce & Marketplaces,https://wayfair.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:54:57.653Z
+ai-readiness-auditor,homedepot.com,E-commerce & Marketplaces,https://homedepot.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:00.364Z
+ai-readiness-auditor,lowes.com,E-commerce & Marketplaces,https://lowes.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:00.653Z
+ai-readiness-auditor,lululemon.com,E-commerce & Marketplaces,https://lululemon.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:00.755Z
+ai-readiness-auditor,rei.com,E-commerce & Marketplaces,https://rei.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:01.285Z
+ai-readiness-auditor,asos.com,E-commerce & Marketplaces,https://asos.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:06.073Z
+ai-readiness-auditor,sephora.com,E-commerce & Marketplaces,https://sephora.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:06.846Z
+ai-readiness-auditor,nytimes.com,Global & EU Media,https://nytimes.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:07.153Z
+ai-readiness-auditor,wsj.com,Global & EU Media,https://wsj.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:08.847Z
+ai-readiness-auditor,washingtonpost.com,Global & EU Media,https://washingtonpost.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:09.147Z
+ai-readiness-auditor,theguardian.com,Global & EU Media,https://theguardian.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:09.257Z
+ai-readiness-auditor,bbc.com,Global & EU Media,https://bbc.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:09.550Z
+ai-readiness-auditor,reuters.com,Global & EU Media,https://reuters.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:09.553Z
+ai-readiness-auditor,apnews.com,Global & EU Media,https://apnews.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:09.949Z
+ai-readiness-auditor,bloomberg.com,Global & EU Media,https://bloomberg.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:15.263Z
+ai-readiness-auditor,ft.com,Global & EU Media,https://ft.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:15.547Z
+ai-readiness-auditor,economist.com,Global & EU Media,https://economist.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:15.647Z
+ai-readiness-auditor,forbes.com,Global & EU Media,https://forbes.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:15.774Z
+ai-readiness-auditor,businessinsider.com,Global & EU Media,https://businessinsider.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:15.967Z
+ai-readiness-auditor,cnbc.com,Global & EU Media,https://cnbc.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:16.370Z
+ai-readiness-auditor,cnn.com,Global & EU Media,https://cnn.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:16.581Z
+ai-readiness-auditor,theverge.com,Global & EU Media,https://theverge.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:18.459Z
+ai-readiness-auditor,techcrunch.com,Global & EU Media,https://techcrunch.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:18.846Z
+ai-readiness-auditor,wired.com,Global & EU Media,https://wired.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:19.008Z
+ai-readiness-auditor,arstechnica.com,Global & EU Media,https://arstechnica.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:19.158Z
+ai-readiness-auditor,zdnet.com,Global & EU Media,https://zdnet.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:19.555Z
+ai-readiness-auditor,wikipedia.org,Global & EU Media,https://wikipedia.org,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:23.856Z
+ai-readiness-auditor,engadget.com,Global & EU Media,https://engadget.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:24.047Z
+ai-readiness-auditor,theatlantic.com,Global & EU Media,https://theatlantic.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:24.450Z
+ai-readiness-auditor,newyorker.com,Global & EU Media,https://newyorker.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:28.447Z
+ai-readiness-auditor,time.com,Global & EU Media,https://time.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:28.548Z
+ai-readiness-auditor,vox.com,Global & EU Media,https://vox.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:28.662Z
+ai-readiness-auditor,axios.com,Global & EU Media,https://axios.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:29.246Z
+ai-readiness-auditor,medium.com,Global & EU Media,https://medium.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:29.348Z
+ai-readiness-auditor,substack.com,Global & EU Media,https://substack.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:29.452Z
+ai-readiness-auditor,dev.to,Global & EU Media,https://dev.to,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:33.847Z
+ai-readiness-auditor,hashnode.com,Global & EU Media,https://hashnode.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:34.750Z
+ai-readiness-auditor,stackoverflow.com,Global & EU Media,https://stackoverflow.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:35.496Z
+ai-readiness-auditor,reddit.com,Global & EU Media,https://reddit.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:35.648Z
+ai-readiness-auditor,quora.com,Global & EU Media,https://quora.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:35.847Z
+ai-readiness-auditor,producthunt.com,Global & EU Media,https://producthunt.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:36.049Z
+ai-readiness-auditor,g2.com,Global & EU Media,https://g2.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:38.126Z
+ai-readiness-auditor,capterra.com,Global & EU Media,https://capterra.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:39.470Z
+ai-readiness-auditor,trustpilot.com,Global & EU Media,https://trustpilot.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:39.550Z
+ai-readiness-auditor,crunchbase.com,Global & EU Media,https://crunchbase.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:39.766Z
+ai-readiness-auditor,pitchbook.com,Global & EU Media,https://pitchbook.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:40.047Z
+ai-readiness-auditor,heise.de,Global & EU Media,https://heise.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:43.848Z
+ai-readiness-auditor,dw.com,Global & EU Media,https://dw.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:44.059Z
+ai-readiness-auditor,euronews.com,Global & EU Media,https://euronews.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:44.250Z
+ai-readiness-auditor,france24.com,Global & EU Media,https://france24.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:44.456Z
+ai-readiness-auditor,lemonde.fr,Global & EU Media,https://lemonde.fr,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:47.547Z
+ai-readiness-auditor,lefigaro.fr,Global & EU Media,https://lefigaro.fr,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:47.752Z
+ai-readiness-auditor,spiegel.de,Global & EU Media,https://spiegel.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:47.952Z
+ai-readiness-auditor,zeit.de,Global & EU Media,https://zeit.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:48.148Z
+ai-readiness-auditor,faz.net,Global & EU Media,https://faz.net,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:48.355Z
+ai-readiness-auditor,sueddeutsche.de,Global & EU Media,https://sueddeutsche.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:48.548Z
+ai-readiness-auditor,lupa.cz,Global & EU Media,https://lupa.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:52.349Z
+ai-readiness-auditor,nzz.ch,Global & EU Media,https://nzz.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:52.794Z
+ai-readiness-auditor,wyborcza.pl,Global & EU Media,https://wyborcza.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:52.949Z
+ai-readiness-auditor,rp.pl,Global & EU Media,https://rp.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:52.953Z
+ai-readiness-auditor,onet.pl,Global & EU Media,https://onet.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:53.248Z
+ai-readiness-auditor,seznamzpravy.cz,Global & EU Media,https://seznamzpravy.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:53.447Z
+ai-readiness-auditor,checkmk.com,EU B2B & Tech,https://checkmk.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:55.948Z
+ai-readiness-auditor,denikn.cz,Global & EU Media,https://denikn.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:56.347Z
+ai-readiness-auditor,forbes.cz,Global & EU Media,https://forbes.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:56.549Z
+ai-readiness-auditor,cc.cz,Global & EU Media,https://cc.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:56.651Z
+ai-readiness-auditor,idnes.cz,Global & EU Media,https://idnes.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:55:56.948Z
+ai-readiness-auditor,novinky.cz,Global & EU Media,https://novinky.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:00.747Z
+ai-readiness-auditor,celonis.com,EU B2B & Tech,https://celonis.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:00.948Z
+ai-readiness-auditor,personio.de,EU B2B & Tech,https://personio.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:01.148Z
+ai-readiness-auditor,contentful.com,EU B2B & Tech,https://contentful.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:01.348Z
+ai-readiness-auditor,teamviewer.com,EU B2B & Tech,https://teamviewer.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:03.648Z
+ai-readiness-auditor,hetzner.com,EU B2B & Tech,https://hetzner.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:03.752Z
+ai-readiness-auditor,camunda.com,EU B2B & Tech,https://camunda.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:04.054Z
+ai-readiness-auditor,commercetools.com,EU B2B & Tech,https://commercetools.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:04.249Z
+ai-readiness-auditor,staffbase.com,EU B2B & Tech,https://staffbase.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:04.449Z
+ai-readiness-auditor,deepl.com,EU B2B & Tech,https://deepl.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:04.748Z
+ai-readiness-auditor,langfuse.com,EU B2B & Tech,https://langfuse.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:07.549Z
+ai-readiness-auditor,usercentrics.com,EU B2B & Tech,https://usercentrics.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:07.748Z
+ai-readiness-auditor,strato.de,EU B2B & Tech,https://strato.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:07.947Z
+ai-readiness-auditor,e-recht24.de,EU B2B & Tech,https://e-recht24.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:07.950Z
+ai-readiness-auditor,sennder.com,EU B2B & Tech,https://sennder.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:08.646Z
+ai-readiness-auditor,forto.com,EU B2B & Tech,https://forto.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:09.748Z
+ai-readiness-auditor,adjust.com,EU B2B & Tech,https://adjust.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:09.948Z
+ai-readiness-auditor,spryker.com,EU B2B & Tech,https://spryker.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:10.047Z
+ai-readiness-auditor,shopware.com,EU B2B & Tech,https://shopware.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:11.548Z
+ai-readiness-auditor,ionos.de,EU B2B & Tech,https://ionos.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:11.647Z
+ai-readiness-auditor,adscale.de,EU B2B & Tech,https://adscale.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:14.356Z
+ai-readiness-auditor,wefox.com,EU B2B & Tech,https://wefox.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:14.448Z
+ai-readiness-auditor,raisin.com,EU B2B & Tech,https://raisin.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:18.048Z
+ai-readiness-auditor,n26.com,EU B2B & Tech,https://n26.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:18.247Z
+ai-readiness-auditor,sap.com,EU B2B & Tech,https://sap.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:18.349Z
+ai-readiness-auditor,xing.com,EU B2B & Tech,https://xing.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:18.450Z
+ai-readiness-auditor,jimdo.com,EU B2B & Tech,https://jimdo.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:19.347Z
+ai-readiness-auditor,trade-republic.com,EU B2B & Tech,https://trade-republic.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:19.549Z
+ai-readiness-auditor,clark.de,EU B2B & Tech,https://clark.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:19.668Z
+ai-readiness-auditor,tado.com,EU B2B & Tech,https://tado.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:19.693Z
+ai-readiness-auditor,enpal.de,EU B2B & Tech,https://enpal.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:22.951Z
+ai-readiness-auditor,easybell.de,EU B2B & Tech,https://easybell.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:23.149Z
+ai-readiness-auditor,webgo.de,EU B2B & Tech,https://webgo.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:23.347Z
+ai-readiness-auditor,united-domains.de,EU B2B & Tech,https://united-domains.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:23.448Z
+ai-readiness-auditor,admatic.de,EU B2B & Tech,https://admatic.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:23.647Z
+ai-readiness-auditor,gdatasecurity.de,EU B2B & Tech,https://gdatasecurity.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:23.748Z
+ai-readiness-auditor,magicline.com,EU B2B & Tech,https://magicline.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:24.948Z
+ai-readiness-auditor,parloa.com,EU B2B & Tech,https://parloa.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:25.147Z
+ai-readiness-auditor,demodesk.com,EU B2B & Tech,https://demodesk.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:27.049Z
+ai-readiness-auditor,alasco.de,EU B2B & Tech,https://alasco.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:27.263Z
+ai-readiness-auditor,exoscale.ch,EU B2B & Tech,https://exoscale.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:32.747Z
+ai-readiness-auditor,flixbus.de,EU B2B & Tech,https://flixbus.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:32.953Z
+ai-readiness-auditor,dynatrace.com,EU B2B & Tech,https://dynatrace.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:33.047Z
+ai-readiness-auditor,bitpanda.com,EU B2B & Tech,https://bitpanda.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:33.248Z
+ai-readiness-auditor,hostpoint.ch,EU B2B & Tech,https://hostpoint.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:35.983Z
+ai-readiness-auditor,gostudent.org,EU B2B & Tech,https://gostudent.org,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:36.049Z
+ai-readiness-auditor,planradar.com,EU B2B & Tech,https://planradar.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:36.156Z
+ai-readiness-auditor,storyblok.com,EU B2B & Tech,https://storyblok.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:36.457Z
+ai-readiness-auditor,tttech.com,EU B2B & Tech,https://tttech.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:36.655Z
+ai-readiness-auditor,kriesi.at,EU B2B & Tech,https://kriesi.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:36.760Z
+ai-readiness-auditor,domaintechnik.at,EU B2B & Tech,https://domaintechnik.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:36.948Z
+ai-readiness-auditor,internex.at,EU B2B & Tech,https://internex.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:37.249Z
+ai-readiness-auditor,karriere.at,EU B2B & Tech,https://karriere.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:41.348Z
+ai-readiness-auditor,willhaben.at,EU B2B & Tech,https://willhaben.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:41.548Z
+ai-readiness-auditor,refurbed.at,EU B2B & Tech,https://refurbed.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:42.048Z
+ai-readiness-auditor,proton.me,EU B2B & Tech,https://proton.me,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:42.149Z
+ai-readiness-auditor,scandit.com,EU B2B & Tech,https://scandit.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:42.349Z
+ai-readiness-auditor,frontify.com,EU B2B & Tech,https://frontify.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:42.554Z
+ai-readiness-auditor,nexthink.com,EU B2B & Tech,https://nexthink.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:42.649Z
+ai-readiness-auditor,threema.ch,EU B2B & Tech,https://threema.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:43.346Z
+ai-readiness-auditor,sonarcloud.io,EU B2B & Tech,https://sonarcloud.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:47.062Z
+ai-readiness-auditor,webland.ch,EU B2B & Tech,https://webland.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:50.947Z
+ai-readiness-auditor,getyourguide.com,EU B2B & Tech,https://getyourguide.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:51.253Z
+ai-readiness-auditor,ava.me,EU B2B & Tech,https://ava.me,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:51.448Z
+ai-readiness-auditor,cdn77.com,EU B2B & Tech,https://cdn77.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:54.048Z
+ai-readiness-auditor,acrobits.cz,EU B2B & Tech,https://acrobits.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:54.268Z
+ai-readiness-auditor,wedos.cz,EU B2B & Tech,https://wedos.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:54.451Z
+ai-readiness-auditor,forpsi.cz,EU B2B & Tech,https://forpsi.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:54.547Z
+ai-readiness-auditor,hosttech.ch,EU B2B & Tech,https://hosttech.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:54.847Z
+ai-readiness-auditor,metanet.ch,EU B2B & Tech,https://metanet.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:54.948Z
+ai-readiness-auditor,jetbrains.com,EU B2B & Tech,https://jetbrains.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:55.260Z
+ai-readiness-auditor,keboola.com,EU B2B & Tech,https://keboola.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:55.463Z
+ai-readiness-auditor,productboard.com,EU B2B & Tech,https://productboard.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:55.571Z
+ai-readiness-auditor,mews.com,EU B2B & Tech,https://mews.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:55.850Z
+ai-readiness-auditor,rossum.ai,EU B2B & Tech,https://rossum.ai,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:55.947Z
+ai-readiness-auditor,gooddata.com,EU B2B & Tech,https://gooddata.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:56:56.080Z
+ai-readiness-auditor,kentico.com,EU B2B & Tech,https://kentico.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:01.066Z
+ai-readiness-auditor,shoptet.cz,EU B2B & Tech,https://shoptet.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:01.250Z
+ai-readiness-auditor,smartsupp.com,EU B2B & Tech,https://smartsupp.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:01.547Z
+ai-readiness-auditor,smartlook.com,EU B2B & Tech,https://smartlook.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:01.648Z
+ai-readiness-auditor,active24.cz,EU B2B & Tech,https://active24.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:01.856Z
+ai-readiness-auditor,blueboard.cz,EU B2B & Tech,https://blueboard.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:04.848Z
+ai-readiness-auditor,thinline.cz,EU B2B & Tech,https://thinline.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:09.107Z
+ai-readiness-auditor,websupport.cz,EU B2B & Tech,https://websupport.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:09.248Z
+ai-readiness-auditor,prusa3d.com,EU B2B & Tech,https://prusa3d.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:09.450Z
+ai-readiness-auditor,kiwi.com,EU B2B & Tech,https://kiwi.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:09.452Z
+ai-readiness-auditor,rohlik.cz,EU B2B & Tech,https://rohlik.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:10.048Z
+ai-readiness-auditor,booksy.com,EU B2B & Tech,https://booksy.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:12.576Z
+ai-readiness-auditor,alza.cz,EU B2B & Tech,https://alza.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:12.769Z
+ai-readiness-auditor,slido.com,EU B2B & Tech,https://slido.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:13.058Z
+ai-readiness-auditor,eset.com,EU B2B & Tech,https://eset.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:13.162Z
+ai-readiness-auditor,sygic.com,EU B2B & Tech,https://sygic.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:13.246Z
+ai-readiness-auditor,exponea.com,EU B2B & Tech,https://exponea.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:13.354Z
+ai-readiness-auditor,websupport.sk,EU B2B & Tech,https://websupport.sk,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:13.548Z
+ai-readiness-auditor,r2b2.cz,EU B2B & Tech,https://r2b2.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:13.947Z
+ai-readiness-auditor,docplanner.com,EU B2B & Tech,https://docplanner.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:14.147Z
+ai-readiness-auditor,livechat.com,EU B2B & Tech,https://livechat.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:14.350Z
+ai-readiness-auditor,elevenlabs.io,EU B2B & Tech,https://elevenlabs.io,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:16.849Z
+ai-readiness-auditor,rtbhouse.com,EU B2B & Tech,https://rtbhouse.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:16.951Z
+ai-readiness-auditor,inpost.pl,EU B2B & Tech,https://inpost.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:17.149Z
+ai-readiness-auditor,cyberfolks.pl,EU B2B & Tech,https://cyberfolks.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:21.349Z
+ai-readiness-auditor,home.pl,EU B2B & Tech,https://home.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:22.047Z
+ai-readiness-auditor,doctolib.fr,EU B2B & Tech,https://doctolib.fr,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:22.248Z
+ai-readiness-auditor,transip.nl,EU B2B & Tech,https://transip.nl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:22.448Z
+ai-readiness-auditor,cloud86.nl,EU B2B & Tech,https://cloud86.nl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:25.151Z
+ai-readiness-auditor,nazwa.pl,EU B2B & Tech,https://nazwa.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:25.364Z
+ai-readiness-auditor,lh.pl,EU B2B & Tech,https://lh.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:25.448Z
+ai-readiness-auditor,zenbox.pl,EU B2B & Tech,https://zenbox.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:25.748Z
+ai-readiness-auditor,algolia.com,EU B2B & Tech,https://algolia.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:25.948Z
+ai-readiness-auditor,payfit.com,EU B2B & Tech,https://payfit.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.247Z
+ai-readiness-auditor,qonto.com,EU B2B & Tech,https://qonto.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.448Z
+ai-readiness-auditor,pennylane.com,EU B2B & Tech,https://pennylane.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.450Z
+ai-readiness-auditor,alan.com,EU B2B & Tech,https://alan.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.547Z
+ai-readiness-auditor,adyen.com,EU B2B & Tech,https://adyen.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.747Z
+ai-readiness-auditor,mollie.com,EU B2B & Tech,https://mollie.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.848Z
+ai-readiness-auditor,hostnet.nl,EU B2B & Tech,https://hostnet.nl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:30.952Z
+ai-readiness-auditor,lovable.dev,EU B2B & Tech,https://lovable.dev,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:31.213Z
+ai-readiness-auditor,spotify.com,EU B2B & Tech,https://spotify.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:34.348Z
+ai-readiness-auditor,nordvpn.com,EU B2B & Tech,https://nordvpn.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:35.348Z
+ai-readiness-auditor,klarna.com,EU B2B & Tech,https://klarna.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:35.547Z
+ai-readiness-auditor,hostinger.com,EU B2B & Tech,https://hostinger.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:35.550Z
+ai-readiness-auditor,sreality.cz,EU B2B & Tech,https://sreality.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:36.947Z
+ai-readiness-auditor,siemens.com,EU B2B & Tech,https://siemens.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:37.050Z
+ai-readiness-auditor,bolt.eu,EU B2B & Tech,https://bolt.eu,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:37.246Z
+ai-readiness-auditor,wise.com,EU B2B & Tech,https://wise.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:39.949Z
+ai-readiness-auditor,revolut.com,EU B2B & Tech,https://revolut.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:40.247Z
+ai-readiness-auditor,monzo.com,EU B2B & Tech,https://monzo.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:40.250Z
+ai-readiness-auditor,ovhcloud.com,EU B2B & Tech,https://ovhcloud.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:45.165Z
+ai-readiness-auditor,derstandard.at,EU B2B & Tech,https://derstandard.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:45.550Z
+ai-readiness-auditor,orf.at,EU B2B & Tech,https://orf.at,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:45.868Z
+ai-readiness-auditor,seznam.cz,EU B2B & Tech,https://seznam.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.553Z
+ai-readiness-auditor,bezrealitky.cz,EU B2B & Tech,https://bezrealitky.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.672Z
+ai-readiness-auditor,bazos.cz,EU B2B & Tech,https://bazos.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.950Z
+ai-readiness-auditor,heureka.cz,EU B2B & Tech,https://heureka.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.950Z
+ai-readiness-auditor,jobs.cz,EU B2B & Tech,https://jobs.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.950Z
+ai-readiness-auditor,livesport.cz,EU B2B & Tech,https://livesport.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.950Z
+ai-readiness-auditor,otodom.pl,EU B2B & Tech,https://otodom.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:49.950Z
+ai-readiness-auditor,aboutyou.de,EU B2B & Tech,https://aboutyou.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:52.479Z
+ai-readiness-auditor,olx.pl,EU B2B & Tech,https://olx.pl,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:52.479Z
+ai-readiness-auditor,cdprojekt.com,EU B2B & Tech,https://cdprojekt.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:52.550Z
+ai-readiness-auditor,deliveryhero.com,EU B2B & Tech,https://deliveryhero.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:56.148Z
+ai-readiness-auditor,hellofresh.de,EU B2B & Tech,https://hellofresh.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:56.149Z
+ai-readiness-auditor,check24.de,EU B2B & Tech,https://check24.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:56.159Z
+ai-readiness-auditor,idealo.de,EU B2B & Tech,https://idealo.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:56.159Z
+ai-readiness-auditor,ihned.cz,EU B2B & Tech,https://ihned.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:56.161Z
+ai-readiness-auditor,stepstone.de,EU B2B & Tech,https://stepstone.de,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:57.774Z
+ai-readiness-auditor,digitec.ch,EU B2B & Tech,https://digitec.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:57.774Z
+ai-readiness-auditor,galaxus.ch,EU B2B & Tech,https://galaxus.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:57.774Z
+ai-readiness-auditor,logitech.com,EU B2B & Tech,https://logitech.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:58.247Z
+ai-readiness-auditor,on-running.com,EU B2B & Tech,https://on-running.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:58.247Z
+ai-readiness-auditor,aktualne.cz,EU B2B & Tech,https://aktualne.cz,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:57:59.155Z
+ai-readiness-auditor,beehive.ch,EU B2B & Tech,https://beehive.ch,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T08:58:02.648Z
+ai-readiness-auditor,hm.com,E-commerce & Marketplaces,https://hm.com/,403,False,Access Denied,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:52.132Z
+ai-readiness-auditor,zara.com,E-commerce & Marketplaces,https://zara.com/,403,False,Access Denied,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:52.151Z
+ai-readiness-auditor,midjourney.com,AI & DevTools,https://midjourney.com/,403,False,Just a moment...,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:52.387Z
+ai-readiness-auditor,huggingface.com,AI & DevTools,https://huggingface.co/,200,True,Hugging Face – The AI community building the future.,,,,,,,,,,,50,False,0,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T09:02:52.421Z
+ai-readiness-auditor,pulumi.io,AI & DevTools,https://www.pulumi.com/docs/index.html,200,True,Documentation | Pulumi Docs,,,,,,,,,,,65,False,0,False,True,True,1,BreadcrumbList; TechArticle; WebPage; Organization; Corporation; WebSite,0,,False,False,False,9,True,2026-12-16T09:02:52.512Z
+ai-readiness-auditor,airbyte.com,AI & DevTools,https://airbyte.com/,200,True,Airbyte | Open-Source Data Integration Platform for AI Agents,,,,,,,,,,,85,True,12629,True,True,True,0,,0,,False,False,False,9,True,2026-12-16T09:02:52.541Z
+ai-readiness-auditor,temporal.io,AI & DevTools,https://temporal.io/,200,True,Durable Execution Solutions | Temporal,,,,,,,,,,,90,True,13666,False,True,True,3,Organization; SoftwareApplication; WebSite,0,,False,False,False,9,True,2026-12-16T09:02:52.677Z
+ai-readiness-auditor,scale.com,AI & DevTools,https://scale.com/,200,True,Scale: Reliable AI Systems for Critical Decisions,,,,,,,,,,,65,False,0,False,True,True,2,Organization; WebSite,0,,False,False,False,9,True,2026-12-16T09:02:52.843Z
+ai-readiness-auditor,decathlon.fr,E-commerce & Marketplaces,https://www.decathlon.fr/,403,False,Just a moment...,,,,,,,,,,,25,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.039Z
+ai-readiness-auditor,prefect.io,AI & DevTools,https://www.prefect.io/,200,True,"Prefect: Workflow Orchestration for Data, AI Agents and MCP",,,,,,,,,,,90,True,12651,False,True,True,3,Organization; SoftwareApplication; FAQPage,0,,False,False,False,9,True,2026-12-16T09:02:53.143Z
+ai-readiness-auditor,macys.com,E-commerce & Marketplaces,https://www.macys.com/,403,False,Access Denied - Macy's,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.185Z
+ai-readiness-auditor,thalia.de,E-commerce & Marketplaces,https://thalia.de/,403,False,Zugriff geblockt,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.200Z
+ai-readiness-auditor,hornbach.de,E-commerce & Marketplaces,https://www.hornbach.de/,200,True,Client Challenge,,,,,,,,,,,25,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.255Z
+ai-readiness-auditor,kaufland.de,E-commerce & Marketplaces,https://www.kaufland.de/,403,False,Kaufland.de - Verifizierung erforderlich,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.426Z
+ai-readiness-auditor,mediamarkt.de,E-commerce & Marketplaces,https://mediamarkt.de/,403,False,MediaMarkt,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.692Z
+ai-readiness-auditor,notino.cz,E-commerce & Marketplaces,https://www.notino.cz/,403,False,Just a moment...,,,,,,,,,,,25,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.806Z
+ai-readiness-auditor,venturebeat.com,Global & EU Media,https://venturebeat.com/,429,False,Vercel Security Checkpoint,,,,,,,,,,,23,False,0,False,True,True,0,,2,CCBot; Bytespider,False,False,False,7,False,2026-12-16T09:02:53.882Z
+ai-readiness-auditor,politico.com,Global & EU Media,https://www.politico.com/,403,False,Just a moment...,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:53.909Z
+ai-readiness-auditor,suno.com,AI & DevTools,https://suno.com/,200,True,Suno | AI Music Generator,,,,,,,,,,,90,True,11808,False,True,True,3,WebSite; Organization; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T09:02:54.011Z
+ai-readiness-auditor,temporal.com,AI & DevTools,https://temporal.io/,200,True,Durable Execution Solutions | Temporal,,,,,,,,,,,50,False,0,False,False,False,3,Organization; SoftwareApplication; WebSite,0,,False,False,False,9,True,2026-12-16T09:02:54.066Z
+ai-readiness-auditor,terraform.io,AI & DevTools,https://developer.hashicorp.com/terraform,200,True,Terraform | HashiCorp Developer,,,,,,,,,,,50,False,0,False,False,False,1,BreadcrumbList,0,,False,False,False,9,True,2026-12-16T09:02:54.208Z
+ai-readiness-auditor,circleci.com,AI & DevTools,https://circleci.com/,200,True,Autonomous validation for the AI era - CircleCI,,,,,,,,,,,100,True,10112,True,True,True,1,Organization,0,,False,False,False,9,True,2026-12-16T09:02:55.527Z
+ai-readiness-auditor,bbc.co.uk,Global & EU Media,https://www.bbc.co.uk/,200,True,BBC - Home,,,,,,,,,,,55,False,0,False,True,True,1,CollectionPage,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,True,True,True,0,True,2026-12-16T09:02:56.370Z
+ai-readiness-auditor,runwayml.com,AI & DevTools,https://runway.com/,200,True,Runway | Intelligent tools for scaling content and teams.,,,,,,,,,,,75,True,7884,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T09:02:56.395Z
+ai-readiness-auditor,nordstrom.com,E-commerce & Marketplaces,https://www.nordstrom.com/,200,True,,,,,,,,,,,,40,False,0,False,True,True,0,,0,,False,False,False,9,False,2026-12-16T09:02:56.454Z
+ai-readiness-auditor,lidl.de,E-commerce & Marketplaces,https://www.lidl.de/,200,True,Lidl lohnt sich - Lokal bei Dir vor Ort und Online,,,,,,,,,,,55,False,0,False,True,True,1,Organization,0,,False,False,False,9,False,2026-12-16T09:02:56.607Z
+ai-readiness-auditor,fivetran.com,AI & DevTools,https://www.fivetran.com/,200,True,Fivetran | Automated data movement platform,,,,,,,,,,,65,True,250000,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T09:02:56.692Z
+ai-readiness-auditor,bild.de,Global & EU Media,https://www.bild.de/,200,True,Aktuelle Nachrichten | BILD.de,,,,,,,,,,,62,False,0,False,True,True,1,WebPage; NewsMediaOrganization; BreadcrumbList,3,PerplexityBot; CCBot; Bytespider,False,False,True,6,True,2026-12-16T09:02:56.706Z
+ai-readiness-auditor,20min.ch,Global & EU Media,https://www.20min.ch/,200,True,"20 Minuten: Aktuelle Nachrichten, Schlagzeilen - News von Jetzt",,,,,,,,,,,55,False,0,False,True,True,2,BreadcrumbList; WebSite,0,,False,False,False,9,False,2026-12-16T09:02:56.712Z
+ai-readiness-auditor,infoworld.com,Global & EU Media,https://www.infoworld.com/,200,True,InfoWorld,,,,,,,,,,,59,False,0,False,True,True,2,BreadcrumbList; Organization; WebPage,5,GPTBot; ClaudeBot; anthropic-ai; CCBot; Bytespider,True,True,False,4,True,2026-12-16T09:02:56.722Z
+ai-readiness-auditor,theregister.com,Global & EU Media,https://www.theregister.com/,200,True,Technology news and analysis | The Register,,,,,,,,,,,58,False,0,False,True,True,1,WebSite; WebPage,6,GPTBot; ClaudeBot; anthropic-ai; Google-Extended; CCBot; Bytespider,True,True,False,3,True,2026-12-16T09:02:56.855Z
+ai-readiness-auditor,blick.ch,Global & EU Media,https://www.blick.ch/,200,True,Blick: Nachrichten und Schlagzeilen aus der Schweiz und aller Welt,,,,,,,,,,,65,False,0,False,True,True,19,ImageObject; Organization; PostalAddress; NewsMediaOrganization; WebSite; WebPage; SoftwareApplication,0,,False,False,False,9,True,2026-12-16T09:02:56.880Z
+ai-readiness-auditor,welt.de,Global & EU Media,https://www.welt.de/,200,True,"WELT - Aktuelle Nachrichten, News, Hintergründe &amp; Videos",,,,,,,,,,,62,False,0,False,True,True,1,WebPage,3,PerplexityBot; CCBot; Bytespider,False,False,True,6,True,2026-12-16T09:02:56.900Z
+ai-readiness-auditor,tvn24.pl,Global & EU Media,https://tvn24.pl/,200,True,Wiadomości z kraju i ze świata - najnowsze informacje w TVN24 | TVN24,,,,,,,,,,,24,False,0,False,True,False,0,,1,GPTBot,True,False,False,8,False,2026-12-16T09:02:56.927Z
+ai-readiness-auditor,dbt.com,AI & DevTools,https://www.getdbt.com/,200,True,Deliver trusted data with dbt | dbt Labs,,,,,,,,,,,75,True,250000,False,True,True,0,,0,,False,False,False,9,True,2026-12-16T09:02:57.104Z
+ai-readiness-auditor,semafor.com,Global & EU Media,https://www.semafor.com/,200,True,"Semafor - An intelligent, transparent global news platform for breaking stories, analysis and video",,,,,,,,,,,55,False,0,False,True,True,1,WebPage,9,GPTBot; OAI-SearchBot; ChatGPT-User; ClaudeBot; anthropic-ai; PerplexityBot; Google-Extended; CCBot; Bytespider,True,True,True,0,True,2026-12-16T09:02:57.227Z
+ai-readiness-auditor,carrefour.fr,E-commerce & Marketplaces,https://www.carrefour.fr/,403,False,Carrefour,,,,,,,,,,,10,False,0,False,True,False,0,,0,,False,False,False,9,False,2026-12-16T09:02:57.311Z
+ai-readiness-auditor,tagesschau.de,Global & EU Media,https://www.tagesschau.de/,200,True,tagesschau.de - die erste Adresse für Nachrichten und Information | tagesschau.de,,,,,,,,,,,44,False,0,False,True,False,2,collectionPage; BreadcrumbList,5,GPTBot; ClaudeBot; Google-Extended; CCBot; Bytespider,True,True,False,4,True,2026-12-16T09:02:57.496Z
+ai-readiness-auditor,gazeta.pl,Global & EU Media,"https://www.gazeta.pl/0,0.html",200,True,Gazeta.pl - Polska i &#347;wiat - wiadomo&#347;ci | informacje | wydarzenia,,,,,,,,,,,32,False,0,False,True,False,0,,3,GPTBot; anthropic-ai; CCBot,True,False,False,6,True,2026-12-16T09:02:58.744Z
+ai-readiness-auditor,aktuality.sk,Global & EU Media,https://www.aktuality.sk/,200,True,Aktuálne správy zo Slovenska a zo sveta | Aktuality.sk,,,,,,,,,,,64,False,0,False,True,True,8,ImageObject; NewsMediaOrganization; WebSite; SoftwareApplication; WebPage,1,Bytespider,False,False,False,8,True,2026-12-16T09:02:58.766Z
+ai-readiness-auditor,uniqlo.com,E-commerce & Marketplaces,https://uniqlo.com,,False,,,,,,,,,,,,10,False,0,False,False,False,0,,0,,False,False,False,9,False,2026-12-16T09:03:03.694Z

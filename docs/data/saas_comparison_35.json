@@ -1,0 +1,282 @@
+{
+  "willhaben-at-scraper": {
+    "replaces": "AirDNA / PriceHubble",
+    "saasPrice": "$34–$170+/mo",
+    "sourceUrl": "https://www.airdna.co/pricing",
+    "en": "Replaces AirDNA Market Research ($34–$125/mo)",
+    "cs": "Nahradí AirDNA Market Research ($34–$125/měs.)",
+    "de": "Ersetzt AirDNA Market Research ($34–$125/Mo)"
+  },
+  "sreality-cz-scraper": {
+    "replaces": "Valuo API / PriceHubble",
+    "saasPrice": "$22–$110+/mo",
+    "sourceUrl": "https://valuo.cz/valuo-api",
+    "en": "Replaces Valuo API (500–2,500 CZK/mo)",
+    "cs": "Nahradí Valuo API (500–2 500 Kč/měs.)",
+    "de": "Ersetzt Valuo API (500–2.500 CZK/Mo)"
+  },
+  "bezrealitky-scraper": {
+    "replaces": "Valuo API / Mashvisor",
+    "saasPrice": "$18–$110/mo",
+    "sourceUrl": "https://valuo.cz/valuo-api",
+    "en": "Replaces Valuo API / Mashvisor ($18–$110/mo)",
+    "cs": "Nahradí Valuo API / Mashvisor (od 500 Kč/měs.)",
+    "de": "Ersetzt Valuo API / Mashvisor ($18–$110/Mo)"
+  },
+  "otodom-pl-scraper": {
+    "replaces": "AirDNA / PriceHubble",
+    "saasPrice": "$34–$170+/mo",
+    "sourceUrl": "https://www.airdna.co/pricing",
+    "en": "Replaces AirDNA Market Research ($34–$125/mo)",
+    "cs": "Nahradí AirDNA Market Research ($34–$125/měs.)",
+    "de": "Ersetzt AirDNA Market Research ($34–$125/Mo)"
+  },
+  "bazos-classifieds-scraper": {
+    "replaces": "Octoparse / Browse AI",
+    "saasPrice": "$19–$299/mo",
+    "sourceUrl": "https://www.octoparse.com/pricing",
+    "en": "Replaces Octoparse Cloud ($69–$299/mo)",
+    "cs": "Nahradí Octoparse Cloud ($69–$299/měs.)",
+    "de": "Ersetzt Octoparse Cloud ($69–$299/Mo)"
+  },
+  "olx-pl-scraper": {
+    "replaces": "Browse AI / Octoparse",
+    "saasPrice": "$19–$299/mo",
+    "sourceUrl": "https://www.browse.ai/pricing",
+    "en": "Replaces Browse AI ($19–$69+/mo)",
+    "cs": "Nahradí Browse AI ($19–$69+/měs.)",
+    "de": "Ersetzt Browse AI ($19–$69+/Mo)"
+  },
+  "local-business-extractor": {
+    "replaces": "BrightLocal",
+    "saasPrice": "$39–$200+/mo",
+    "sourceUrl": "https://www.brightlocal.com/pricing/",
+    "en": "Replaces BrightLocal ($39–$200+/mo)",
+    "cs": "Nahradí BrightLocal ($39–$200+/měs.)",
+    "de": "Ersetzt BrightLocal ($39–$200+/Mo)"
+  },
+  "ats-jobs-scraper": {
+    "replaces": "TheirStack / PredictLeads",
+    "saasPrice": "$40–$155+/mo",
+    "sourceUrl": "https://theirstack.com/en/pricing",
+    "en": "Replaces TheirStack Hiring Signals ($49–$155/mo)",
+    "cs": "Nahradí TheirStack Hiring Signals ($49–$155/měs.)",
+    "de": "Ersetzt TheirStack Hiring Signals ($49–$155/Mo)"
+  },
+  "jobs-cz-scraper": {
+    "replaces": "TheirStack / Payscale",
+    "saasPrice": "$49–$1,000+/mo",
+    "sourceUrl": "https://theirstack.com/en/pricing",
+    "en": "Replaces TheirStack ($49–$155/mo)",
+    "cs": "Nahradí TheirStack ($49–$155/měs.)",
+    "de": "Ersetzt TheirStack ($49–$155/Mo)"
+  },
+  "tech-remote-jobs-scraper": {
+    "replaces": "TheirStack / PredictLeads",
+    "saasPrice": "$19–$155/mo",
+    "sourceUrl": "https://theirstack.com/en/pricing",
+    "en": "Replaces TheirStack ($19–$155/mo)",
+    "cs": "Nahradí TheirStack ($19–$155/měs.)",
+    "de": "Ersetzt TheirStack ($19–$155/Mo)"
+  },
+  "job-posting-extractor": {
+    "replaces": "PredictLeads / TheirStack",
+    "saasPrice": "$40–$155+/mo",
+    "sourceUrl": "https://predictleads.com/pricing",
+    "en": "Replaces PredictLeads Jobs API ($40+/mo)",
+    "cs": "Nahradí PredictLeads Jobs API (od $40/měs.)",
+    "de": "Ersetzt PredictLeads Jobs API (ab $40/Mo)"
+  },
+  "eu-contact-impressum-enricher": {
+    "replaces": "BuiltWith / Apollo.io",
+    "saasPrice": "$49–$495/mo",
+    "sourceUrl": "https://builtwith.com/plans",
+    "en": "Replaces BuiltWith ($295–$495/mo)",
+    "cs": "Nahradí BuiltWith ($295–$495/měs.)",
+    "de": "Ersetzt BuiltWith ($295–$495/Mo)"
+  },
+  "brand-contact-extractor": {
+    "replaces": "Apollo.io / Lusha / Hunter.io",
+    "saasPrice": "$34–$149/mo",
+    "sourceUrl": "https://www.apollo.io/pricing",
+    "en": "Replaces Apollo.io ($49–$149/seat/mo)",
+    "cs": "Nahradí Apollo.io ($49–$149/uživ./měs.)",
+    "de": "Ersetzt Apollo.io ($49–$149/Nutzer/Mo)"
+  },
+  "bulk-email-mx-validator": {
+    "replaces": "NeverBounce / ZeroBounce",
+    "saasPrice": "$49–$249/mo",
+    "sourceUrl": "https://www.neverbounce.com/pricing",
+    "en": "Replaces NeverBounce Growth ($49–$249/mo)",
+    "cs": "Nahradí NeverBounce Growth ($49–$249/měs.)",
+    "de": "Ersetzt NeverBounce Growth ($49–$249/Mo)"
+  },
+  "shopify-products-fast-scraper": {
+    "replaces": "Prisync / Price2Spy",
+    "saasPrice": "$99–$399/mo",
+    "sourceUrl": "https://prisync.com/compare-plans/",
+    "en": "Replaces Prisync ($99–$399/mo)",
+    "cs": "Nahradí Prisync ($99–$399/měs.)",
+    "de": "Ersetzt Prisync ($99–$399/Mo)"
+  },
+  "product-jsonld-extractor": {
+    "replaces": "Prisync / Omnia Retail",
+    "saasPrice": "$99–$430+/mo",
+    "sourceUrl": "https://prisync.com/compare-plans/",
+    "en": "Replaces Prisync ($99–$399/mo)",
+    "cs": "Nahradí Prisync ($99–$399/měs.)",
+    "de": "Ersetzt Prisync ($99–$399/Mo)"
+  },
+  "ai-readiness-auditor": {
+    "replaces": "Otterly.AI / Semrush One",
+    "saasPrice": "$29–$489/mo",
+    "sourceUrl": "https://otterly.ai/pricing",
+    "en": "Replaces Otterly.AI ($29–$489/mo)",
+    "cs": "Nahradí Otterly.AI ($29–$489/měs.)",
+    "de": "Ersetzt Otterly.AI ($29–$489/Mo)"
+  },
+  "domain-intel-profiler": {
+    "replaces": "SecurityTrails / UpGuard",
+    "saasPrice": "$500–$1,750+/mo",
+    "sourceUrl": "https://www.upguard.com/pricing",
+    "en": "Replaces SecurityTrails ($500+/mo) & UpGuard ($1,750/mo)",
+    "cs": "Nahradí SecurityTrails ($500+/měs.) & UpGuard ($1 750/měs.)",
+    "de": "Ersetzt SecurityTrails ($500+/Mo) & UpGuard ($1.750/Mo)"
+  },
+  "url-redirect-auditor": {
+    "replaces": "Sitebulb / Screaming Frog",
+    "saasPrice": "$23–$125/mo",
+    "sourceUrl": "https://sitebulb.com/subscriptions/pricing/index/",
+    "en": "Replaces Sitebulb Pro/Cloud ($35–$125/mo)",
+    "cs": "Nahradí Sitebulb Pro/Cloud ($35–$125/měs.)",
+    "de": "Ersetzt Sitebulb Pro/Cloud ($35–$125/Mo)"
+  },
+  "og-metadata-extractor": {
+    "replaces": "Semrush / Sitebulb",
+    "saasPrice": "$35–$299/mo",
+    "sourceUrl": "https://www.semrush.com/pricing/seo-ai-search/",
+    "en": "Replaces Semrush Site Audit ($139–$299/mo)",
+    "cs": "Nahradí Semrush Site Audit ($139–$299/měs.)",
+    "de": "Ersetzt Semrush Site Audit ($139–$299/Mo)"
+  },
+  "fast-sitemap-extractor": {
+    "replaces": "Sitebulb / Screaming Frog",
+    "saasPrice": "$18–$125/mo",
+    "sourceUrl": "https://sitebulb.com/subscriptions/pricing/index/",
+    "en": "Replaces Sitebulb / Screaming Frog ($18–$125/mo)",
+    "cs": "Nahradí Sitebulb / Screaming Frog ($18–$125/měs.)",
+    "de": "Ersetzt Sitebulb / Screaming Frog ($18–$125/Mo)"
+  },
+  "pkg-cve-auditor": {
+    "replaces": "Snyk / Socket.dev",
+    "saasPrice": "$25–$125+/mo",
+    "sourceUrl": "https://snyk.io/plans/",
+    "en": "Replaces Snyk Team ($125+/mo) / Socket.dev ($25/seat/mo)",
+    "cs": "Nahradí Snyk Team (od $125/měs.) / Socket.dev ($25/výv.)",
+    "de": "Ersetzt Snyk Team (ab $125/Mo) / Socket.dev ($25/Dev)"
+  },
+  "openapi-endpoint-auditor": {
+    "replaces": "SwaggerHub / ReadMe",
+    "saasPrice": "$19–$250/mo",
+    "sourceUrl": "https://readme.com/pricing",
+    "en": "Replaces SwaggerHub / ReadMe Pro ($19–$250/mo)",
+    "cs": "Nahradí SwaggerHub / ReadMe Pro ($19–$250/měs.)",
+    "de": "Ersetzt SwaggerHub / ReadMe Pro ($19–$250/Mo)"
+  },
+  "github-repo-intel": {
+    "replaces": "GitHub Enterprise / LinearB",
+    "saasPrice": "$21–$1,450+/mo",
+    "sourceUrl": "https://github.com/pricing",
+    "en": "Replaces GitHub Enterprise ($21/seat/mo) / LinearB",
+    "cs": "Nahradí GitHub Enterprise ($21/uživ./měs.) / LinearB",
+    "de": "Ersetzt GitHub Enterprise ($21/Nutzer/Mo) / LinearB"
+  },
+  "playwright-api-sniffer": {
+    "replaces": "Browserless / Import.io",
+    "saasPrice": "$25–$249/mo",
+    "sourceUrl": "https://www.browserless.io/pricing",
+    "en": "Replaces Browserless / Import.io ($25–$249/mo)",
+    "cs": "Nahradí Browserless / Import.io ($25–$249/měs.)",
+    "de": "Ersetzt Browserless / Import.io ($25–$249/Mo)"
+  },
+  "youtube-video-transcript-scraper": {
+    "replaces": "Supadata / Glasp",
+    "saasPrice": "$15–$47+/mo",
+    "sourceUrl": "https://supadata.ai/pricing",
+    "en": "Replaces Supadata Pro–Mega ($17–$47/mo)",
+    "cs": "Nahradí Supadata Pro–Mega ($17–$47/měs.)",
+    "de": "Ersetzt Supadata Pro–Mega ($17–$47/Mo)"
+  },
+  "appstore-reviews-apps-scraper": {
+    "replaces": "Appfigures / Sensor Tower",
+    "saasPrice": "$45–$599+/mo",
+    "sourceUrl": "https://appfigures.com/platform/pricing",
+    "en": "Replaces Appfigures ($45–$599+/mo)",
+    "cs": "Nahradí Appfigures ($45–$599+/měs.)",
+    "de": "Ersetzt Appfigures ($45–$599+/Mo)"
+  },
+  "huggingface-hub-scraper": {
+    "replaces": "Hugging Face Team / Enterprise",
+    "saasPrice": "$20–$500/user/mo",
+    "sourceUrl": "https://huggingface.co/pricing",
+    "en": "Complements Hugging Face Team ($20/user/mo)",
+    "cs": "Doplňuje Hugging Face Team ($20/uživ./měs.)",
+    "de": "Ergänzt Hugging Face Team ($20/Nutzer/Mo)"
+  },
+  "reddit-ai-research-scraper": {
+    "replaces": "Syften / Octolens",
+    "saasPrice": "$30–$199/mo",
+    "sourceUrl": "https://octolens.com/pricing",
+    "en": "Replaces Syften ($30–$120/mo) / Octolens ($159+/mo)",
+    "cs": "Nahradí Syften ($30–$120/měs.) / Octolens ($159+/měs.)",
+    "de": "Ersetzt Syften ($30–$120/Mo) / Octolens ($159+/Mo)"
+  },
+  "fast-markdown-extractor": {
+    "replaces": "Firecrawl / Diffbot",
+    "saasPrice": "$19–$299/mo",
+    "sourceUrl": "https://www.firecrawl.dev/pricing",
+    "en": "Replaces Firecrawl ($19–$99+/mo) / Diffbot ($299/mo)",
+    "cs": "Nahradí Firecrawl ($19–$99+/měs.) / Diffbot ($299/měs.)",
+    "de": "Ersetzt Firecrawl ($19–$99+/Mo) / Diffbot ($299/Mo)"
+  },
+  "spa-content-markdown-crawler": {
+    "replaces": "Firecrawl / Browserless",
+    "saasPrice": "$25–$399/mo",
+    "sourceUrl": "https://www.firecrawl.dev/pricing",
+    "en": "Replaces Firecrawl Standard–Growth ($99–$399/mo)",
+    "cs": "Nahradí Firecrawl Standard–Growth ($99–$399/měs.)",
+    "de": "Ersetzt Firecrawl Standard–Growth ($99–$399/Mo)"
+  },
+  "html-table-extractor": {
+    "replaces": "Browse AI / Octoparse",
+    "saasPrice": "$19–$249/mo",
+    "sourceUrl": "https://www.browse.ai/pricing",
+    "en": "Replaces Browse AI ($19–$69/mo) / Octoparse",
+    "cs": "Nahradí Browse AI ($19–$69/měs.) / Octoparse",
+    "de": "Ersetzt Browse AI ($19–$69/Mo) / Octoparse"
+  },
+  "news-keyword-monitor": {
+    "replaces": "Brand24 / Mention",
+    "saasPrice": "$199–$599/mo",
+    "sourceUrl": "https://brand24.com/prices/",
+    "en": "Replaces Brand24 ($199–$499/mo) / Mention ($599/mo)",
+    "cs": "Nahradí Brand24 ($199–$499/měs.) / Mention ($599/měs.)",
+    "de": "Ersetzt Brand24 ($199–$499/Mo) / Mention ($599/Mo)"
+  },
+  "universal-feed-reader": {
+    "replaces": "Inoreader Team / Visualping",
+    "saasPrice": "$10–$140/mo",
+    "sourceUrl": "https://www.inoreader.com/pricing",
+    "en": "Replaces Inoreader Team ($45–$65/mo) / Visualping",
+    "cs": "Nahradí Inoreader Team ($45–$65/měs.) / Visualping",
+    "de": "Ersetzt Inoreader Team ($45–$65/Mo) / Visualping"
+  },
+  "webpage-screenshot-pdf": {
+    "replaces": "Urlbox / Browserless",
+    "saasPrice": "$19–$99+/mo",
+    "sourceUrl": "https://urlbox.com/pricing",
+    "en": "Replaces Urlbox ($19–$99+/mo)",
+    "cs": "Nahradí Urlbox ($19–$99+/měs.)",
+    "de": "Ersetzt Urlbox ($19–$99+/Mo)"
+  }
+}
