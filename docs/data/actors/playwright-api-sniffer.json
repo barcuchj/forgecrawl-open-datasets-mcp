@@ -1,0 +1,260 @@
+{
+  "slug": "playwright-api-sniffer",
+  "category": "security",
+  "runId": "OBdGoaydmcfDTkajg",
+  "collectedAt": "2026-12-16T08:06:22.189Z",
+  "status": "SUCCEEDED",
+  "durationSec": 36.78,
+  "costUsd": 0.002282,
+  "totalRows": 30,
+  "columns": [
+    "pageUrl",
+    "method",
+    "apiUrl",
+    "status",
+    "resourceType",
+    "contentType"
+  ],
+  "sampleRows": [
+    {
+      "pageUrl": "https://crates.io/crates",
+      "method": "GET",
+      "apiUrl": "https://crates.io/api/v1/site_metadata",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://crates.io/crates",
+      "method": "GET",
+      "apiUrl": "https://play.rust-lang.org/meta/crates",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://crates.io/crates",
+      "method": "GET",
+      "apiUrl": "https://crates.io/api/v1/crates?page=1&per_page=50&sort=recent-downloads",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://petstore.swagger.io/",
+      "method": "POST",
+      "apiUrl": "https://cdn.dreamdata.cloud/api/v1/p",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "pageUrl": "https://petstore.swagger.io/",
+      "method": "POST",
+      "apiUrl": "https://www.google-analytics.com/g/collect?v=2&tid=G-F11FV1HQ2E&gtm=45je6ce1v9187985176za20gzb895827058zd895827058xf1&_p=1797408349959&gcs=G111&gcd=13v3v3v3v5l1&npa=0&dma=0&gdid=dMzY0Yz&_eu=EEA&ae=a&cid=659447870.1797...",
+      "status": 204,
+      "resourceType": "fetch",
+      "contentType": "text/plain"
+    },
+    {
+      "pageUrl": "https://petstore.swagger.io/",
+      "method": "GET",
+      "apiUrl": "https://petstore.swagger.io/v2/swagger.json",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://n8n.io/workflows/_payload.json?_b=d1c88d7b-1d97-4b46-9b65-aa3a52b46f0a",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://api.n8n.io/api/templates/workflows/7639",
+      "status": 404,
+      "resourceType": "fetch",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "POST",
+      "apiUrl": "https://n8n.io/cdn-cgi/rum?",
+      "status": 204,
+      "resourceType": "xhr",
+      "contentType": "text/plain"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.81.0/dist/dotlottie-player.wasm",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/wasm"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://n8n.io/assets/lottie/icon-chevron.lottie",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://n8n.io/assets/lottie/icon-burger.lottie",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://n8n.io/assets/lottie/logo-n8n-hover-snapped.lottie",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "pageUrl": "https://n8n.io/workflows",
+      "method": "GET",
+      "apiUrl": "https://n8n.io/_nuxt/builds/meta/d1c88d7b-1d97-4b46-9b65-aa3a52b46f0a.json",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://huggingface.co/models",
+      "method": "POST",
+      "apiUrl": "https://de5282c3ca0c.edge.sdk.awswaf.com/de5282c3ca0c/526cf06acb0d/mp_verify?region=us-east-1",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://huggingface.co/models",
+      "method": "POST",
+      "apiUrl": "https://de5282c3ca0c.edge.sdk.awswaf.com/de5282c3ca0c/526cf06acb0d/telemetry",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/ingest/array/phc_7ToS2jDeWBlMu4n2JoNzoA1FnArdKwFMFoHVnAqQ6O1/config",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "POST",
+      "apiUrl": "https://openrouter.ai/cdn-cgi/rum?",
+      "status": 204,
+      "resourceType": "xhr",
+      "contentType": "text/plain"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "POST",
+      "apiUrl": "https://openrouter.ai/g7q4/ga/g/c?v=2&tid=G-R8YZRJS2XN&gtm=45g92e6ce1v9122632899za20czd9122632899xf4&_p=1797408355519&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dY2FjZD&_eu=AAAAAGAC&_uip=%3A%3A&cid=201586238...",
+      "status": 204,
+      "resourceType": "fetch",
+      "contentType": "text/plain"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "POST",
+      "apiUrl": "https://openrouter.ai/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.07077763452716523:1797403534:Jlj-tgn95i2gKBsEiixplczCW-8-Q1lA2UtMF4Lt0d4/a6ac2f8d4d4538ab",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "text/plain; charset=UTF-8"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://clerk.openrouter.ai/v1/environment?__clerk_api_version=2026-08-20&_clerk_js_version=6.41.0",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://clerk.openrouter.ai/v1/client?__clerk_api_version=2026-08-20&_clerk_js_version=6.41.0",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/api/frontend/v1/public/platform/maintenance-banners",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/api/frontend/statsig-bootstrap",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/api/frontend/v1/public/catalog/catalog/models",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/api/frontend/v1/public/catalog/all-providers",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/api/frontend/v1/public/catalog/provider-filters",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://openrouter.ai/api/frontend/v1/public/catalog/models/find?active=true&fmt=cards",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "POST",
+      "apiUrl": "https://openrouter.ai/g7q4/ag/g/c?v=2&tid=G-R8YZRJS2XN&gtm=45g92e6ce1v9122632899za204zd9122632899xf4&_p=1797408355519&_gaz=1&gcs=G111&gcu=1&gcd=13r3v3r3r5l1&npa=0&dma=0&gdid=dY2FjZD&_eu=AAAAAGQC&_uip=%3A%3A&cid=201586...",
+      "status": 204,
+      "resourceType": "fetch",
+      "contentType": "text/plain"
+    },
+    {
+      "pageUrl": "https://openrouter.ai/models",
+      "method": "GET",
+      "apiUrl": "https://1-dq226rj4aqd46rfrvkayl3vuji-vml2zjhfaybolmgcpaq4cbbn3u-mp.client.protect.clerk.com/ins_2PiQqkvRQeepwGvkV1YD8Aot5zR/probe",
+      "status": 200,
+      "resourceType": "fetch",
+      "contentType": "text/plain;charset=utf-8"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+email,domain,validSyntax,hasMx,mxHosts,isDisposable,isFreeProvider,isRoleAccount,deliverableLikely,validatedAt
+info@stripe.com,stripe.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, aspmx2.googlemail.com, aspmx3.googlemail.com",False,False,True,True,2026-12-16T07:58:59.776Z
+support@apify.com,apify.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, aspmx2.googlemail.com, aspmx3.googlemail.com",False,False,True,True,2026-12-16T07:58:59.777Z
+hello@n8n.io,n8n.io,True,True,"aspmx.l.google.com, alt2.aspmx.l.google.com, alt1.aspmx.l.google.com, alt3.aspmx.l.google.com, alt4.aspmx.l.google.com, ms86135152.msv1.invalid",False,False,True,True,2026-12-16T07:58:59.780Z
+contact@cloudflare.com,cloudflare.com,True,True,"mxa-canary.global.inbound.cf-emailsecurity.net, mxb-canary.global.inbound.cf-emailsecurity.net, mxb.global.inbound.cf-emailsecurity.net, mxa.global.inbound.cf-emailsecurity.net",False,False,True,True,2026-12-16T07:58:59.783Z
+sales@datadoghq.com,datadoghq.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, aspmx2.googlemail.com, aspmx3.googlemail.com, aspmx4.googlemail.com, aspmx5.googlemail.com",False,False,True,True,2026-12-16T07:58:59.785Z
+press@anthropic.com,anthropic.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, alt3.aspmx.l.google.com, alt4.aspmx.l.google.com",False,False,False,True,2026-12-16T07:58:59.787Z
+security@github.com,github.com,True,True,github-com.mail.protection.outlook.com,False,False,False,True,2026-12-16T07:58:59.789Z
+privacy@vercel.com,vercel.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, aspmx2.googlemail.com, aspmx3.googlemail.com",False,False,False,True,2026-12-16T07:58:59.791Z
+billing@supabase.com,supabase.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, alt4.aspmx.l.google.com, alt3.aspmx.l.google.com",False,False,True,True,2026-12-16T07:58:59.795Z
+careers@figma.com,figma.com,True,True,"aspmx.l.google.com, alt2.aspmx.l.google.com, alt1.aspmx.l.google.com, aspmx2.googlemail.com, aspmx3.googlemail.com",False,False,False,True,2026-12-16T07:58:59.796Z
+team@linear.app,linear.app,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, alt3.aspmx.l.google.com",False,False,True,True,2026-12-16T07:58:59.799Z
+help@notion.so,notion.so,True,False,,False,False,False,False,2026-12-16T07:58:59.802Z
+legal@openai.com,openai.com,True,True,"aspmx.l.google.com, alt2.aspmx.l.google.com, alt1.aspmx.l.google.com, alt4.aspmx.l.google.com, alt3.aspmx.l.google.com",False,False,False,True,2026-12-16T07:58:59.803Z
+ops@posthog.com,posthog.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, alt3.aspmx.l.google.com, alt4.aspmx.l.google.com",False,False,False,True,2026-12-16T07:58:59.807Z
+admin@sentry.io,sentry.io,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, alt3.aspmx.l.google.com, alt4.aspmx.l.google.com",False,False,True,True,2026-12-16T07:58:59.841Z
+hello@resend.com,resend.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, alt4.aspmx.l.google.com, alt3.aspmx.l.google.com",False,False,True,True,2026-12-16T07:58:59.842Z
+info@jetbrains.com,jetbrains.com,True,True,"aspmx.l.google.com, alt2.aspmx.l.google.com, alt1.aspmx.l.google.com, alt3.aspmx.l.google.com, alt4.aspmx.l.google.com",False,False,True,True,2026-12-16T07:58:59.844Z
+kontakt@heise.de,heise.de,True,True,"mx01.hornetsecurity.com, mx02.hornetsecurity.com, mx03.hornetsecurity.com, mx04.hornetsecurity.com",False,False,False,True,2026-12-16T07:58:59.939Z
+office@dynatrace.com,dynatrace.com,True,True,"us-smtp-inbound-1.mimecast.com, us-smtp-inbound-2.mimecast.com",False,False,True,True,2026-12-16T07:58:59.940Z
+support@proton.me,proton.me,True,True,"mail.protonmail.ch, mailsec.protonmail.ch",False,True,True,True,2026-12-16T07:59:00.049Z
+info@shoptet.cz,shoptet.cz,True,True,shoptet-cz.mail.protection.outlook.com,False,False,True,True,2026-12-16T07:59:00.157Z
+contact@livechat.com,livechat.com,True,True,"aspmx.l.google.com, alt1.aspmx.l.google.com, alt2.aspmx.l.google.com, aspmx2.googlemail.com, aspmx3.googlemail.com",False,False,True,True,2026-12-16T07:59:00.162Z
+media@allbirds.com,allbirds.com,True,True,allbirds-com.mail.protection.outlook.com,False,False,False,True,2026-12-16T07:59:00.177Z
+care@brooklinen.com,brooklinen.com,True,True,"us-smtp-inbound-1.mimecast.com, us-smtp-inbound-2.mimecast.com",False,False,False,True,2026-12-16T07:59:00.179Z
+help@aloyoga.com,aloyoga.com,True,True,aloyoga-com.mail.protection.outlook.com,False,False,False,True,2026-12-16T07:59:00.184Z
+demo.test@gmail.com,gmail.com,True,True,"gmail-smtp-in.l.google.com, alt1.gmail-smtp-in.l.google.com, alt2.gmail-smtp-in.l.google.com, alt3.gmail-smtp-in.l.google.com, alt4.gmail-smtp-in.l.google.com",False,True,False,True,2026-12-16T07:59:00.186Z
+noreply.sandbox@outlook.com,outlook.com,True,True,outlook-com.olc.protection.outlook.com,False,True,False,True,2026-12-16T07:59:00.187Z
+example.role@yahoo.com,yahoo.com,True,True,"mta6.am0.yahoodns.net, mta5.am0.yahoodns.net, mta7.am0.yahoodns.net",False,True,False,True,2026-12-16T07:59:00.188Z
+qa.webhook@icloud.com,icloud.com,True,True,"mx01.mail.icloud.com, mx02.mail.icloud.com",False,True,False,True,2026-12-16T07:59:00.190Z
+audit.bot@protonmail.com,protonmail.com,True,True,"mail.protonmail.ch, mailsec.protonmail.ch",False,True,False,True,2026-12-16T07:59:00.191Z
+user@mailinator.com,mailinator.com,True,True,"mail.mailinator.com, mail2.mailinator.com",True,False,False,False,2026-12-16T07:59:00.196Z
+test1@guerrillamail.com,guerrillamail.com,True,True,mail.guerrillamail.com,True,False,False,False,2026-12-16T07:59:00.199Z
+check@yopmail.com,yopmail.com,True,True,smtp.yopmail.com,True,False,False,False,2026-12-16T07:59:00.200Z
+temp@10minutemail.com,10minutemail.com,True,False,,True,False,False,False,2026-12-16T07:59:00.207Z
+qa@trashmail.com,trashmail.com,True,True,smtp.trashmail.com,True,False,False,False,2026-12-16T07:59:00.217Z
+demo@sharklasers.com,sharklasers.com,True,True,mail.guerrillamail.com,True,False,False,False,2026-12-16T07:59:00.224Z
+bot@getnada.com,getnada.com,True,True,mail.getnada.com,True,False,False,False,2026-12-16T07:59:00.248Z
+anon@dispostable.com,dispostable.com,True,True,mail.dispostable.com,True,False,False,False,2026-12-16T07:59:00.439Z
+probe@temp-mail.org,temp-mail.org,True,True,"amir.mx.cloudflare.net, linda.mx.cloudflare.net, isaac.mx.cloudflare.net",False,False,False,True,2026-12-16T07:59:00.442Z
+sample@maildrop.cc,maildrop.cc,True,True,mx.maildrop.cc,False,False,False,True,2026-12-16T07:59:00.444Z
+test@nonexistent-domain-xyz123.invalid,nonexistent-domain-xyz123.invalid,True,False,,False,False,False,False,2026-12-16T07:59:00.445Z
+info@no-mx-record-example-9988.invalid,no-mx-record-example-9988.invalid,True,False,,False,False,True,False,2026-12-16T07:59:00.445Z
+admin@fake-corp-test-404.test,fake-corp-test-404.test,True,False,,False,False,True,False,2026-12-16T07:59:00.446Z
+hello@localhost.localdomain,localhost.localdomain,True,False,,False,False,True,False,2026-12-16T07:59:00.447Z
+invalid-email@,,False,False,,False,False,False,False,2026-12-16T07:59:00.447Z
+@missing-local-part.com,missing-local-part.com,False,False,,False,False,False,False,2026-12-16T07:59:00.447Z
+spaces in@example.com,example.com,False,False,,False,False,False,False,2026-12-16T07:59:00.447Z
+double..dot@example.org,example.org,True,True,,False,False,False,True,2026-12-16T07:59:00.451Z
+missing-tld@example,example,False,False,,False,False,False,False,2026-12-16T07:59:00.451Z
+trailing-dot@stripe.com.,stripe.com.,False,False,,False,False,False,False,2026-12-16T07:59:00.451Z

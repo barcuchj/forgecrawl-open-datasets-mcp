@@ -1,0 +1,921 @@
+{
+  "slug": "news-keyword-monitor",
+  "category": "utils",
+  "runId": "urx73eAB5QzKd2m2t",
+  "collectedAt": "2026-12-16T07:58:02.550Z",
+  "status": "SUCCEEDED",
+  "durationSec": 3.96,
+  "costUsd": 0.00011,
+  "totalRows": 100,
+  "columns": [
+    "query",
+    "engine",
+    "title",
+    "link",
+    "source",
+    "publishedAt",
+    "summary"
+  ],
+  "sampleRows": [
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Evidence from scaling agents at Anthropic - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-15T07:59:43.000Z",
+      "summary": "Evidence from scaling agents at Anthropic &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Anthropic says 97% of messages in its public channels are written by AI agents - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDdUWXlDeEJNXzR5SFNudnF3a3BXSmgxX1VYY2J5d2pJTkZkeERNMjJJd1dteHBIVzVVYm9sY1NlNnBQQUM5NmRRUm9WRFh4ektqeGxma3p4TTZkNUp5WnM5MkkyLWFoZUR0dmxVQ1NLUkV3ODRNREwyeFVMZjR1MFVK...",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-15T16:36:00.000Z",
+      "summary": "Anthropic says 97% of messages in its public channels are written by AI agents &nbsp;&nbsp; Business Insider"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVzVpWXJDb1VPbTVmLUZfU0V3WWxZNXJEN0ZSTGdSNm9VTHBDcVNzb0lHWVREZ2xpd2JJZDB0WmthY2w1ZU0tZjRxRWozUFpZb3JZakRnbnJoalRFeEpvaDZCaDI2S05pR2QwUnlhWjdFejhqZ1MtSlBOZm1LRWNxWURr...",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-15T17:05:00.000Z",
+      "summary": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages &nbsp;&nbsp; Tom's Hardware"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog - NVIDIA Developer",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZE...",
+      "source": "NVIDIA Developer",
+      "publishedAt": "2026-12-15T16:03:14.000Z",
+      "summary": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog &nbsp;&nbsp; NVIDIA Developer"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1...",
+      "source": "Reuters",
+      "publishedAt": "2026-12-15T07:45:13.000Z",
+      "summary": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp &nbsp;&nbsp; Reuters"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVYxREY2cU0zSTIwNVJEZ3lWdExxYkltalRwUC1Vb0NsTXMxLUNlQ3JHYU41Sm5fRXBnd1RBTUY4MklZcE5RQjIzbDdHeVduX2h3eGxBRm41RVlqNHhqaS1vU0JuMmlLamhTWDdiMnY4bUVKc2pndmMzdnN5M083bl9l...",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T12:41:58.000Z",
+      "summary": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct &nbsp;&nbsp; TechCrunch"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdB...",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T06:30:53.000Z",
+      "summary": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp &nbsp;&nbsp; Reuters"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "A new kind of cyberattack is targeting coding agents - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGVOekpaaVBWY3lSSElJa0JPS1RMRFVmR3VlSEE3dDdVNVB6cmlSeWxYWFliS1N0cERUd241R2hmRW9TaUo2SkFEenVZSXRlRld3Um03SjEyNDhZZk5GekdGTlMwQ3FNd1FFWm4tSGZnbVpFaDNEYm5naGFhUFUwQjc0...",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T20:49:47.000Z",
+      "summary": "A new kind of cyberattack is targeting coding agents &nbsp;&nbsp; TechCrunch"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTkIzRnBiWEYyVnBxWWVyTmpoUEtYNm5aSl92SFN2aHZxSmxuQ3RNbkhhdGhNV0dtQ2NVTnBOa0I3aFVxM1RfVS0zeVVqX1FkamM4SlhuUEdvX250cWRSblNSU21yTVMtMWFOQnJ0b0l6WkgwZFhIRTVIVGpabE5kSWNY...",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-14T10:03:39.000Z",
+      "summary": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. &nbsp;&nbsp; The New York Times"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Even AI agents get distracted by video games, study finds - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1N...",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "summary": "Even AI agents get distracted by video games, study finds &nbsp;&nbsp; The Guardian"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games - Dark Reading",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjFwcDRQaEtYa2RrZlcwWHJ2N194VG1hMUhjRWYtdlhEMENHbFdiRjRIMkI2MGVCV3gyemRtd0VxLWF3bWxNYnk1TU1CR0lLR01STFNjSEg5TmVpeDVCUGliY1BRVWtnM1dvSUQ1ZWNfTGJqTzN5bGJfdHMtNUp6aVJt...",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-10T21:55:19.000Z",
+      "summary": "Researchers Trick Offensive AI Agents Into Playing Video Games &nbsp;&nbsp; Dark Reading"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "AI agents can launch cyberattacks. They would rather play Tetris - The Times",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblItZzJzczFlZExKdk5yRW9JREtybHd3dWFlWEh6dUQtYnBGS2p0MFlNUUFHOFk3MktiWC1RendLM2xpbDVPaWdnNFBnMVl0MjNyTW43UWxOSkZoeWZnbFl1SkM4amxEeGJMWTlCQ01IT2g0STgyU0dGcDJQUXI2cGx4...",
+      "source": "The Times",
+      "publishedAt": "2026-12-15T19:10:00.000Z",
+      "summary": "AI agents can launch cyberattacks. They would rather play Tetris &nbsp;&nbsp; The Times"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "This startup's AI agent prompts the user instead of waiting - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1E0cGxUYkhfSHp3QzF5cG5uYTcybnRGZFI0UTdaLXBJWG11aXBFRVM4cEZCaHlMNVRTWWNEQTRGR2JNRzdzOXhSZktsM3RTaV9XSGdvTWV3WG90cWkybE9FQVRlR0pwN28wR09aLUFibnRBa2Q4RTZLV2w1WUhmZ194...",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-15T22:19:32.000Z",
+      "summary": "This startup's AI agent prompts the user instead of waiting &nbsp;&nbsp; Yahoo Finance"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-15T12:35:00.000Z",
+      "summary": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack &nbsp;&nbsp; The Hacker News"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions - METR",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpbjF1cC02dG81U1hqM2RZT21ZN3hLUUN0WXVQSmUwOW9sY1FLQzhUZExGQkFrSGZqUldrMVBjRjVacHNfUEwzWGxLc0cyRGMwcDl0TVpxcE5yeWQy?oc=5",
+      "source": "METR",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "Measuring AI Abilities to Conceal and Detect Off Task Actions &nbsp;&nbsp; METR"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "She Started Carpentry at Twelve-years-old. Now Her AI Agents Run Construction Sites. - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VRDBqUFE4a05iZWtUU2ZfazItbkpfdjBBTi10d1ZsdTJiZWJ5a21iMjl2a1NEblpFY1loZ0o0M2hTZ3QxSjhOSks1STlqOUJwMlBUdVE4Zkd1Y1BHYkp6bG1PRWNPMXM?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-15T14:54:00.000Z",
+      "summary": "She Started Carpentry at Twelve-years-old. Now Her AI Agents Run Construction Sites. &nbsp;&nbsp; CNBC"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "AI agents are running into a busywork problem - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3...",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T19:48:51.000Z",
+      "summary": "AI agents are running into a busywork problem &nbsp;&nbsp; TechCrunch"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkJUc2MxdkRXamd5WDM4Q0x6bk9MUFRyT0tiTkJRM0VIM2lTOVJZREFTQ3RIclpXUjlYYTFWLXF1WXN4YmFsRlRPY3ZrdWZ1bUxfRDJPbDhiamhldmN1UUpiLUZ4WmhRZW9xTUM5S3k0T1JBeHNtWnBsbmdaMDJQNTNQ...",
+      "source": "Google Cloud",
+      "publishedAt": "2026-12-15T17:40:01.000Z",
+      "summary": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills &nbsp;&nbsp; Google Cloud"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "What Running a Sales Team Taught Me About Managing AI Agents - HackerNoon",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2tWSFhKMU1FMDBjYTR0YXd3dm1rZEcwQlk1S1BnREFlOXR3UGQyQmQ0OURwOTdWZnR6djJ2VWZrQmctNmp2Q1lqRkJoX1ZsZlphYllnNzdMS1Nra3FZSFd0dkcxcm9FcW9tVkxHcnFoQl9sVkZJRThtQkRydjN3OGpD...",
+      "source": "HackerNoon",
+      "publishedAt": "2026-12-16T05:39:34.000Z",
+      "summary": "What Running a Sales Team Taught Me About Managing AI Agents &nbsp;&nbsp; HackerNoon"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Anthropic's 43,000 AI agents at work: The takeaways - Constellation Research",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVH...",
+      "source": "Constellation Research",
+      "publishedAt": "2026-12-15T22:24:46.000Z",
+      "summary": "Anthropic's 43,000 AI agents at work: The takeaways &nbsp;&nbsp; Constellation Research"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "SPONSORED: AI agents: be prepared to fail - The Register",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHd5OS1xSTNOZXIyakx1YTVFM1g1Ni1lT2pTQUN5TTdXN3d3VVRkRkF6ZWI3NEZtY01fVFkyaEYzYUszenM3R2RRdHRiMjZFLUszRlpwRV9QUFpKY2oxc0hfcmZvM3lEQUhsZ0l2bGRCS0VRbWFOak9pZjF3NlJPdkdE...",
+      "source": "The Register",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "summary": "SPONSORED: AI agents: be prepared to fail &nbsp;&nbsp; The Register"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "AI Agents Reach Customers Only Where Meta And Amazon Allow It - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQalNHTEY0cHJrUWpiT2N0aTdsWHVVUkFaN0doZUNTRG9oYXl1MHRYTXZtR0oxQTRubUc4WHlGRi1tTjU3QmhGWUtZS0dMNWdxYm5EczlyQUhITTRqNFpyNEhWY1Vla1ctYk9oT0NTRVczZTUtTHd0OW00SFNLcjVIdTVt...",
+      "source": "Forbes",
+      "publishedAt": "2026-12-16T02:32:53.000Z",
+      "summary": "AI Agents Reach Customers Only Where Meta And Amazon Allow It &nbsp;&nbsp; Forbes"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Why a network security veteran wants a named human owner for every AI agent - R&D World",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14Q3hKN2JaM1RMN19kRU5wc05JNmdVQmdVaHg3RFdVbk5sVUJuVkxMR0lxNnFGaTFYMVJWM0VqUWgyODRKWW1xRExIV3dxUjFncW5MdEJLQkVSUjlydkh2VjVobXFpQmJKemZEVDBCWl8tQQ?oc=5",
+      "source": "R&D World",
+      "publishedAt": "2026-12-16T00:21:58.000Z",
+      "summary": "Why a network security veteran wants a named human owner for every AI agent &nbsp;&nbsp; R&D World"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDdwNjJmNVZLVDIxY1A3VFp4d1RhdEpNUWdVUTVKTnN2bnQwaFpxdGtJWkhyUXR6cWwwYzlwSUtvWnhlYWRobGNYcGYxNGE1dDY3SEJaUHZaTEd4cndSZkI2aVNtRHZFaHJRU29iak9NblJ3cGRtX3VMREFobzR1dWR2...",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "summary": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations &nbsp;&nbsp; SiliconANGLE"
+    },
+    {
+      "query": "AI agents",
+      "engine": "google-news",
+      "title": "AI agents could make a fortune by helping us spend less - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2s0UEJjRGFzZFJRRW4tTGxLZGJYX2ZWLVJIa19rZ1NxLTcwRGdhMkVZTTFmeXlwcXp5Sm5VNmNKVFFMMFhHLWhibDJPZ05BcEItR2VVRWdaQUpnYWFBZmprZldOUmlDb1lSeTJQVzFVZE5jYVo5cTZaTWVSUnJ2QlJl...",
+      "source": "Fortune",
+      "publishedAt": "2026-12-15T10:30:00.000Z",
+      "summary": "AI agents could make a fortune by helping us spend less &nbsp;&nbsp; Fortune"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Hostinger Managed apps: How to set up and manage n8n - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJx...",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-15T07:00:10.000Z",
+      "summary": "Hostinger Managed apps: How to set up and manage n8n &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTF93ajdpLS05SFBxSE5zVDZSdnpLQV9zV3BlaDhGd2JXMk5ROGczbHZCWDVmSl9VdThfUV9HWVJxRjFTS2FJNHE5LThLYjNmMHVVeGNnWmJwQ1M4WWVCemZCVnR3eXlMc0dPZGhoTmR3X3JuMi1qR2dZUXZSUFhyYUxw...",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-14T09:50:04.000Z",
+      "summary": "N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview &nbsp;&nbsp; Unite.AI"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "SAP Process Integration with n8n - E3-Magazin",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWEwzNzIxQnBKOFYzZUlETFJGN2dyZ2trRy1CaUNJZDVUSFUzVWJhSE9MMlE2VkgwRG5nck9SbjhjeXZEMEVXVTlHY3AzR0FTVGRwNnE3Z09fOGZzaEpHQVhXZXQ?oc=5",
+      "source": "E3-Magazin",
+      "publishedAt": "2026-12-03T11:28:31.000Z",
+      "summary": "SAP Process Integration with n8n &nbsp;&nbsp; E3-Magazin"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "n8n | The 10 Coolest Open-Source Software Tools Of 2026 - www.crn.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0FMQTlpeEFDOXJuck5iX1FxYzRFNFNYb0RFeS1rOEtuV0FJNTVyV2NGTkdWc3hQcmtISlhnT1k2Rm55eFFRQnFheVA0ZFJXNHJvTmY4WFlWTVBxdFFnbHhaUFJPNE56eXIyMHo1a2hoOGVNMzd5MmdPT1k4bFRJOS1w...",
+      "source": "www.crn.com",
+      "publishedAt": "2026-12-11T20:30:00.000Z",
+      "summary": "n8n | The 10 Coolest Open-Source Software Tools Of 2026 &nbsp;&nbsp; www.crn.com"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Run production AI agents in n8n with Amazon Bedrock AgentCore harness | Amazon Web Services - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVlBSW1QcVlUQmFPZnB5azBvMFR0bFBUVnlGZnhmejlKYzhZdV95bHdpTjlybDdOeF9IbmJ4d0RxVkVpUDFYUTdwR3d6NndxY0sxaTBaS2tVMWhhWUtqQ25CV1g2M29SVjFUSU1LeUVFVUVpM20wLUlSa3o5aEJXQlB2...",
+      "source": "Amazon Web Services (AWS)",
+      "publishedAt": "2026-08-05T07:00:00.000Z",
+      "summary": "Run production AI agents in n8n with Amazon Bedrock AgentCore harness | Amazon Web Services &nbsp;&nbsp; Amazon Web Services (AWS)"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Another Duo and n8n Crush the AI Black Box, Without AI — LBB - LBB - Little Black Book",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDBFdEpJRm5tNHlJVmQtcExhUk5xOXpmX2QwSjMxWTNFRWlCVTU1aTNCcmRwWU16ekp1eUlxVnU5MGs0WTdUNHhWdFhCZTgxMHJWRUhtNTlDRHFDWDhHVHFjWWkyc2dfeS15bWNTc0Vjcjg2ZldmdkhvdHlNQUNtdE9E...",
+      "source": "LBB - Little Black Book",
+      "publishedAt": "2026-12-11T11:33:14.000Z",
+      "summary": "Another Duo and n8n Crush the AI Black Box, Without AI — LBB &nbsp;&nbsp; LBB - Little Black Book"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to self-host n8n with Docker - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVDYxUFEwMzlLbGVTbmx6M0NTbjBmenZ3bjdraFl6b0lfV21xbHlkZlZkMTQzdjRBUmpxYUVpWURxZlRTWEF4SDlZbWtuQzA2S040RUpkZFMwbEREcW43a2lDcVlWaS0wWVJLVlBDSG5TTkZCeDdEb184N1k?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-11T14:57:28.000Z",
+      "summary": "How to self-host n8n with Docker &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "n8n Agent Channels Add Teams, WhatsApp, and API - remio",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVlWa2ZRaHR1OF9LZ0dZSGpsc2pVcWlkbng4b0FqV0ZDNTB1WHlTUGpSYjMwOGdhckpwbUxHcUl5Zjh5ZVIweDk2SDc1Mm5XLTFsdjU3ZlN1NTY2R0FhQkpYVWJ6S1lkYmM5N1h5WC1wcWQ0Yy1GNWVpTGwzdjd6YQ?oc=5",
+      "source": "remio",
+      "publishedAt": "2026-12-14T17:22:42.000Z",
+      "summary": "n8n Agent Channels Add Teams, WhatsApp, and API &nbsp;&nbsp; remio"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Top n8n integrations: Tools to boost automation efficiency - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UdTBMcjRIYTZ0eURsRVpoaWRpN3NPVlJwV3pfN0ZjUzZzYjR6dVZKbEM1YUw1Wjd1SjBnWWw0bEQ4UXVPUjNJc200cHlWQUE4bGxOa19nY2VIYTVuTXVZWXhjVHJIN0U?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "Top n8n integrations: Tools to boost automation efficiency &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to integrate n8n with Ollama? - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XTnZuRHJpT2k0TG1kSl8tMjlTNGRWWUlEMTZlcFNhZnFzc2MzWmExTE9FMVNsNXJwVV9QTFBVSlEza2d2MUNGUXZCdWowNy1wSVlOTG92dTh2aWhDSjUyWGs5cm5DSEJvYUUxbHI4dw?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "How to integrate n8n with Ollama? &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "What can you automate with n8n? 11 workflow ideas - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MRU13ZzNWRFFzY2Q2UElmdm9sbWVQVmZtblBTVWdpUDNINUdmaHdLaXVtbkRkd2hwUzIxVUxjbnluaFdXclcxc0tHaFdsOHNCRU5zcTZ6MVNKZl9ZN2kwSjRFaDhJWDEyd192WG5RVlpHbmVHVUFuSnZB?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "summary": "What can you automate with n8n? 11 workflow ideas &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Best n8n templates for productivity, small businesses and IT - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fUFpQUjhJNGNXQUZmd3dTdExfZngzTERKX01DYjY5Y2F2eVdVa0J6ekJJaEpVTVZCQkxfQi1yaXMyN2RwVnRBZW5fSmd4TXhoTE9iVE5jYjRCNjZtZWpsejByN2psdk93OVE?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "summary": "Best n8n templates for productivity, small businesses and IT &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to build an AI workflow in n8n: Step-by-step guide with 4 examples - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XcE9jaS1YVVRiSUE5TW04bS05emtsT2o4NzlmTFU5SnRkX2dEX0IxQTNBb05RNEJpVHJlQ28wU1ZSNGJEUXhLX0lxeHVibURfbVVVQzExMG9mSHpyeFpXajFFSC1NdVJMYWhjSTQxYU1rRW9RaFNYU1Y0a3c?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "summary": "How to build an AI workflow in n8n: Step-by-step guide with 4 examples &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to use n8n WordPress note to create posts - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CdlItR3hXQ1RLSkpDUjFIcVBDd1FsV3RnSnRWMHF6bFVtVUpTWFNJMnFPOWlqamJ1U054a1RDTzVDYmJqeS1UVUMtNDdpeEJ0aFJISnE3elFGNXJhbzRicnZhYW5vMFJTUTlkLWd2TFdlemdObG4wT0V3?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "summary": "How to use n8n WordPress note to create posts &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to integrate Telegram with n8n - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVzlZLTZJVFVhTm5aWFQ3OUdXNTdzQ2Fuck9MRjNJa2U3V0l3VExWTG1HbEpWbEg1MFRQRWZNSlNLRDcwd2RVN001ckhqeXhPWHdoa1lDUzVteE5ZakY5MlNGUkNKbkxqRWhZQi1BLXA1Zw?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "How to integrate Telegram with n8n &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Dataverse goes where you build: Copilot Cowork, coding agents and n8n - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFVzWE5ncThURDdoelp6V3JvYy1zRE10eUFSSGtuZUxVOWp2NGlINWdEcEZFXzRxb0s1REhGNGplREQ0RWp1TVpGY2tOcV9ZV1V2UTgyQ1lwdFJ1YWxMb2VmbmdXeUdqeEQ3NnlnMXBGcDZIQjYxTTBWZ0pLNEYtSy1T...",
+      "source": "Microsoft",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "summary": "Dataverse goes where you build: Copilot Cowork, coding agents and n8n &nbsp;&nbsp; Microsoft"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "10 n8n best practices for successful automation - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1bTh5Q2FkUk14ZFRMNHE3MEdwOElsUUQ5M1BwY1ppX0s0VlV5LUlINlZ1bGFCSmJDcjFVNnJWQzgxT0tYQUo2YjgtelM5bHowYnV1Y3FPS05wbkxNcTM3QXp3ai05NkZmZ3c?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "summary": "10 n8n best practices for successful automation &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "the fast track to AI agents - Deutsche Telekom",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNzMwLUpuQ0h1Vk9DRVdWSm04ZDQ1RnQzRGs4bFlHYy0zQ1RiSXFvdVdsbjV6Nk9VZVozVkpzOWNpOEtZV01kYk5TTEloZUEyRTNCV19KWnc1cUg0cWV3V29KcVh1LTN5X1daLWo4NnVmclpCS0YzVlM1YV82WTgwdWRh...",
+      "source": "Deutsche Telekom",
+      "publishedAt": "2026-10-06T07:00:00.000Z",
+      "summary": "the fast track to AI agents &nbsp;&nbsp; Deutsche Telekom"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "n8n vs Make: Which automation platform should you choose? - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MLTd4N2dCemdVZUdsOEgySE1MazVVRWJhT0tSZ0hrX1FQOGhIbTVpSGY5RWZsR2t6cUpiaFQ1WXM5RkdnaHQwNGpfbWtnQmxkQWdYa2gzSi1FZzN1SG1XWA?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "summary": "n8n vs Make: Which automation platform should you choose? &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "Leaked n8n API Tokens Exposed Live Instances to Credential Theft - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nVkpoM29zakRLZHlrcnd3WDNqdkRJLXdlSzNLb19Pb1FVMzlmMWY0U3l2dlJvYUtSSHBZTHhBbzFPZ2YtWXRmQ001RmZOeVdRVXJnT3JCZzRpOHhXV2FDbHdjclgxMkVpcXpwNEp5c0NobzdxMm1CdjllMFpxQQ?oc=5",
+      "source": "The Hacker News",
+      "publishedAt": "2026-08-05T07:00:00.000Z",
+      "summary": "Leaked n8n API Tokens Exposed Live Instances to Credential Theft &nbsp;&nbsp; The Hacker News"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to self-host n8n with Coolify - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KYVgyUzcwRTM2SUxtaFhyMVRzWkxVLThwRUV4Nk04aUg0SThNUkp3WHViNm9BTjdweW5nQXRMZGZzTGNQdGt6MGlhdnhaaW9ndUNUNXlGSFpYZHItcVhLSjhWRlpramJUR2tnbHZHX1ZoVnJzTjdF?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "summary": "How to self-host n8n with Coolify &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "n8n Security: How Leaked API Keys Expose Your Encryption Key - GitGuardian Blog",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OQ1lzOGtoY2ZwYjE3S2dyRFZFZXN3Q2dFSFZkWHRELWNyem1KTVhaZ1J3bk5wZTJvaWE5LWNxLUF1czVMclFUOTF3dG5McHV2QjFCZE56QmZFN0F0QmMwUUdjYllFLXp3OUZhOWhYYzRid3ZsdUtZ?oc=5",
+      "source": "GitGuardian Blog",
+      "publishedAt": "2026-08-05T07:00:00.000Z",
+      "summary": "n8n Security: How Leaked API Keys Expose Your Encryption Key &nbsp;&nbsp; GitGuardian Blog"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "How to integrate WordPress with n8n? - Hostinger",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0JuZnNwRE5WOW1IZVMyODBLQU9vNTZfX2xxQjhLaU5EQTdVWUtaaHBzSkFzb1pCVWVUS3JkU0VnVVk4QVI3aWVoTldDTWJXTng3alZCdTRKWFhjZW8zZzlWd3R6Ymo2d3R1R29wbUxWWG00emFWMXhMOExKQkJHRg?oc=5",
+      "source": "Hostinger",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "summary": "How to integrate WordPress with n8n? &nbsp;&nbsp; Hostinger"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "n8n Women+ in Automation | Miami in-person - Refresh Miami",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiQXM0V3JCVmJubGlXZk1HMVJoMG9obWlfdkc2WW5fSE5QMmpJYjJSUFZQV0paU285WXZEVEFSckhCVFRYTDZhNndNWGdrV21rbUVrWnRQZUZ4MXhuLTZEb0M1RGlSQkljdHFWZVFUM1p1MkZDelZXUFJhVQ?oc=5",
+      "source": "Refresh Miami",
+      "publishedAt": "2026-12-07T22:54:53.000Z",
+      "summary": "n8n Women+ in Automation | Miami in-person &nbsp;&nbsp; Refresh Miami"
+    },
+    {
+      "query": "n8n",
+      "engine": "google-news",
+      "title": "The n8n n8mare: How threat actors are misusing AI workflow automation - Cisco Talos Blog",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fR0JoU2ZGS3JsUXphbTYxbDduSzhRR1hBc1hMb24taDgtZ21JQmRKaTdVWnI0aGlEaWs2V1J5eWNTeWRtWFJVVXNFZFJNOW9QNXlyZk1tMWVTSnhLa0VB?oc=5",
+      "source": "Cisco Talos Blog",
+      "publishedAt": "2026-04-15T07:00:00.000Z",
+      "summary": "The n8n n8mare: How threat actors are misusing AI workflow automation &nbsp;&nbsp; Cisco Talos Blog"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "An API Alone May Not Be Enough to Manage Web Scraping | Newswise - Newswise",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEs4bkVxNTRKSXdMZURvUkdodk5teXNoMDlub2RqVjFlMWI3WER6aHRWb2JHbV9fNU9aUmdTU2tpczZLczlsU1JRTUhJY1lvSEsxTmpiczhlNEhWbEhWNUNrV1RDaFFhcXVyQTl3TlJPTkFUWU5DbU1HcnZMWEswci1U...",
+      "source": "Newswise",
+      "publishedAt": "2026-12-14T08:05:00.000Z",
+      "summary": "An API Alone May Not Be Enough to Manage Web Scraping | Newswise &nbsp;&nbsp; Newswise"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "BLOCKBUSTER RULING: Federal Court Holds That Copyright Act Preempts X's Web Scraping Claims - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUG1tTDdJN0c4OXhqVVc5QzMyR3M2T3RURk5jdGJ1c05MdmI1TzZDZjJzLXk1M2ZVWno4N0p0d3RpLWlkZmpfOTYzN1JjNWU4YXVoSzJ3Z19FYWk5LXNMNkdCOFlhb1RFNTFMaFZOaF9hVlhobUJyZ3ByWlAwdjB2QXFa...",
+      "source": "Legal 500",
+      "publishedAt": "2026-12-14T19:29:21.000Z",
+      "summary": "BLOCKBUSTER RULING: Federal Court Holds That Copyright Act Preempts X's Web Scraping Claims &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Data Scraping Sparks Another Courtroom Scrap: District Court Allows DMCA Claim To Proceed Over YouTube Scraping - JD Supra",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUJHTWNoXzRuNUdCYXlKM3pZcmhYSktlTjFoalhpYkJwSE8wR29rTFVScWppbW94Q1VNWmN5Qk4wc2tkakhXcXNwYlA1SVk5RFF5QndGTjI2ZTlqOEtheWpHc1F0UFFvcEduYWZvSW80aklIMHRhQmlqUjc4WkcyUnVD...",
+      "source": "JD Supra",
+      "publishedAt": "2026-12-14T21:08:37.000Z",
+      "summary": "Data Scraping Sparks Another Courtroom Scrap: District Court Allows DMCA Claim To Proceed Over YouTube Scraping &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "What Sets ScrapeBadger Apart in the Competitive Web Scraping API Market? - Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLUIyTzJudjE2VlNtd01MaUdCR3JibGFQbXROSm1RWjdjejZjT005cV90QmIzSERWQ0F2MnZ1NlhxVG83clRPQ1VsTG11OWNWb3BxMmpwQU5jaWJVd01VUFE1b1dTYmZBd1MyeGVTTlhMd1RGZVhfVTE5SFJiM3JoaGJt...",
+      "source": "Technology Org",
+      "publishedAt": "2026-12-10T10:53:44.000Z",
+      "summary": "What Sets ScrapeBadger Apart in the Competitive Web Scraping API Market? &nbsp;&nbsp; Technology Org"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "EDPB web scraping guidelines for AI: Making the impossible possible? - Reed Smith LLP",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTUxqNWNGWEsybG53cEJhWWZidGpKY3RpV3U1Yzlta3dqN1lLODVzSFllbmh1Uk5yQjFCTDZTbFVQTlQzSGVtTlFtT3VTeXNSeGtuT0hvai1TNDBfX1lLSVpGMkxKSHRsdFJUdnNJaEE5SnhHRmh4aXhieUc1dzlLdTAt...",
+      "source": "Reed Smith LLP",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "summary": "EDPB web scraping guidelines for AI: Making the impossible possible? &nbsp;&nbsp; Reed Smith LLP"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "eBay Scraping: Top 8 Providers Compared - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xSlNVdDVETjlkeXZNeE9aMWZRN2lDR3JGeGU2cGMySE5qcGhRWEtQbXVMQlRoOE45eTdVQVp2eUVwUWdLdVpoejRxbFY?oc=5",
+      "source": "AIMultiple",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "eBay Scraping: Top 8 Providers Compared &nbsp;&nbsp; AIMultiple"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Thought for the week: Web scraping for generative AI is subject to the GDPR - IAPP",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzRWbGxQWFZ4X2F4MkNsWUh6Wkc1cnhUZDJYT3hlR09HOHc0bmdDN1NTc3Q2a3Nxal83eEw5LTI2MU45emIzcG13eXlFVHYtdmNaemFXN3kzMFdxMldYaWV4V2QtTEZ5eUpJazhJTFpLWDk2UUVEeGJrQ2VwRWxsVTVx...",
+      "source": "IAPP",
+      "publishedAt": "2026-07-13T07:00:00.000Z",
+      "summary": "Thought for the week: Web scraping for generative AI is subject to the GDPR &nbsp;&nbsp; IAPP"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "What Do the European Data Protection Board’s Web Scraping Guidelines Mean for AI Training Datasets? - Sidley Austin",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDdIc2h0anh2QXZIdG9ndmdOdEI3ejlDYjEwajRuWDY4NFZncXVDbzgtSzdEa0MzeGtWMFNMbWpYWGM5YUo2UDBCYTE5dlUwZ2NnMHc0SlhOSF96X2trTi1BWjVUUWlZZURFb1NoVnZYSWlpUjlocDdaUzNvWTZRNnMy...",
+      "source": "Sidley Austin",
+      "publishedAt": "2026-07-23T07:00:00.000Z",
+      "summary": "What Do the European Data Protection Board’s Web Scraping Guidelines Mean for AI Training Datasets? &nbsp;&nbsp; Sidley Austin"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "EPIC Comments to EDPB on Guidelines on Web Scraping for AI: Go Further - EPIC – Electronic Privacy Information Center",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWRWWlh3VkF5Y3RkMGh3Z1QxRVFERlE3UUlWT0M3dlpMTGNCQ2Z2UmI0TjVPMmdnaW90Z1JoYUw2R1A0cEN0Rk5KRVpjajIyeXAwMDRoNWhlSTlMdG1lMFg3alp3Zk02TFNkQ29wbGoxWjFld1YxeWVOZHg0OTNzamVu...",
+      "source": "EPIC – Electronic Privacy Information Center",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "summary": "EPIC Comments to EDPB on Guidelines on Web Scraping for AI: Go Further &nbsp;&nbsp; EPIC – Electronic Privacy Information Center"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "An API alone may not be enough to manage web scraping - 24-7PressRelease.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3JRYlQ5Z3ROaUdDcVZCLU5GMUhTckptSTYwbnhNbHVLX2c0SnN1YU9JWVczUVAtdWZOamJaTDViSUw2MEJid0VEVHJZbHdrTTBxQ2V5LWNqQy1qTWlGNFdVQVZ0cDhhOVZwaXdjUjRHQUJXV05RT0F6UFMtVlQ3LS1v...",
+      "source": "24-7PressRelease.com",
+      "publishedAt": "2026-12-15T07:01:19.000Z",
+      "summary": "An API alone may not be enough to manage web scraping &nbsp;&nbsp; 24-7PressRelease.com"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Meta puts controversial web scraping policy changes on hold indefinitely - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sV3NDS1JzcUM1VXVzMFpBaXNNalppZk1hTmpIdWMyTlNySDE0VUEzMS00RjRaZFU4UTRNdmpfaHlvR18zQUtIdXZELWJXWnBHX3drR3NDeGNRb29VbmlJV2tRLVNSQjRfc1o1dFFhXzQtRWRDbVE?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-11-06T18:41:55.000Z",
+      "summary": "Meta puts controversial web scraping policy changes on hold indefinitely &nbsp;&nbsp; Mashable"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Web scraping startup Firecrawl closes $75M investment - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdTh6ZXQ3RU1ralVKR1NuQ081R1ljSGFvNkNobm1ORlMtSS1VeVlxQ3RVTWRJSEZxQ2NvOFpaeDFhNjhfaW1VT1lTZi1TeVBCbUFmazZjN2w5Y3FuSEFKTGpoU2VUV3JneE9JLThyejlhS0wzbThpTHkwenVMektHOE5s...",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-09-22T07:00:00.000Z",
+      "summary": "Web scraping startup Firecrawl closes $75M investment &nbsp;&nbsp; SiliconANGLE"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "EDPB publishes guidelines on web scraping for generative AI training - Hogan Lovells Cadwalader",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHQ2SGdFVHFYQllJd0ZKQUVEYUgydHB5YU5LYVBqMHVIeWNmU0V3RFh5OFJhOFV6c3pkVnpmMkt4Zjc5UUoxYXdOREhMRDRoOHhRUXRvay1zOHdVMmxJcEkxTVRGVVFQbWtWMUl1dHRxYzRSRXNEWkhpd1V4TGJ6Qm9F...",
+      "source": "Hogan Lovells Cadwalader",
+      "publishedAt": "2026-07-22T07:00:00.000Z",
+      "summary": "EDPB publishes guidelines on web scraping for generative AI training &nbsp;&nbsp; Hogan Lovells Cadwalader"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Web Scraping as Illegal Circumvention? - Communications of the ACM",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zWjQ0VXAxNThoaHZkVlZLQ0FUM0VmTGFBNV9PSFJyenZkaFk0cW1ENVdFY0pvR2FBcHpwSTB1V1ZtMUFXZkswV0pFejc0dlM1VndpWi0yRFRHaGJsclB5UnlpX1VDcjR4NDczZm9WckdCeHJKaWc?oc=5",
+      "source": "Communications of the ACM",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "summary": "Web Scraping as Illegal Circumvention? &nbsp;&nbsp; Communications of the ACM"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "How an AI-powered web scraping pipeline can handle changing websitess - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkFTUENOSHgzbjVFalhwdXhJVDVydVBoOER3VzlZU0ZSZ1pTejZOeTZGa1o0ZGQ1TGoxelRrS2dvRWtwYThVR1hObGo1R2JJc3RrYXQ3R1dXdG4xYy0wOEk1NlZoR3p6bGFjMEtJZV90ZUZxMUNGYzRST2V1WVJKREw5...",
+      "source": "TechRadar",
+      "publishedAt": "2026-09-28T11:50:55.000Z",
+      "summary": "How an AI-powered web scraping pipeline can handle changing websitess &nbsp;&nbsp; TechRadar"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Researchers May Challenge The Constitutionality Of The CFAA \"Access\" Provision As Applied To Web Scraping - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQU1ZMmpmNllkQWVkREhKckNEYVNUWW5YYlRyQ3BTYl9ibWVKdjNDbnVlYTU2ancwYkFUYm8tdGVKeTlDV3VQLWpPUEhQOVZLbDdRRUlLZ3BGbzJYS1VYNTZpTFdqRTZOYnE1c2ZOc0x2SHpmbE1vTzNPOVNMcGFvTVpn...",
+      "source": "Legal 500",
+      "publishedAt": "2026-12-14T21:53:27.000Z",
+      "summary": "Researchers May Challenge The Constitutionality Of The CFAA \"Access\" Provision As Applied To Web Scraping &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Best Facebook Scrapers: Apify, Bright Data & Decodo - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DelpFOEh0WjFVN3ZSQ3BVMHNEZmhTQnFxM0w1aDh5SS0yQ3V1cUtOUkcxVTBNYTBRb2tEXzczS3lfS3VFUk1Fa29SaVRoa1Faa0E?oc=5",
+      "source": "AIMultiple",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "Best Facebook Scrapers: Apify, Bright Data & Decodo &nbsp;&nbsp; AIMultiple"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Latest EDPB guidelines: anonymization and web scraping - IAPP",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEFIakF4UFpUN013a3BORmFXQXlKOTkwRDdvZDNNYmFaMUNGOWtodDZWd2dVd09Kcy1XdUZfRjBvNlNBOGNYRE5QMGFlQnBqaWRxTjE1cWlZSXV4NV9KUzhkQ0YwekVKNHNZOS1sOUpqa1hmSXZnbmtsVjNnRFpWNDh0...",
+      "source": "IAPP",
+      "publishedAt": "2026-07-30T07:00:00.000Z",
+      "summary": "Latest EDPB guidelines: anonymization and web scraping &nbsp;&nbsp; IAPP"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "7 Best Amazon Scrapers Ranked by Performance - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95UXZPTVUwb3dzdDdLeFRqZHRWT0JhZ3JxWnB0LVpCX3FEbDBkckxCRWprR0pSNWFYY3dWemgtMzZfZUt1X0phSl9NV3Q4UQ?oc=5",
+      "source": "AIMultiple",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "summary": "7 Best Amazon Scrapers Ranked by Performance &nbsp;&nbsp; AIMultiple"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "EDPB discusses draft anonymization, AI web scraping guidelines - IAPP",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1B0YnVhVFRpSXFCTkpBUGRFVzNyR2dRVUJ3alN5dl9oa0hRV3RiT2NYOWRHMlY0YnRXUUhrOXR5a3N6YlF0Sk0wVUZ4NHZwSUdNVmFJdi1vMlN3R3NxOEd5TDRjQlozbENCVEdGX294V3Z2eVVvc0xhdkJvSnZicVZL...",
+      "source": "IAPP",
+      "publishedAt": "2026-07-28T07:00:00.000Z",
+      "summary": "EDPB discusses draft anonymization, AI web scraping guidelines &nbsp;&nbsp; IAPP"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Meta’s new commercial terms will allow the scraping of news sites, legal experts say - Nieman Journalism Lab",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUFaa1hZTVpsY0hVWE5UU0xnSkhLQV90U19KMXpOaUVMWjJnZk5sNkFXTTBZd3NId2R6OHJVWGxfN0oyZ2dQSDh5dENmYXNEZUVMNHNNUmVBYkNjUm5pRGpFMDNIQUE0d1VheGpMYmxLTVJCa2h4ZGVmS2l6cWdRNFJT...",
+      "source": "Nieman Journalism Lab",
+      "publishedAt": "2026-10-15T07:00:00.000Z",
+      "summary": "Meta’s new commercial terms will allow the scraping of news sites, legal experts say &nbsp;&nbsp; Nieman Journalism Lab"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "“Google and Reddit do not own the Internet,\" web scraper says after court win - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0t0d2h0Qk9kMWl2Y180bm9xV1BkemF1cG1DMjFpeUtfMnZoUW4zZ2NBMFd5M1pGcUpfNDRuX2N5dmZXZHVrVHRYeDNQZjB5LTNibEhFaDNGWjhfcnRjU1JiZjBZbEdyMkVLMEZPamNzTThxci1wM3NlVC01bkEteUE0...",
+      "source": "Ars Technica",
+      "publishedAt": "2026-07-27T07:00:00.000Z",
+      "summary": "“Google and Reddit do not own the Internet,\" web scraper says after court win &nbsp;&nbsp; Ars Technica"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Free Apps Are Turning Smart TVs Into Web-Scraping Proxies for AI - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3kyc2xfOWxpRU5tQXc0b3ZDaUJLbU1EZGppcTZCa2V4NW1MZVlDN25OYm1CZTBRSGlsNTc1ZWw2eTVySlJRREQ0UkFOUlFMOURoeGdqS1hFSVcwdTJMZWJpclJRWUx4MG5JZ1MyUVhBMjEwWThBZW1tLWlTdkJIMGNj...",
+      "source": "The Hacker News",
+      "publishedAt": "2026-06-06T07:00:00.000Z",
+      "summary": "Free Apps Are Turning Smart TVs Into Web-Scraping Proxies for AI &nbsp;&nbsp; The Hacker News"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Web Scraping 7,000 Pages in 3 Minutes with Python and Olostep - KDnuggets",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEFROGVSMF9NNFlGdTNUY1FGLVNUZVdQemJXdzVyOWQzNXNJRGFYQ3JKeVR3blY1NUgyQUM0TUpqSUhacWZXeDYxdW9GTVlzUldEOWJTbTUyZUxKUWFCak9oVGV1ck85Uk1IX0tHaElsY2RGeDZucVZ6RjZ5aUdjanFO...",
+      "source": "KDnuggets",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "summary": "Web Scraping 7,000 Pages in 3 Minutes with Python and Olostep &nbsp;&nbsp; KDnuggets"
+    },
+    {
+      "query": "web scraping",
+      "engine": "google-news",
+      "title": "Best Scraper API (best web scraping API) of 2026 - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGVIcjhRdHVkZUlNSUFDM09laFMwX2JwQ1JkOGZBSzYzbXY0ekVwYTdXUHFfaVBRNG9WT1NRemZwNzA5clZrQ0EycUVmLVpxQnBEMnpZYWUwT24yUmU2XzdHN1NmZ28yOTFUN0ctcHFTOWltVVVfdHMzQ0dibnJGeTlY...",
+      "source": "TechRadar",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "summary": "Best Scraper API (best web scraping API) of 2026 &nbsp;&nbsp; TechRadar"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI’s Sam Altman and Greg Brockman make the rounds in Washington - Politico",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQklRLUM2TXQzeEpEeEFGRVlnaVdTT3EyNV9PMW9zWEl5VTR4cjhIdDk2djh0aTFGQnJmQ042cUJrcWpOUGluVW1sbWhhZ3NBMjhmck5PaU1qT04ya1JDQ053V1lJcGdvZUtZdWdwUE1kSXV5aTdETEVnaTBHckVYMFlV...",
+      "source": "Politico",
+      "publishedAt": "2026-12-15T15:16:50.000Z",
+      "summary": "OpenAI’s Sam Altman and Greg Brockman make the rounds in Washington &nbsp;&nbsp; Politico"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies - Axios",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndv...",
+      "source": "Axios",
+      "publishedAt": "2026-12-15T11:40:34.000Z",
+      "summary": "Exclusive: OpenAI pitches new federal, global AI agencies &nbsp;&nbsp; Axios"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQB...",
+      "source": "CNBC",
+      "publishedAt": "2026-12-15T14:20:04.000Z",
+      "summary": "OpenAI's Altman, Brockman try to shape DC's AI regulation push &nbsp;&nbsp; CNBC"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01N...",
+      "source": "CNBC",
+      "publishedAt": "2026-12-15T13:30:01.000Z",
+      "summary": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million &nbsp;&nbsp; CNBC"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRv...",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "summary": "OpenAI’s Skydive offers high-speed voice-controlled computer use &nbsp;&nbsp; TechCrunch What is OpenAI's Skydive, and how does it let ChatGPT run your computer? &nbsp;&nbsp; Reuters My first day with Skydive — and th..."
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jp...",
+      "source": "Forbes",
+      "publishedAt": "2026-12-15T23:00:34.000Z",
+      "summary": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google &nbsp;&nbsp; Forbes"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2...",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-15T17:46:42.000Z",
+      "summary": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine &nbsp;&nbsp; The New York Times"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run - The Register",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVjJ0V1NPay0tcV93bXdQQ2twNF9jZmRJMFZRcFlmdkFfRVlodG9IMVhGYWFYVzdSRjBUMlR1RWV3d3lraVhadVBtdVA1UUJTaDZmTmRFb1k1Sm13NTZhYjNfYUtNMVFLWVIydGVuN1lLbjZkc2EzOFJma2xaVEtMM0ho...",
+      "source": "The Register",
+      "publishedAt": "2026-12-16T00:27:41.000Z",
+      "summary": "OpenAI floats a technique that makes exploits become more effective as they run &nbsp;&nbsp; The Register"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "A Philadelphia 'whiz kid' took $100K to ditch MIT. He's now sold 2 startups — to Apple and OpenAI. Meet Ari Weinstein - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnBxVTBpOWtxdTd4TXRBTEtjZTZIYjFaT2htZ3pseWFSS21wbWVMakJaR1JjNHVmWjdUNzAwSmdBeHNFb1hsa004OURpbUZTQVhFcmZTSjEtR1lJSWY1UlVXM0pMbFVKbWtwMnNZVS1XWHRRSUk1b01KVW1UX0E3YW55...",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-15T12:40:00.000Z",
+      "summary": "A Philadelphia 'whiz kid' took $100K to ditch MIT. He's now sold 2 startups — to Apple and OpenAI. Meet Ari Weinstein &nbsp;&nbsp; Yahoo Finance"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models - VentureBeat",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpm...",
+      "source": "VentureBeat",
+      "publishedAt": "2026-12-15T21:14:13.000Z",
+      "summary": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models &nbsp;&nbsp; VentureBeat"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI wants Congress to do something about the US startups helping train Chinese tech companies' AI - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1lUaHdGYk0zLVFUZFp1Uy1TM3lTZGJndjlIemVXNE51QmZGdk5RMjZVdTdZenJvZ0ZmZFFzS2cwSkhFUnpQWHJJZ01QSGVQOGExYmtLYkp1Z2FLZHhiTVFXVjRKV3NMZEo3OFM4bXh3dWg4SUJLalhpRkZ3T2RGckpm...",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-15T23:49:00.000Z",
+      "summary": "OpenAI wants Congress to do something about the US startups helping train Chinese tech companies' AI &nbsp;&nbsp; Business Insider"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmI5Vkh5NjdXaUtKazAtN3RBbzRYcmhtWkZLcHU5S0ZjdmpUNDdkSnprR1pIN3g2NVFnMFdKN0lmVzk1ZlFpeUNaSEN5VlBtd0hVVl9VNFZJZXpvZ2lOWG1wMUpxaENSb2dOQ1VCUnpvY2phYldhUWZLZzNFd2VZUnFC...",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "summary": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation &nbsp;&nbsp; TechCrunch"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Dynamic Weird Machine Programming - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T18:13:21.000Z",
+      "summary": "Dynamic Weird Machine Programming &nbsp;&nbsp; OpenAI"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPcGY2UkJCdjNkcm0xd0J5UUw4b3Z2ZkZ4LWZXQVJpQkVISzdZRWwxXzRmOHFKNTd0SlZCa3JMVjJBcmtMWTdaeUhyTmM4azNnOG1wVEgyZEQ4Ymw3ekY0RWZpeUE0UkVVOFQtWWxIblBMY3I3VmNXMkVvSTNaUQ?oc=5",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-15T20:50:00.000Z",
+      "summary": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing &nbsp;&nbsp; Business Insider"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI's Skydive feels like the future - Platformer",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtNHUzM0ZHUHlack9XcUliYnFQMWxqQUk2c1FrUHh1U3NDYzF2bkxGcWhjT0w2M2pqcWNYX3ItblhfLTVwdlFJT3Jua3ptNnJlTTI3OXBKMzRTTG54eVVLbVlLdHYwMllqdDRsM1NoNXBxV0dN?oc=5",
+      "source": "Platformer",
+      "publishedAt": "2026-12-16T01:49:55.000Z",
+      "summary": "OpenAI's Skydive feels like the future &nbsp;&nbsp; Platformer"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2...",
+      "source": "Fortune",
+      "publishedAt": "2026-12-15T20:17:00.000Z",
+      "summary": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI &nbsp;&nbsp; Fortune"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive - ZDNET",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLUNkeUFpRmtzSUFyblppZVNCSWdIOHVLS3dZSHNjbWViam4zZEZCTEtiRV9Yb2VBRUU0UndQRWtaWEg3SVp0XzcyUnV6ZGFZcDJteUJUNUlGaC1ac0hrSl9ZZkdONUkzdV9HOUh3eHhLQ294aHZhd05scUZNaG5TSzF3...",
+      "source": "ZDNET",
+      "publishedAt": "2026-12-15T17:51:40.000Z",
+      "summary": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive &nbsp;&nbsp; ZDNET"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI proposes federal AI regulatory agency, with international companion - FedScoop",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmc1MnV4QWNUNTNtTTBZdjN2VHRwaEd5dEZPQktmWUtEQUYwQWhFZ204akJLb2Z6dHBUSHZKUDF3ODd5cmVwS1dSVlBDX0lMOTdROGVydlhOeXdDQ25fNUVWZWJSQVlITmUtNUIzUkRsQUlqZU0xNS1HRkRTdlptZjBa...",
+      "source": "FedScoop",
+      "publishedAt": "2026-12-15T22:40:33.000Z",
+      "summary": "OpenAI proposes federal AI regulatory agency, with international companion &nbsp;&nbsp; FedScoop"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone - Futurism",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXUxcFFHUzg3THJBbUEzQmFVRXhSLWxnZlZNN29LOXhobGlJSGVmOUt2ZE9wMUVkVnJydExOZVFuV0ZwZGkwemdOOVpmZUhoN3pyb3ZPaDc3ZXlma0dCdFN5MEMxUEJpQXdBdlNfdlRvUTJvb181RURTSElSQzZqOTdU...",
+      "source": "Futurism",
+      "publishedAt": "2026-12-15T15:57:23.000Z",
+      "summary": "Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone &nbsp;&nbsp; Futurism"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI pitches Congress on federal, international AI panel - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd0c4SWs2c0dOYmJTZ3hlTV91WDZKWTJSR1pIQlFvaUhtN3NiTVlJQUZORFpzcVpDUmh2WjgtSmtzaXFRQVNGLTZ2ejgyQ2luUmJWaElwd21JZFU4RFdsMUszanhjTzRXanE5azk4NHZKbm9LZmdXeG5Qc1lGM3JBeU1j...",
+      "source": "The Hill",
+      "publishedAt": "2026-12-15T20:44:00.000Z",
+      "summary": "OpenAI pitches Congress on federal, international AI panel &nbsp;&nbsp; The Hill"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T14:03:53.000Z",
+      "summary": "AI use is accelerating. So is the gap between companies. &nbsp;&nbsp; OpenAI"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "The judgement bubble - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T18:15:25.000Z",
+      "summary": "The judgement bubble &nbsp;&nbsp; OpenAI"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Possible unverbalized collusion in confession monitors - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVVvTkVlZlhwaF9JTl9Wc3JyaXJxRUk1RU5tMzFCNjJUbUJoMV9zQS15dUw0cC1reHExS2YwNUladHpyVG9PZWs0ZWhQZG94Z05HdkNGZzduelB2a2M2V09WMHVaOFRXbXM3OWNSOFNxNHBZdy1yY2c1T3Jfb1pQdzBL...",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-16T04:09:05.000Z",
+      "summary": "Possible unverbalized collusion in confession monitors &nbsp;&nbsp; OpenAI"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "Is insurance the answer? - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y1lGaDJrMmlkVUx4dlBzTFhuNzJyaFJzWndkdVo1a0xzVWkteFNjN0pfQlp2em01RHZRWWloRXctaWhMYl9HMFdESTZJUDBCSExNQlVsRVloN3dNeVE?oc=5",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T21:32:15.000Z",
+      "summary": "Is insurance the answer? &nbsp;&nbsp; OpenAI"
+    },
+    {
+      "query": "OpenAI",
+      "engine": "google-news",
+      "title": "OpenAI’s Skydive Wants You to Control Your Computer with Your Voice - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2RKVFNnWjZDWmdCZ0twYjR3TUttTFZGclRObkJTX3Z1Nk93aDdJd3JFZ1RidGFtbzNaRTJzbkJhVEhhRDFuN3dQVlhsSWRwRGVaeWdmMXJHZEdCWm5GRnhuZ19STlF5d0VFV2Q5N3hrY0VOOTJkek82Qk15YWhxbWJB...",
+      "source": "Barron's",
+      "publishedAt": "2026-12-15T18:55:00.000Z",
+      "summary": "OpenAI’s Skydive Wants You to Control Your Computer with Your Voice &nbsp;&nbsp; Barron's"
+    }
+  ]
+}

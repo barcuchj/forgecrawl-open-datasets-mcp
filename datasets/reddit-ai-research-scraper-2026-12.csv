@@ -1,0 +1,2625 @@
+id,subreddit,title,author,score,upvoteRatio,numComments,flair,isNsfw,createdUtc,createdIso,url,permalink,selftext,commentsCountFetched,comments,dataSource,scrapedAt,markdown
+1x505es,n8n,"Gmail invoice inbox: PDF in, row in Sheets, Slack ping when it's due within 7 days",Sufficient-Tip-6134,1,1,3,Workflow - Github Included,False,1791906307,2026-10-13T15:45:07.000Z,https://www.reddit.com/gallery/1x505es,https://www.reddit.com/r/n8n/comments/1x505es/gmail_invoice_inbox_pdf_in_row_in_sheets_slack/,"Invoices kept getting buried in my inbox, so I put together this workflow.
+
+
+
+Gmail trigger picks up any email with a PDF attached. Extract from File pulls the text, then gpt-4o-mini (through Replicate, HTTP Request node with the Prefer: wait header) returns vendor, invoice number, total, currency and due date as JSON. A Code node checks the reply and works out days until due.
+
+
+
+The row goes to Google Sheets, matched on the email's message ID so a retry updates the row instead of duplicating it. The email gets an Invoices/Processed label. If the invoice is due in 7 days or less (or already overdue) it posts to a Slack channel. There's also an error trigger that posts the failing node to Slack.
+
+
+
+One thing I ran into: I started with the free Gemini tier for the extraction and kept getting ""model is experiencing high demand"". Switching to Replicate fixed it. If you stay on Gemini, turn on Retry On Fail.
+
+
+
+I tested it with 3 made-up invoices (USD and GBP, different layouts) and the fields came out right every time.
+
+
+
+Workflow JSON: [https://gist.github.com/AnasIftikhar/09964c890e705a2e02f802376b1d2ad2](https://gist.github.com/AnasIftikhar/09964c890e705a2e02f802376b1d2ad2)
+
+
+
+You need your own Gmail, Google Sheets, Slack and Replicate credentials. Create the sheet (headers: Processed At, Vendor, Invoice Number, Total Amount, Currency, Due Date, Days Until Due, Email Subject, From, Message ID) and the Gmail label first, and paste your sheet ID into the Google Sheets node.
+
+
+
+Anything you'd change? I haven't handled multi-page invoices or several PDFs in one email yet.",0,,pullpush-archive,2026-12-16T07:58:45.469Z,"# Gmail invoice inbox: PDF in, row in Sheets, Slack ping when it's due within 7 days
+
+- **Subreddit:** r/n8n
+- **Author:** u/Sufficient-Tip-6134
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 3
+- **Published:** 2026-10-13T15:45:07.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x505es/gmail_invoice_inbox_pdf_in_row_in_sheets_slack/
+- **Flair:** Workflow - Github Included
+- **External Link:** https://www.reddit.com/gallery/1x505es
+
+## Post Content
+
+Invoices kept getting buried in my inbox, so I put together this workflow.
+
+
+
+Gmail trigger picks up any email with a PDF attached. Extract from File pulls the text, then gpt-4o-mini (through Replicate, HTTP Request node with the Prefer: wait header) returns vendor, invoice number, total, currency and due date as JSON. A Code node checks the reply and works out days until due.
+
+
+
+The row goes to Google Sheets, matched on the email's message ID so a retry updates the row instead of duplicating it. The email gets an Invoices/Processed label. If the invoice is due in 7 days or less (or already overdue) it posts to a Slack channel. There's also an error trigger that posts the failing node to Slack.
+
+
+
+One thing I ran into: I started with the free Gemini tier for the extraction and kept getting ""model is experiencing high demand"". Switching to Replicate fixed it. If you stay on Gemini, turn on Retry On Fail.
+
+
+
+I tested it with 3 made-up invoices (USD and GBP, different layouts) and the fields came out right every time.
+
+
+
+Workflow JSON: [https://gist.github.com/AnasIftikhar/09964c890e705a2e02f802376b1d2ad2](https://gist.github.com/AnasIftikhar/09964c890e705a2e02f802376b1d2ad2)
+
+
+
+You need your own Gmail, Google Sheets, Slack and Replicate credentials. Create the sheet (headers: Processed At, Vendor, Invoice Number, Total Amount, Currency, Due Date, Days Until Due, Email Subject, From, Message ID) and the Gmail label first, and paste your sheet ID into the Google Sheets node.
+
+
+
+Anything you'd change? I haven't handled multi-page invoices or several PDFs in one email yet."
+1x4zp5j,n8n,"Daily AI email digest to Telegram — 5 nodes, GPT-4o-mini, zero manual reading (JSON included)",BulbheadVzla,1,1,1,Workflow - Github Included,False,1791905290,2026-10-13T15:28:10.000Z,https://www.reddit.com/r/n8n/comments/1x4zp5j/daily_ai_email_digest_to_telegram_5_nodes/,https://www.reddit.com/r/n8n/comments/1x4zp5j/daily_ai_email_digest_to_telegram_5_nodes/,[removed],0,,pullpush-archive,2026-12-16T07:58:45.711Z,"# Daily AI email digest to Telegram — 5 nodes, GPT-4o-mini, zero manual reading (JSON included)
+
+- **Subreddit:** r/n8n
+- **Author:** u/BulbheadVzla
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T15:28:10.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4zp5j/daily_ai_email_digest_to_telegram_5_nodes/
+- **Flair:** Workflow - Github Included
+
+## Post Content
+
+[removed]"
+1x4y7sb,n8n,Issue in AI agent in n8n workflow,Every-Juggernaut-304,1,1,1,Help,False,1791901863,2026-10-13T14:31:03.000Z,https://www.reddit.com/r/n8n/comments/1x4y7sb/issue_in_ai_agent_in_n8n_workflow/,https://www.reddit.com/r/n8n/comments/1x4y7sb/issue_in_ai_agent_in_n8n_workflow/,"Hi guys, Please help I have tried multiple things to sort this out but still facing the same issue. 
+
+https://preview.redd.it/lhieazu3w8vh1.png?width=472&format=png&auto=webp&s=4d0f3c248ab09d557ed625e433141b60e03f398d
+
+1. Cleared the old memory cache from postgress.   
+2. Optimised system message according to gemini requirements.  
+3. Tried connecting different gemini model.  
+ ",0,,pullpush-archive,2026-12-16T07:58:45.796Z,"# Issue in AI agent in n8n workflow
+
+- **Subreddit:** r/n8n
+- **Author:** u/Every-Juggernaut-304
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T14:31:03.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4y7sb/issue_in_ai_agent_in_n8n_workflow/
+- **Flair:** Help
+
+## Post Content
+
+Hi guys, Please help I have tried multiple things to sort this out but still facing the same issue. 
+
+https://preview.redd.it/lhieazu3w8vh1.png?width=472&format=png&auto=webp&s=4d0f3c248ab09d557ed625e433141b60e03f398d
+
+1. Cleared the old memory cache from postgress.   
+2. Optimised system message according to gemini requirements.  
+3. Tried connecting different gemini model."
+1x4xx7n,n8n,How I structured an AI Email Processing Workflow in n8n (Structured Outputs + Fallback Error Handling),Highlight_maker,1,1,1,Workflow - Github Included,False,1791901181,2026-10-13T14:19:41.000Z,https://www.reddit.com/gallery/1x4xx7n,https://www.reddit.com/r/n8n/comments/1x4xx7n/how_i_structured_an_ai_email_processing_workflow/,"Hey everyone!
+
+Wanted to share a quick breakdown of a production-ready n8n workflow I built for automated email parsing, classification, and drafting.
+
+Most simple AI setups break when LLMs return unstructured text or when an API rate-limits. Here is how I structured this flow to keep it reliable:
+
+**1.** Enforced JSON Schema Parsing Instead of relying on raw prompts, I use `Structure AI Output` paired with Gemini. This guarantees a strictly typed JSON output containing email metadata, intent, and priority score.
+
+**2.** Conditional Routing & Automated Drafts
+
+* If an email needs a response (`Needs Reply?`), the flow passes it to `AI Draft Reply` and automatically generates a Gmail draft for human review.
+* Every incoming email gets logged into Google Sheets for full visibility.
+
+**3.** High-Priority Telegram Alerts High-priority messages (`High Priority?`) trigger instant Telegram alerts so urgent leads or support tickets can be addressed immediately.
+
+**4.** Dedicated Error Fallback Branch If the AI parsing node fails or times out, the `Error` output branch routes the raw payload to `Prepare Failed Email` and logs it safely to a dedicated Google Sheet instead of dropping data silently.
+
+Happy to answer any technical questions about the schema setup or error handling logic in the comments!
+
+Workflow Code / JSON: [https://gist.github.com/mihailprogliada-dot/3d01022bd9dd4074cfc9693dc79bd654](https://gist.github.com/mihailprogliada-dot/3d01022bd9dd4074cfc9693dc79bd654)",0,,pullpush-archive,2026-12-16T07:58:45.844Z,"# How I structured an AI Email Processing Workflow in n8n (Structured Outputs + Fallback Error Handling)
+
+- **Subreddit:** r/n8n
+- **Author:** u/Highlight_maker
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T14:19:41.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4xx7n/how_i_structured_an_ai_email_processing_workflow/
+- **Flair:** Workflow - Github Included
+- **External Link:** https://www.reddit.com/gallery/1x4xx7n
+
+## Post Content
+
+Hey everyone!
+
+Wanted to share a quick breakdown of a production-ready n8n workflow I built for automated email parsing, classification, and drafting.
+
+Most simple AI setups break when LLMs return unstructured text or when an API rate-limits. Here is how I structured this flow to keep it reliable:
+
+**1.** Enforced JSON Schema Parsing Instead of relying on raw prompts, I use `Structure AI Output` paired with Gemini. This guarantees a strictly typed JSON output containing email metadata, intent, and priority score.
+
+**2.** Conditional Routing & Automated Drafts
+
+* If an email needs a response (`Needs Reply?`), the flow passes it to `AI Draft Reply` and automatically generates a Gmail draft for human review.
+* Every incoming email gets logged into Google Sheets for full visibility.
+
+**3.** High-Priority Telegram Alerts High-priority messages (`High Priority?`) trigger instant Telegram alerts so urgent leads or support tickets can be addressed immediately.
+
+**4.** Dedicated Error Fallback Branch If the AI parsing node fails or times out, the `Error` output branch routes the raw payload to `Prepare Failed Email` and logs it safely to a dedicated Google Sheet instead of dropping data silently.
+
+Happy to answer any technical questions about the schema setup or error handling logic in the comments!
+
+Workflow Code / JSON: [https://gist.github.com/mihailprogliada-dot/3d01022bd9dd4074cfc9693dc79bd654](https://gist.github.com/mihailprogliada-dot/3d01022bd9dd4074cfc9693dc79bd654)"
+1x4xonj,n8n,How I structured an AI Email Processing Workflow in n8n (Structured Outputs + Fallback Error Handling),Highlight_maker,1,1,1,Workflow - Github Included,False,1791900619,2026-10-13T14:10:19.000Z,https://www.reddit.com/gallery/1x4xonj,https://www.reddit.com/r/n8n/comments/1x4xonj/how_i_structured_an_ai_email_processing_workflow/,[removed],0,,pullpush-archive,2026-12-16T07:58:45.920Z,"# How I structured an AI Email Processing Workflow in n8n (Structured Outputs + Fallback Error Handling)
+
+- **Subreddit:** r/n8n
+- **Author:** u/Highlight_maker
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T14:10:19.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4xonj/how_i_structured_an_ai_email_processing_workflow/
+- **Flair:** Workflow - Github Included
+- **External Link:** https://www.reddit.com/gallery/1x4xonj
+
+## Post Content
+
+[removed]"
+1x4w8at,n8n,Issue in chat model connected to AI AGENT in N8N,Every-Juggernaut-304,1,1,1,Help,False,1791897059,2026-10-13T13:10:59.000Z,https://i.redd.it/s39gokqxh8vh1.jpeg,https://www.reddit.com/r/n8n/comments/1x4w8at/issue_in_chat_model_connected_to_ai_agent_in_n8n/,,0,,pullpush-archive,2026-12-16T07:58:45.968Z,"# Issue in chat model connected to AI AGENT in N8N
+
+- **Subreddit:** r/n8n
+- **Author:** u/Every-Juggernaut-304
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T13:10:59.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4w8at/issue_in_chat_model_connected_to_ai_agent_in_n8n/
+- **Flair:** Help
+- **External Link:** https://i.redd.it/s39gokqxh8vh1.jpeg"
+1x4tnsw,n8n,Whats the best way to host your n8n?,Fantastic-Republic81,1,1,1,Help,False,1791889400,2026-10-13T11:03:20.000Z,https://www.reddit.com/r/n8n/comments/1x4tnsw/whats_the_best_way_to_host_your_n8n/,https://www.reddit.com/r/n8n/comments/1x4tnsw/whats_the_best_way_to_host_your_n8n/,[removed],0,,pullpush-archive,2026-12-16T07:58:46.027Z,"# Whats the best way to host your n8n?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Fantastic-Republic81
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T11:03:20.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4tnsw/whats_the_best_way_to_host_your_n8n/
+- **Flair:** Help
+
+## Post Content
+
+[removed]"
+1x4t6ag,n8n,Why SSD Storage Matters for Self-Hosted n8n,Historical_Rip_394,1,1,1,Meta & n8n News,False,1791887775,2026-10-13T10:36:15.000Z,https://www.reddit.com/r/n8n/comments/1x4t6ag/why_ssd_storage_matters_for_selfhosted_n8n/,https://www.reddit.com/r/n8n/comments/1x4t6ag/why_ssd_storage_matters_for_selfhosted_n8n/,[removed],0,,pullpush-archive,2026-12-16T07:58:46.106Z,"# Why SSD Storage Matters for Self-Hosted n8n
+
+- **Subreddit:** r/n8n
+- **Author:** u/Historical_Rip_394
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T10:36:15.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4t6ag/why_ssd_storage_matters_for_selfhosted_n8n/
+- **Flair:** Meta & n8n News
+
+## Post Content
+
+[removed]"
+1x4r0h9,n8n,I’ve built some ready-to-use automations. Where can I list them so people can find and buy them?,Zaid_1602,1,1,1,Help,False,1791879525,2026-10-13T08:18:45.000Z,https://www.reddit.com/r/n8n/comments/1x4r0h9/ive_built_some_readytouse_automations_where_can_i/,https://www.reddit.com/r/n8n/comments/1x4r0h9/ive_built_some_readytouse_automations_where_can_i/,"Hi everyone,
+
+I’ve built several automations that are tested and ready to use, and I’d like to start selling them. I’m looking for the best platform or website where I can showcase my work and reach potential buyers.
+
+A bit of context:
+
+* The automations are fully working and ready to deliver
+* I want a place where I can show demos or examples of what they do
+* I’d like buyers to be able to find me and purchase directly
+
+Which platforms or marketplaces would you recommend? Have you sold automations before, and what worked for you? Things like pricing, how to present demos, and how to build trust with new customers would also be very helpful.
+
+Thanks in advance!",0,,pullpush-archive,2026-12-16T07:58:46.191Z,"# I’ve built some ready-to-use automations. Where can I list them so people can find and buy them?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Zaid_1602
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T08:18:45.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4r0h9/ive_built_some_readytouse_automations_where_can_i/
+- **Flair:** Help
+
+## Post Content
+
+Hi everyone,
+
+I’ve built several automations that are tested and ready to use, and I’d like to start selling them. I’m looking for the best platform or website where I can showcase my work and reach potential buyers.
+
+A bit of context:
+
+* The automations are fully working and ready to deliver
+* I want a place where I can show demos or examples of what they do
+* I’d like buyers to be able to find me and purchase directly
+
+Which platforms or marketplaces would you recommend? Have you sold automations before, and what worked for you? Things like pricing, how to present demos, and how to build trust with new customers would also be very helpful.
+
+Thanks in advance!"
+1x4o6uc,n8n,per-inbox webhooks for email automation?,Loboco21,1,1,1,Help,False,1791868779,2026-10-13T05:19:39.000Z,https://www.reddit.com/r/n8n/comments/1x4o6uc/perinbox_webhooks_for_email_automation/,https://www.reddit.com/r/n8n/comments/1x4o6uc/perinbox_webhooks_for_email_automation/,looking for a clean way to trigger different workflows on depending on which imbox would receive an email. does anyone use per-inobx webhooks for this or do you route through one endpoint? curious how you manage this kind of workflow,0,,pullpush-archive,2026-12-16T07:58:46.235Z,"# per-inbox webhooks for email automation?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Loboco21
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T05:19:39.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4o6uc/perinbox_webhooks_for_email_automation/
+- **Flair:** Help
+
+## Post Content
+
+looking for a clean way to trigger different workflows on depending on which imbox would receive an email. does anyone use per-inobx webhooks for this or do you route through one endpoint? curious how you manage this kind of workflow"
+1x4ln26,n8n,Ask for Automation Social Media Builder,Sharp-Wheel-7906,1,1,1,Help,False,1791860504,2026-10-13T03:01:44.000Z,https://www.reddit.com/r/n8n/comments/1x4ln26/ask_for_automation_social_media_builder/,https://www.reddit.com/r/n8n/comments/1x4ln26/ask_for_automation_social_media_builder/,How much did u spend for building social media automation guys?,0,,pullpush-archive,2026-12-16T07:58:46.322Z,"# Ask for Automation Social Media Builder
+
+- **Subreddit:** r/n8n
+- **Author:** u/Sharp-Wheel-7906
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T03:01:44.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4ln26/ask_for_automation_social_media_builder/
+- **Flair:** Help
+
+## Post Content
+
+How much did u spend for building social media automation guys?"
+1x4k5cr,n8n,Building an AI DM setter for coaches (ManyChat + n8n + Claude). Need Feedback,zZYNX1,1,1,1,Help,False,1791856038,2026-10-13T01:47:18.000Z,https://www.reddit.com/r/n8n/comments/1x4k5cr/building_an_ai_dm_setter_for_coaches_manychat_n8n/,https://www.reddit.com/r/n8n/comments/1x4k5cr/building_an_ai_dm_setter_for_coaches_manychat_n8n/,"We’re two young founders building a done-for-you AI setter for online coaches. The idea: a coach’s Instagram DMs get answered in seconds, the AI asks a few qualifying questions, says upfront that it’s an AI, and sends a booking link if the person fits. Tricky conversations get handed to the coach with a summary and a suggested reply.
+
+Planned stack:
+
+* ManyChat (official Instagram API, comment-to-DM triggers)
+* n8n webhook → AI agent (Claude) with per-contact memory
+* Google Sheet as a simple pipeline, follow-ups inside Instagram’s 24h window
+
+I have one specific questions but I am open to general feedback:
+
+1. Anything you’d never automate in a sales conversation
+
+Appreciate any answers!",0,,pullpush-archive,2026-12-16T07:58:46.412Z,"# Building an AI DM setter for coaches (ManyChat + n8n + Claude). Need Feedback
+
+- **Subreddit:** r/n8n
+- **Author:** u/zZYNX1
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T01:47:18.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4k5cr/building_an_ai_dm_setter_for_coaches_manychat_n8n/
+- **Flair:** Help
+
+## Post Content
+
+We’re two young founders building a done-for-you AI setter for online coaches. The idea: a coach’s Instagram DMs get answered in seconds, the AI asks a few qualifying questions, says upfront that it’s an AI, and sends a booking link if the person fits. Tricky conversations get handed to the coach with a summary and a suggested reply.
+
+Planned stack:
+
+* ManyChat (official Instagram API, comment-to-DM triggers)
+* n8n webhook → AI agent (Claude) with per-contact memory
+* Google Sheet as a simple pipeline, follow-ups inside Instagram’s 24h window
+
+I have one specific questions but I am open to general feedback:
+
+1. Anything you’d never automate in a sales conversation
+
+Appreciate any answers!"
+1x4g9x1,n8n,EMX Consult: Intelligent Technology Banner,emkx20,1,1,1,Meta & n8n News,False,1791845021,2026-10-12T22:43:41.000Z,https://chatgpt.com/s/m_6acd6205f10c81918a0a1f4e89914110,https://www.reddit.com/r/n8n/comments/1x4g9x1/emx_consult_intelligent_technology_banner/,,0,,pullpush-archive,2026-12-16T07:58:46.479Z,"# EMX Consult: Intelligent Technology Banner
+
+- **Subreddit:** r/n8n
+- **Author:** u/emkx20
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T22:43:41.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x4g9x1/emx_consult_intelligent_technology_banner/
+- **Flair:** Meta & n8n News
+- **External Link:** https://chatgpt.com/s/m_6acd6205f10c81918a0a1f4e89914110"
+1x48c0z,n8n,I build data-driven outbound engines that handle 400+ targeted prospects daily. Let's collaborate.,RiseAlternative15,1,1,1,Now Hiring or Looking for Cofounder,False,1791826559,2026-10-12T17:35:59.000Z,https://www.reddit.com/r/n8n/comments/1x48c0z/i_build_datadriven_outbound_engines_that_handle/,https://www.reddit.com/r/n8n/comments/1x48c0z/i_build_datadriven_outbound_engines_that_handle/,[removed],0,,pullpush-archive,2026-12-16T07:58:46.517Z,"# I build data-driven outbound engines that handle 400+ targeted prospects daily. Let's collaborate.
+
+- **Subreddit:** r/n8n
+- **Author:** u/RiseAlternative15
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T17:35:59.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x48c0z/i_build_datadriven_outbound_engines_that_handle/
+- **Flair:** Now Hiring or Looking for Cofounder
+
+## Post Content
+
+[removed]"
+1x421ry,n8n,"When an automation “succeeds” but the data is wrong, how do you find out?",Difficult-Lobster404,1,1,1,Help,False,1791812128,2026-10-12T13:35:28.000Z,https://www.reddit.com/r/n8n/comments/1x421ry/when_an_automation_succeeds_but_the_data_is_wrong/,https://www.reddit.com/r/n8n/comments/1x421ry/when_an_automation_succeeds_but_the_data_is_wrong/,"I'm exploring a problem before building anything, so I'd  
+really like to hear how people actually deal with it. I'm  
+not selling anything and I don't have a product.  
+I keep reading about automations that finish green but  
+did the wrong thing: a webhook that stopped firing for  
+days, 47 of 50 records arriving, empty output after a  
+token expired.  
+If you build or maintain automations for clients:  
+1. What was the last time this happened to you? How  
+did you find out (client, alert, manual check)?  
+2. Roughly how much time did it cost to diagnose and  
+fix, and did it aﬀect the client relationship?  
+3. What do you use today to catch it (built-in error  
+workflow, heartbeat pings, custom checks,  
+nothing)? What does it cost you in money or time?  
+4. Is there something you wish existed and doesn't, or  
+are existing tools enough?  
+Honest answers like ""it's not a real problem for me"" are  
+just as useful. Thanks!",0,,pullpush-archive,2026-12-16T07:58:46.557Z,"# When an automation “succeeds” but the data is wrong, how do you find out?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Difficult-Lobster404
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T13:35:28.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x421ry/when_an_automation_succeeds_but_the_data_is_wrong/
+- **Flair:** Help
+
+## Post Content
+
+I'm exploring a problem before building anything, so I'd  
+really like to hear how people actually deal with it. I'm  
+not selling anything and I don't have a product.  
+I keep reading about automations that finish green but  
+did the wrong thing: a webhook that stopped firing for  
+days, 47 of 50 records arriving, empty output after a  
+token expired.  
+If you build or maintain automations for clients:  
+1. What was the last time this happened to you? How  
+did you find out (client, alert, manual check)?  
+2. Roughly how much time did it cost to diagnose and  
+fix, and did it aﬀect the client relationship?  
+3. What do you use today to catch it (built-in error  
+workflow, heartbeat pings, custom checks,  
+nothing)? What does it cost you in money or time?  
+4. Is there something you wish existed and doesn't, or  
+are existing tools enough?  
+Honest answers like ""it's not a real problem for me"" are  
+just as useful. Thanks!"
+1x3zut7,n8n,"Silent failures are a design problem, not a tool problem (and how to avoid)",Azerax,1,1,1,Help,False,1791806095,2026-10-12T11:54:55.000Z,https://www.reddit.com/r/n8n/comments/1x3zut7/silent_failures_are_a_design_problem_not_a_tool/,https://www.reddit.com/r/n8n/comments/1x3zut7/silent_failures_are_a_design_problem_not_a_tool/,"I see posts every few days talking about silent failures.  I currently have about 7500 n8n executions monthly and through way too much trial and error, I have eliminated silent failures.  pro tip: i had a poor design before.
+
+also, apologies for the flair, there's no option for 'information'
+
+1. Assume the workflow failed until either another flow, or another tool can validate it.
+
+For example: 
+
+Copy file to Sharepoint with n8n
+
+Powerautomate to check if the file is actually there
+
+2. Produce evidence
+
+This can be an action. For example
+
+n8n processes a PO from email.
+
+upon success - move email to a Processed Folder
+
+upon error - move email to an Error folder
+
+a seperate flow that checks if any email remains in the general inbox for more than X hours.  If yes, ping you on teams (or email or do something)
+
+3. Do not trust the status reported by the workflow.
+
+Simple auditing principal for accounting, the source can not also be the verifier.
+
+if you have a workflow that you need help implementing this for, I'm happy to help.  
+
+
+
+",0,,pullpush-archive,2026-12-16T07:58:46.612Z,"# Silent failures are a design problem, not a tool problem (and how to avoid)
+
+- **Subreddit:** r/n8n
+- **Author:** u/Azerax
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T11:54:55.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3zut7/silent_failures_are_a_design_problem_not_a_tool/
+- **Flair:** Help
+
+## Post Content
+
+I see posts every few days talking about silent failures.  I currently have about 7500 n8n executions monthly and through way too much trial and error, I have eliminated silent failures.  pro tip: i had a poor design before.
+
+also, apologies for the flair, there's no option for 'information'
+
+1. Assume the workflow failed until either another flow, or another tool can validate it.
+
+For example: 
+
+Copy file to Sharepoint with n8n
+
+Powerautomate to check if the file is actually there
+
+2. Produce evidence
+
+This can be an action. For example
+
+n8n processes a PO from email.
+
+upon success - move email to a Processed Folder
+
+upon error - move email to an Error folder
+
+a seperate flow that checks if any email remains in the general inbox for more than X hours.  If yes, ping you on teams (or email or do something)
+
+3. Do not trust the status reported by the workflow.
+
+Simple auditing principal for accounting, the source can not also be the verifier.
+
+if you have a workflow that you need help implementing this for, I'm happy to help."
+1x3ywzg,n8n,How to handle invoice processing in 2026 the smart way,TangeloOk9486,1,1,0,"Servers, Hosting, & Tech Stuff",False,1791802992,2026-10-12T11:03:12.000Z,https://www.reddit.com/r/n8n/comments/1x3ywzg/how_to_handle_invoice_processing_in_2026_the/,https://www.reddit.com/r/n8n/comments/1x3ywzg/how_to_handle_invoice_processing_in_2026_the/,"Invoice processing lately is just two lanes and the process of handling this has changed, people on threads seem to be claiming they have tried a bunch of approaches but not quite satisfied 
+
+* Structured e-invoices like UBL or XML for which no OCR is needed but they do require checks. files can pass the validator and then again have rounding or VAT breakdown gaps and the PO references in xml dont always make it to ERP 
+* hybrid pdfs: factur-x/ ZUGferd look like normal pdfs but carry XML inside so they belog in the structural lane. reading the visible pdf instead means extracting data you already had 
+* digital pdfs with a text layer: direct extraction mostly orks but the risk is line items and totals getting blended together 
+* Scans and phone photos- plain ocr is not so consistent in this area
+
+Belgium is a decent example of why the pdf lane works around. Peppol made domestic B2b structured since January but for the foreign suppliers, the recipts and attachments all still come as either a pdf or image which is the common case scenario 
+
+for the leftover pile ppl seem to go one of three ways of which first is a general bision model like gemini or gpt with structured output (must say, gemini is excellent in bulk file handling) or parser like llamaparse or others or the third option which is human review queue. not quote obvious on which one holds up once things scale up specially with a check on totals and PO match before anything gets posted . anyways the question is that how are you splitiing it? is the pdf pile actually shrinking as suppliers move to e-invoicing or are you working on changing the shape of it ",0,,pullpush-archive,2026-12-16T07:58:46.737Z,"# How to handle invoice processing in 2026 the smart way
+
+- **Subreddit:** r/n8n
+- **Author:** u/TangeloOk9486
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T11:03:12.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3ywzg/how_to_handle_invoice_processing_in_2026_the/
+- **Flair:** Servers, Hosting, & Tech Stuff
+
+## Post Content
+
+Invoice processing lately is just two lanes and the process of handling this has changed, people on threads seem to be claiming they have tried a bunch of approaches but not quite satisfied 
+
+* Structured e-invoices like UBL or XML for which no OCR is needed but they do require checks. files can pass the validator and then again have rounding or VAT breakdown gaps and the PO references in xml dont always make it to ERP 
+* hybrid pdfs: factur-x/ ZUGferd look like normal pdfs but carry XML inside so they belog in the structural lane. reading the visible pdf instead means extracting data you already had 
+* digital pdfs with a text layer: direct extraction mostly orks but the risk is line items and totals getting blended together 
+* Scans and phone photos- plain ocr is not so consistent in this area
+
+Belgium is a decent example of why the pdf lane works around. Peppol made domestic B2b structured since January but for the foreign suppliers, the recipts and attachments all still come as either a pdf or image which is the common case scenario 
+
+for the leftover pile ppl seem to go one of three ways of which first is a general bision model like gemini or gpt with structured output (must say, gemini is excellent in bulk file handling) or parser like llamaparse or others or the third option which is human review queue. not quote obvious on which one holds up once things scale up specially with a check on totals and PO match before anything gets posted . anyways the question is that how are you splitiing it? is the pdf pile actually shrinking as suppliers move to e-invoicing or are you working on changing the shape of it"
+1x3xg14,n8n,"Support email automation: Text Classifier + Claude sorts emails into Returns, Warranty and Quotes labels in Gmail (workflow JSON included)",AlzanAlzamora,1,1,1,Workflow - Github Included,False,1791797686,2026-10-12T09:34:46.000Z,https://www.reddit.com/r/n8n/comments/1x3xg14/support_email_automation_text_classifier_claude/,https://www.reddit.com/r/n8n/comments/1x3xg14/support_email_automation_text_classifier_claude/,[removed],0,,pullpush-archive,2026-12-16T07:58:46.774Z,"# Support email automation: Text Classifier + Claude sorts emails into Returns, Warranty and Quotes labels in Gmail (workflow JSON included)
+
+- **Subreddit:** r/n8n
+- **Author:** u/AlzanAlzamora
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T09:34:46.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3xg14/support_email_automation_text_classifier_claude/
+- **Flair:** Workflow - Github Included
+
+## Post Content
+
+[removed]"
+1x3x9c6,n8n,How to set up n8n webhooks locally on Windows 11/10 (ngrok + WSL),erdsingh24,1,1,0,"Servers, Hosting, & Tech Stuff",False,1791796978,2026-10-12T09:22:58.000Z,https://www.reddit.com/r/n8n/comments/1x3x9c6/how_to_set_up_n8n_webhooks_locally_on_windows/,https://www.reddit.com/r/n8n/comments/1x3x9c6/how_to_set_up_n8n_webhooks_locally_on_windows/,"I kept hitting ""webhook not reachable"" when testing my n8n workflows on Windows. Wrote up the full solution using WSL, Homebrew, and ngrok including the two gotchas that cost me the most time.  Full guide: [set up n8n webhooks locally on Windows 11](https://aitoolsnote.com/n8n-webhooks-locally-ngrok-brew-wsl-windows-11/)",0,,pullpush-archive,2026-12-16T07:58:46.839Z,"# How to set up n8n webhooks locally on Windows 11/10 (ngrok + WSL)
+
+- **Subreddit:** r/n8n
+- **Author:** u/erdsingh24
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T09:22:58.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3x9c6/how_to_set_up_n8n_webhooks_locally_on_windows/
+- **Flair:** Servers, Hosting, & Tech Stuff
+
+## Post Content
+
+I kept hitting ""webhook not reachable"" when testing my n8n workflows on Windows. Wrote up the full solution using WSL, Homebrew, and ngrok including the two gotchas that cost me the most time.  Full guide: [set up n8n webhooks locally on Windows 11](https://aitoolsnote.com/n8n-webhooks-locally-ngrok-brew-wsl-windows-11/)"
+1x3v9ja,n8n,Building an AI product knowledge base with n8n + Google Drive + Google Sheets — how would you automate this reliably?,Appropriate-Cup7241,1,1,1,Help,False,1791789279,2026-10-12T07:14:39.000Z,https://www.reddit.com/r/n8n/comments/1x3v9ja/building_an_ai_product_knowledge_base_with_n8n/,https://www.reddit.com/r/n8n/comments/1x3v9ja/building_an_ai_product_knowledge_base_with_n8n/,"Hi everyone,
+
+I'm building an internal AI product knowledge system for our agricultural supply business, and I'm exploring how n8n could help automate the process.
+
+I'd really appreciate advice from people who have built similar workflows, especially those involving document extraction, structured databases, RAG, and AI agents.
+
+**What I'm building**
+
+Our company works with multiple suppliers of fertilizers, biostimulants, seeds, and other agricultural products.
+
+We receive product catalogs, technical data sheets, labels, and price lists in PDF, Excel, Word, and image formats.
+
+The goal is to build an AI-powered database that can:
+
+* Store and retrieve accurate product specifications.
+* Extract chemical compositions, concentrations, dosages, and applications.
+* Compare similar products from different suppliers.
+* Analyze new supplier catalogs against our existing product portfolio.
+* Compare product specifications and commercial pricing.
+* Identify missing information, conflicting data, and possible duplicates.
+
+The main purpose is **internal product intelligence and supplier evaluation**, rather than customer support.
+
+**Current setup**
+
+* Google Drive — original supplier documentation.
+* Google Sheets — structured product records, compositions, SKUs, prices, and source references.
+* ChatGPT — document analysis, extraction, validation, and product comparisons.
+
+We've already processed documentation from 7 suppliers and identified 71 products with technical information.
+
+However, most of the work currently requires manually initiating AI analysis and reviewing the results.
+
+**What I want to automate with n8n**
+
+Ideally, the workflow would look like this:
+
+1. Detect when a new document is uploaded or an existing document changes in Google Drive.
+2. Identify the supplier and document type.
+3. Extract structured product information from PDFs, Excel files, Word documents, and images.
+4. Normalize compositions, concentrations, units, and product names while preserving original values.
+5. Match extracted products against existing product IDs and SKUs.
+6. Detect contradictions, missing information, and possible duplicates.
+7. Send uncertain records for human review.
+8. Update the approved product database only after validation.
+9. Preserve source references, document versions, and a history of changes.
+10. Make the updated information available to the ChatGPT agent for technical comparisons.
+
+**My main questions:**
+
+**1. Architecture:** Would you use n8n + Google Sheets for this, or move the structured product data to PostgreSQL/Supabase and keep Google Drive for documents?
+
+**2. Google Drive monitoring:** What's the most reliable way to detect new and modified files without repeatedly processing the same documents?
+
+**3. Document extraction:** Which n8n integrations or external services have worked best for extracting tables, chemical compositions, and technical specifications from PDFs and scanned labels?
+
+**4. AI reliability:** How would you prevent the AI from silently changing units, inventing missing values, or merging products that only have similar names?
+
+**5. Human approval:** How would you design an approval workflow where AI proposes changes but only validated information reaches the main database?
+
+**6. Version control:** How do you handle updated supplier documentation when the new version contradicts existing product data?
+
+**7. Error handling:** How would you manage failed extractions, duplicate processing, retries, and logs?
+
+**8. Production experience:** What would you change if you had to rebuild a similar automation from scratch?
+
+I'm still learning n8n, so I'd particularly appreciate practical workflow examples, templates, recommended nodes, and lessons learned from production systems.
+
+My priority is **data accuracy, traceability, and maintainability**, not creating the most complicated AI agent possible.
+
+Thanks in advance for any recommendations!",0,,pullpush-archive,2026-12-16T07:58:46.908Z,"# Building an AI product knowledge base with n8n + Google Drive + Google Sheets — how would you automate this reliably?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Appropriate-Cup7241
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T07:14:39.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3v9ja/building_an_ai_product_knowledge_base_with_n8n/
+- **Flair:** Help
+
+## Post Content
+
+Hi everyone,
+
+I'm building an internal AI product knowledge system for our agricultural supply business, and I'm exploring how n8n could help automate the process.
+
+I'd really appreciate advice from people who have built similar workflows, especially those involving document extraction, structured databases, RAG, and AI agents.
+
+**What I'm building**
+
+Our company works with multiple suppliers of fertilizers, biostimulants, seeds, and other agricultural products.
+
+We receive product catalogs, technical data sheets, labels, and price lists in PDF, Excel, Word, and image formats.
+
+The goal is to build an AI-powered database that can:
+
+* Store and retrieve accurate product specifications.
+* Extract chemical compositions, concentrations, dosages, and applications.
+* Compare similar products from different suppliers.
+* Analyze new supplier catalogs against our existing product portfolio.
+* Compare product specifications and commercial pricing.
+* Identify missing information, conflicting data, and possible duplicates.
+
+The main purpose is **internal product intelligence and supplier evaluation**, rather than customer support.
+
+**Current setup**
+
+* Google Drive — original supplier documentation.
+* Google Sheets — structured product records, compositions, SKUs, prices, and source references.
+* ChatGPT — document analysis, extraction, validation, and product comparisons.
+
+We've already processed documentation from 7 suppliers and identified 71 products with technical information.
+
+However, most of the work currently requires manually initiating AI analysis and reviewing the results.
+
+**What I want to automate with n8n**
+
+Ideally, the workflow would look like this:
+
+1. Detect when a new document is uploaded or an existing document changes in Google Drive.
+2. Identify the supplier and document type.
+3. Extract structured product information from PDFs, Excel files, Word documents, and images.
+4. Normalize compositions, concentrations, units, and product names while preserving original values.
+5. Match extracted products against existing product IDs and SKUs.
+6. Detect contradictions, missing information, and possible duplicates.
+7. Send uncertain records for human review.
+8. Update the approved product database only after validation.
+9. Preserve source references, document versions, and a history of changes.
+10. Make the updated information available to the ChatGPT agent for technical comparisons.
+
+**My main questions:**
+
+**1. Architecture:** Would you use n8n + Google Sheets for this, or move the structured product data to PostgreSQL/Supabase and keep Google Drive for documents?
+
+**2. Google Drive monitoring:** What's the most reliable way to detect new and modified files without repeatedly processing the same documents?
+
+**3. Document extraction:** Which n8n integrations or external services have worked best for extracting tables, chemical compositions, and technical specifications from PDFs and scanned labels?
+
+**4. AI reliability:** How would you prevent the AI from silently changing units, inventing missing values, or merging products that only have similar names?
+
+**5. Human approval:** How would you design an approval workflow where AI proposes changes but only validated information reaches the main database?
+
+**6. Version control:** How do you handle updated supplier documentation when the new version contradicts existing product data?
+
+**7. Error handling:** How would you manage failed extractions, duplicate processing, retries, and logs?
+
+**8. Production experience:** What would you change if you had to rebuild a similar automation from scratch?
+
+I'm still learning n8n, so I'd particularly appreciate practical workflow examples, templates, recommended nodes, and lessons learned from production systems.
+
+My priority is **data accuracy, traceability, and maintainability**, not creating the most complicated AI agent possible.
+
+Thanks in advance for any recommendations!"
+1x3ulhn,n8n,Cheapest API for Nano Banana 2.1 / GPT Image 2.5?,ali9m,1,1,1,Help,False,1791786820,2026-10-12T06:33:40.000Z,https://www.reddit.com/r/n8n/comments/1x3ulhn/cheapest_api_for_nano_banana_21_gpt_image_25/,https://www.reddit.com/r/n8n/comments/1x3ulhn/cheapest_api_for_nano_banana_21_gpt_image_25/,"&#x200B;
+
+Currently using another platform at:
+
+\- Nano Banana 2.1 : $0.015 image
+
+\- GPT Image 2: $0.028 image
+
+I generate 1,000+ images/month. Is there any cheaper API Unlimited or cheaper?
+
+Please share the provider name + price.",0,,pullpush-archive,2026-12-16T07:58:47.016Z,"# Cheapest API for Nano Banana 2.1 / GPT Image 2.5?
+
+- **Subreddit:** r/n8n
+- **Author:** u/ali9m
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T06:33:40.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3ulhn/cheapest_api_for_nano_banana_21_gpt_image_25/
+- **Flair:** Help
+
+## Post Content
+
+&#x200B;
+
+Currently using another platform at:
+
+\- Nano Banana 2.1 : $0.015 image
+
+\- GPT Image 2: $0.028 image
+
+I generate 1,000+ images/month. Is there any cheaper API Unlimited or cheaper?
+
+Please share the provider name + price."
+1x3rdz6,n8n,Built an automated documentary pipeline,TechOriginsDoc,1,1,1,"Servers, Hosting, & Tech Stuff",False,1791775753,2026-10-12T03:29:13.000Z,https://www.reddit.com/r/n8n/comments/1x3rdz6/built_an_automated_documentary_pipeline/,https://www.reddit.com/r/n8n/comments/1x3rdz6/built_an_automated_documentary_pipeline/,[removed],0,,pullpush-archive,2026-12-16T07:58:47.068Z,"# Built an automated documentary pipeline
+
+- **Subreddit:** r/n8n
+- **Author:** u/TechOriginsDoc
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T03:29:13.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3rdz6/built_an_automated_documentary_pipeline/
+- **Flair:** Servers, Hosting, & Tech Stuff
+
+## Post Content
+
+[removed]"
+1x3n8cg,n8n,I got sick and tired of rejection letters that I created an N8N automation that puts rejection in specific labels and removes them from my Inbox.,LabStunning2538,1,1,1,Workflow - Github Included,False,1791762980,2026-10-11T23:56:20.000Z,https://www.reddit.com/gallery/1x3n8cg,https://www.reddit.com/r/n8n/comments/1x3n8cg/i_got_sick_and_tired_of_rejection_letters_that_i/,"So recently I applied to a lot of jobs for an automation specialist, when I read one rejection letter and had a bad day, I got so pissed off that I wanted to vent all that rage. So I decided to instead create a ""Spite Automation"" just specifically for that reason.  
+2 of my accounts now have ""specific labels"" and these are where the rejection letters land after my automation classifies them as such.
+
+So what happens first is that a mail lands first in my gmails. My gmails have a filter that puts any mail with the word ""Application"" to the applications label and my N8N detects it and checks if the automation is indeed a rejection letter. If it is a rejection letter, it formats it into a JSON file that contains the reasoning, status if it's rejection or not, and a sarcastic remark about the letter. If rejection letter status is true, it sends the whole results back to my slack, removes the offending letter out of my inbox and sends them to the ""specific labels"" depending on which account it landed in.
+
+[Github Repository](https://github.com/jmn4444automation-stack/Rejection-letter-automation)  
+  
+(Disclaimer: Not sponsored by Samuel L. Jackson, despite what my Slack notification bot sounds like.)
+
+Now if you'll excuse me, I'll go mass apply to a lot of jobs..",0,,pullpush-archive,2026-12-16T07:58:47.195Z,"# I got sick and tired of rejection letters that I created an N8N automation that puts rejection in specific labels and removes them from my Inbox.
+
+- **Subreddit:** r/n8n
+- **Author:** u/LabStunning2538
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T23:56:20.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3n8cg/i_got_sick_and_tired_of_rejection_letters_that_i/
+- **Flair:** Workflow - Github Included
+- **External Link:** https://www.reddit.com/gallery/1x3n8cg
+
+## Post Content
+
+So recently I applied to a lot of jobs for an automation specialist, when I read one rejection letter and had a bad day, I got so pissed off that I wanted to vent all that rage. So I decided to instead create a ""Spite Automation"" just specifically for that reason.  
+2 of my accounts now have ""specific labels"" and these are where the rejection letters land after my automation classifies them as such.
+
+So what happens first is that a mail lands first in my gmails. My gmails have a filter that puts any mail with the word ""Application"" to the applications label and my N8N detects it and checks if the automation is indeed a rejection letter. If it is a rejection letter, it formats it into a JSON file that contains the reasoning, status if it's rejection or not, and a sarcastic remark about the letter. If rejection letter status is true, it sends the whole results back to my slack, removes the offending letter out of my inbox and sends them to the ""specific labels"" depending on which account it landed in.
+
+[Github Repository](https://github.com/jmn4444automation-stack/Rejection-letter-automation)  
+  
+(Disclaimer: Not sponsored by Samuel L. Jackson, despite what my Slack notification bot sounds like.)
+
+Now if you'll excuse me, I'll go mass apply to a lot of jobs.."
+1x3d4oq,n8n,Looking for a Client Acquisition Partner for UvKite 🪁,hope_9900,1,1,0,Now Hiring or Looking for Cofounder,False,1791737507,2026-10-11T16:51:47.000Z,https://www.reddit.com/r/n8n/comments/1x3d4oq/looking_for_a_client_acquisition_partner_for/,https://www.reddit.com/r/n8n/comments/1x3d4oq/looking_for_a_client_acquisition_partner_for/,[removed],0,,pullpush-archive,2026-12-16T07:58:47.233Z,"# Looking for a Client Acquisition Partner for UvKite 🪁
+
+- **Subreddit:** r/n8n
+- **Author:** u/hope_9900
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T16:51:47.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x3d4oq/looking_for_a_client_acquisition_partner_for/
+- **Flair:** Now Hiring or Looking for Cofounder
+
+## Post Content
+
+[removed]"
+1x38lry,n8n,n8n or plain Python on Cloud Run or sth else? Solo dev dilemma,Mysterious_Profit696,1,1,1,Help,False,1791726329,2026-10-11T13:45:29.000Z,https://www.reddit.com/r/n8n/comments/1x38lry/n8n_or_plain_python_on_cloud_run_or_sth_else_solo/,https://www.reddit.com/r/n8n/comments/1x38lry/n8n_or_plain_python_on_cloud_run_or_sth_else_solo/,"I’m about to be the only person at a small company handling automations and LLM stuff. We’re on GCP and Google Workspace. A typical project would be something like: invoices land in a shared inbox, an LLM pulls out the key fields, the data gets pushed into our accounting tool, and the approver gets a Slack ping. Only a light touch of AI (more advanced in the future), mostly glue between systems. Some of our tools are on-prem, and more projects will follow. 
+
+I’m torn between:
+
+1. Self-hosted n8n on a VM
+2. Python (FastAPI) on Cloud Run, with Cloud Tasks for queues and retries, Postgres for run history, and Grafana for logs and token usage
+
+What matters to me: 
+
+* easy to extend later, 
+* solid logs, retries, 
+* being able to check old runs and re-run failed ones, 
+* and low cost (open source preferred).
+
+My worry is that n8n gives me the UI for free but gets awkward with versioning and testing as things grow, while code gives me control but I’d have to build the dashboard and retry tooling myself.
+
+Anyone been in a similar spot? What did you pick, and what would you change? I’m especially curious how you handled run history and retries without n8n.
+
+And if you went a completely different way (Prefect, Temporal, Windmill, something else), I’d love to hear what it looked like and whether you’d recommend it. Happy to be talked out of both of my options if there’s a better one.
+
+Thanks!",0,,pullpush-archive,2026-12-16T07:58:47.301Z,"# n8n or plain Python on Cloud Run or sth else? Solo dev dilemma
+
+- **Subreddit:** r/n8n
+- **Author:** u/Mysterious_Profit696
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T13:45:29.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x38lry/n8n_or_plain_python_on_cloud_run_or_sth_else_solo/
+- **Flair:** Help
+
+## Post Content
+
+I’m about to be the only person at a small company handling automations and LLM stuff. We’re on GCP and Google Workspace. A typical project would be something like: invoices land in a shared inbox, an LLM pulls out the key fields, the data gets pushed into our accounting tool, and the approver gets a Slack ping. Only a light touch of AI (more advanced in the future), mostly glue between systems. Some of our tools are on-prem, and more projects will follow. 
+
+I’m torn between:
+
+1. Self-hosted n8n on a VM
+2. Python (FastAPI) on Cloud Run, with Cloud Tasks for queues and retries, Postgres for run history, and Grafana for logs and token usage
+
+What matters to me: 
+
+* easy to extend later, 
+* solid logs, retries, 
+* being able to check old runs and re-run failed ones, 
+* and low cost (open source preferred).
+
+My worry is that n8n gives me the UI for free but gets awkward with versioning and testing as things grow, while code gives me control but I’d have to build the dashboard and retry tooling myself.
+
+Anyone been in a similar spot? What did you pick, and what would you change? I’m especially curious how you handled run history and retries without n8n.
+
+And if you went a completely different way (Prefect, Temporal, Windmill, something else), I’d love to hear what it looked like and whether you’d recommend it. Happy to be talked out of both of my options if there’s a better one.
+
+Thanks!"
+1x347kc,n8n,How did you find out about your last silent workflow failure?,Accomplished_Team_19,1,1,1,Help,False,1791712349,2026-10-11T09:52:29.000Z,https://www.reddit.com/r/n8n/comments/1x347kc/how_did_you_find_out_about_your_last_silent/,https://www.reddit.com/r/n8n/comments/1x347kc/how_did_you_find_out_about_your_last_silent/,"I’ve been reading a lot of stories about n8n workflows that show ‘active’ but quietly stopped running, or ran fine but produced wrong results, sometimes for weeks. Curious about real experiences: how did you find out, how long had it been broken, and what did you set up afterward to catch it next time?",0,,pullpush-archive,2026-12-16T07:58:47.333Z,"# How did you find out about your last silent workflow failure?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Accomplished_Team_19
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T09:52:29.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x347kc/how_did_you_find_out_about_your_last_silent/
+- **Flair:** Help
+
+## Post Content
+
+I’ve been reading a lot of stories about n8n workflows that show ‘active’ but quietly stopped running, or ran fine but produced wrong results, sometimes for weeks. Curious about real experiences: how did you find out, how long had it been broken, and what did you set up afterward to catch it next time?"
+1x341c2,n8n,Built a Telegram finance bot that runs on 100% free tiers and I just spent two months making it not a security disaster,Trout_dev,1,1,1,Workflow - Github Included,False,1791711699,2026-10-11T09:41:39.000Z,https://www.reddit.com/r/n8n/comments/1x341c2/built_a_telegram_finance_bot_that_runs_on_100/,https://www.reddit.com/r/n8n/comments/1x341c2/built_a_telegram_finance_bot_that_runs_on_100/,"A couple months ago I posted Finley here - AI finance bot in Telegram, real-time data, semantic memory, voice notes. Got 58 upvotes, 38 comments, more than I expected. Someone even asked if they could use it for their actual portfolio.
+
+Then a stranger DMd: “how do I set this up?”
+
+I sent the README link. They never replied. I went back and read the README myself.
+
+It asked users to create 3 separate Google accounts to get 3 Gemini keys. Spin up Docker locally for MongoDB and Qdrant. Create their own GCP OAuth project. Generate a Fernet key. Deploy to Render. Eight steps before they could ask the bot a single question.
+
+I’d built a tool to help people understand their money and hidden it behind the kind of setup that requires a senior engineer just to get started. So I did what I probably should have done before posting the first time - I actually audited it.
+
+Found 21 security issues in code I’d already shipped to people who said they wanted to use it. The OAuth state was a raw user\_id string in the URL - completely replayable. Tokens stored unencrypted in MongoDB. The disconnect command deleted the database record but never revoked the Google token. People thought they’d unlinked their Gmail. They hadn’t.
+
+That one kept me up.
+
+So the last two months have been fixing that and then actually making it worth using. Seven commits. Model migration to current Gemini 3 - the previous model names in the codebase were either hallucinated or deprecated and going offline October 16th, which I caught six days before production would have silently broken. Parallel tool dispatch with asyncio.gather so a query hitting price + news + memory simultaneously takes one round instead of three. Async memory writes so the user doesn’t wait for the vector upsert to get their answer. Token compression - 74% reduction on 12-message conversation history by using rolling summaries instead of full context. Hybrid RAG combining BM25 sparse search with dense vectors fused via RRF, because ticker symbols like NVDA are better found by exact keyword match than embedding similarity.
+
+Three things broke live that didn’t break in unit tests. text-embedding-004 returns 404 on the actual API despite being documented - caught it before deploy, every memory write would have silently stored nothing. Qdrant 1.12 doesn’t support in-place sparse vector addition - had to implement a recreate-migration, scroll all vectors out, rebuild the collection, re-upsert, verify counts. Pure RRF was demoting good dense hits on zero-overlap queries because sparse scores were noise - added a 0.1 gate, genuine signals measured 0.30-0.52, noise was exactly 0.0.
+
+Retrieval MRR is 1.0 on the eval suite now. 130 tests passing. The thing I learned that I didn’t know when I posted the first time: there’s a real difference between code that works when you’re the only user and code that’s safe when strangers are relying on it. Those are different problems and the second one is harder.
+
+Still MIT licensed, still open source, hosted deploy coming next.
+
+Repo: [github.com/Skull-boy/Finley](http://github.com/Skull-boy/Finley) \[21 ⭐\]
+
+Same question I asked last time, genuinely: what would it take for you to trust something like this with a real watchlist? The answers in the last thread actually shaped what I built. Curious if the answer has changed.",0,,pullpush-archive,2026-12-16T07:58:47.397Z,"# Built a Telegram finance bot that runs on 100% free tiers and I just spent two months making it not a security disaster
+
+- **Subreddit:** r/n8n
+- **Author:** u/Trout_dev
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T09:41:39.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x341c2/built_a_telegram_finance_bot_that_runs_on_100/
+- **Flair:** Workflow - Github Included
+
+## Post Content
+
+A couple months ago I posted Finley here - AI finance bot in Telegram, real-time data, semantic memory, voice notes. Got 58 upvotes, 38 comments, more than I expected. Someone even asked if they could use it for their actual portfolio.
+
+Then a stranger DMd: “how do I set this up?”
+
+I sent the README link. They never replied. I went back and read the README myself.
+
+It asked users to create 3 separate Google accounts to get 3 Gemini keys. Spin up Docker locally for MongoDB and Qdrant. Create their own GCP OAuth project. Generate a Fernet key. Deploy to Render. Eight steps before they could ask the bot a single question.
+
+I’d built a tool to help people understand their money and hidden it behind the kind of setup that requires a senior engineer just to get started. So I did what I probably should have done before posting the first time - I actually audited it.
+
+Found 21 security issues in code I’d already shipped to people who said they wanted to use it. The OAuth state was a raw user\_id string in the URL - completely replayable. Tokens stored unencrypted in MongoDB. The disconnect command deleted the database record but never revoked the Google token. People thought they’d unlinked their Gmail. They hadn’t.
+
+That one kept me up.
+
+So the last two months have been fixing that and then actually making it worth using. Seven commits. Model migration to current Gemini 3 - the previous model names in the codebase were either hallucinated or deprecated and going offline October 16th, which I caught six days before production would have silently broken. Parallel tool dispatch with asyncio.gather so a query hitting price + news + memory simultaneously takes one round instead of three. Async memory writes so the user doesn’t wait for the vector upsert to get their answer. Token compression - 74% reduction on 12-message conversation history by using rolling summaries instead of full context. Hybrid RAG combining BM25 sparse search with dense vectors fused via RRF, because ticker symbols like NVDA are better found by exact keyword match than embedding similarity.
+
+Three things broke live that didn’t break in unit tests. text-embedding-004 returns 404 on the actual API despite being documented - caught it before deploy, every memory write would have silently stored nothing. Qdrant 1.12 doesn’t support in-place sparse vector addition - had to implement a recreate-migration, scroll all vectors out, rebuild the collection, re-upsert, verify counts. Pure RRF was demoting good dense hits on zero-overlap queries because sparse scores were noise - added a 0.1 gate, genuine signals measured 0.30-0.52, noise was exactly 0.0.
+
+Retrieval MRR is 1.0 on the eval suite now. 130 tests passing. The thing I learned that I didn’t know when I posted the first time: there’s a real difference between code that works when you’re the only user and code that’s safe when strangers are relying on it. Those are different problems and the second one is harder.
+
+Still MIT licensed, still open source, hosted deploy coming next.
+
+Repo: [github.com/Skull-boy/Finley](http://github.com/Skull-boy/Finley) \[21 ⭐\]
+
+Same question I asked last time, genuinely: what would it take for you to trust something like this with a real watchlist? The answers in the last thread actually shaped what I built. Curious if the answer has changed."
+1x32pjd,n8n,Genuine Question: Will n8n be still relevant in the coming days?,bytedevloom,1,1,1,Help,False,1791706713,2026-10-11T08:18:33.000Z,https://www.reddit.com/r/n8n/comments/1x32pjd/genuine_question_will_n8n_be_still_relevant_in/,https://www.reddit.com/r/n8n/comments/1x32pjd/genuine_question_will_n8n_be_still_relevant_in/,[removed],0,,pullpush-archive,2026-12-16T07:58:47.463Z,"# Genuine Question: Will n8n be still relevant in the coming days?
+
+- **Subreddit:** r/n8n
+- **Author:** u/bytedevloom
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T08:18:33.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x32pjd/genuine_question_will_n8n_be_still_relevant_in/
+- **Flair:** Help
+
+## Post Content
+
+[removed]"
+1x32i01,n8n,"When an integration changes shape, fail before writing the record",Simpson_Nora,1,1,1,Help,False,1791705925,2026-10-11T08:05:25.000Z,https://www.reddit.com/r/n8n/comments/1x32i01/when_an_integration_changes_shape_fail_before/,https://www.reddit.com/r/n8n/comments/1x32i01/when_an_integration_changes_shape_fail_before/,[removed],0,,pullpush-archive,2026-12-16T07:58:47.505Z,"# When an integration changes shape, fail before writing the record
+
+- **Subreddit:** r/n8n
+- **Author:** u/Simpson_Nora
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T08:05:25.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x32i01/when_an_integration_changes_shape_fail_before/
+- **Flair:** Help
+
+## Post Content
+
+[removed]"
+1x31hzd,n8n,What broke (or almost broke) when you migrated off Pipedream?,Hayder_Germany,1,1,0,"Servers, Hosting, & Tech Stuff",False,1791702262,2026-10-11T07:04:22.000Z,https://www.reddit.com/r/n8n/comments/1x31hzd/what_broke_or_almost_broke_when_you_migrated_off/,https://www.reddit.com/r/n8n/comments/1x31hzd/what_broke_or_almost_broke_when_you_migrated_off/,"Collecting real migration stories for a public guide: code steps, connected accounts, polling cursors, duplicate events at cutover, anything. What caught you out, and how did you fix it? Sanitized examples welcome.",0,,pullpush-archive,2026-12-16T07:58:47.544Z,"# What broke (or almost broke) when you migrated off Pipedream?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Hayder_Germany
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T07:04:22.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x31hzd/what_broke_or_almost_broke_when_you_migrated_off/
+- **Flair:** Servers, Hosting, & Tech Stuff
+
+## Post Content
+
+Collecting real migration stories for a public guide: code steps, connected accounts, polling cursors, duplicate events at cutover, anything. What caught you out, and how did you fix it? Sanitized examples welcome."
+1x31gxa,n8n,What broke (or almost broke) when you migrated off Pipedream?,Hayder_Germany,1,1,1,Help,False,1791702157,2026-10-11T07:02:37.000Z,https://www.reddit.com/r/n8n/comments/1x31gxa/what_broke_or_almost_broke_when_you_migrated_off/,https://www.reddit.com/r/n8n/comments/1x31gxa/what_broke_or_almost_broke_when_you_migrated_off/,"Collecting real migration stories for a public guide: code steps, connected accounts, polling cursors, duplicate events at cutover, anything. What caught you out, and how did you fix it? Sanitized examples welcome.",0,,pullpush-archive,2026-12-16T07:58:47.594Z,"# What broke (or almost broke) when you migrated off Pipedream?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Hayder_Germany
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T07:02:37.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x31gxa/what_broke_or_almost_broke_when_you_migrated_off/
+- **Flair:** Help
+
+## Post Content
+
+Collecting real migration stories for a public guide: code steps, connected accounts, polling cursors, duplicate events at cutover, anything. What caught you out, and how did you fix it? Sanitized examples welcome."
+1x30961,n8n,What's the hardest part of building reliable AI automation workflows? 🤖,ZtasnimS75,1,1,1,Help,False,1791697749,2026-10-11T05:49:09.000Z,https://i.redd.it/3l3x70ca1suh1.png,https://www.reddit.com/r/n8n/comments/1x30961/whats_the_hardest_part_of_building_reliable_ai/,,0,,pullpush-archive,2026-12-16T07:58:47.644Z,"# What's the hardest part of building reliable AI automation workflows? 🤖
+
+- **Subreddit:** r/n8n
+- **Author:** u/ZtasnimS75
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T05:49:09.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x30961/whats_the_hardest_part_of_building_reliable_ai/
+- **Flair:** Help
+- **External Link:** https://i.redd.it/3l3x70ca1suh1.png"
+1x2yb1l,n8n,"I got tired of researching keywords manually, so I built this n8n workflow",cuebicai,1,1,1,Workflow - Github Included,False,1791691043,2026-10-11T03:57:23.000Z,https://www.reddit.com/gallery/1x2yb1l,https://www.reddit.com/r/n8n/comments/1x2yb1l/i_got_tired_of_researching_keywords_manually_so_i/,"I've been working on an **SEO content generation pipeline**, and one thing I wanted to automate was long-tail keyword research.
+
+Once you have a seed keyword, you need to explore related searches, find more keyword ideas, check autocomplete suggestions, and collect SEO metrics before deciding which keywords are worth targeting.
+
+Doing all of this manually for every topic can get repetitive pretty quickly.
+
+So I built a workflow using **n8n, Airtable, and YepAPI** to automate the keyword discovery process.
+
+# The Problem
+
+Let's say you want to write an article about:
+
+**n8n self-hosted requirements**
+
+That's a good starting point, but it's only one keyword.
+
+You might also want to discover searches related to installation requirements, server specifications, memory usage, hosting costs, and other questions people have about self-hosting n8n.
+
+Finding these opportunities usually means going through multiple keyword suggestions, checking different sources, collecting available metrics, and organizing everything for later analysis.
+
+When you're researching multiple topics, this process takes time.
+
+I wanted to make it easier to go from a single seed keyword to a structured list of keyword ideas without manually collecting everything.
+
+# The Solution
+
+I built a **long-tail keyword research workflow using n8n, Airtable, and YepAPI**.
+
+The workflow starts with a seed keyword stored in Airtable and uses YepAPI to explore it through three research paths:
+
+* Related keywords
+* Keyword ideas
+* Autocomplete suggestions
+
+The autocomplete suggestions are also passed through an additional YepAPI request to retrieve keyword data.
+
+The results are then processed and stored in Airtable, where I can review them before moving to the next stage of the SEO pipeline.
+
+The basic flow looks like this:
+
+**Seed Keyword → Keyword Discovery → Keyword Data → Airtable**
+
+# Why Use Multiple Research Paths?
+
+I didn't want to rely on just one type of keyword suggestion.
+
+Each research path serves a different purpose.
+
+**Related Keywords**
+
+Finds keywords related to the original seed keyword and helps expand the initial topic.
+
+**Keyword Ideas**
+
+Provides additional keyword variations to explore beyond the related keyword results.
+
+**Autocomplete Suggestions**
+
+Finds search suggestions that can reveal more specific queries people might use.
+
+These are different research methods, even though they currently use the same data provider.
+
+Combining them gives me more keyword ideas to work with before moving into analysis and content planning.
+
+# Getting the Keyword Data
+
+Finding keyword ideas is only part of the process. I also want to collect SEO metrics where they're available.
+
+The workflow processes the autocomplete suggestions through another YepAPI request to retrieve keyword data.
+
+The Airtable records can include fields such as:
+
+* **Keyword:** The discovered search phrase.
+* **Search Volume:** Estimated search demand.
+* **Competition:** Available keyword competition data.
+* **Keyword Difficulty:** An estimate of how difficult it may be to rank for a keyword.
+* **CPC:** Cost-per-click data.
+
+This gives me structured keyword data to work with instead of keeping everything in raw API responses.
+
+The availability of individual metrics depends on the returned data.
+
+# How It Works
+
+Here's the process from start to finish:
+
+1. A seed keyword is stored in Airtable.
+2. The workflow receives a request through a webhook.
+3. It retrieves the corresponding keyword record and checks its research status.
+4. The record is marked as **In Progress**.
+5. The seed keyword is prepared for the research requests.
+6. YepAPI retrieves related keywords.
+7. A separate request retrieves keyword ideas.
+8. Another request retrieves autocomplete suggestions.
+9. The autocomplete results are aggregated and passed through an additional keyword-data request.
+10. The workflow processes the responses and prepares the keyword records.
+11. The resulting keyword items are stored in Airtable.
+12. The original seed keyword's research status is updated.
+
+In one execution, the workflow produced **26 keyword items** across the different research paths:
+
+* 7 related keyword items
+* 6 keyword idea items
+* 13 autocomplete-derived keyword items
+
+These are raw output counts, not necessarily 26 unique keywords. Removing duplicates and grouping keywords by search intent are important next steps.
+
+# Why Airtable?
+
+I'm using Airtable to keep the research organized and make the results easier to work with.
+
+Each keyword is stored as an individual record and associated with its original seed keyword.
+
+This means I can review the results, filter them, compare available metrics, and use them as input for subsequent workflows.
+
+I'm also tracking the research status so I can see where each seed keyword stands in the process.
+
+# Tech Stack
+
+* n8n
+* Airtable
+* YepAPI
+* Webhooks
+
+# What's Next?
+
+The next stage is taking these long-tail keywords and going deeper into **subtopic research** to identify what to cover when planning an article.
+
+That's where things should get more interesting.
+
+I'm building it one stage at a time, starting with automating the repetitive research work.
+
+# Workflow
+
+You can find the workflow on GitHub here:
+
+[GitHub — Long-Tail Keyword Research](https://github.com/cuebicai/n8n-workflows/tree/main/longtail-keyword)",0,,pullpush-archive,2026-12-16T07:58:47.767Z,"# I got tired of researching keywords manually, so I built this n8n workflow
+
+- **Subreddit:** r/n8n
+- **Author:** u/cuebicai
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-11T03:57:23.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2yb1l/i_got_tired_of_researching_keywords_manually_so_i/
+- **Flair:** Workflow - Github Included
+- **External Link:** https://www.reddit.com/gallery/1x2yb1l
+
+## Post Content
+
+I've been working on an **SEO content generation pipeline**, and one thing I wanted to automate was long-tail keyword research.
+
+Once you have a seed keyword, you need to explore related searches, find more keyword ideas, check autocomplete suggestions, and collect SEO metrics before deciding which keywords are worth targeting.
+
+Doing all of this manually for every topic can get repetitive pretty quickly.
+
+So I built a workflow using **n8n, Airtable, and YepAPI** to automate the keyword discovery process.
+
+# The Problem
+
+Let's say you want to write an article about:
+
+**n8n self-hosted requirements**
+
+That's a good starting point, but it's only one keyword.
+
+You might also want to discover searches related to installation requirements, server specifications, memory usage, hosting costs, and other questions people have about self-hosting n8n.
+
+Finding these opportunities usually means going through multiple keyword suggestions, checking different sources, collecting available metrics, and organizing everything for later analysis.
+
+When you're researching multiple topics, this process takes time.
+
+I wanted to make it easier to go from a single seed keyword to a structured list of keyword ideas without manually collecting everything.
+
+# The Solution
+
+I built a **long-tail keyword research workflow using n8n, Airtable, and YepAPI**.
+
+The workflow starts with a seed keyword stored in Airtable and uses YepAPI to explore it through three research paths:
+
+* Related keywords
+* Keyword ideas
+* Autocomplete suggestions
+
+The autocomplete suggestions are also passed through an additional YepAPI request to retrieve keyword data.
+
+The results are then processed and stored in Airtable, where I can review them before moving to the next stage of the SEO pipeline.
+
+The basic flow looks like this:
+
+**Seed Keyword → Keyword Discovery → Keyword Data → Airtable**
+
+# Why Use Multiple Research Paths?
+
+I didn't want to rely on just one type of keyword suggestion.
+
+Each research path serves a different purpose.
+
+**Related Keywords**
+
+Finds keywords related to the original seed keyword and helps expand the initial topic.
+
+**Keyword Ideas**
+
+Provides additional keyword variations to explore beyond the related keyword results.
+
+**Autocomplete Suggestions**
+
+Finds search suggestions that can reveal more specific queries people might use.
+
+These are different research methods, even though they currently use the same data provider.
+
+Combining them gives me more keyword ideas to work with before moving into analysis and content planning.
+
+# Getting the Keyword Data
+
+Finding keyword ideas is only part of the process. I also want to collect SEO metrics where they're available.
+
+The workflow processes the autocomplete suggestions through another YepAPI request to retrieve keyword data.
+
+The Airtable records can include fields such as:
+
+* **Keyword:** The discovered search phrase.
+* **Search Volume:** Estimated search demand.
+* **Competition:** Available keyword competition data.
+* **Keyword Difficulty:** An estimate of how difficult it may be to rank for a keyword.
+* **CPC:** Cost-per-click data.
+
+This gives me structured keyword data to work with instead of keeping everything in raw API responses.
+
+The availability of individual metrics depends on the returned data.
+
+# How It Works
+
+Here's the process from start to finish:
+
+1. A seed keyword is stored in Airtable.
+2. The workflow receives a request through a webhook.
+3. It retrieves the corresponding keyword record and checks its research status.
+4. The record is marked as **In Progress**.
+5. The seed keyword is prepared for the research requests.
+6. YepAPI retrieves related keywords.
+7. A separate request retrieves keyword ideas.
+8. Another request retrieves autocomplete suggestions.
+9. The autocomplete results are aggregated and passed through an additional keyword-data request.
+10. The workflow processes the responses and prepares the keyword records.
+11. The resulting keyword items are stored in Airtable.
+12. The original seed keyword's research status is updated.
+
+In one execution, the workflow produced **26 keyword items** across the different research paths:
+
+* 7 related keyword items
+* 6 keyword idea items
+* 13 autocomplete-derived keyword items
+
+These are raw output counts, not necessarily 26 unique keywords. Removing duplicates and grouping keywords by search intent are important next steps.
+
+# Why Airtable?
+
+I'm using Airtable to keep the research organized and make the results easier to work with.
+
+Each keyword is stored as an individual record and associated with its original seed keyword.
+
+This means I can review the results, filter them, compare available metrics, and use them as input for subsequent workflows.
+
+I'm also tracking the research status so I can see where each seed keyword stands in the process.
+
+# Tech Stack
+
+* n8n
+* Airtable
+* YepAPI
+* Webhooks
+
+# What's Next?
+
+The next stage is taking these long-tail keywords and going deeper into **subtopic research** to identify what to cover when planning an article.
+
+That's where things should get more interesting.
+
+I'm building it one stage at a time, starting with automating the repetitive research work.
+
+# Workflow
+
+You can find the workflow on GitHub here:
+
+[GitHub — Long-Tail Keyword Research](https://github.com/cuebicai/n8n-workflows/tree/main/longtail-keyword)"
+1x2t83i,n8n,What’s your process for testing a WhatsApp bot before giving it to a client?,qa_ai_prods,1,1,0,Meta & n8n News,False,1791675146,2026-10-10T23:32:26.000Z,https://www.reddit.com/r/n8n/comments/1x2t83i/whats_your_process_for_testing_a_whatsapp_bot/,https://www.reddit.com/r/n8n/comments/1x2t83i/whats_your_process_for_testing_a_whatsapp_bot/,"I’ve been burned twice now by bots that passed all my manual tests but broke on edge cases within 48 hours of going live.
+
+Things that got me:
+
+* User writes in Spanish, bot replies in English
+* User says “no tengo presupuesto fijo” — bot loops forever asking for a number
+* Context resets after a 2-hour gap, bot restarts the full qualification flow
+
+Currently building a checklist of failure scenarios to run before every handoff. Curious what others do",0,,pullpush-archive,2026-12-16T07:58:47.809Z,"# What’s your process for testing a WhatsApp bot before giving it to a client?
+
+- **Subreddit:** r/n8n
+- **Author:** u/qa_ai_prods
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-10T23:32:26.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2t83i/whats_your_process_for_testing_a_whatsapp_bot/
+- **Flair:** Meta & n8n News
+
+## Post Content
+
+I’ve been burned twice now by bots that passed all my manual tests but broke on edge cases within 48 hours of going live.
+
+Things that got me:
+
+* User writes in Spanish, bot replies in English
+* User says “no tengo presupuesto fijo” — bot loops forever asking for a number
+* Context resets after a 2-hour gap, bot restarts the full qualification flow
+
+Currently building a checklist of failure scenarios to run before every handoff. Curious what others do"
+1x2s1y8,n8n,"Pipedream Workflows shuts down March 31, 2027: how are you migrating?",Hayder_Germany,1,1,0,"Servers, Hosting, & Tech Stuff",False,1791671743,2026-10-10T22:35:43.000Z,https://www.reddit.com/r/n8n/comments/1x2s1y8/pipedream_workflows_shuts_down_march_31_2027_how/,https://www.reddit.com/r/n8n/comments/1x2s1y8/pipedream_workflows_shuts_down_march_31_2027_how/,"Pipedream announced that Workflows will shut down on March 31, 2027, with data and credentials deleted by April 30. The export JSON doesn't import into n8n directly.
+
+For anyone affected: where are you moving (n8n, Make, Cloud Run, plain code)? Which steps are hardest to convert: code steps, connected accounts, triggers? And are you doing it yourself or getting help?
+
+I'm mapping Pipedream steps to n8n nodes and happy to share notes on what converts cleanly.",0,,pullpush-archive,2026-12-16T07:58:47.839Z,"# Pipedream Workflows shuts down March 31, 2027: how are you migrating?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Hayder_Germany
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-10T22:35:43.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2s1y8/pipedream_workflows_shuts_down_march_31_2027_how/
+- **Flair:** Servers, Hosting, & Tech Stuff
+
+## Post Content
+
+Pipedream announced that Workflows will shut down on March 31, 2027, with data and credentials deleted by April 30. The export JSON doesn't import into n8n directly.
+
+For anyone affected: where are you moving (n8n, Make, Cloud Run, plain code)? Which steps are hardest to convert: code steps, connected accounts, triggers? And are you doing it yourself or getting help?
+
+I'm mapping Pipedream steps to n8n nodes and happy to share notes on what converts cleanly."
+1x2s0yr,n8n,"Pipedream Workflows shuts down March 31, 2027: how are you migrating?",Hayder_Germany,1,1,1,Workflow - Github Included,False,1791671662,2026-10-10T22:34:22.000Z,https://www.reddit.com/r/n8n/comments/1x2s0yr/pipedream_workflows_shuts_down_march_31_2027_how/,https://www.reddit.com/r/n8n/comments/1x2s0yr/pipedream_workflows_shuts_down_march_31_2027_how/,[removed],0,,pullpush-archive,2026-12-16T07:58:47.902Z,"# Pipedream Workflows shuts down March 31, 2027: how are you migrating?
+
+- **Subreddit:** r/n8n
+- **Author:** u/Hayder_Germany
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-10T22:34:22.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2s0yr/pipedream_workflows_shuts_down_march_31_2027_how/
+- **Flair:** Workflow - Github Included
+
+## Post Content
+
+[removed]"
+1x2lsaz,n8n,Your workflow works in testing. Here is what actually breaks it in month three.,apexautomationteam,1,1,0,"Servers, Hosting, & Tech Stuff",False,1791655410,2026-10-10T18:03:30.000Z,https://www.reddit.com/r/n8n/comments/1x2lsaz/your_workflow_works_in_testing_here_is_what/,https://www.reddit.com/r/n8n/comments/1x2lsaz/your_workflow_works_in_testing_here_is_what/,"Most of the automations I have had to fix were not broken in any obvious way. They ran green for weeks while quietly doing the wrong thing, or nothing at all. The same patterns keep showing up, so I started keeping a list and I check it every time now.
+
+None of this is about which node to use. It is all the stuff that looks fine on day one.
+
+
+
+1. No error workflow is set
+
+
+
+This is the first thing I check and it is missing maybe eight times out of ten. Without it, a failed execution is just a red line in a log nobody opens. The business finds out when a customer complains. Set an error workflow that pings a channel someone actually reads, and do it before you build anything else.
+
+
+
+2. The workflow succeeds and writes nothing
+
+
+
+Worse than a failure, because nothing alerts. Usually an API returning HTTP 200 with an error message inside the body, so n8n passes the failure object happily down the chain. Every node goes green. Zero records get written. Add an explicit check that the thing you expected to happen actually happened, and fail loudly when it did not.
+
+
+
+3. No deduplication
+
+
+
+Someone double clicks, a webhook gets redelivered, or you rerun a failed execution to fix something. Now there are two records, and nobody notices until the monthly numbers look wrong. Store what you have already processed and check against it before you write.
+
+
+
+4. No retry and no timeout on HTTP calls
+
+
+
+One network blip and the run dies. Meanwhile a hanging request with no timeout can sit there until something kills it. Both are two clicks in node settings and almost nobody sets them.
+
+
+
+5. Offset pagination
+
+
+
+Looks completely fine in testing. Then records get inserted or deleted while you are paging through, and you silently skip rows. No error, no alert, just incomplete data forever. Use cursor based pagination when the API offers it.
+
+
+
+6. Fields that change shape
+
+
+
+The one that has burned me most is a field that returns an object when there is one item and an array when there are several. Nulls appearing where you always saw a string. Your expression breaks on the one record out of four hundred you never tested with.
+
+
+
+7. Month end volume
+
+
+
+Everything was tested at ten records. In the last week of the month it runs with two thousand, and now you are hitting rate limits you never saw. If the API returns a 429 with Retry-After, handle it. If you are calling inside a loop, add a delay.
+
+
+
+8. Credentials pasted into nodes
+
+
+
+Usually done while debugging and then forgotten. Then the workflow gets exported and shared, or someone takes a screenshot for a support thread. Use the credentials store, always.
+
+
+
+9. Execution data quietly eating the disk
+
+
+
+Self hosted n8n saves every execution including full payloads. Months later the database is enormous, the UI is slow, and if any of those payloads contain personal data you now have an unplanned data retention problem. Set pruning on day one.
+
+
+
+10. Stale data around Wait nodes
+
+
+
+If you pause for an approval and then resume, the data sitting in the workflow context is from before the pause. Someone may have edited the record in that window. Re-fetch after resume instead of trusting what you carried through.
+
+
+
+The common thread in all of these is that none of them show up in testing. They show up at volume, at month end, or on the one weird record. Which is why ""it works"" and ""it is done"" are very different statements.
+
+
+
+What would you add? Curious what the ones are that caught you, especially the stupid ones. Some of my worst have been embarrassingly simple.",0,,pullpush-archive,2026-12-16T07:58:47.946Z,"# Your workflow works in testing. Here is what actually breaks it in month three.
+
+- **Subreddit:** r/n8n
+- **Author:** u/apexautomationteam
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-10T18:03:30.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2lsaz/your_workflow_works_in_testing_here_is_what/
+- **Flair:** Servers, Hosting, & Tech Stuff
+
+## Post Content
+
+Most of the automations I have had to fix were not broken in any obvious way. They ran green for weeks while quietly doing the wrong thing, or nothing at all. The same patterns keep showing up, so I started keeping a list and I check it every time now.
+
+None of this is about which node to use. It is all the stuff that looks fine on day one.
+
+
+
+1. No error workflow is set
+
+
+
+This is the first thing I check and it is missing maybe eight times out of ten. Without it, a failed execution is just a red line in a log nobody opens. The business finds out when a customer complains. Set an error workflow that pings a channel someone actually reads, and do it before you build anything else.
+
+
+
+2. The workflow succeeds and writes nothing
+
+
+
+Worse than a failure, because nothing alerts. Usually an API returning HTTP 200 with an error message inside the body, so n8n passes the failure object happily down the chain. Every node goes green. Zero records get written. Add an explicit check that the thing you expected to happen actually happened, and fail loudly when it did not.
+
+
+
+3. No deduplication
+
+
+
+Someone double clicks, a webhook gets redelivered, or you rerun a failed execution to fix something. Now there are two records, and nobody notices until the monthly numbers look wrong. Store what you have already processed and check against it before you write.
+
+
+
+4. No retry and no timeout on HTTP calls
+
+
+
+One network blip and the run dies. Meanwhile a hanging request with no timeout can sit there until something kills it. Both are two clicks in node settings and almost nobody sets them.
+
+
+
+5. Offset pagination
+
+
+
+Looks completely fine in testing. Then records get inserted or deleted while you are paging through, and you silently skip rows. No error, no alert, just incomplete data forever. Use cursor based pagination when the API offers it.
+
+
+
+6. Fields that change shape
+
+
+
+The one that has burned me most is a field that returns an object when there is one item and an array when there are several. Nulls appearing where you always saw a string. Your expression breaks on the one record out of four hundred you never tested with.
+
+
+
+7. Month end volume
+
+
+
+Everything was tested at ten records. In the last week of the month it runs with two thousand, and now you are hitting rate limits you never saw. If the API returns a 429 with Retry-After, handle it. If you are calling inside a loop, add a delay.
+
+
+
+8. Credentials pasted into nodes
+
+
+
+Usually done while debugging and then forgotten. Then the workflow gets exported and shared, or someone takes a screenshot for a support thread. Use the credentials store, always.
+
+
+
+9. Execution data quietly eating the disk
+
+
+
+Self hosted n8n saves every execution including full payloads. Months later the database is enormous, the UI is slow, and if any of those payloads contain personal data you now have an unplanned data retention problem. Set pruning on day one.
+
+
+
+10. Stale data around Wait nodes
+
+
+
+If you pause for an approval and then resume, the data sitting in the workflow context is from before the pause. Someone may have edited the record in that window. Re-fetch after resume instead of trusting what you carried through.
+
+
+
+The common thread in all of these is that none of them show up in testing. They show up at volume, at month end, or on the one weird record. Which is why ""it works"" and ""it is done"" are very different statements.
+
+
+
+What would you add? Curious what the ones are that caught you, especially the stupid ones. Some of my worst have been embarrassingly simple."
+1x2kwck,n8n,My first n8n automation,Lakshmi_Prasad_30,1,1,1,Help,False,1791653187,2026-10-10T17:26:27.000Z,https://i.redd.it/5k2fv24scouh1.png,https://www.reddit.com/r/n8n/comments/1x2kwck/my_first_n8n_automation/,[removed],0,,pullpush-archive,2026-12-16T07:58:48.002Z,"# My first n8n automation
+
+- **Subreddit:** r/n8n
+- **Author:** u/Lakshmi_Prasad_30
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-10T17:26:27.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2kwck/my_first_n8n_automation/
+- **Flair:** Help
+- **External Link:** https://i.redd.it/5k2fv24scouh1.png
+
+## Post Content
+
+[removed]"
+1x2khpp,n8n,How do I create a custom workflow interface n8n,djameleddine-19,1,1,1,Help,False,1791652181,2026-10-10T17:09:41.000Z,https://www.reddit.com/r/n8n/comments/1x2khpp/how_do_i_create_a_custom_workflow_interface_n8n/,https://www.reddit.com/r/n8n/comments/1x2khpp/how_do_i_create_a_custom_workflow_interface_n8n/,"I've learned about automation, but I don't know how to integrate websites with the n8n workflow, and I can't find the resources. ",0,,pullpush-archive,2026-12-16T07:58:48.048Z,"# How do I create a custom workflow interface n8n
+
+- **Subreddit:** r/n8n
+- **Author:** u/djameleddine-19
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-10T17:09:41.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2khpp/how_do_i_create_a_custom_workflow_interface_n8n/
+- **Flair:** Help
+
+## Post Content
+
+I've learned about automation, but I don't know how to integrate websites with the n8n workflow, and I can't find the resources."
+1x2g0ut,n8n,:Built an AI-Powered Support Triage Workflow in n8n (GPT-4o + Gmail) – Handles Urgent Tickets in Under 2 Seconds,Anwar_Trav_45,1,1,1,Workflow - Github Included,False,1791640825,2026-10-10T14:00:25.000Z,https://v.redd.it/mab7oowybnuh1,https://www.reddit.com/r/n8n/comments/1x2g0ut/built_an_aipowered_support_triage_workflow_in_n8n/,[removed],0,,pullpush-archive,2026-12-16T07:58:48.107Z,"# :Built an AI-Powered Support Triage Workflow in n8n (GPT-4o + Gmail) – Handles Urgent Tickets in Under 2 Seconds
+
+- **Subreddit:** r/n8n
+- **Author:** u/Anwar_Trav_45
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-10T14:00:25.000Z
+- **Permalink:** https://www.reddit.com/r/n8n/comments/1x2g0ut/built_an_aipowered_support_triage_workflow_in_n8n/
+- **Flair:** Workflow - Github Included
+- **External Link:** https://v.redd.it/mab7oowybnuh1
+
+## Post Content
+
+[removed]"
+1x50ptr,MachineLearning,"ICLR reviewers, are you using AI to review papers or still doing it the old-school way? [D]",Hope999991,3,0.8,6,Discussion,False,1791907570,2026-10-13T16:06:10.000Z,https://www.reddit.com/r/MachineLearning/comments/1x50ptr/iclr_reviewers_are_you_using_ai_to_review_papers/,https://www.reddit.com/r/MachineLearning/comments/1x50ptr/iclr_reviewers_are_you_using_ai_to_review_papers/,"Quick question for those currently reviewing papers for ICLR: Are you using AI tools to assist with your reviews, or are you still doing everything the old way?",0,,pullpush-archive,2026-12-16T07:59:07.973Z,"# ICLR reviewers, are you using AI to review papers or still doing it the old-school way? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Hope999991
+- **Score:** 3 (upvote ratio: 80%)
+- **Comments:** 6
+- **Published:** 2026-10-13T16:06:10.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x50ptr/iclr_reviewers_are_you_using_ai_to_review_papers/
+- **Flair:** Discussion
+
+## Post Content
+
+Quick question for those currently reviewing papers for ICLR: Are you using AI tools to assist with your reviews, or are you still doing everything the old way?"
+1x5080s,MachineLearning,Any Advice for what Industry is looking for in ML PhDs? [D],Perfect-Asparagus300,19,1,9,Discussion,False,1791906473,2026-10-13T15:47:53.000Z,https://www.reddit.com/r/MachineLearning/comments/1x5080s/any_advice_for_what_industry_is_looking_for_in_ml/,https://www.reddit.com/r/MachineLearning/comments/1x5080s/any_advice_for_what_industry_is_looking_for_in_ml/,"I'm a first year ML PhD at a T5 ML program in the US. I managed to get a first author paper accepted to NeurIPS Main Track last month and thought I'd start applying for PhD research internships since I saw a lot of them required a ""top"" venue publication.
+
+But I've just been getting rejections (Nvidia, Waymo etc) and I also even got rejected from the Citadel NeurIPS travel grant.
+
+Now, I'd say my area of research isn't super ""hype"", it's still a well known area but not within the LLM / Agentic / VLA / Multimodal / Robotics / Foundation model kind of work that a lot of Industry is in right now. But I do have the knowledge for areas in Vision / General Deep Learning, it's just the aforementioned areas are not what I'm focusing on for PhD.
+
+So I was wondering, what exactly is Industry looking for in interns? How do you navigate companies that would be friendly to 1st years if it is a year problem? (Work exp wise, I've also worked as a SWE intern for multiple FAANG companies in ugrad)",0,,pullpush-archive,2026-12-16T07:59:08.117Z,"# Any Advice for what Industry is looking for in ML PhDs? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Perfect-Asparagus300
+- **Score:** 19 (upvote ratio: 100%)
+- **Comments:** 9
+- **Published:** 2026-10-13T15:47:53.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x5080s/any_advice_for_what_industry_is_looking_for_in_ml/
+- **Flair:** Discussion
+
+## Post Content
+
+I'm a first year ML PhD at a T5 ML program in the US. I managed to get a first author paper accepted to NeurIPS Main Track last month and thought I'd start applying for PhD research internships since I saw a lot of them required a ""top"" venue publication.
+
+But I've just been getting rejections (Nvidia, Waymo etc) and I also even got rejected from the Citadel NeurIPS travel grant.
+
+Now, I'd say my area of research isn't super ""hype"", it's still a well known area but not within the LLM / Agentic / VLA / Multimodal / Robotics / Foundation model kind of work that a lot of Industry is in right now. But I do have the knowledge for areas in Vision / General Deep Learning, it's just the aforementioned areas are not what I'm focusing on for PhD.
+
+So I was wondering, what exactly is Industry looking for in interns? How do you navigate companies that would be friendly to 1st years if it is a year problem? (Work exp wise, I've also worked as a SWE intern for multiple FAANG companies in ugrad)"
+1x4zwp4,MachineLearning,"Flama: 8 years building a Python framework where ML models and LLMs are first-class, now written up on arXiv [P]",p3rdy,3,1,2,Project,False,1791905748,2026-10-13T15:35:48.000Z,https://i.redd.it/7lhod6yk69vh1.png,https://www.reddit.com/r/MachineLearning/comments/1x4zwp4/flama_8_years_building_a_python_framework_where/,"I started [Flama](https://github.com/vortico/flama) in 2018 to take a trained model to a production API with as little ceremony as possible. With 2.0 LLMs became first-class alongside classic models, and together with Miguel Durán-Olivencia we've now written up the whole architecture in an 83-page paper on arXiv (2608.18733).
+
+**A model is a file**
+
+Every model, whether a scikit-learn pipeline, a PyTorch network or an LLM, is packaged into a single `.flm`: the weights, the artifacts it needs at inference time (tokenizer, config) and its metadata, including the training metrics you record. The metadata sits ahead of the weights, so `flama model <file> inspect` reads it without loading anything, and a CI job can gate promotion on those metrics without standing up a server. `flama model <file> run` scores a reference set offline on the same code path the server uses. The inference engine isn't baked in either: the same LLM file runs on vLLM or MLX, depending on where you deploy it.
+
+**One model, four protocols**
+
+    from flama import Flama
+    
+    app = Flama()
+    app.models.add_model(
+        path=""/llm/"",
+        model=""google_gemma-4-E2B-it.flm"",
+        name=""assistant"",
+        serving=(""native"", ""openai"", ""anthropic"", ""ollama""),
+    )
+
+That model answers OpenAI (`/llm/openai/v1/chat/completions`), Anthropic (`/llm/anthropic/v1/messages`) and Ollama (`/llm/ollama/api/chat`) routes at the same time, with a streaming chat UI at `/llm/chat/`, next to your own endpoints and your classic models.
+
+https://i.redd.it/lq0plprg69vh1.gif
+
+**Three independent layers**
+
+A request goes through a dialect, a canonical transport and a backend (vLLM on Linux with CUDA, MLX on Apple Silicon). Because the layers only meet in the middle, any dialect works on any backend, which is also why tool calls and token usage come out right in every protocol.
+
+**The rest of the framework**
+
+* Dependency Injection resolved from type hints
+* Schemas with Pydantic, Marshmallow or Typesystem, and OpenAPI docs generated from your handlers
+* CRUD APIs generated from SQLAlchemy tables
+* DDD building blocks: repositories and workers (units of work)
+* JWT authentication
+* MCP: turn any app into an MCP server
+* \`flama upgrade\`, codemods that migrate your code between versions
+* A Rust core for routing, serialising, parsing, crypto and compressing
+
+The paper walks through each subsystem and compares Flama with web frameworks, model servers and LLM inference engines (Table 1).
+
+Paper: [https://arxiv.org/abs/2608.18733](https://arxiv.org/abs/2608.18733)
+
+Code: [https://github.com/vortico/flama](https://github.com/vortico/flama)
+
+If you find it useful, a star on GitHub helps more people find it, and I'm happy to answer anything about the design.",0,,pullpush-archive,2026-12-16T07:59:08.270Z,"# Flama: 8 years building a Python framework where ML models and LLMs are first-class, now written up on arXiv [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/p3rdy
+- **Score:** 3 (upvote ratio: 100%)
+- **Comments:** 2
+- **Published:** 2026-10-13T15:35:48.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4zwp4/flama_8_years_building_a_python_framework_where/
+- **Flair:** Project
+- **External Link:** https://i.redd.it/7lhod6yk69vh1.png
+
+## Post Content
+
+I started [Flama](https://github.com/vortico/flama) in 2018 to take a trained model to a production API with as little ceremony as possible. With 2.0 LLMs became first-class alongside classic models, and together with Miguel Durán-Olivencia we've now written up the whole architecture in an 83-page paper on arXiv (2608.18733).
+
+**A model is a file**
+
+Every model, whether a scikit-learn pipeline, a PyTorch network or an LLM, is packaged into a single `.flm`: the weights, the artifacts it needs at inference time (tokenizer, config) and its metadata, including the training metrics you record. The metadata sits ahead of the weights, so `flama model <file> inspect` reads it without loading anything, and a CI job can gate promotion on those metrics without standing up a server. `flama model <file> run` scores a reference set offline on the same code path the server uses. The inference engine isn't baked in either: the same LLM file runs on vLLM or MLX, depending on where you deploy it.
+
+**One model, four protocols**
+
+    from flama import Flama
+    
+    app = Flama()
+    app.models.add_model(
+        path=""/llm/"",
+        model=""google_gemma-4-E2B-it.flm"",
+        name=""assistant"",
+        serving=(""native"", ""openai"", ""anthropic"", ""ollama""),
+    )
+
+That model answers OpenAI (`/llm/openai/v1/chat/completions`), Anthropic (`/llm/anthropic/v1/messages`) and Ollama (`/llm/ollama/api/chat`) routes at the same time, with a streaming chat UI at `/llm/chat/`, next to your own endpoints and your classic models.
+
+https://i.redd.it/lq0plprg69vh1.gif
+
+**Three independent layers**
+
+A request goes through a dialect, a canonical transport and a backend (vLLM on Linux with CUDA, MLX on Apple Silicon). Because the layers only meet in the middle, any dialect works on any backend, which is also why tool calls and token usage come out right in every protocol.
+
+**The rest of the framework**
+
+* Dependency Injection resolved from type hints
+* Schemas with Pydantic, Marshmallow or Typesystem, and OpenAPI docs generated from your handlers
+* CRUD APIs generated from SQLAlchemy tables
+* DDD building blocks: repositories and workers (units of work)
+* JWT authentication
+* MCP: turn any app into an MCP server
+* \`flama upgrade\`, codemods that migrate your code between versions
+* A Rust core for routing, serialising, parsing, crypto and compressing
+
+The paper walks through each subsystem and compares Flama with web frameworks, model servers and LLM inference engines (Table 1).
+
+Paper: [https://arxiv.org/abs/2608.18733](https://arxiv.org/abs/2608.18733)
+
+Code: [https://github.com/vortico/flama](https://github.com/vortico/flama)
+
+If you find it useful, a star on GitHub helps more people find it, and I'm happy to answer anything about the design."
+1x4zear,MachineLearning,Is human evaluation through surveys common in ML research?[R][D],Dapper-Perspective21,2,1,0,Research,False,1791904610,2026-10-13T15:16:50.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4zear/is_human_evaluation_through_surveys_common_in_ml/,https://www.reddit.com/r/MachineLearning/comments/1x4zear/is_human_evaluation_through_surveys_common_in_ml/,"Hi,
+
+I am a master's student working on a project where our fine-tuned AI model provides feedback on images. We are also comparing its feedback with outputs from Qwen/OpenAI APIs on the same images.
+
+My postdoc and PhD mentors suggested creating a Google Form where participants compare the feedback and select which one is more accurate or useful. They asked me to collect around 60 responses and perform statistical analysis to determine which model performs better.
+
+I would like to know:
+
+1. Is this type of human evaluation common in machine learning research?
+2. Is a sample size of around 60 participants reasonable?
+3. How do researchers deal with participants who answer randomly or do not read the questions carefully?
+4. If reviewer feedback later requires additional evaluation, is it common to conduct another survey?
+
+I would appreciate any advice on possible issue I should discuss with my PostDoc before proceeding.
+
+Thank you.",0,,pullpush-archive,2026-12-16T07:59:08.437Z,"# Is human evaluation through surveys common in ML research?[R][D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Dapper-Perspective21
+- **Score:** 2 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T15:16:50.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4zear/is_human_evaluation_through_surveys_common_in_ml/
+- **Flair:** Research
+
+## Post Content
+
+Hi,
+
+I am a master's student working on a project where our fine-tuned AI model provides feedback on images. We are also comparing its feedback with outputs from Qwen/OpenAI APIs on the same images.
+
+My postdoc and PhD mentors suggested creating a Google Form where participants compare the feedback and select which one is more accurate or useful. They asked me to collect around 60 responses and perform statistical analysis to determine which model performs better.
+
+I would like to know:
+
+1. Is this type of human evaluation common in machine learning research?
+2. Is a sample size of around 60 participants reasonable?
+3. How do researchers deal with participants who answer randomly or do not read the questions carefully?
+4. If reviewer feedback later requires additional evaluation, is it common to conduct another survey?
+
+I would appreciate any advice on possible issue I should discuss with my PostDoc before proceeding.
+
+Thank you."
+1x4x6ls,MachineLearning,I built a pytorch library of pretrained models for 3D point clouds following timm standards [P],arthurdjn,1,1,0,Project,False,1791899438,2026-10-13T13:50:38.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4x6ls/i_built_a_pytorch_library_of_pretrained_models/,https://www.reddit.com/r/MachineLearning/comments/1x4x6ls/i_built_a_pytorch_library_of_pretrained_models/,"https://preview.redd.it/m5e9anluo8vh1.png?width=1080&format=png&auto=webp&s=4c80687e6fe40036843a97ed8975ce46eaab0662
+
+  
+I am excited to share a project I have been working on during the past few years during my free time. I started this project after being unable to use `torch-points3d` at the time (too many installation errors).  
+  
+*Note that this project is still in active development and in alpha. I am looking for early users and feedback!*
+
+**What it is:** `torch-pointcloud` is a plain-PyTorch library that puts multiple point cloud architectures and their pretrained checkpoints behind one `create_model()` factory, in the spirit of `timm`.
+
+This is a library that focuses on the reusability and standardization of core components and layers, i.e. KNN, FPS and other PointNetSetAbstraction are not re-implemented over and over. In this library, all models share the same interface and reuse the same core components.
+
+    import torch
+    import torch_pointcloud as tp
+    
+    model = tp.create_model(
+      ""pointnext-sm.scanobjectnn-hardest.openpoints"", 
+      task=""classification"", 
+      pretrained=True,
+    ).eval()
+    
+    pos = torch.randn(2048, 3)
+    x = torch.cat([pos, pos[:, 1:2] - pos[:, 1].min()], dim=1)  # xyz + height
+    batch = torch.zeros(2048, dtype=torch.long)
+    logits = model(x, pos, batch)  # (1, 15)
+
+**Install** (see the [docs](https://pytorch-pointcloud.org/latest/installation/) for more details):
+
+    # Optional: specify your CUDA version for torch
+    pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
+    
+    pip install torch-pointcloud
+    
+    # Install required CUDA/CPU kernels associated with your CUDA version
+    pip install pyg-lib -f https://data.pyg.org/whl/torch-2.10.0+cu128.html
+
+I tried to make the installation process smoother by not maintaining CUDA kernels myself (not enough time currently, so I tried to reuse already pre-built wheels as much as I could).
+
+**Scope:**
+
+* Classification, semantic and part segmentation, detection, and self-supervised pretraining: PointNet++, DGCNN, KPConv, RandLA-Net, PointNeXt, PointMLP, Point Transformer v1/v2/v3, Sonata, PointMamba, VoteNet, 3DETR, PointPillars, SECOND, PointRCNN, SPVCNN, OctFormer, Point-MAE/BERT/GPT and more.
+* Weights are hosted on Hugging Face.
+* Datasets (ModelNet40, ScanObjectNN, S3DIS, ScanNet, SemanticKITTI, nuScenes, KITTI, SUN RGB-D...), transforms, tiled inferers for large scale segmentation.
+* Packed-batch tensors (the PyTorch Geometric convention).
+
+[Supported tasks and use cases](https://preview.redd.it/079sl65so8vh1.png?width=3968&format=png&auto=webp&s=ed2c55920f0b525003e6233cf3dbf3de3537edc4)
+
+**But... why?**
+
+Most point cloud libraries live in research codebases built around configs and custom ops and kernels to build locally. It is also sometimes difficult to reproduce past released experiments from research codebases (typically the code associated with the checkpoint changed with no notice). In addition some models are evaluated using different strategies (TTA, partitioning, etc.) which makes comparison unfair as they are not evaluated using a common strategy.
+
+In contrast, I wanted something I could `pip install` easily, reuse weights trained from different repos and benchmark easily.  
+  
+All models were re-benchmarked and compared against original reported metrics.
+
+[Measured performances vs original ones](https://preview.redd.it/go90jx4ro8vh1.png?width=3968&format=png&auto=webp&s=28ae500a7f3b2b3b9d096c1205150179d6081fa9)
+
+**Credits:** the architectures and pretrained weights come from their original authors, notably Pointcept, OpenPoints, MIT Han Lab, FAIR, OpenMMLab and more. Every checkpoint name ends with its source author (e.g. `.pointcept`). The [THIRD\_PARTY\_NOTICES.md](https://github.com/arthurdjn/pytorch-pointcloud/blob/main/THIRD_PARTY_NOTICES.md) lists every source repo, license and dataset term.  
+  
+Repo: [https://github.com/arthurdjn/pytorch-pointcloud](https://github.com/arthurdjn/pytorch-pointcloud)  
+Docs + tutorials: [https://pytorch-pointcloud.org](https://pytorch-pointcloud.org)",0,,pullpush-archive,2026-12-16T07:59:08.521Z,"# I built a pytorch library of pretrained models for 3D point clouds following timm standards [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/arthurdjn
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T13:50:38.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4x6ls/i_built_a_pytorch_library_of_pretrained_models/
+- **Flair:** Project
+
+## Post Content
+
+https://preview.redd.it/m5e9anluo8vh1.png?width=1080&format=png&auto=webp&s=4c80687e6fe40036843a97ed8975ce46eaab0662
+
+  
+I am excited to share a project I have been working on during the past few years during my free time. I started this project after being unable to use `torch-points3d` at the time (too many installation errors).  
+  
+*Note that this project is still in active development and in alpha. I am looking for early users and feedback!*
+
+**What it is:** `torch-pointcloud` is a plain-PyTorch library that puts multiple point cloud architectures and their pretrained checkpoints behind one `create_model()` factory, in the spirit of `timm`.
+
+This is a library that focuses on the reusability and standardization of core components and layers, i.e. KNN, FPS and other PointNetSetAbstraction are not re-implemented over and over. In this library, all models share the same interface and reuse the same core components.
+
+    import torch
+    import torch_pointcloud as tp
+    
+    model = tp.create_model(
+      ""pointnext-sm.scanobjectnn-hardest.openpoints"", 
+      task=""classification"", 
+      pretrained=True,
+    ).eval()
+    
+    pos = torch.randn(2048, 3)
+    x = torch.cat([pos, pos[:, 1:2] - pos[:, 1].min()], dim=1)  # xyz + height
+    batch = torch.zeros(2048, dtype=torch.long)
+    logits = model(x, pos, batch)  # (1, 15)
+
+**Install** (see the [docs](https://pytorch-pointcloud.org/latest/installation/) for more details):
+
+    # Optional: specify your CUDA version for torch
+    pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
+    
+    pip install torch-pointcloud
+    
+    # Install required CUDA/CPU kernels associated with your CUDA version
+    pip install pyg-lib -f https://data.pyg.org/whl/torch-2.10.0+cu128.html
+
+I tried to make the installation process smoother by not maintaining CUDA kernels myself (not enough time currently, so I tried to reuse already pre-built wheels as much as I could).
+
+**Scope:**
+
+* Classification, semantic and part segmentation, detection, and self-supervised pretraining: PointNet++, DGCNN, KPConv, RandLA-Net, PointNeXt, PointMLP, Point Transformer v1/v2/v3, Sonata, PointMamba, VoteNet, 3DETR, PointPillars, SECOND, PointRCNN, SPVCNN, OctFormer, Point-MAE/BERT/GPT and more.
+* Weights are hosted on Hugging Face.
+* Datasets (ModelNet40, ScanObjectNN, S3DIS, ScanNet, SemanticKITTI, nuScenes, KITTI, SUN RGB-D...), transforms, tiled inferers for large scale segmentation.
+* Packed-batch tensors (the PyTorch Geometric convention).
+
+[Supported tasks and use cases](https://preview.redd.it/079sl65so8vh1.png?width=3968&format=png&auto=webp&s=ed2c55920f0b525003e6233cf3dbf3de3537edc4)
+
+**But... why?**
+
+Most point cloud libraries live in research codebases built around configs and custom ops and kernels to build locally. It is also sometimes difficult to reproduce past released experiments from research codebases (typically the code associated with the checkpoint changed with no notice). In addition some models are evaluated using different strategies (TTA, partitioning, etc.) which makes comparison unfair as they are not evaluated using a common strategy.
+
+In contrast, I wanted something I could `pip install` easily, reuse weights trained from different repos and benchmark easily.  
+  
+All models were re-benchmarked and compared against original reported metrics.
+
+[Measured performances vs original ones](https://preview.redd.it/go90jx4ro8vh1.png?width=3968&format=png&auto=webp&s=28ae500a7f3b2b3b9d096c1205150179d6081fa9)
+
+**Credits:** the architectures and pretrained weights come from their original authors, notably Pointcept, OpenPoints, MIT Han Lab, FAIR, OpenMMLab and more. Every checkpoint name ends with its source author (e.g. `.pointcept`). The [THIRD\_PARTY\_NOTICES.md](https://github.com/arthurdjn/pytorch-pointcloud/blob/main/THIRD_PARTY_NOTICES.md) lists every source repo, license and dataset term.  
+  
+Repo: [https://github.com/arthurdjn/pytorch-pointcloud](https://github.com/arthurdjn/pytorch-pointcloud)  
+Docs + tutorials: [https://pytorch-pointcloud.org](https://pytorch-pointcloud.org)"
+1x4vtdk,MachineLearning,I built a pytorch library of pretrained models for 3D point clouds following timm standards [P],arthurdjn,1,1,1,Project,False,1791895977,2026-10-13T12:52:57.000Z,https://i.redd.it/kbr2ddyzc8vh1.png,https://www.reddit.com/r/MachineLearning/comments/1x4vtdk/i_built_a_pytorch_library_of_pretrained_models/,[removed],0,,pullpush-archive,2026-12-16T07:59:08.609Z,"# I built a pytorch library of pretrained models for 3D point clouds following timm standards [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/arthurdjn
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T12:52:57.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4vtdk/i_built_a_pytorch_library_of_pretrained_models/
+- **Flair:** Project
+- **External Link:** https://i.redd.it/kbr2ddyzc8vh1.png
+
+## Post Content
+
+[removed]"
+1x4uk6i,MachineLearning,[UPDATE] I Built a O(NlogN) attention system that retains 97% accuracy over long context (MQAR) [P],Alarming-Emotion-894,1,1,0,Project,False,1791892340,2026-10-13T11:52:20.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4uk6i/update_i_built_a_onlogn_attention_system_that/,https://www.reddit.com/r/MachineLearning/comments/1x4uk6i/update_i_built_a_onlogn_attention_system_that/,"ALHR- Adaptive learnable Hierarchical Routing is a static binary tree based system that uses learnable functions to REDUCE the amount of keys used.  
+It takes less memory and SCALES much better VRAM with tokens  
+I’ve also been testing tiny stories and it looks promising  
+However i can’t post any presentable results due to lack of funding and resources  
+MQAR Result table is here: [https://ibb.co/prr07Dnj](https://ibb.co/prr07Dnj)",0,,pullpush-archive,2026-12-16T07:59:08.626Z,"# [UPDATE] I Built a O(NlogN) attention system that retains 97% accuracy over long context (MQAR) [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Alarming-Emotion-894
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T11:52:20.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4uk6i/update_i_built_a_onlogn_attention_system_that/
+- **Flair:** Project
+
+## Post Content
+
+ALHR- Adaptive learnable Hierarchical Routing is a static binary tree based system that uses learnable functions to REDUCE the amount of keys used.  
+It takes less memory and SCALES much better VRAM with tokens  
+I’ve also been testing tiny stories and it looks promising  
+However i can’t post any presentable results due to lack of funding and resources  
+MQAR Result table is here: [https://ibb.co/prr07Dnj](https://ibb.co/prr07Dnj)"
+1x4uc90,MachineLearning,Where do LLMs actually earn their place in a recommender system? Kim Falk’s new book + 5 ebook giveaway [D],ManningBooks,1,1,0,Discussion,False,1791891624,2026-10-13T11:40:24.000Z,https://www.reddit.com/gallery/1x4uc90,https://www.reddit.com/r/MachineLearning/comments/1x4uc90/where_do_llms_actually_earn_their_place_in_a/,"Hi r/MachineLearning,
+
+Stjepan from Manning here. The mods approved this post, and I appreciate being welcomed back to share another book with you.
+
+We’ve just launched *AI Recommender Systems: Transformers, LLMs, agents, and RAG* by **Kim Falk** in MEAP, our early-access program. Kim also wrote Practical Recommender Systems and has spent the past 15 years building recommenders across news, media, and e-commerce.
+
+The question I’d like to put to this community is: **where does adding an LLM actually justify the extra complexity in a recommendation pipeline?**
+
+There are plausible places for one: extracting useful signals from item descriptions, interpreting a user’s request, or reranking a small candidate set. But those are different jobs, with different failure modes. A convincing explanation of a recommendation doesn’t, by itself, establish that the ranking improved. And a useful reranker can’t rescue an item that candidate generation never retrieved.
+
+That’s what interests me about this book’s scope. It treats recommendation as a pipeline, covering candidate generation, filtering, scoring, and reranking, and examines where LLMs can help within it. It brings content metadata and user behavior into the picture alongside prompts, RAG, and agents, including how to integrate them into existing systems.
+
+It also covers the work that can get lost in a good demo: evaluating against the actual use case, dealing with cold starts, and deploying with production monitoring. The useful question isn’t simply whether the system can produce recommendations. It’s whether the change improves the recommendations enough to justify its cost and operational burden.
+
+This is early access, not a finished book: four chapters are currently available. MEAP includes new chapters as they’re released and the completed ebook, and you can give feedback while the manuscript is still taking shape.
+
+Book details and available preview:  
+[https://www.manning.com/books/ai-recommender-systems](https://hubs.la/Q04z-NvW0)
+
+We’re giving away 5 free ebooks of AI Recommender Systems to 5 people whose comments contribute most thoughtfully to the discussion. We’ll choose based on substance, not upvotes. A useful counterexample, a failed experiment, or a well-explained objection is just as welcome as a success story. You don’t need to praise the book to be considered.
+
+Manning is also offering the community 50% off the book with code **MLFALK50RE**.
+
+If you’ve worked on recommenders, where have transformers or LLMs earned their place, and where has a simpler approach held up better? What evidence convinced you either way?
+
+If you haven’t tried them yet, what experiment would you need to see before changing your current pipeline?
+
+I'll read the comments and try to bring the author here to join the discussion.
+
+Thanks for having us.
+
+Cheers,
+
+Stjepan",0,,pullpush-archive,2026-12-16T07:59:08.712Z,"# Where do LLMs actually earn their place in a recommender system? Kim Falk’s new book + 5 ebook giveaway [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/ManningBooks
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T11:40:24.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4uc90/where_do_llms_actually_earn_their_place_in_a/
+- **Flair:** Discussion
+- **External Link:** https://www.reddit.com/gallery/1x4uc90
+
+## Post Content
+
+Hi r/MachineLearning,
+
+Stjepan from Manning here. The mods approved this post, and I appreciate being welcomed back to share another book with you.
+
+We’ve just launched *AI Recommender Systems: Transformers, LLMs, agents, and RAG* by **Kim Falk** in MEAP, our early-access program. Kim also wrote Practical Recommender Systems and has spent the past 15 years building recommenders across news, media, and e-commerce.
+
+The question I’d like to put to this community is: **where does adding an LLM actually justify the extra complexity in a recommendation pipeline?**
+
+There are plausible places for one: extracting useful signals from item descriptions, interpreting a user’s request, or reranking a small candidate set. But those are different jobs, with different failure modes. A convincing explanation of a recommendation doesn’t, by itself, establish that the ranking improved. And a useful reranker can’t rescue an item that candidate generation never retrieved.
+
+That’s what interests me about this book’s scope. It treats recommendation as a pipeline, covering candidate generation, filtering, scoring, and reranking, and examines where LLMs can help within it. It brings content metadata and user behavior into the picture alongside prompts, RAG, and agents, including how to integrate them into existing systems.
+
+It also covers the work that can get lost in a good demo: evaluating against the actual use case, dealing with cold starts, and deploying with production monitoring. The useful question isn’t simply whether the system can produce recommendations. It’s whether the change improves the recommendations enough to justify its cost and operational burden.
+
+This is early access, not a finished book: four chapters are currently available. MEAP includes new chapters as they’re released and the completed ebook, and you can give feedback while the manuscript is still taking shape.
+
+Book details and available preview:  
+[https://www.manning.com/books/ai-recommender-systems](https://hubs.la/Q04z-NvW0)
+
+We’re giving away 5 free ebooks of AI Recommender Systems to 5 people whose comments contribute most thoughtfully to the discussion. We’ll choose based on substance, not upvotes. A useful counterexample, a failed experiment, or a well-explained objection is just as welcome as a success story. You don’t need to praise the book to be considered.
+
+Manning is also offering the community 50% off the book with code **MLFALK50RE**.
+
+If you’ve worked on recommenders, where have transformers or LLMs earned their place, and where has a simpler approach held up better? What evidence convinced you either way?
+
+If you haven’t tried them yet, what experiment would you need to see before changing your current pipeline?
+
+I'll read the comments and try to bring the author here to join the discussion.
+
+Thanks for having us.
+
+Cheers,
+
+Stjepan"
+1x4u3tq,MachineLearning,Will Electrical Engineering dominate AI? [D],Fancy-Breakfast8985,1,1,0,Discussion,False,1791890880,2026-10-13T11:28:00.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4u3tq/will_electrical_engineering_dominate_ai_d/,https://www.reddit.com/r/MachineLearning/comments/1x4u3tq/will_electrical_engineering_dominate_ai_d/,[removed],0,,pullpush-archive,2026-12-16T07:59:08.730Z,"# Will Electrical Engineering dominate AI? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Fancy-Breakfast8985
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T11:28:00.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4u3tq/will_electrical_engineering_dominate_ai_d/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x4tsby,MachineLearning,[ Removed by moderator ],Excellent_Copy4646,1,1,0,Discussion,False,1791889807,2026-10-13T11:10:07.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4tsby/how_will_the_field_data_science_and_machine/,https://www.reddit.com/r/MachineLearning/comments/1x4tsby/how_will_the_field_data_science_and_machine/,[removed],0,,pullpush-archive,2026-12-16T07:59:08.789Z,"# [ Removed by moderator ]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Excellent_Copy4646
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T11:10:07.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4tsby/how_will_the_field_data_science_and_machine/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x4t0g6,MachineLearning,Where can you find dependable partners for large-scale training data? [P],Chaseboost,1,1,0,Project,False,1791887195,2026-10-13T10:26:35.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4t0g6/where_can_you_find_dependable_partners_for/,https://www.reddit.com/r/MachineLearning/comments/1x4t0g6/where_can_you_find_dependable_partners_for/,"The project is growing, and we are trying partners capable of delivering big datasets on a steady basis, potentially millions of samples, backed by strong quality checks. I have looked into the major annotation providers, but their websites make it difficult to separate the ones that handle real volume from the ones with strong marketing.
+
+  
+Here is what I want to understand:
+
+  
+Which providers have handled high-volume data collection or labelling for you, and would you hire them again?
+
+What did you do to test quality before signing a large contract? A trial batch, a sample review, or something different?
+
+Which warning signs did you learn to catch early, like late deliveries, uneven labelling, or vague sourcing and consent practices?
+
+Does it make more sense to rely on one major vendor or to divide the work among a few smaller teams?
+
+  
+I am more interested in first-hand experience than lists of vendors. Once we decide, I will post our choice in case it is useful to anyone.",0,,pullpush-archive,2026-12-16T07:59:08.827Z,"# Where can you find dependable partners for large-scale training data? [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Chaseboost
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T10:26:35.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4t0g6/where_can_you_find_dependable_partners_for/
+- **Flair:** Project
+
+## Post Content
+
+The project is growing, and we are trying partners capable of delivering big datasets on a steady basis, potentially millions of samples, backed by strong quality checks. I have looked into the major annotation providers, but their websites make it difficult to separate the ones that handle real volume from the ones with strong marketing.
+
+  
+Here is what I want to understand:
+
+  
+Which providers have handled high-volume data collection or labelling for you, and would you hire them again?
+
+What did you do to test quality before signing a large contract? A trial batch, a sample review, or something different?
+
+Which warning signs did you learn to catch early, like late deliveries, uneven labelling, or vague sourcing and consent practices?
+
+Does it make more sense to rely on one major vendor or to divide the work among a few smaller teams?
+
+  
+I am more interested in first-hand experience than lists of vendors. Once we decide, I will post our choice in case it is useful to anyone."
+1x4rdn3,MachineLearning,What actually counts as a useful eval for an AI product? [D],hippityhoppity032,1,1,0,Discussion,False,1791881013,2026-10-13T08:43:33.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4rdn3/what_actually_counts_as_a_useful_eval_for_an_ai/,https://www.reddit.com/r/MachineLearning/comments/1x4rdn3/what_actually_counts_as_a_useful_eval_for_an_ai/,[removed],0,,pullpush-archive,2026-12-16T07:59:08.888Z,"# What actually counts as a useful eval for an AI product? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/hippityhoppity032
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T08:43:33.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4rdn3/what_actually_counts_as_a_useful_eval_for_an_ai/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x4qcxw,MachineLearning,Machine Learning Tutorial/Workshop [D],zeroalephzeta,1,1,1,Discussion,False,1791876880,2026-10-13T07:34:40.000Z,https://i.redd.it/qxz4umcwt6vh1.png,https://www.reddit.com/r/MachineLearning/comments/1x4qcxw/machine_learning_tutorialworkshop_d/,[removed],0,,pullpush-archive,2026-12-16T07:59:08.968Z,"# Machine Learning Tutorial/Workshop [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/zeroalephzeta
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-13T07:34:40.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4qcxw/machine_learning_tutorialworkshop_d/
+- **Flair:** Discussion
+- **External Link:** https://i.redd.it/qxz4umcwt6vh1.png
+
+## Post Content
+
+[removed]"
+1x4qb2s,MachineLearning,Machine Learning Workshop/Tutorial [P],zeroalephzeta,1,1,0,Project,False,1791876667,2026-10-13T07:31:07.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4qb2s/machine_learning_workshoptutorial_p/,https://www.reddit.com/r/MachineLearning/comments/1x4qb2s/machine_learning_workshoptutorial_p/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.014Z,"# Machine Learning Workshop/Tutorial [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/zeroalephzeta
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T07:31:07.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4qb2s/machine_learning_workshoptutorial_p/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"
+1x4lvn8,MachineLearning,Is an MS a soft requirement for Research Engineer / Post-Training roles? [D],jacobnar,1,1,0,Discussion,False,1791861216,2026-10-13T03:13:36.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4lvn8/is_an_ms_a_soft_requirement_for_research_engineer/,https://www.reddit.com/r/MachineLearning/comments/1x4lvn8/is_an_ms_a_soft_requirement_for_research_engineer/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.594Z,"# Is an MS a soft requirement for Research Engineer / Post-Training roles? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/jacobnar
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T03:13:36.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4lvn8/is_an_ms_a_soft_requirement_for_research_engineer/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x4hzdc,MachineLearning,T shirts opinion [D],Conscious-Cat-5491,1,1,0,Discussion,False,1791849724,2026-10-13T00:02:04.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4hzdc/t_shirts_opinion_d/,https://www.reddit.com/r/MachineLearning/comments/1x4hzdc/t_shirts_opinion_d/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.610Z,"# T shirts opinion [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Conscious-Cat-5491
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-13T00:02:04.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4hzdc/t_shirts_opinion_d/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x4h5bx,MachineLearning,Got desk rejected at TMLR with no idea why [D],Audaticreddit,1,1,0,Discussion,False,1791847415,2026-10-12T23:23:35.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4h5bx/got_desk_rejected_at_tmlr_with_no_idea_why_d/,https://www.reddit.com/r/MachineLearning/comments/1x4h5bx/got_desk_rejected_at_tmlr_with_no_idea_why_d/,"My paper cited and even built up on a niche topic that was accepted in 2024. The template and everything was also followed properly. Sure, it wasn't too novel, but it was damn rigorous, robust and reproducible.
+
+Still, I got desk rejected within 2 days. 2 days. With no comment. I grinded my ass off for the past 5 months, but 2 days was enough to judge it I suppose.
+
+Anyways, any recommendations on what to do next? I'm an undergrad graduating in 2 years. I wanted something good in profile for masters, I was planning another paper for next year. Should I submit again in hopes some different editors in chief? I stalked a bit in openreview and it seems I'm the only one desk rejected. Should I submit elsewhere? I'm very confused. I would've asked in email about some feedback, but I've heard people don't get an answer back usually in these cases.
+
+Note: The paper was about LLM Self Explanations.",0,,pullpush-archive,2026-12-16T07:59:09.668Z,"# Got desk rejected at TMLR with no idea why [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Audaticreddit
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T23:23:35.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4h5bx/got_desk_rejected_at_tmlr_with_no_idea_why_d/
+- **Flair:** Discussion
+
+## Post Content
+
+My paper cited and even built up on a niche topic that was accepted in 2024. The template and everything was also followed properly. Sure, it wasn't too novel, but it was damn rigorous, robust and reproducible.
+
+Still, I got desk rejected within 2 days. 2 days. With no comment. I grinded my ass off for the past 5 months, but 2 days was enough to judge it I suppose.
+
+Anyways, any recommendations on what to do next? I'm an undergrad graduating in 2 years. I wanted something good in profile for masters, I was planning another paper for next year. Should I submit again in hopes some different editors in chief? I stalked a bit in openreview and it seems I'm the only one desk rejected. Should I submit elsewhere? I'm very confused. I would've asked in email about some feedback, but I've heard people don't get an answer back usually in these cases.
+
+Note: The paper was about LLM Self Explanations."
+1x4dlbm,MachineLearning,"learnc: fit the constants in existing C code to data (9.1% smaller JPEGs, +4.9 F1 on WebRTC VAD) [P]",keep_up_sharma,1,1,0,Project,False,1791838292,2026-10-12T20:51:32.000Z,https://www.reddit.com/gallery/1x4dlbm,https://www.reddit.com/r/MachineLearning/comments/1x4dlbm/learnc_fit_the_constants_in_existing_c_code_to/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.710Z,"# learnc: fit the constants in existing C code to data (9.1% smaller JPEGs, +4.9 F1 on WebRTC VAD) [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/keep_up_sharma
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T20:51:32.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4dlbm/learnc_fit_the_constants_in_existing_c_code_to/
+- **Flair:** Project
+- **External Link:** https://www.reddit.com/gallery/1x4dlbm
+
+## Post Content
+
+[removed]"
+1x4alaw,MachineLearning,"EpochGo: Local-First Multi-Agent AutoML Engine for Tabular Datasets ($0 Compute Overhead, 100% Offline) [P]",Grouchy-Excitement28,1,1,1,Project,False,1791831510,2026-10-12T18:58:30.000Z,https://i.redd.it/gyhpy26ay2vh1.gif,https://www.reddit.com/r/MachineLearning/comments/1x4alaw/epochgo_localfirst_multiagent_automl_engine_for/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.780Z,"# EpochGo: Local-First Multi-Agent AutoML Engine for Tabular Datasets ($0 Compute Overhead, 100% Offline) [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Grouchy-Excitement28
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T18:58:30.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4alaw/epochgo_localfirst_multiagent_automl_engine_for/
+- **Flair:** Project
+- **External Link:** https://i.redd.it/gyhpy26ay2vh1.gif
+
+## Post Content
+
+[removed]"
+1x44f9m,MachineLearning,U-Space: Uncovering When and Why Uncertainty Arises in Language Models [R][D],AdRevolutionary3242,1,1,0,Research,False,1791817834,2026-10-12T15:10:34.000Z,https://www.reddit.com/r/MachineLearning/comments/1x44f9m/uspace_uncovering_when_and_why_uncertainty_arises/,https://www.reddit.com/r/MachineLearning/comments/1x44f9m/uspace_uncovering_when_and_why_uncertainty_arises/,"If you build on open-weight reasoning models, you have probably wanted a ""how sure is the model about this answer?"" signal that does not cost 5x sampling, a judge model, or a labeled dataset. Hence, we built the ***U-Lens.*** In one line:
+
+>**score** = (how strongly the hidden state points toward different ""doubt"" directions) **x** (mean token entropy over the reasoning tokens)
+
+* Label-free: No correctness labels; no training and no no fine-tuning.
+* Single pass. No resampling. 
+* Interpretable. It tells you what kind of uncertainty: (i) ambiguity, (ii) missing information, (iii) conflicting evidence, or  (iv) general uncertainty. (not necessary for many applications but potentially useful)
+* Strong. Best estimator in our 3-seed, 3-model, 4-benchmarks evaluation (on Gemma 4, Qwen3.5 and Magistral). ahead of 5-pass, 10-pass and supervised baselines.
+
+*Small caveat*:  
+The only model-specific ingredient is a Jacobian lens (the J-Lens from Anthropic's global workspace paper). Once you have one:
+
+1. Build the 4-direction U-Space once, on CPU. It only requires the unembedding rows of a few hundred words, you don't need to load the full model.
+2. At inference, grab one hidden state at the end of thinking (a forward hook on one layer), dot it with 4 vectors, and multiply by the mean entropy you get from the logits anyway.
+
+*Obtaining a fitted J-Lens*
+
+* 40+ pre-fitted lenses are on Hugging Face (neuronpedia/jacobian-lens): Gemma 2/3/4, Qwen3/3.5/3.6, Llama 3.1/3.3, gpt-oss-20b, OLMo 3 and more.
+* Your model is not there? Fit one with Anthropic's reference code (anthropics/jacobian-lens, jlens.fit): about 100 unlabeled prompts, no parameters trained, cost dominated by backward passes. That is how we built the Magistral lens, which ships in our repo. --> Usually, i checked whether the Lens is proper by using the examples from the Anthropic blog post.
+
+*Entry point*:
+
+    git clone https://github.com/s2labres/U-Space && cd U-Space
+    pip install -r requirements.txt
+    ./run_smoke.sh   # Qwen3.5-4B, 10 TriviaQA questions, end to end (1 GPU)
+    from src import uspace
+    U, categories, _ = uspace.basis(model_cfg, terms)                 # once per model
+    score = uspace.a_cone(eot_state[None], U) * think_entropy.mean()  # per answer
+
+  
+  
+*What we would love to see people build:*
+
+* Route low-confidence answers to a bigger model or a human.
+* Trigger retrieval when missing information lights up.
+* Ask a clarifying question when ambiguity lights up.
+* Flag conflicting evidence in RAG pipelines. 
+
+  
+  
+[Project](https://s2lab.org/U-Space/)  
+[Paper](https://arxiv.org/abs/2610.09087)  
+[Code](https://github.com/s2labres/U-Space)
+
+  
+*Disclaimer*: This is our research code (a reproduction pipeline, not a pip package yet). What would you plug it into? Happy to help with integration/discuss! 😄 ",0,,pullpush-archive,2026-12-16T07:59:09.828Z,"# U-Space: Uncovering When and Why Uncertainty Arises in Language Models [R][D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/AdRevolutionary3242
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T15:10:34.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x44f9m/uspace_uncovering_when_and_why_uncertainty_arises/
+- **Flair:** Research
+
+## Post Content
+
+If you build on open-weight reasoning models, you have probably wanted a ""how sure is the model about this answer?"" signal that does not cost 5x sampling, a judge model, or a labeled dataset. Hence, we built the ***U-Lens.*** In one line:
+
+>**score** = (how strongly the hidden state points toward different ""doubt"" directions) **x** (mean token entropy over the reasoning tokens)
+
+* Label-free: No correctness labels; no training and no no fine-tuning.
+* Single pass. No resampling. 
+* Interpretable. It tells you what kind of uncertainty: (i) ambiguity, (ii) missing information, (iii) conflicting evidence, or  (iv) general uncertainty. (not necessary for many applications but potentially useful)
+* Strong. Best estimator in our 3-seed, 3-model, 4-benchmarks evaluation (on Gemma 4, Qwen3.5 and Magistral). ahead of 5-pass, 10-pass and supervised baselines.
+
+*Small caveat*:  
+The only model-specific ingredient is a Jacobian lens (the J-Lens from Anthropic's global workspace paper). Once you have one:
+
+1. Build the 4-direction U-Space once, on CPU. It only requires the unembedding rows of a few hundred words, you don't need to load the full model.
+2. At inference, grab one hidden state at the end of thinking (a forward hook on one layer), dot it with 4 vectors, and multiply by the mean entropy you get from the logits anyway.
+
+*Obtaining a fitted J-Lens*
+
+* 40+ pre-fitted lenses are on Hugging Face (neuronpedia/jacobian-lens): Gemma 2/3/4, Qwen3/3.5/3.6, Llama 3.1/3.3, gpt-oss-20b, OLMo 3 and more.
+* Your model is not there? Fit one with Anthropic's reference code (anthropics/jacobian-lens, jlens.fit): about 100 unlabeled prompts, no parameters trained, cost dominated by backward passes. That is how we built the Magistral lens, which ships in our repo. --> Usually, i checked whether the Lens is proper by using the examples from the Anthropic blog post.
+
+*Entry point*:
+
+    git clone https://github.com/s2labres/U-Space && cd U-Space
+    pip install -r requirements.txt
+    ./run_smoke.sh   # Qwen3.5-4B, 10 TriviaQA questions, end to end (1 GPU)
+    from src import uspace
+    U, categories, _ = uspace.basis(model_cfg, terms)                 # once per model
+    score = uspace.a_cone(eot_state[None], U) * think_entropy.mean()  # per answer
+
+  
+  
+*What we would love to see people build:*
+
+* Route low-confidence answers to a bigger model or a human.
+* Trigger retrieval when missing information lights up.
+* Ask a clarifying question when ambiguity lights up.
+* Flag conflicting evidence in RAG pipelines. 
+
+  
+  
+[Project](https://s2lab.org/U-Space/)  
+[Paper](https://arxiv.org/abs/2610.09087)  
+[Code](https://github.com/s2labres/U-Space)
+
+  
+*Disclaimer*: This is our research code (a reproduction pipeline, not a pip package yet). What would you plug it into? Happy to help with integration/discuss! 😄"
+1x4351f,MachineLearning,Will ML experts be needed in 5 years? [D],TonyyZambonii,1,1,0,Discussion,False,1791814818,2026-10-12T14:20:18.000Z,https://www.reddit.com/r/MachineLearning/comments/1x4351f/will_ml_experts_be_needed_in_5_years_d/,https://www.reddit.com/r/MachineLearning/comments/1x4351f/will_ml_experts_be_needed_in_5_years_d/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.897Z,"# Will ML experts be needed in 5 years? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/TonyyZambonii
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T14:20:18.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x4351f/will_ml_experts_be_needed_in_5_years_d/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x3wgif,MachineLearning,Generating exam questions from a school’s own past papers: looking for a second opinion on the pipeline [D],SnooOpinions9858,1,1,0,Discussion,False,1791793866,2026-10-12T08:31:06.000Z,https://www.reddit.com/r/MachineLearning/comments/1x3wgif/generating_exam_questions_from_a_schools_own_past/,https://www.reddit.com/r/MachineLearning/comments/1x3wgif/generating_exam_questions_from_a_schools_own_past/,[removed],0,,pullpush-archive,2026-12-16T07:59:09.930Z,"# Generating exam questions from a school’s own past papers: looking for a second opinion on the pipeline [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/SnooOpinions9858
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T08:31:06.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3wgif/generating_exam_questions_from_a_schools_own_past/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x3vr5g,MachineLearning,Constrained Learning for Scientific Modelling (Paris NeurIPS pre-event) [N],cici118,1,1,0,News,False,1791791160,2026-10-12T07:46:00.000Z,https://www.reddit.com/r/MachineLearning/comments/1x3vr5g/constrained_learning_for_scientific_modelling/,https://www.reddit.com/r/MachineLearning/comments/1x3vr5g/constrained_learning_for_scientific_modelling/,"CALL FOR CONTRIBUTIONS 
+
+CL4SM session at ELLIs UnConference, a NeurIPS Paris pre-event: https://badulion.github.io/cl4sm\_2026/
+
+Machine learning models of scientific and engineering systems can fit the data well and still be physically wrong: they create or destroy mass and energy, produce negative concentrations, violate boundary conditions, or drift into unphysical regimes. CL4SM promotes discussion on machine learning models that respect conservation laws, symmetries, stability, and other prior knowledge.
+
+TOPICS include, but are not limited to:  
+\- Soft constraint enforcement (penalty and augmented-loss formulations)  
+\- Hard enforcement by construction (structure-preserving architectures)  
+\- Projection, correction, and differentiable optimisation layers  
+\- Constraints from governing equations, symmetries, boundary conditions  
+\- Stability and safety of learnt dynamical models  
+\- Probabilistic constraints and physically consistent uncertainty  
+\- Trade-offs between guarantees, accuracy, and cost  
+\- Applications in climate, fluids, engineering, energy, and industry
+
+WE INVITE 2-page submissions (including references) in two categories:  
+1. Ongoing work: new methods, theory, benchmarks, or applications, including early-stage ideas and negative results (talk and poster)  
+2. Tutorials, demos, software libraries, and datasets (lightning pitch and demo)
+
+We also welcome RECENTLY PUBLISHED PAPERS from top-tier journal and conference venues such as JMLR, NeurIPS, ICML, ICLR, AISTATS, IEEE TPAMI, Machine Learning, etc. : state the original venue and upload the published PDF (talk and poster).
+
+Submissions 2-page submissions use the PMLR template and are reviewed single-blind by the  
+Program Committee. The session is non-archival.
+
+IMPORTANT DATES  
+\- Submission deadline: October 30, 2026 (23:59 AoE)  
+\- Notification: November 12, 2026  
+\- Final programme: November 27, 2026  
+\- Session: December 8, 2026, Palais des Congrès de Paris (just before NeurIPS 2026)",0,,pullpush-archive,2026-12-16T07:59:09.993Z,"# Constrained Learning for Scientific Modelling (Paris NeurIPS pre-event) [N]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/cici118
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T07:46:00.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3vr5g/constrained_learning_for_scientific_modelling/
+- **Flair:** News
+
+## Post Content
+
+CALL FOR CONTRIBUTIONS 
+
+CL4SM session at ELLIs UnConference, a NeurIPS Paris pre-event: https://badulion.github.io/cl4sm\_2026/
+
+Machine learning models of scientific and engineering systems can fit the data well and still be physically wrong: they create or destroy mass and energy, produce negative concentrations, violate boundary conditions, or drift into unphysical regimes. CL4SM promotes discussion on machine learning models that respect conservation laws, symmetries, stability, and other prior knowledge.
+
+TOPICS include, but are not limited to:  
+\- Soft constraint enforcement (penalty and augmented-loss formulations)  
+\- Hard enforcement by construction (structure-preserving architectures)  
+\- Projection, correction, and differentiable optimisation layers  
+\- Constraints from governing equations, symmetries, boundary conditions  
+\- Stability and safety of learnt dynamical models  
+\- Probabilistic constraints and physically consistent uncertainty  
+\- Trade-offs between guarantees, accuracy, and cost  
+\- Applications in climate, fluids, engineering, energy, and industry
+
+WE INVITE 2-page submissions (including references) in two categories:  
+1. Ongoing work: new methods, theory, benchmarks, or applications, including early-stage ideas and negative results (talk and poster)  
+2. Tutorials, demos, software libraries, and datasets (lightning pitch and demo)
+
+We also welcome RECENTLY PUBLISHED PAPERS from top-tier journal and conference venues such as JMLR, NeurIPS, ICML, ICLR, AISTATS, IEEE TPAMI, Machine Learning, etc. : state the original venue and upload the published PDF (talk and poster).
+
+Submissions 2-page submissions use the PMLR template and are reviewed single-blind by the  
+Program Committee. The session is non-archival.
+
+IMPORTANT DATES  
+\- Submission deadline: October 30, 2026 (23:59 AoE)  
+\- Notification: November 12, 2026  
+\- Final programme: November 27, 2026  
+\- Session: December 8, 2026, Palais des Congrès de Paris (just before NeurIPS 2026)"
+1x3vqip,MachineLearning,"Compressed a RoBERTa AI-text detector from ~500 MB to ~97 MB so it runs client-side in the browser, plus a 26 MB image detector [P]",Alternative_Detail31,1,1,0,Project,False,1791791089,2026-10-12T07:44:49.000Z,https://www.reddit.com/r/MachineLearning/comments/1x3vqip/compressed_a_roberta_aitext_detector_from_500_mb/,https://www.reddit.com/r/MachineLearning/comments/1x3vqip/compressed_a_roberta_aitext_detector_from_500_mb/,"I wanted an AI-text/image detector that doesn't require uploading the content anywhere, so I took two existing open detectors and got them running fully client-side with ONNX Runtime Web. Demo: https://ritabratamaiti.github.io/tinydetect/ — code + all scripts: https://github.com/ritabratamaiti/tinydetect
+
+To be clear up front: I didn't train new detectors. The base models are [fakespot-ai/roberta-base-ai-text-detection-v1](https://huggingface.co/fakespot-ai/roberta-base-ai-text-detection-v1) (Apache-2.0) and [Community Forensics](https://github.com/JeongsooP/Community-Forensics) (commfor-model-384, MIT). My work was the tuning/compression and the browser runtime.
+
+**Text model (~500 MB fp32 → ~97 MB total)**
+
+- Light fine-tune on a mix of human/AI corpora (HC3, GPT-wiki-intro, HAP-E, WildChat, Gutenberg, some locally generated Gemma-3-1B text), then WiSE-FT: weight-space interpolation between the original and tuned weights, to avoid drifting too far from the original model
+- The word embedding matrix is pulled out of the ONNX graph and stored as int4 with fp16 per-row scales (~19 MB + ~2 MB), dequantised in JS and fed to the transformer body
+- Transformer body uses mixed-precision quantisation (~75 MB)
+- Byte-level BPE tokenizer and Fakespot's `clean_text` preprocessing are re-implemented in JS
+
+**Image model (~26 MB)**
+
+- Quantised Community Forensics ViT with calibrated output scores; resize/centre-crop/normalise done locally before inference
+
+**Runtime**
+
+- ONNX Runtime Web 1.30: WebGPU build if an adapter is available, threaded WASM otherwise
+- A service worker adds COOP/COEP headers so threaded WASM works on GitHub Pages, and caches model/runtime files
+- A warm-up run compiles the GPU shaders before the first real check. After that a ~100-token text check takes ~60 ms on my laptop, an image ~200 ms
+
+**Limitations**
+
+Scores are signals, not proof of authorship. Short/casual text, paraphrasing, heavy editing, screenshots, crops and new generators all degrade both models, and first load is a big download (worse on phones).
+
+Everything in `training/` (candidate benchmarks, tuning, WiSE alpha selection, export, quant sweeps, eval) runs on a single laptop. I'd especially like feedback on the quantisation choices and where it fails on your own text.",0,,pullpush-archive,2026-12-16T07:59:10.192Z,"# Compressed a RoBERTa AI-text detector from ~500 MB to ~97 MB so it runs client-side in the browser, plus a 26 MB image detector [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Alternative_Detail31
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T07:44:49.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3vqip/compressed_a_roberta_aitext_detector_from_500_mb/
+- **Flair:** Project
+
+## Post Content
+
+I wanted an AI-text/image detector that doesn't require uploading the content anywhere, so I took two existing open detectors and got them running fully client-side with ONNX Runtime Web. Demo: https://ritabratamaiti.github.io/tinydetect/ — code + all scripts: https://github.com/ritabratamaiti/tinydetect
+
+To be clear up front: I didn't train new detectors. The base models are [fakespot-ai/roberta-base-ai-text-detection-v1](https://huggingface.co/fakespot-ai/roberta-base-ai-text-detection-v1) (Apache-2.0) and [Community Forensics](https://github.com/JeongsooP/Community-Forensics) (commfor-model-384, MIT). My work was the tuning/compression and the browser runtime.
+
+**Text model (~500 MB fp32 → ~97 MB total)**
+
+- Light fine-tune on a mix of human/AI corpora (HC3, GPT-wiki-intro, HAP-E, WildChat, Gutenberg, some locally generated Gemma-3-1B text), then WiSE-FT: weight-space interpolation between the original and tuned weights, to avoid drifting too far from the original model
+- The word embedding matrix is pulled out of the ONNX graph and stored as int4 with fp16 per-row scales (~19 MB + ~2 MB), dequantised in JS and fed to the transformer body
+- Transformer body uses mixed-precision quantisation (~75 MB)
+- Byte-level BPE tokenizer and Fakespot's `clean_text` preprocessing are re-implemented in JS
+
+**Image model (~26 MB)**
+
+- Quantised Community Forensics ViT with calibrated output scores; resize/centre-crop/normalise done locally before inference
+
+**Runtime**
+
+- ONNX Runtime Web 1.30: WebGPU build if an adapter is available, threaded WASM otherwise
+- A service worker adds COOP/COEP headers so threaded WASM works on GitHub Pages, and caches model/runtime files
+- A warm-up run compiles the GPU shaders before the first real check. After that a ~100-token text check takes ~60 ms on my laptop, an image ~200 ms
+
+**Limitations**
+
+Scores are signals, not proof of authorship. Short/casual text, paraphrasing, heavy editing, screenshots, crops and new generators all degrade both models, and first load is a big download (worse on phones).
+
+Everything in `training/` (candidate benchmarks, tuning, WiSE alpha selection, export, quant sweeps, eval) runs on a single laptop. I'd especially like feedback on the quantisation choices and where it fails on your own text."
+1x3vkej,MachineLearning,I built a tiny table that learns your local LLM's classification answers and serves the repeats in microseconds [D],gauravc2796,1,1,0,Project,False,1791790426,2026-10-12T07:33:46.000Z,https://www.reddit.com/r/MachineLearning/comments/1x3vkej/i_built_a_tiny_table_that_learns_your_local_llms/,https://www.reddit.com/r/MachineLearning/comments/1x3vkej/i_built_a_tiny_table_that_learns_your_local_llms/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.233Z,"# I built a tiny table that learns your local LLM's classification answers and serves the repeats in microseconds [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/gauravc2796
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T07:33:46.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3vkej/i_built_a_tiny_table_that_learns_your_local_llms/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"
+1x3vjjh,MachineLearning,I built a tiny table that learns your local LLM's classification answers and serves the repeats in microseconds [P],gauravc2796,1,1,1,Project,False,1791790330,2026-10-12T07:32:10.000Z,https://i.redd.it/9pvw2ac3ozuh1.jpeg,https://www.reddit.com/r/MachineLearning/comments/1x3vjjh/i_built_a_tiny_table_that_learns_your_local_llms/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.369Z,"# I built a tiny table that learns your local LLM's classification answers and serves the repeats in microseconds [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/gauravc2796
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 1
+- **Published:** 2026-10-12T07:32:10.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3vjjh/i_built_a_tiny_table_that_learns_your_local_llms/
+- **Flair:** Project
+- **External Link:** https://i.redd.it/9pvw2ac3ozuh1.jpeg
+
+## Post Content
+
+[removed]"
+1x3uumo,MachineLearning,"I built a real-time object detection system using Python, YOLOv8, and OpenCV [P]",mariamamhan,1,1,0,Project,False,1791787771,2026-10-12T06:49:31.000Z,https://www.reddit.com/r/MachineLearning/comments/1x3uumo/i_built_a_realtime_object_detection_system_using/,https://www.reddit.com/r/MachineLearning/comments/1x3uumo/i_built_a_realtime_object_detection_system_using/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.627Z,"# I built a real-time object detection system using Python, YOLOv8, and OpenCV [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/mariamamhan
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-12T06:49:31.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3uumo/i_built_a_realtime_object_detection_system_using/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"
+1x3fbv4,MachineLearning,What's up with google scholar citations ? [D],ade17_in,1,1,0,Discussion,False,1791742679,2026-10-11T18:17:59.000Z,https://www.reddit.com/r/MachineLearning/comments/1x3fbv4/whats_up_with_google_scholar_citations_d/,https://www.reddit.com/r/MachineLearning/comments/1x3fbv4/whats_up_with_google_scholar_citations_d/,"Early-stage researcher, and yes, I get excited about people citing my work. 
+
+I was browsing through arXiv for accepted NeurIPS papers, and I saw multiple papers citing my work. These papers have been there for months, but Google Scholar still has not updated its citations, and it has occurred before, but I ignored it and thought it was a one-time error.
+
+Does it usually happen? How long do you wait before you get your citations? I know it is naive, but still.",0,,pullpush-archive,2026-12-16T07:59:10.647Z,"# What's up with google scholar citations ? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/ade17_in
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T18:17:59.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x3fbv4/whats_up_with_google_scholar_citations_d/
+- **Flair:** Discussion
+
+## Post Content
+
+Early-stage researcher, and yes, I get excited about people citing my work. 
+
+I was browsing through arXiv for accepted NeurIPS papers, and I saw multiple papers citing my work. These papers have been there for months, but Google Scholar still has not updated its citations, and it has occurred before, but I ignored it and thought it was a one-time error.
+
+Does it usually happen? How long do you wait before you get your citations? I know it is naive, but still."
+1x39uu6,MachineLearning,Sliced Wasserstein embeddings + HNSW for color-scheme search over 48k paintings [P],Potential-Barber8658,1,1,0,Project,False,1791729541,2026-10-11T14:39:01.000Z,https://www.reddit.com/r/MachineLearning/comments/1x39uu6/sliced_wasserstein_embeddings_hnsw_for/,https://www.reddit.com/r/MachineLearning/comments/1x39uu6/sliced_wasserstein_embeddings_hnsw_for/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.689Z,"# Sliced Wasserstein embeddings + HNSW for color-scheme search over 48k paintings [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Potential-Barber8658
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T14:39:01.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x39uu6/sliced_wasserstein_embeddings_hnsw_for/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"
+1x39t3h,MachineLearning,NeurIPS 2026 Paris  complimentary registration already full. Did any Top Reviewers get a spot? [D],Independent-Farmer30,1,1,0,Discussion,False,1791729421,2026-10-11T14:37:01.000Z,https://www.reddit.com/r/MachineLearning/comments/1x39t3h/neurips_2026_paris_complimentary_registration/,https://www.reddit.com/r/MachineLearning/comments/1x39t3h/neurips_2026_paris_complimentary_registration/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.710Z,"# NeurIPS 2026 Paris  complimentary registration already full. Did any Top Reviewers get a spot? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Independent-Farmer30
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T14:37:01.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x39t3h/neurips_2026_paris_complimentary_registration/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x39jlu,MachineLearning,"I trained a 414k-parameter transformer to fly a boids flock, then tested whether the rules a probe can read are the ones it uses [P]",rage_81,1,1,0,Project,False,1791728759,2026-10-11T14:25:59.000Z,https://i.redd.it/89xkdlg4kuuh1.png,https://www.reddit.com/r/MachineLearning/comments/1x39jlu/i_trained_a_414kparameter_transformer_to_fly_a/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.770Z,"# I trained a 414k-parameter transformer to fly a boids flock, then tested whether the rules a probe can read are the ones it uses [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/rage_81
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T14:25:59.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x39jlu/i_trained_a_414kparameter_transformer_to_fly_a/
+- **Flair:** Project
+- **External Link:** https://i.redd.it/89xkdlg4kuuh1.png
+
+## Post Content
+
+[removed]"
+1x39gvv,MachineLearning,The Breakdown: Databricks [R],Roadtochessmaster,1,1,0,Research,False,1791728566,2026-10-11T14:22:46.000Z,https://preipomedia.substack.com/p/the-breakdown-databricks?r=8at6g1&utm_campaign=post-expanded-share&utm_medium=post%20viewer,https://www.reddit.com/r/MachineLearning/comments/1x39gvv/the_breakdown_databricks_r/,,0,,pullpush-archive,2026-12-16T07:59:10.794Z,"# The Breakdown: Databricks [R]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/Roadtochessmaster
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T14:22:46.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x39gvv/the_breakdown_databricks_r/
+- **Flair:** Research
+- **External Link:** https://preipomedia.substack.com/p/the-breakdown-databricks?r=8at6g1&utm_campaign=post-expanded-share&utm_medium=post%20viewer"
+1x38qpy,MachineLearning,World Action Models vs VLAs: Robotics Just Had Its GPT-2 Moment [N],moschles,1,1,0,News,False,1791726694,2026-10-11T13:51:34.000Z,https://archiesengupta.com/blog/world-action-models-vs-vla-deep-dive,https://www.reddit.com/r/MachineLearning/comments/1x38qpy/world_action_models_vs_vlas_robotics_just_had_its/,,0,,pullpush-archive,2026-12-16T07:59:10.916Z,"# World Action Models vs VLAs: Robotics Just Had Its GPT-2 Moment [N]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/moschles
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T13:51:34.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x38qpy/world_action_models_vs_vlas_robotics_just_had_its/
+- **Flair:** News
+- **External Link:** https://archiesengupta.com/blog/world-action-models-vs-vla-deep-dive"
+1x33wgz,MachineLearning,"[P] Pecision models that score every allowed label from the logits: Jebadiah v2.1 (27B, 9B), open weights and self-run benchmark results [P]",WebDevToday,1,1,0,Project,False,1791711190,2026-10-11T09:33:10.000Z,https://www.reddit.com/r/MachineLearning/comments/1x33wgz/p_pecision_models_that_score_every_allowed_label/,https://www.reddit.com/r/MachineLearning/comments/1x33wgz/p_pecision_models_that_score_every_allowed_label/,[removed],0,,pullpush-archive,2026-12-16T07:59:10.992Z,"# [P] Pecision models that score every allowed label from the logits: Jebadiah v2.1 (27B, 9B), open weights and self-run benchmark results [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/WebDevToday
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T09:33:10.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x33wgz/p_pecision_models_that_score_every_allowed_label/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"
+1x323ep,MachineLearning,"i wanna run local ai model, help in deciding model [d]",colourlesshole,1,1,0,Research,False,1791704439,2026-10-11T07:40:39.000Z,https://www.reddit.com/r/MachineLearning/comments/1x323ep/i_wanna_run_local_ai_model_help_in_deciding_model/,https://www.reddit.com/r/MachineLearning/comments/1x323ep/i_wanna_run_local_ai_model_help_in_deciding_model/,[removed],0,,pullpush-archive,2026-12-16T07:59:11.069Z,"# i wanna run local ai model, help in deciding model [d]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/colourlesshole
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T07:40:39.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x323ep/i_wanna_run_local_ai_model_help_in_deciding_model/
+- **Flair:** Research
+
+## Post Content
+
+[removed]"
+1x2yoxe,MachineLearning,What ai is best to operate a system from screen video [p],angrykirby,1,1,0,Project,False,1791692291,2026-10-11T04:18:11.000Z,https://www.reddit.com/r/MachineLearning/comments/1x2yoxe/what_ai_is_best_to_operate_a_system_from_screen/,https://www.reddit.com/r/MachineLearning/comments/1x2yoxe/what_ai_is_best_to_operate_a_system_from_screen/,[removed],0,,pullpush-archive,2026-12-16T07:59:11.104Z,"# What ai is best to operate a system from screen video [p]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/angrykirby
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T04:18:11.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x2yoxe/what_ai_is_best_to_operate_a_system_from_screen/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"
+1x2uklq,MachineLearning,"Has machine learning research gotten more ""wordy""? [D]",NeighborhoodFatCat,1,1,0,Discussion,False,1791679147,2026-10-11T00:39:07.000Z,https://www.reddit.com/r/MachineLearning/comments/1x2uklq/has_machine_learning_research_gotten_more_wordy_d/,https://www.reddit.com/r/MachineLearning/comments/1x2uklq/has_machine_learning_research_gotten_more_wordy_d/,"I feel like I am unable to digest most machine learning research these days. The primary reason is because I feel like they have gotten tremendously wordy. I find it not uncommon to find research papers consisting of 20+, 30+, 40+ pages of pure texts. An example is [https://arxiv.org/pdf/2302.13971](https://arxiv.org/pdf/2302.13971) I understand this is in the context of LLM but I've also noticed this trend outside of LLM, even in things like optimization. 
+
+Also because the papers seem to have gotten wordy, it is possible to come across some undefined (suspected) new terminology due to word usage. An example (and not a research paper per-se) is [https://transformer-circuits.pub/2021/framework/index.html](https://transformer-circuits.pub/2021/framework/index.html) Ok, if you just scroll down you do find that blog is interspersed with mathematical formulas, but the writing just feels off. The authors mixes colloquial conversational structure into a scientific publication ""a lot of ..."", ""we don't feel"". This makes thing unreadable in my honest opinion. 
+
+At the same time, I feel mathematical explanation are becoming rarer in some research areas. There seems to be an over-reliance on ""block diagrams"", except diagrams misses a lot of details and virtually impossible to translate into math/code without a bunch of guess works. ",0,,pullpush-archive,2026-12-16T07:59:11.217Z,"# Has machine learning research gotten more ""wordy""? [D]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/NeighborhoodFatCat
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-11T00:39:07.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x2uklq/has_machine_learning_research_gotten_more_wordy_d/
+- **Flair:** Discussion
+
+## Post Content
+
+I feel like I am unable to digest most machine learning research these days. The primary reason is because I feel like they have gotten tremendously wordy. I find it not uncommon to find research papers consisting of 20+, 30+, 40+ pages of pure texts. An example is [https://arxiv.org/pdf/2302.13971](https://arxiv.org/pdf/2302.13971) I understand this is in the context of LLM but I've also noticed this trend outside of LLM, even in things like optimization. 
+
+Also because the papers seem to have gotten wordy, it is possible to come across some undefined (suspected) new terminology due to word usage. An example (and not a research paper per-se) is [https://transformer-circuits.pub/2021/framework/index.html](https://transformer-circuits.pub/2021/framework/index.html) Ok, if you just scroll down you do find that blog is interspersed with mathematical formulas, but the writing just feels off. The authors mixes colloquial conversational structure into a scientific publication ""a lot of ..."", ""we don't feel"". This makes thing unreadable in my honest opinion. 
+
+At the same time, I feel mathematical explanation are becoming rarer in some research areas. There seems to be an over-reliance on ""block diagrams"", except diagrams misses a lot of details and virtually impossible to translate into math/code without a bunch of guess works."
+1x2r8ad,MachineLearning,Please help decide a laptop. Windows vs Macbok [R],RChiru,1,1,0,Discussion,False,1791669463,2026-10-10T21:57:43.000Z,https://www.reddit.com/r/MachineLearning/comments/1x2r8ad/please_help_decide_a_laptop_windows_vs_macbok_r/,https://www.reddit.com/r/MachineLearning/comments/1x2r8ad/please_help_decide_a_laptop_windows_vs_macbok_r/,[removed],0,,pullpush-archive,2026-12-16T07:59:11.278Z,"# Please help decide a laptop. Windows vs Macbok [R]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/RChiru
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-10T21:57:43.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x2r8ad/please_help_decide_a_laptop_windows_vs_macbok_r/
+- **Flair:** Discussion
+
+## Post Content
+
+[removed]"
+1x2jx28,MachineLearning,"I replaced softmax attention with the quantum Born rule (|⟨Q,K⟩|²), and it trains",SecureChats,1,1,0,Research,False,1791650761,2026-10-10T16:46:01.000Z,https://arxiv.org/abs/2610.08592,https://www.reddit.com/r/MachineLearning/comments/1x2jx28/i_replaced_softmax_attention_with_the_quantum/,,0,,pullpush-archive,2026-12-16T07:59:11.304Z,"# I replaced softmax attention with the quantum Born rule (|⟨Q,K⟩|²), and it trains
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/SecureChats
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-10T16:46:01.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x2jx28/i_replaced_softmax_attention_with_the_quantum/
+- **Flair:** Research
+- **External Link:** https://arxiv.org/abs/2610.08592"
+1x2hqwz,MachineLearning,ICLR submissions are broken. Maybe a prediction market? [P],benedict-armstrong,1,1,0,Project,False,1791645294,2026-10-10T15:14:54.000Z,https://www.reddit.com/r/MachineLearning/comments/1x2hqwz/iclr_submissions_are_broken_maybe_a_prediction/,https://www.reddit.com/r/MachineLearning/comments/1x2hqwz/iclr_submissions_are_broken_maybe_a_prediction/,[removed],0,,pullpush-archive,2026-12-16T07:59:11.384Z,"# ICLR submissions are broken. Maybe a prediction market? [P]
+
+- **Subreddit:** r/MachineLearning
+- **Author:** u/benedict-armstrong
+- **Score:** 1 (upvote ratio: 100%)
+- **Comments:** 0
+- **Published:** 2026-10-10T15:14:54.000Z
+- **Permalink:** https://www.reddit.com/r/MachineLearning/comments/1x2hqwz/iclr_submissions_are_broken_maybe_a_prediction/
+- **Flair:** Project
+
+## Post Content
+
+[removed]"

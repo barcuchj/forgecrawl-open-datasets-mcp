@@ -1,0 +1,118 @@
+{
+  "slug": "spa-content-markdown-crawler",
+  "category": "ai",
+  "runId": "0lfrCsIvdOtsH0tHd",
+  "collectedAt": "2026-12-16T08:00:27.805Z",
+  "status": "SUCCEEDED",
+  "durationSec": 168.51,
+  "costUsd": 0.00754,
+  "totalRows": 10,
+  "columns": [
+    "url",
+    "finalUrl",
+    "httpStatus",
+    "title",
+    "wordCount",
+    "markdownLength",
+    "markdown",
+    "extractedAt",
+    "error"
+  ],
+  "sampleRows": [
+    {
+      "url": "https://apify.com",
+      "finalUrl": "https://apify.com/",
+      "httpStatus": 200,
+      "title": "Apify: Marketplace of ready-to-run tools for AI",
+      "wordCount": 1890,
+      "markdownLength": 13695,
+      "markdown": "- Apify: Marketplace of ready-to-run tools for AI \n\n[\nMeet Server Actors: always-on APIs ](/store/collections/server-actors)[\nNew \nMeet Server Actors: always-on APIs for real-time web data ](/store/collections/server-...",
+      "extractedAt": "2026-12-16T07:58:15.114Z"
+    },
+    {
+      "url": "https://n8n.io",
+      "finalUrl": "https://n8n.io/",
+      "httpStatus": 200,
+      "title": "AI Workflow Automation Platform - n8n",
+      "wordCount": 1406,
+      "markdownLength": 7211,
+      "markdown": "AI Workflow Automation Platform - n8n \n- \n\nSee [llms.txt](/llms.txt) for all machine-readable content. \n\n# Build the agent. Understand its workflow. Build the agent. \nUnderstand its w o r k f l o w . \n\nn8n is the plat...",
+      "extractedAt": "2026-12-16T07:58:33.321Z"
+    },
+    {
+      "url": "https://huggingface.co/models",
+      "error": "page.goto: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://huggingface.co/models\", waiting until \"networkidle\"\u001b[22m\n",
+      "extractedAt": "2026-12-16T07:58:58.949Z"
+    },
+    {
+      "url": "https://vercel.com",
+      "finalUrl": "https://vercel.com/",
+      "httpStatus": 200,
+      "title": "Agentic Infrastructure - Vercel",
+      "wordCount": 185,
+      "markdownLength": 1240,
+      "markdown": "- Agentic Infrastructure - Vercel \n[Skip to content](#geist-skip-nav)\n\nNew \n\nThe State of Production AI in 2026 \n[ Read the report ](/blog/the-state-of-production-ai-in-2026) \n\nDrop to deploy Loading \n\n## Build agents...",
+      "extractedAt": "2026-12-16T07:59:06.844Z"
+    },
+    {
+      "url": "https://stripe.com",
+      "finalUrl": "https://stripe.com/",
+      "httpStatus": 200,
+      "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+      "wordCount": 1876,
+      "markdownLength": 14680,
+      "markdown": "Stripe | Financial Infrastructure to Grow Your Revenue \n\n- \n\nGlobal GDP running on Stripe: \n# Financial infrastructure to grow your revenue. Accept payments, handle business banking, 1 and implement custom revenue mod...",
+      "extractedAt": "2026-12-16T07:59:13.240Z"
+    },
+    {
+      "url": "https://linear.app",
+      "finalUrl": "https://linear.app/",
+      "httpStatus": 200,
+      "title": "Linear – Plan, build, and review software",
+      "wordCount": 732,
+      "markdownLength": 5026,
+      "markdown": "- Linear – Plan, build, and review software \n\n[Skip to content →](#skip-nav)\n[ Introducing the new Linear The new Linear The place where your team builds. See announcement Learn more → ](/releases/2026) \n\n# Where your...",
+      "extractedAt": "2026-12-16T07:59:33.715Z"
+    },
+    {
+      "url": "https://supabase.com",
+      "finalUrl": "https://supabase.com/",
+      "httpStatus": 200,
+      "title": "Supabase | The Postgres Development Platform",
+      "wordCount": 1285,
+      "markdownLength": 9750,
+      "markdown": "- Supabase | The Postgres Development Platform \n\n[ Skip to content ](#main) \n\n[ 116K ](https://github.com/supabase/supabase)\n[ Sign in ](https://supabase.com/dashboard/sign-in)[ Start your project ](https://supabase.c...",
+      "extractedAt": "2026-12-16T07:59:55.425Z"
+    },
+    {
+      "url": "https://react.dev",
+      "finalUrl": "https://react.dev/",
+      "httpStatus": 200,
+      "title": "React",
+      "wordCount": 1509,
+      "markdownLength": 12870,
+      "markdown": "React \n\n# React\n\nThe library for web and native user interfaces \n[Learn React](/learn)[API Reference](/reference/react) \n\n## Create user interfaces from components\n\nReact lets you build user interfaces out of individu...",
+      "extractedAt": "2026-12-16T08:00:01.127Z"
+    },
+    {
+      "url": "https://nextjs.org",
+      "finalUrl": "https://nextjs.org/",
+      "httpStatus": 200,
+      "title": "Next.js by Vercel - The React Framework",
+      "wordCount": 585,
+      "markdownLength": 4965,
+      "markdown": "- Next.js by Vercel - The React Framework \n\n# The React Framework for the Web\n\nUsed by the world's largest companies, Next.js enables you to create high-quality web applications with the power of React components. \n\n$...",
+      "extractedAt": "2026-12-16T08:00:07.403Z"
+    },
+    {
+      "url": "https://crawlee.dev",
+      "finalUrl": "https://crawlee.dev/",
+      "httpStatus": 200,
+      "title": "Crawlee · Build reliable crawlers. Fast.",
+      "wordCount": 342,
+      "markdownLength": 4017,
+      "markdown": "Crawlee · Build reliable crawlers. Fast. \n\n[Skip to main content](#__docusaurus_skipToContent_fallback) \n\n# Build reliable web scrapers. Fast.\n\nCrawlee is a web scraping library for JavaScript and Python. It handles b...",
+      "extractedAt": "2026-12-16T08:00:26.263Z"
+    }
+  ]
+}

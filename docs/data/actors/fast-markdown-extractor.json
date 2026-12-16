@@ -1,0 +1,322 @@
+{
+  "slug": "fast-markdown-extractor",
+  "category": "ai",
+  "runId": "CfdZC2ixeUthnsnxI",
+  "collectedAt": "2026-12-16T07:57:31.274Z",
+  "status": "SUCCEEDED",
+  "durationSec": 7.13,
+  "costUsd": 0.00044,
+  "totalRows": 30,
+  "columns": [
+    "url",
+    "finalUrl",
+    "httpStatus",
+    "title",
+    "wordCount",
+    "markdownLength",
+    "markdown",
+    "extractedAt"
+  ],
+  "sampleRows": [
+    {
+      "url": "https://docs.apify.com/platform/actors",
+      "finalUrl": "https://docs.apify.com/actors",
+      "httpStatus": 200,
+      "title": "Actors | Platform | Apify Documentation",
+      "wordCount": 417,
+      "markdownLength": 2503,
+      "markdown": "Actors | Platform | Apify Documentation \n- \n\nSkip to main content \n\nOn this page \n\n# Actors\n\nCopy for LLM\n\nActors are serverless cloud programs that take a structured JSON input, perform a task (web scraping, browser ...",
+      "extractedAt": "2026-12-16T07:57:27.021Z"
+    },
+    {
+      "url": "https://docs.apify.com/academy/web-scraping-for-beginners",
+      "finalUrl": "https://docs.apify.com/academy/scraping-basics-javascript",
+      "httpStatus": 200,
+      "title": "Web scraping basics for JavaScript devs | Academy | Apify Documentation",
+      "wordCount": 1051,
+      "markdownLength": 6591,
+      "markdown": "Web scraping basics for JavaScript devs | Academy | Apify Documentation \n- \n\nSkip to main content \n\nOn this page \n\n# Web scraping basics for JavaScript devs\n\nCopy for LLM\n\nLearn how to use JavaScript to extract inform...",
+      "extractedAt": "2026-12-16T07:57:27.115Z"
+    },
+    {
+      "url": "https://docs.n8n.io/workflows/",
+      "finalUrl": "https://docs.n8n.io/build/understand-workflows",
+      "httpStatus": 200,
+      "title": "Understand workflows | Build | n8n Docs",
+      "wordCount": 352,
+      "markdownLength": 3480,
+      "markdown": "- Understand workflows | Build | n8n Docs \n\nFor the complete documentation index, see [llms.txt](https://docs.n8n.io/llms.txt). Markdown versions of documentation pages are available by appending .md to page URLs. [Sk...",
+      "extractedAt": "2026-12-16T07:57:27.344Z"
+    },
+    {
+      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+      "finalUrl": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest",
+      "httpStatus": 200,
+      "title": "HTTP Request | Nodes | n8n Docs",
+      "wordCount": 3163,
+      "markdownLength": 25000,
+      "markdown": "- HTTP Request | Nodes | n8n Docs \n\nFor the complete documentation index, see [llms.txt](https://docs.n8n.io/llms.txt). Markdown versions of documentation pages are available by appending .md to page URLs. [Skip to co...",
+      "extractedAt": "2026-12-16T07:57:27.505Z"
+    },
+    {
+      "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+      "finalUrl": "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+      "httpStatus": 200,
+      "title": "What is GitHub? - GitHub Docs",
+      "wordCount": 717,
+      "markdownLength": 5225,
+      "markdown": "- What is GitHub? - GitHub Docs \n\n[Skip to main content](#main-content)\n\n[ Skip to content ](#main-content) \n\nCollapse sidebar \nExpand sidebar \n\nIn this article \n\n# What is GitHub?\n\nGitHub is a platform that supports ...",
+      "extractedAt": "2026-12-16T07:57:27.531Z"
+    },
+    {
+      "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "finalUrl": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "httpStatus": 200,
+      "title": "Understanding GitHub Actions - GitHub Docs",
+      "wordCount": 1122,
+      "markdownLength": 8485,
+      "markdown": "- Understanding GitHub Actions - GitHub Docs \n\n[Skip to main content](#main-content)\n\n[ Skip to content ](#main-content) \n\nCollapse sidebar \nExpand sidebar \n\nIn this article \n\n# Understanding GitHub Actions\n\nLearn the...",
+      "extractedAt": "2026-12-16T07:57:27.539Z"
+    },
+    {
+      "url": "https://docs.python.org/3/tutorial/index.html",
+      "finalUrl": "https://docs.python.org/3/tutorial/index.html",
+      "httpStatus": 200,
+      "title": "The Python Tutorial &#8212; Python 3.15.3 documentation",
+      "wordCount": 1188,
+      "markdownLength": 13591,
+      "markdown": "The Python Tutorial &#8212; Python 3.15.3 documentation \n\n- \n\n### Navigation\n\n[index](../genindex.html)\n\n- \n[modules](../py-modindex.html) |\n\n- \n[next](appetite.html) |\n\n- \n[previous](../whatsnew/changelog.html) |\n\n- ...",
+      "extractedAt": "2026-12-16T07:57:27.554Z"
+    },
+    {
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "finalUrl": "https://docs.python.org/3/library/asyncio.html",
+      "httpStatus": 200,
+      "title": "asyncio — Asynchronous I/O &#8212; Python 3.15.3 documentation",
+      "wordCount": 658,
+      "markdownLength": 6115,
+      "markdown": "asyncio — Asynchronous I/O &#8212; Python 3.15.3 documentation \n\n- \n\n### Navigation\n\n[index](../genindex.html)\n\n- \n[modules](../py-modindex.html) |\n\n- \n[next](asyncio-runner.html) |\n\n- \n[previous](ipc.html) |\n\n- \n\n- [...",
+      "extractedAt": "2026-12-16T07:57:27.570Z"
+    },
+    {
+      "url": "https://fastapi.tiangolo.com/",
+      "finalUrl": "https://fastapi.tiangolo.com/",
+      "httpStatus": 200,
+      "title": "FastAPI - FastAPI",
+      "wordCount": 2937,
+      "markdownLength": 23562,
+      "markdown": "- \n\nFastAPI - FastAPI \n\n[\nSkip to content\n](#fastapi)\n\n[\n\nDeploy on FastAPI Cloud 🚀\n](https://fastapicloud.com)\n\n[\n\nFollow @fastapi on X (Twitter) to stay updated\n](https://x.com/fastapi)\n\n[\n\nFollow FastAPI on LinkedI...",
+      "extractedAt": "2026-12-16T07:57:27.642Z"
+    },
+    {
+      "url": "https://fastapi.tiangolo.com/tutorial/first-steps/",
+      "finalUrl": "https://fastapi.tiangolo.com/tutorial/first-steps/",
+      "httpStatus": 200,
+      "title": "First Steps - FastAPI",
+      "wordCount": 2509,
+      "markdownLength": 20348,
+      "markdown": "- \n\nFirst Steps - FastAPI \n\n[\nSkip to content\n](#first-steps)\n\n[\n\nDeploy on FastAPI Cloud 🚀\n](https://fastapicloud.com)\n\n[\n\nFollow @fastapi on X (Twitter) to stay updated\n](https://x.com/fastapi)\n\n[\n\nFollow FastAPI on...",
+      "extractedAt": "2026-12-16T07:57:27.691Z"
+    },
+    {
+      "url": "https://docs.pydantic.dev/latest/",
+      "finalUrl": "https://pydantic.dev/docs/validation/latest/get-started/",
+      "httpStatus": 200,
+      "title": "Pydantic Validation | Pydantic Docs",
+      "wordCount": 1414,
+      "markdownLength": 15558,
+      "markdown": "Pydantic Validation | Pydantic Docs \n- [Skip to content](#_top) \n\nTheme [ pydantic/pydantic ](https://github.com/pydantic/pydantic) Get Started [ Welcome to Pydantic ](/docs/validation/latest/get-started/) \n- [ Why us...",
+      "extractedAt": "2026-12-16T07:57:27.786Z"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/index",
+      "finalUrl": "https://huggingface.co/docs/transformers/index",
+      "httpStatus": 200,
+      "title": "Transformers · Hugging Face",
+      "wordCount": 1178,
+      "markdownLength": 8807,
+      "markdown": "- \n\nTransformers · Hugging Face \n\nTransformers documentation \n\nTransformers \n\n# Transformers\n🏡 View all docs AWS Trainium & Inferentia Accelerate Bitsandbytes CLI Chat UI Dataset viewer Datasets Deploying on AWS Diffu...",
+      "extractedAt": "2026-12-16T07:57:27.880Z"
+    },
+    {
+      "url": "https://huggingface.co/docs/datasets/index",
+      "finalUrl": "https://huggingface.co/docs/datasets/index",
+      "httpStatus": 200,
+      "title": "Datasets · Hugging Face",
+      "wordCount": 415,
+      "markdownLength": 3000,
+      "markdown": "Datasets · Hugging Face \n\nDatasets documentation \n\nDatasets \n\n# Datasets\n🏡 View all docs AWS Trainium & Inferentia Accelerate Bitsandbytes CLI Chat UI Dataset viewer Datasets Deploying on AWS Diffusers Google Cloud Go...",
+      "extractedAt": "2026-12-16T07:57:28.128Z"
+    },
+    {
+      "url": "https://docs.anthropic.com/en/docs/welcome",
+      "finalUrl": "https://platform.claude.com/docs/en/home",
+      "httpStatus": 200,
+      "title": "Start building with Claude - Claude Platform Docs",
+      "wordCount": 1123,
+      "markdownLength": 9028,
+      "markdown": "- Start building with Claude - Claude Platform Docs \n\n# Start building\nwith Claude\n\nClaude Platform gives you programmatic access to the same Claude models used in claude.ai and Claude Code. \n Search ⌘   K Ctrl   K \n...",
+      "extractedAt": "2026-12-16T07:57:28.353Z"
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "finalUrl": "https://aistudio.google.com/docs",
+      "httpStatus": 200,
+      "title": "Docs - Gemini API | Google AI Studio",
+      "wordCount": 8,
+      "markdownLength": 36,
+      "markdown": "Docs - Gemini API | Google AI Studio",
+      "extractedAt": "2026-12-16T07:57:28.746Z"
+    },
+    {
+      "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+      "finalUrl": "https://nodejs.org/learn/getting-started/introduction-to-nodejs",
+      "httpStatus": 200,
+      "title": "Introduction to Node.js | Node.js Learn",
+      "wordCount": 1446,
+      "markdownLength": 12639,
+      "markdown": "Introduction to Node.js | Node.js Learn \n\n- \n\nNavigation Introduction to Node.js \nGetting Started [\nIntroduction to Node.js ](/learn/getting-started/introduction-to-nodejs)\n- [\nHow much JavaScript do you need to know ...",
+      "extractedAt": "2026-12-16T07:57:28.831Z"
+    },
+    {
+      "url": "https://react.dev/learn",
+      "finalUrl": "https://react.dev/learn",
+      "httpStatus": 200,
+      "title": "Quick Start – React",
+      "wordCount": 2567,
+      "markdownLength": 14956,
+      "markdown": "Quick Start – React \n- \n\n[Learn React](/learn) Copy page Copy \n# Quick Start[ ](#undefined)\n\nWelcome to the React documentation! This page will give you an introduction to 80% of the React concepts that you will use o...",
+      "extractedAt": "2026-12-16T07:57:28.887Z"
+    },
+    {
+      "url": "https://nextjs.org/docs",
+      "finalUrl": "https://nextjs.org/docs",
+      "httpStatus": 200,
+      "title": "Next.js Docs",
+      "wordCount": 484,
+      "markdownLength": 3711,
+      "markdown": "- Next.js Docs \n\nThis page is also available as Markdown: request this page&#x27;s URL with an Accept: text/markdown header. For an index of Next.js documentation , see [/docs/llms.txt](/docs/llms.txt). \nMenu \n\n# Next...",
+      "extractedAt": "2026-12-16T07:57:28.960Z"
+    },
+    {
+      "url": "https://tailwindcss.com/docs/installation/using-vite",
+      "finalUrl": "https://tailwindcss.com/docs/installation/using-vite",
+      "httpStatus": 200,
+      "title": "Installing Tailwind CSS with Vite - Tailwind CSS",
+      "wordCount": 403,
+      "markdownLength": 2951,
+      "markdown": "- Installing Tailwind CSS with Vite - Tailwind CSS \n\n[ ](/) v 4.3 \n⌘K Ctrl K [Docs](/docs)[Play](https://play.tailwindcss.com/)[Blog](/blog)[Showcase](/showcase)[Partners](/partners)[ Plus ](/plus?ref=top)[ ](https://...",
+      "extractedAt": "2026-12-16T07:57:29.016Z"
+    },
+    {
+      "url": "https://vite.dev/guide/",
+      "finalUrl": "https://vite.dev/guide/",
+      "httpStatus": 200,
+      "title": "Getting Started | Vite",
+      "wordCount": 1441,
+      "markdownLength": 10881,
+      "markdown": "Getting Started | Vite \n\n- \n\n[Skip to content](#VPContent) \n\nMenu \nReturn to top \n\n[ \nBuilding Together \nViteConf 2026 \nView the replays ](https://viteconf.org/live) \n\n# Getting Started [​](#getting-started)\n\n## Overv...",
+      "extractedAt": "2026-12-16T07:57:29.052Z"
+    },
+    {
+      "url": "https://playwright.dev/docs/intro",
+      "finalUrl": "https://playwright.dev/docs/intro",
+      "httpStatus": 200,
+      "title": "Installation | Playwright",
+      "wordCount": 639,
+      "markdownLength": 4278,
+      "markdown": "Installation | Playwright \n- \n\nSkip to main content \n\nOn this page \n\n## Introduction ​ \n\nPlaywright Test is an end-to-end test framework for modern web apps. It bundles test runner, assertions, isolation, parallelizat...",
+      "extractedAt": "2026-12-16T07:57:29.068Z"
+    },
+    {
+      "url": "https://crawlee.dev/js/docs/introduction",
+      "finalUrl": "https://crawlee.dev/js/docs/introduction",
+      "httpStatus": 200,
+      "title": "Introduction | Crawlee for JavaScript · Build reliable crawlers. Fast.",
+      "wordCount": 364,
+      "markdownLength": 2261,
+      "markdown": "Introduction | Crawlee for JavaScript · Build reliable crawlers. Fast. \n- \n\nSkip to main content \n\nVersion: 4.0 \nOn this page \n\n# Introduction\n\nCrawlee covers your crawling and scraping end-to-end and helps you build ...",
+      "extractedAt": "2026-12-16T07:57:29.226Z"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/tutorial-start.html",
+      "finalUrl": "https://www.postgresql.org/docs/current/tutorial-start.html",
+      "httpStatus": 200,
+      "title": "PostgreSQL: Documentation: 19: Chapter 1. Getting Started",
+      "wordCount": 150,
+      "markdownLength": 2189,
+      "markdown": "PostgreSQL: Documentation: 19: Chapter 1. Getting Started \n\nNovember 19, 2026: [PostgreSQL 19 Released!](/about/news/postgresql-19-released-3449/)\n\n[Documentation](/docs/) &rarr; [PostgreSQL 19](/docs/19/index.html)\n\n...",
+      "extractedAt": "2026-12-16T07:57:29.815Z"
+    },
+    {
+      "url": "https://redis.io/docs/latest/develop/get-started/",
+      "finalUrl": "https://redis.io/docs/latest/develop/get-started/",
+      "httpStatus": 200,
+      "title": "Quick starts | Docs",
+      "wordCount": 122,
+      "markdownLength": 1131,
+      "markdown": "- \n\nQuick starts | Docs \n\n{\"categories\":[\"docs\",\"develop\",\"stack\",\"oss\",\"rs\",\"rc\",\"oss\",\"kubernetes\",\"clients\"],\"description\":\"Redis quick start guides\\n\",\"duplicateOf\":\"head:data-ai-metadata\",\"location\":\"body\",\"title...",
+      "extractedAt": "2026-12-16T07:57:29.856Z"
+    },
+    {
+      "url": "https://docs.docker.com/get-started/",
+      "finalUrl": "https://docs.docker.com/learn/",
+      "httpStatus": 200,
+      "title": "Docker Learn",
+      "wordCount": 295,
+      "markdownLength": 2099,
+      "markdown": "- Docker Learn [Skip to content](#main-content) \nSearch Docker Learn \n\nAsk Docker Get help with your Docker questions ↗ \nSearch learning paths, guides, and videos. \nDocker Learn Esc to close \n\nDocker Learn \n# Learn Do...",
+      "extractedAt": "2026-12-16T07:57:29.897Z"
+    },
+    {
+      "url": "https://kubernetes.io/docs/concepts/overview/",
+      "finalUrl": "https://kubernetes.io/docs/concepts/overview/",
+      "httpStatus": 200,
+      "title": "Overview | Kubernetes",
+      "wordCount": 1534,
+      "markdownLength": 11232,
+      "markdown": "- Overview | Kubernetes \n\nEdit this page \n[ Create child page](https://github.com/kubernetes/website/new/main/content/en/docs/concepts/overview/_index.md?filename=change-me.md&value=---%0Atitle%3A+%22Long+Page+Title%2...",
+      "extractedAt": "2026-12-16T07:57:29.925Z"
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/",
+      "finalUrl": "https://developers.cloudflare.com/workers/",
+      "httpStatus": 200,
+      "title": "Overview · Cloudflare Workers docs",
+      "wordCount": 385,
+      "markdownLength": 4046,
+      "markdown": "Overview · Cloudflare Workers docs \n- [Skip to content](#main-content) Documentation Index\nFetch the complete documentation index at: https://developers.cloudflare.com/workers/llms.txt\nUse this file to discover all av...",
+      "extractedAt": "2026-12-16T07:57:29.974Z"
+    },
+    {
+      "url": "https://docs.stripe.com/api",
+      "finalUrl": "https://docs.stripe.com/api",
+      "httpStatus": 200,
+      "title": "Stripe API Reference",
+      "wordCount": 1733,
+      "markdownLength": 16151,
+      "markdown": "Stripe API Reference \n\n- \n\n[](https://stripe.com/_operator/edge-routing/route-inspector/519)\n\n[\n](/api) \n\nFind anything \n/ \n\nAsk AI \n\n[ Introduction ](https://docs.stripe.com/api) \n\n[ Authentication ](https://docs.str...",
+      "extractedAt": "2026-12-16T07:57:30.498Z"
+    },
+    {
+      "url": "https://vercel.com/docs",
+      "finalUrl": "https://vercel.com/docs",
+      "httpStatus": 200,
+      "title": "Vercel Documentation",
+      "wordCount": 1265,
+      "markdownLength": 9842,
+      "markdown": "- Vercel Documentation \n[Skip to content](#geist-skip-nav) \n\n# Ship anything with Vercel\n\nDeploy your first app, set up your coding agent to build and deploy on Vercel, or call any AI model through AI Gateway. \n[ Get ...",
+      "extractedAt": "2026-12-16T07:57:31.025Z"
+    },
+    {
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "finalUrl": "https://martinfowler.com/articles/microservices.html",
+      "httpStatus": 200,
+      "title": "Microservices",
+      "wordCount": 3859,
+      "markdownLength": 25000,
+      "markdown": "Microservices \n\n- \n\n# Microservices\n\na definition of this new architectural term \n\nThe term “Microservice Architecture” has sprung up over the\nlast few years to describe a particular way of designing software\napplicat...",
+      "extractedAt": "2026-12-16T07:57:31.051Z"
+    }
+  ]
+}

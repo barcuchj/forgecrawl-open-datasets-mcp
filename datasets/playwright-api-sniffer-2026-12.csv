@@ -1,0 +1,31 @@
+pageUrl,method,apiUrl,status,resourceType,contentType
+https://crates.io/crates,GET,https://crates.io/api/v1/site_metadata,200,fetch,application/json
+https://crates.io/crates,GET,https://play.rust-lang.org/meta/crates,200,fetch,application/json
+https://crates.io/crates,GET,https://crates.io/api/v1/crates?page=1&per_page=50&sort=recent-downloads,200,fetch,application/json
+https://petstore.swagger.io/,POST,https://cdn.dreamdata.cloud/api/v1/p,200,fetch,application/json; charset=utf-8
+https://petstore.swagger.io/,POST,https://www.google-analytics.com/g/collect?v=2&tid=G-F11FV1HQ2E&gtm=45je6ce1v9187985176za20gzb895827058zd895827058xf1&_p=1797408349959&gcs=G111&gcd=13v3v3v3v5l1&npa=0&dma=0&gdid=dMzY0Yz&_eu=EEA&ae=a&cid=659447870.1797408351&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124706729~124706737~124843771&sid=1797408350&sct=1&seg=0&dl=https%3A%2F%2Fpetstore.swagger.io%2F&dt=Swagger%20UI&_tu=CA&en=scroll&_fv=1&_nsi=1&_ss=1&epn.percent_scrolled=90&tfd=775,204,fetch,text/plain
+https://petstore.swagger.io/,GET,https://petstore.swagger.io/v2/swagger.json,200,fetch,application/json
+https://n8n.io/workflows,GET,https://n8n.io/workflows/_payload.json?_b=d1c88d7b-1d97-4b46-9b65-aa3a52b46f0a,200,fetch,application/json
+https://n8n.io/workflows,GET,https://api.n8n.io/api/templates/workflows/7639,404,fetch,application/json; charset=utf-8
+https://n8n.io/workflows,POST,https://n8n.io/cdn-cgi/rum?,204,xhr,text/plain
+https://n8n.io/workflows,GET,https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.81.0/dist/dotlottie-player.wasm,200,fetch,application/wasm
+https://n8n.io/workflows,GET,https://n8n.io/assets/lottie/icon-chevron.lottie,200,fetch,application/octet-stream
+https://n8n.io/workflows,GET,https://n8n.io/assets/lottie/icon-burger.lottie,200,fetch,application/octet-stream
+https://n8n.io/workflows,GET,https://n8n.io/assets/lottie/logo-n8n-hover-snapped.lottie,200,fetch,application/octet-stream
+https://n8n.io/workflows,GET,https://n8n.io/_nuxt/builds/meta/d1c88d7b-1d97-4b46-9b65-aa3a52b46f0a.json,200,fetch,application/json
+https://huggingface.co/models,POST,https://de5282c3ca0c.edge.sdk.awswaf.com/de5282c3ca0c/526cf06acb0d/mp_verify?region=us-east-1,200,fetch,application/json
+https://huggingface.co/models,POST,https://de5282c3ca0c.edge.sdk.awswaf.com/de5282c3ca0c/526cf06acb0d/telemetry,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/ingest/array/phc_7ToS2jDeWBlMu4n2JoNzoA1FnArdKwFMFoHVnAqQ6O1/config,200,fetch,application/json
+https://openrouter.ai/models,POST,https://openrouter.ai/cdn-cgi/rum?,204,xhr,text/plain
+https://openrouter.ai/models,POST,https://openrouter.ai/g7q4/ga/g/c?v=2&tid=G-R8YZRJS2XN&gtm=45g92e6ce1v9122632899za20czd9122632899xf4&_p=1797408355519&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dY2FjZD&_eu=AAAAAGAC&_uip=%3A%3A&cid=2015862381.1797408359&fp=1&frm=0&pscdl=denied&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=US-VA&_gsid=rR_hEEt0paenU0PuQ-p1cKgIEnDTr5tNDQ&gaf=2&_s=1&tag_exp=115938465~115938468~120213116~120385422~124706729~124706737~124896444&sid=1797408358&sct=1&seg=0&dl=https%3A%2F%2Fopenrouter.ai%2Fmodels&dt=Compare%20AI%20Models%3A%20Pricing%2C%20Context%20%26%20Benchmarks%20%7C%20OpenRouter&gtb=1&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&gap.gtb=1&tfd=3291,204,fetch,text/plain
+https://openrouter.ai/models,POST,https://openrouter.ai/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.07077763452716523:1797403534:Jlj-tgn95i2gKBsEiixplczCW-8-Q1lA2UtMF4Lt0d4/a6ac2f8d4d4538ab,200,xhr,text/plain; charset=UTF-8
+https://openrouter.ai/models,GET,https://clerk.openrouter.ai/v1/environment?__clerk_api_version=2026-08-20&_clerk_js_version=6.41.0,200,fetch,application/json
+https://openrouter.ai/models,GET,https://clerk.openrouter.ai/v1/client?__clerk_api_version=2026-08-20&_clerk_js_version=6.41.0,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/api/frontend/v1/public/platform/maintenance-banners,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/api/frontend/statsig-bootstrap,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/api/frontend/v1/public/catalog/catalog/models,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/api/frontend/v1/public/catalog/all-providers,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/api/frontend/v1/public/catalog/provider-filters,200,fetch,application/json
+https://openrouter.ai/models,GET,https://openrouter.ai/api/frontend/v1/public/catalog/models/find?active=true&fmt=cards,200,fetch,application/json
+https://openrouter.ai/models,POST,https://openrouter.ai/g7q4/ag/g/c?v=2&tid=G-R8YZRJS2XN&gtm=45g92e6ce1v9122632899za204zd9122632899xf4&_p=1797408355519&_gaz=1&gcs=G111&gcu=1&gcd=13r3v3r3r5l1&npa=0&dma=0&gdid=dY2FjZD&_eu=AAAAAGQC&_uip=%3A%3A&cid=2015862381.1797408359&fp=1&frm=0&gcut=3&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=US-VA&_gsid=y1JcdH9mN_CY_WOgYrtTar7USujFdEB0cQ&gaf=2&_s=2&tag_exp=115938465~115938468~120213116~120385422~124706729~124706737~124896444&sid=1797408358&sct=1&seg=1&dl=https%3A%2F%2Fopenrouter.ai%2Fmodels&dt=Compare%20AI%20Models%3A%20Pricing%2C%20Context%20%26%20Benchmarks%20%7C%20OpenRouter&gtb=2&en=user_engagement&gap.gtb=2&_et=15687&tfd=19177,204,fetch,text/plain
+https://openrouter.ai/models,GET,https://1-dq226rj4aqd46rfrvkayl3vuji-vml2zjhfaybolmgcpaq4cbbn3u-mp.client.protect.clerk.com/ins_2PiQqkvRQeepwGvkV1YD8Aot5zR/probe,200,fetch,text/plain;charset=utf-8

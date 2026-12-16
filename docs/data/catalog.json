@@ -1,0 +1,1027 @@
+{
+  "generatedAt": "2026-12-16T08:12:12Z",
+  "actorCount": 35,
+  "standbyCount": 6,
+  "completedBenchmarks": 35,
+  "totalActorRows": 3137,
+  "megaStudiesRows": 53604,
+  "totalCombinedRows": 56741,
+  "totalBenchmarkCostUsd": 0.0927,
+  "actors": [
+    {
+      "slug": "willhaben-at-scraper",
+      "category": "realestate",
+      "standby": false,
+      "price": "$0.60/1k",
+      "actorUrl": "https://apify.com/forgecrawl/willhaben-at-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://n8n.io/workflows/25045",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/willhaben-at-scraper-2026-12.csv",
+      "dataUrl": "data/actors/willhaben-at-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "5MnaqnQ9d74k1oxMD",
+      "collectedAt": "2026-12-16T07:59:34.843Z",
+      "totalRows": 120,
+      "durationSec": 25.9,
+      "costUsd": 0.0022,
+      "en": {
+        "name": "Willhaben.at Austria Real Estate & Market",
+        "useCase": "Investors & Austrian agencies: automate gross rental yield calculations, >=3% price-drop alerts, and Vienna/Graz/Linz/Salzburg pricing benchmarks."
+      },
+      "cs": {
+        "name": "Willhaben.at — Rakouské reality a inzerce",
+        "useCase": "Investoři a realitní kanceláře: automatické hlídání hrubých výnosů z pronájmu, poklesů cen >=3 % a cenových map Vídně, Grazu či Salcburku."
+      },
+      "de": {
+        "name": "Willhaben.at — Österreich Immobilien & Marktplatz",
+        "useCase": "Immobilieninvestoren & Makler: automatisierte Bruttomietrendite-Analyse, Preissenkungs-Alarme (>=3 %) und Marktbenchmarks für Wien, Graz, Linz & Salzburg."
+      }
+    },
+    {
+      "slug": "sreality-cz-scraper",
+      "category": "realestate",
+      "standby": false,
+      "price": "$0.60/1k",
+      "actorUrl": "https://apify.com/forgecrawl/sreality-cz-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://n8n.io/workflows/25045",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/sreality-cz-scraper-2026-12.csv",
+      "dataUrl": "data/actors/sreality-cz-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "VOoh0Ilra5F6Ccedm",
+      "collectedAt": "2026-12-16T08:00:15.637Z",
+      "totalRows": 120,
+      "durationSec": 66.5,
+      "costUsd": 0.0013,
+      "en": {
+        "name": "Sreality.cz Czech Real Estate",
+        "useCase": "Czech property funds & brokers: track Prague/Brno/Ostrava asking prices per m², detect undervalued listings, and monitor market liquidity daily."
+      },
+      "cs": {
+        "name": "Sreality.cz — České reality a cenové mapy",
+        "useCase": "Realitní investoři, fondy a makléři: sledování cen za m² v Praze, Brně i krajích, detekce podhodnocených bytů a slev v reálném čase."
+      },
+      "de": {
+        "name": "Sreality.cz — Tschechischer Immobilienmarkt",
+        "useCase": "Immobilienfonds & Investoren: grenzüberschreitendes Preis/m²-Monitoring für Prag, Brünn & Ostrau inkl. Rendite- und Preissenkungs-Tracking."
+      }
+    },
+    {
+      "slug": "bezrealitky-scraper",
+      "category": "realestate",
+      "standby": false,
+      "price": "$1.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/bezrealitky-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://n8n.io/workflows/25045",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/bezrealitky-scraper-2026-12.csv",
+      "dataUrl": "data/actors/bezrealitky-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "gwLcimACNs2Nvcsdh",
+      "collectedAt": "2026-12-16T08:01:49.316Z",
+      "totalRows": 80,
+      "durationSec": 160.3,
+      "costUsd": 0.0045,
+      "en": {
+        "name": "Bezrealitky.cz Direct-Owner Real Estate",
+        "useCase": "Buyers & relocation teams: capture zero-commission direct-owner apartments in Czechia the minute they appear without browser overhead."
+      },
+      "cs": {
+        "name": "Bezrealitky.cz — Přímí majitelé bez provize",
+        "useCase": "Kupující a investoři: okamžité zachycení přímých nabídek bez provize RK s automatickým výpočtem ceny za m² a notifikací do Telegramu."
+      },
+      "de": {
+        "name": "Bezrealitky.cz — Provisionsfreie Direktangebote (CZ)",
+        "useCase": "Käufer & Investoren: sofortige Erfassung provisionsfreier Eigentümer-Inserate in Tschechien ohne Browser-Overhead."
+      }
+    },
+    {
+      "slug": "otodom-pl-scraper",
+      "category": "realestate",
+      "standby": false,
+      "price": "$0.80/1k",
+      "actorUrl": "https://apify.com/forgecrawl/otodom-pl-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://n8n.io/workflows/25045",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/otodom-pl-scraper-2026-12.csv",
+      "dataUrl": "data/actors/otodom-pl-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "zNQwMHeKUSEFSPcYT",
+      "collectedAt": "2026-12-16T08:00:27.571Z",
+      "totalRows": 61,
+      "durationSec": 78.6,
+      "costUsd": 0.0025,
+      "en": {
+        "name": "Otodom.pl Poland Real Estate",
+        "useCase": "Cross-border real estate analysts: compare Warsaw, Wroclaw & Krakow yields (5.5%+) and track private vs. agency supply shifts."
+      },
+      "cs": {
+        "name": "Otodom.pl — Polský realitní trh",
+        "useCase": "Investiční analytici: srovnání vysokých nájemních výnosů ve Varšavě a Vratislavi (5,5 %+) a sledování podílu soukromých vs. RK nabídek."
+      },
+      "de": {
+        "name": "Otodom.pl — Polnischer Immobilienmarkt",
+        "useCase": "Marktanalysten & Investoren: Rendite-Vergleich für Warschau, Breslau & Krakau (5,5 %+) sowie Analyse von Privat- vs. Maklerangeboten."
+      }
+    },
+    {
+      "slug": "bazos-classifieds-scraper",
+      "category": "realestate",
+      "standby": false,
+      "price": "$0.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/bazos-classifieds-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-classifieds-arbitrage-valuation-agent.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/bazos-classifieds-scraper-2026-12.csv",
+      "dataUrl": "data/actors/bazos-classifieds-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "MHxKEipem2ycJQquU",
+      "collectedAt": "2026-12-16T08:02:38.087Z",
+      "totalRows": 91,
+      "durationSec": 16.9,
+      "costUsd": 0.0008,
+      "en": {
+        "name": "Bazos CZ/SK/PL/AT Classifieds",
+        "useCase": "Resellers, auto dealers & procurement teams: spot cross-border electronics, car, and machinery arbitrage across 4 Central European countries."
+      },
+      "cs": {
+        "name": "Bazos.cz / SK / PL / AT — Inzerce a arbitráž",
+        "useCase": "Výkupčí, autobazary a e-shopy: hlídání cenových arbitráží elektroniky, aut a strojů napříč 4 zeměmi s okamžitým upozorněním na podstřelené ceny."
+      },
+      "de": {
+        "name": "Bazos CZ/SK/PL/AT — Kleinanzeigen & Arbitrage",
+        "useCase": "Reseller & Händler: grenzüberschreitende Preis-Arbitrage für Elektronik, Fahrzeuge und Maschinen in vier mitteleuropäischen Märkten."
+      }
+    },
+    {
+      "slug": "olx-pl-scraper",
+      "category": "realestate",
+      "standby": false,
+      "price": "$0.60/1k",
+      "actorUrl": "https://apify.com/forgecrawl/olx-pl-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-classifieds-arbitrage-valuation-agent.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/olx-pl-scraper-2026-12.csv",
+      "dataUrl": "data/actors/olx-pl-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "Qa9VyS0KndWev5BYk",
+      "collectedAt": "2026-12-16T08:00:31.314Z",
+      "totalRows": 80,
+      "durationSec": 24.6,
+      "costUsd": 0.0046,
+      "en": {
+        "name": "OLX.pl Poland Marketplace & Rentals",
+        "useCase": "E-commerce resellers & market analysts: monitor Polish secondhand pricing medians, rental availability, and seller inventory trends."
+      },
+      "cs": {
+        "name": "OLX.pl — Polský bazar a pronájmy",
+        "useCase": "Reselleři a analytici: sledování mediánových cen zboží v Polsku, lokálních pronájmů a rychlých poklesů cen."
+      },
+      "de": {
+        "name": "OLX.pl — Polnischer Marktplatz & Vermietung",
+        "useCase": "Händler & Analysten: Überwachung polnischer Gebrauchtpreise, Mietangebote und lokaler Marktbewegungen."
+      }
+    },
+    {
+      "slug": "local-business-extractor",
+      "category": "realestate",
+      "standby": false,
+      "price": "$1.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/local-business-extractor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/local-business-extractor-2026-12.csv",
+      "dataUrl": "data/actors/local-business-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "eJZdbDP5DjYIO5VRQ",
+      "collectedAt": "2026-12-16T07:57:59.401Z",
+      "totalRows": 25,
+      "durationSec": 32.7,
+      "costUsd": 0.0011,
+      "en": {
+        "name": "Local Business Schema & Hours Extractor",
+        "useCase": "Local SEO agencies & directory builders: extract verified addresses, opening hours, phones, and geo coordinates from Schema.org JSON-LD."
+      },
+      "cs": {
+        "name": "Local Business — Kontakty a otevírací doby",
+        "useCase": "Lokální SEO agentury a katalogy firem: hromadná extrakce adres, otevíracích dob, telefonů a GPS souřadnic ze Schema.org JSON-LD."
+      },
+      "de": {
+        "name": "Local Business — Standortdaten & Öffnungszeiten",
+        "useCase": "Local-SEO-Agenturen & Verzeichnisse: strukturierte Extraktion von Adressen, Öffnungszeiten, Telefonnummern und Geokoordinaten."
+      }
+    },
+    {
+      "slug": "ats-jobs-scraper",
+      "category": "jobs",
+      "standby": false,
+      "price": "$0.80/1k",
+      "actorUrl": "https://apify.com/forgecrawl/ats-jobs-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-hiring-signal-eu-enricher.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ats-jobs-scraper-2026-12.csv",
+      "dataUrl": "data/actors/ats-jobs-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "Y5cDLSfeaLo5wPoO8",
+      "collectedAt": "2026-12-16T07:58:44.938Z",
+      "totalRows": 250,
+      "durationSec": 3.9,
+      "costUsd": 0.0014,
+      "en": {
+        "name": "ATS Jobs (Greenhouse, Lever & Ashby)",
+        "useCase": "B2B sales & recruiting teams: detect high-intent buying signals when target SaaS accounts suddenly open 5+ engineering or sales roles."
+      },
+      "cs": {
+        "name": "ATS Jobs — Greenhouse, Lever & Ashby",
+        "useCase": "B2B obchodníci a náborové agentury: detekce nákupních signálů ve chvíli, kdy cílová firma hromadně otevírá technické či obchodní pozice."
+      },
+      "de": {
+        "name": "ATS Jobs — Greenhouse, Lever & Ashby",
+        "useCase": "B2B-Vertrieb & Recruiting: Kaufsignale früh erkennen, sobald Zielunternehmen mehrere Engineering- oder Sales-Stellen ausschreiben."
+      }
+    },
+    {
+      "slug": "jobs-cz-scraper",
+      "category": "jobs",
+      "standby": false,
+      "price": "$0.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/jobs-cz-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/jobs-cz-scraper-2026-12.csv",
+      "dataUrl": "data/actors/jobs-cz-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "k559UZjKYoezxFU5I",
+      "collectedAt": "2026-12-16T08:05:49.537Z",
+      "totalRows": 100,
+      "durationSec": 48.8,
+      "costUsd": 0.0014,
+      "en": {
+        "name": "Jobs.cz Czech Job Market",
+        "useCase": "HR analytics & recruiters: benchmark Czech salary bands, monitor competitor hiring velocity, and build niche job aggregators."
+      },
+      "cs": {
+        "name": "Jobs.cz — Český trh práce a mzdy",
+        "useCase": "HR oddělení a personální agentury: benchmarky nabízených mezd v ČR, sledování náboru konkurence a agregace specializovaných pozic."
+      },
+      "de": {
+        "name": "Jobs.cz — Tschechischer Arbeitsmarkt",
+        "useCase": "HR-Teams & Personalberater: Gehaltsbenchmarks in Tschechien, Wettbewerber-Hiring-Tracking und automatisierte Stellen-Feeds."
+      }
+    },
+    {
+      "slug": "tech-remote-jobs-scraper",
+      "category": "jobs",
+      "standby": false,
+      "price": "FREE",
+      "actorUrl": "https://apify.com/forgecrawl/tech-remote-jobs-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/tech-remote-jobs-scraper-2026-12.csv",
+      "dataUrl": "data/actors/tech-remote-jobs-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "WbkG67OQbIVF2B0VH",
+      "collectedAt": "2026-12-16T07:58:45.609Z",
+      "totalRows": 150,
+      "durationSec": 4.3,
+      "costUsd": 0.0001,
+      "en": {
+        "name": "Tech & Remote Jobs (RemoteOK & HN)",
+        "useCase": "Developers & staffing agencies: free unified feed of remote engineering roles and transparent salary ranges from RemoteOK and Hacker News."
+      },
+      "cs": {
+        "name": "Tech & Remote Jobs (RemoteOK & HN)",
+        "useCase": "Vývojáři a IT agentury: bezplatný sjednocený zdroj remote IT pozic s transparentními mzdami z RemoteOK a Hacker News."
+      },
+      "de": {
+        "name": "Tech & Remote Jobs (RemoteOK & HN)",
+        "useCase": "Entwickler & IT-Recruiter: kostenloser Feed für Remote-Tech-Stellen mit Gehaltsangaben von RemoteOK und Hacker News."
+      }
+    },
+    {
+      "slug": "job-posting-extractor",
+      "category": "jobs",
+      "standby": false,
+      "price": "$1.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/job-posting-extractor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/job-posting-extractor-2026-12.csv",
+      "dataUrl": "data/actors/job-posting-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "BrOFkQMPgbMwRZfa6",
+      "collectedAt": "2026-12-16T07:58:50.368Z",
+      "totalRows": 20,
+      "durationSec": 9.2,
+      "costUsd": 0.0004,
+      "en": {
+        "name": "JobPosting Salary & Schema Extractor",
+        "useCase": "Job boards & comp researchers: pull standardized salary ranges, currency, employment type, and publish dates from any career page."
+      },
+      "cs": {
+        "name": "JobPosting JSON-LD — Extraktor mezd z kariérních webů",
+        "useCase": "Pracovní portály a analytici: extrakce strukturovaných mzdových rozmezí, typu úvazku a data zveřejnění z libovolné kariérní stránky."
+      },
+      "de": {
+        "name": "JobPosting JSON-LD — Gehalts- & Stellenextraktor",
+        "useCase": "Jobbörsen & HR-Analysten: standardisierte Gehaltsspannen, Vertragsarten und Veröffentlichungsdaten direkt aus Karriereseiten."
+      }
+    },
+    {
+      "slug": "eu-contact-impressum-enricher",
+      "category": "b2b",
+      "standby": false,
+      "price": "$0.80/1k",
+      "actorUrl": "https://apify.com/forgecrawl/eu-contact-impressum-enricher",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-hiring-signal-eu-enricher.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/eu-contact-impressum-enricher-2026-12.csv",
+      "dataUrl": "data/actors/eu-contact-impressum-enricher.json",
+      "status": "SUCCEEDED",
+      "runId": "u8oQoE1NLEpSUYD3m",
+      "collectedAt": "2026-12-16T08:11:34.618Z",
+      "totalRows": 40,
+      "durationSec": 130.5,
+      "costUsd": 0.0018,
+      "en": {
+        "name": "EU Contact, Impressum, VAT & MX Enricher",
+        "useCase": "DACH & EU B2B growth teams: enrich domains with statutory Impressum legal entities, VAT/IČO IDs, tech stacks, and DNS MX-verified emails."
+      },
+      "cs": {
+        "name": "EU B2B Impressum, IČO/DIČ & MX Enricher",
+        "useCase": "B2B obchodní a compliance týmy: obohacení evropských domén o právní údaje z Impressum, IČO/DIČ, tech stack a MX-ověřené kontakty."
+      },
+      "de": {
+        "name": "EU Impressum, USt-IdNr., Tech-Stack & MX Enricher",
+        "useCase": "DACH- & EU-B2B-Teams: automatische Anreicherung mit Impressumsdaten, USt-IdNr., Tech-Stack und DNS-MX-geprüften Kontakten."
+      }
+    },
+    {
+      "slug": "brand-contact-extractor",
+      "category": "b2b",
+      "standby": false,
+      "price": "$2.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/brand-contact-extractor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/brand-contact-extractor-2026-12.csv",
+      "dataUrl": "data/actors/brand-contact-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "22FycC6F2zLgGjp6Z",
+      "collectedAt": "2026-12-16T07:58:56.531Z",
+      "totalRows": 30,
+      "durationSec": 3.5,
+      "costUsd": 0.0002,
+      "en": {
+        "name": "Website Brand & Social Contact Extractor",
+        "useCase": "Marketing agencies & CRM enrichment: extract logos, LinkedIn/X/GitHub/Instagram handles, phones, and contact pages from bulk domain lists."
+      },
+      "cs": {
+        "name": "Brand & Contact — Loga, sociální sítě a kontakty",
+        "useCase": "Marketingové agentury a CRM týmy: hromadné vytěžení log, odkazů na LinkedIn/X/GitHub/Instagram a kontaktních stránek firem."
+      },
+      "de": {
+        "name": "Brand & Contact — Logos, Social Profiles & Kontakte",
+        "useCase": "Agenturen & CRM-Teams: automatische Extraktion von Logos, LinkedIn/X/GitHub-Profilen und Kontaktseiten aus Domainlisten."
+      }
+    },
+    {
+      "slug": "bulk-email-mx-validator",
+      "category": "b2b",
+      "standby": true,
+      "price": "$0.20/1k",
+      "actorUrl": "https://apify.com/forgecrawl/bulk-email-mx-validator",
+      "standbyUrl": "https://forgecrawl--bulk-email-mx-validator.apify.actor/",
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/bulk-email-mx-validator-2026-12.csv",
+      "dataUrl": "data/actors/bulk-email-mx-validator.json",
+      "status": "SUCCEEDED",
+      "runId": "FpkSc76YuFG7bZIzu",
+      "collectedAt": "2026-12-16T07:59:00.601Z",
+      "totalRows": 50,
+      "durationSec": 2.6,
+      "costUsd": 0.0001,
+      "en": {
+        "name": "Bulk Email Syntax & DNS MX Validator",
+        "useCase": "RevOps & email marketers: cut bounce rates before campaigns via RFC syntax, live DNS MX, role-based, and disposable domain checks (<500ms Standby)."
+      },
+      "cs": {
+        "name": "Hromadný validátor e-mailů a DNS MX",
+        "useCase": "RevOps a e-mail marketing: snížení bounce rate před kampaní pomocí RFC kontroly, živých DNS MX záznamů a filtru dočasných domén (<500 ms Standby)."
+      },
+      "de": {
+        "name": "Bulk E-Mail-Syntax- & DNS-MX-Validator",
+        "useCase": "RevOps & E-Mail-Marketing: Bounce-Raten senken durch RFC-Prüfung, Live-DNS-MX-Check und Wegwerf-Domain-Filter (<500 ms Standby)."
+      }
+    },
+    {
+      "slug": "shopify-products-fast-scraper",
+      "category": "ecom",
+      "standby": false,
+      "price": "$0.40/1k",
+      "actorUrl": "https://apify.com/forgecrawl/shopify-products-fast-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/shopify-competitor-price-stock-alerts.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/shopify-products-fast-scraper-2026-12.csv",
+      "dataUrl": "data/actors/shopify-products-fast-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "p0nZzRDZVUnrj587t",
+      "collectedAt": "2026-12-16T08:09:57.015Z",
+      "totalRows": 135,
+      "durationSec": 32.9,
+      "costUsd": 0.0008,
+      "en": {
+        "name": "Shopify Store Products & Discounts",
+        "useCase": "D2C brands & e-commerce managers: monitor competitor compare-at discounts, restocks, and new SKU launches without headless Chrome."
+      },
+      "cs": {
+        "name": "Shopify — Katalog produktů, slevy a skladovost",
+        "useCase": "D2C značky a e-shopy: hlídání slev konkurence (`compareAtPrice`), doskladnění vyprodaných SKU a nových produktů čistě přes HTTP."
+      },
+      "de": {
+        "name": "Shopify — Produktkatalog, Rabatte & Bestand",
+        "useCase": "D2C-Marken & E-Commerce-Manager: Wettbewerbs-Rabatte, Restocks und neue SKUs ohne Headless-Browser überwachen."
+      }
+    },
+    {
+      "slug": "product-jsonld-extractor",
+      "category": "ecom",
+      "standby": true,
+      "price": "$2.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/product-jsonld-extractor",
+      "standbyUrl": "https://forgecrawl--product-jsonld-extractor.apify.actor/",
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/product-jsonld-extractor-2026-12.csv",
+      "dataUrl": "data/actors/product-jsonld-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "lUhsYad32BmxJOXVR",
+      "collectedAt": "2026-12-16T07:59:18.291Z",
+      "totalRows": 20,
+      "durationSec": 8.4,
+      "costUsd": 0.0004,
+      "en": {
+        "name": "E-commerce Product JSON-LD Extractor",
+        "useCase": "Price-comparison & MAP monitoring teams: extract standardized price, SKU, GTIN, brand, and stock status from any storefront (<500ms Standby)."
+      },
+      "cs": {
+        "name": "Product JSON-LD — Univerzální extraktor cen a SKU",
+        "useCase": "Cenové srovnávače a hlídání MAP cen: extrakce ceny, měny, SKU, EAN/GTIN a skladovosti z libovolného e-shopu (<500 ms Standby)."
+      },
+      "de": {
+        "name": "Product JSON-LD — Preis-, SKU- & Bestands-Extraktor",
+        "useCase": "Preisvergleiche & MAP-Monitoring: Preise, SKUs, GTINs und Verfügbarkeit aus jedem Online-Shop auslesen (<500 ms Standby)."
+      }
+    },
+    {
+      "slug": "ai-readiness-auditor",
+      "category": "seo",
+      "standby": true,
+      "price": "$3.00/1k",
+      "actorUrl": "https://apify.com/forgecrawl/ai-readiness-auditor",
+      "standbyUrl": "https://forgecrawl--ai-readiness-auditor.apify.actor/",
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-auditor-2026-12.csv",
+      "dataUrl": "data/actors/ai-readiness-auditor.json",
+      "status": "SUCCEEDED",
+      "runId": "LcyOEMAfzhjgg1tHi",
+      "collectedAt": "2026-12-16T07:59:31.427Z",
+      "totalRows": 100,
+      "durationSec": 88.1,
+      "costUsd": 0.0021,
+      "en": {
+        "name": "AI Readiness, GEO & llms.txt Auditor",
+        "useCase": "SEO & GEO consultants: audit client sites for `llms.txt`, GPTBot/ClaudeBot/PerplexityBot blocks, and Schema.org readiness (<500ms Standby)."
+      },
+      "cs": {
+        "name": "AI Readiness, GEO & llms.txt Auditor",
+        "useCase": "SEO a GEO konzultanti: audit připravenosti webů na AI vyhledávače — `llms.txt`, blokace GPTBot/ClaudeBot a JSON-LD (<500 ms Standby)."
+      },
+      "de": {
+        "name": "AI Readiness, GEO & llms.txt Auditor",
+        "useCase": "SEO- & GEO-Berater: Prüfung von `llms.txt`, GPTBot/ClaudeBot-Sperren in `robots.txt` und Schema.org-Signalen (<500 ms Standby)."
+      }
+    },
+    {
+      "slug": "domain-intel-profiler",
+      "category": "security",
+      "standby": true,
+      "price": "$0.40/1k",
+      "actorUrl": "https://apify.com/forgecrawl/domain-intel-profiler",
+      "standbyUrl": "https://forgecrawl--domain-intel-profiler.apify.actor/",
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/domain-intel-profiler-2026-12.csv",
+      "dataUrl": "data/actors/domain-intel-profiler.json",
+      "status": "SUCCEEDED",
+      "runId": "IASuDefEqNG4cj9iN",
+      "collectedAt": "2026-12-16T07:58:46.490Z",
+      "totalRows": 100,
+      "durationSec": 43.1,
+      "costUsd": 0.0014,
+      "en": {
+        "name": "Domain Intelligence & Security Profiler",
+        "useCase": "Security & vendor-risk teams: bulk check DNS, SPF/DMARC email security, TLS expiry, HTTP headers, and `security.txt` (<500ms Standby)."
+      },
+      "cs": {
+        "name": "Domain Intel — SPF/DMARC, TLS a bezpečnostní hlavičky",
+        "useCase": "Bezpečnostní a IT týmy: hromadný audit SPF/DMARC, expirace SSL/TLS certifikátů, HTTP bezpečnostních hlaviček a `security.txt` (<500 ms Standby)."
+      },
+      "de": {
+        "name": "Domain Intel — SPF/DMARC, TLS & Security-Header",
+        "useCase": "Security- & Vendor-Risk-Teams: Bulk-Prüfung von DNS, SPF/DMARC, TLS-Ablauf, HTTP-Headern und `security.txt` (<500 ms Standby)."
+      }
+    },
+    {
+      "slug": "url-redirect-auditor",
+      "category": "seo",
+      "standby": false,
+      "price": "$0.80/1k",
+      "actorUrl": "https://apify.com/forgecrawl/url-redirect-auditor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/url-redirect-auditor-2026-12.csv",
+      "dataUrl": "data/actors/url-redirect-auditor.json",
+      "status": "SUCCEEDED",
+      "runId": "4uibPaeGAZKfkJXhY",
+      "collectedAt": "2026-12-16T07:58:08.082Z",
+      "totalRows": 50,
+      "durationSec": 4.7,
+      "costUsd": 0.0004,
+      "en": {
+        "name": "Bulk URL Redirect Chain Auditor",
+        "useCase": "Technical SEO & DevOps teams: catch 301/302 redirect loops, slow hops, and silent 404s across site migrations and XML sitemaps."
+      },
+      "cs": {
+        "name": "URL Redirect Auditor — Řetězce přesměrování a 404",
+        "useCase": "Technické SEO a migrace webů: odhalení dlouhých 301/302 řetězců, pomalých přesměrování a rozbitých 404 odkazů ze sitemap."
+      },
+      "de": {
+        "name": "URL Redirect Auditor — Weiterleitungsketten & 404s",
+        "useCase": "Technical-SEO- & Migrationsteams: 301/302-Ketten, Latenzen und kaputte Links über komplette Sitemaps hinweg erkennen."
+      }
+    },
+    {
+      "slug": "og-metadata-extractor",
+      "category": "seo",
+      "standby": false,
+      "price": "$0.80/1k",
+      "actorUrl": "https://apify.com/forgecrawl/og-metadata-extractor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/og-metadata-extractor-2026-12.csv",
+      "dataUrl": "data/actors/og-metadata-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "e9fHYQz4tp0gBY2NS",
+      "collectedAt": "2026-12-16T07:58:14.140Z",
+      "totalRows": 50,
+      "durationSec": 10.7,
+      "costUsd": 0.0005,
+      "en": {
+        "name": "OpenGraph, Social Card & Schema Extractor",
+        "useCase": "Content & growth teams: verify `og:image`, Twitter/X Cards, canonical URLs, and JSON-LD blocks across thousands of landing pages."
+      },
+      "cs": {
+        "name": "OpenGraph, Social Card & Canonical Extractor",
+        "useCase": "Obsahové a marketingové týmy: hromadná kontrola náhledových karet (`og:image`, Twitter Card), kanonických URL a JSON-LD."
+      },
+      "de": {
+        "name": "OpenGraph, Social-Card- & Schema-Extraktor",
+        "useCase": "Content- & Growth-Teams: automatische Prüfung von `og:image`, Twitter/X-Cards, Canonicals und JSON-LD auf tausenden Seiten."
+      }
+    },
+    {
+      "slug": "fast-sitemap-extractor",
+      "category": "seo",
+      "standby": false,
+      "price": "FREE",
+      "actorUrl": "https://apify.com/forgecrawl/fast-sitemap-extractor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/fast-sitemap-extractor-2026-12.csv",
+      "dataUrl": "data/actors/fast-sitemap-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "7ior8zOdD9ateWuEL",
+      "collectedAt": "2026-12-16T07:56:28.947Z",
+      "totalRows": 200,
+      "durationSec": 2.5,
+      "costUsd": 0.0011,
+      "en": {
+        "name": "Fast Recursive Sitemap Extractor (FREE)",
+        "useCase": "SEO engineers & RAG builders: free recursive unpacking of nested `sitemap_index.xml` and `robots.txt` with `lastmod` dates."
+      },
+      "cs": {
+        "name": "Rychlý rekurzivní extraktor sitemap (ZDARMA)",
+        "useCase": "SEO specialisté a AI vývojáři: bezplatné rekurzivní rozbalení vnořených `sitemap_index.xml` včetně dat `lastmod`."
+      },
+      "de": {
+        "name": "Schneller rekursiver Sitemap-Extraktor (KOSTENLOS)",
+        "useCase": "SEO-Engineers & RAG-Entwickler: kostenloses rekursives Auslesen verschachtelter `sitemap_index.xml`-Dateien inkl. `lastmod`."
+      }
+    },
+    {
+      "slug": "pkg-cve-auditor",
+      "category": "security",
+      "standby": false,
+      "price": "$0.35/1k",
+      "actorUrl": "https://apify.com/forgecrawl/pkg-cve-auditor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/pkg-cve-auditor-2026-12.csv",
+      "dataUrl": "data/actors/pkg-cve-auditor.json",
+      "status": "SUCCEEDED",
+      "runId": "7gAauuhuYU3TeozF7",
+      "collectedAt": "2026-12-16T08:06:06.769Z",
+      "totalRows": 60,
+      "durationSec": 21.4,
+      "costUsd": 0.0015,
+      "en": {
+        "name": "Package Release & OSV.dev CVE Auditor",
+        "useCase": "DevSecOps & engineering leads: monitor npm, PyPI, Maven, Go, Cargo & NuGet dependencies against OSV.dev CVEs in automated Slack digests."
+      },
+      "cs": {
+        "name": "Package Release & OSV.dev CVE Auditor",
+        "useCase": "DevSecOps a CTO: týdenní kontrola zranitelností OSV.dev a zastaralých verzí balíčků napříč npm, PyPI, Maven, Go, Cargo i NuGet."
+      },
+      "de": {
+        "name": "Package-Release- & OSV.dev-CVE-Auditor",
+        "useCase": "DevSecOps & Engineering-Leads: automatische OSV.dev-Schwachstellenprüfung für npm, PyPI, Maven, Go, Cargo & NuGet."
+      }
+    },
+    {
+      "slug": "openapi-endpoint-auditor",
+      "category": "security",
+      "standby": false,
+      "price": "$1.00/1k",
+      "actorUrl": "https://apify.com/forgecrawl/openapi-endpoint-auditor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/openapi-endpoint-auditor-2026-12.csv",
+      "dataUrl": "data/actors/openapi-endpoint-auditor.json",
+      "status": "SUCCEEDED",
+      "runId": "hHQ27kjW6BZgKG1dd",
+      "collectedAt": "2026-12-16T07:57:16.019Z",
+      "totalRows": 219,
+      "durationSec": 4.8,
+      "costUsd": 0.0012,
+      "en": {
+        "name": "OpenAPI / Swagger Endpoint Auditor",
+        "useCase": "AppSec & API governance teams: flatten OpenAPI 3.x/Swagger 2.0 specs into an auditable inventory of routes, auth schemes, and parameters."
+      },
+      "cs": {
+        "name": "OpenAPI / Swagger Endpoint Auditor",
+        "useCase": "AppSec a API architekti: rozpad OpenAPI 3.x / Swagger 2.0 specifikací do přehledného inventáře endpointů, autentizace a parametrů."
+      },
+      "de": {
+        "name": "OpenAPI- / Swagger-Endpoint-Auditor",
+        "useCase": "AppSec- & API-Governance-Teams: vollständiges Inventar aller Endpunkte, Auth-Schemata und Parameter aus OpenAPI-Specs."
+      }
+    },
+    {
+      "slug": "github-repo-intel",
+      "category": "security",
+      "standby": false,
+      "price": "$0.45/1k",
+      "actorUrl": "https://apify.com/forgecrawl/github-repo-intel",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/github-repo-intel-2026-12.csv",
+      "dataUrl": "data/actors/github-repo-intel.json",
+      "status": "SUCCEEDED",
+      "runId": "qkmt0XNebcECaEhEZ",
+      "collectedAt": "2026-12-16T07:58:26.098Z",
+      "totalRows": 50,
+      "durationSec": 9.2,
+      "costUsd": 0.0004,
+      "en": {
+        "name": "GitHub Repo, Release & Health Profiler",
+        "useCase": "VCs, CTOs & open-source teams: score repository adoption, license risk, release cadence, and issue backlog across dozens of repos."
+      },
+      "cs": {
+        "name": "GitHub Repo & Health Profiler",
+        "useCase": "Technický due diligence a open-source týmy: srovnání adopce, licencí, četnosti releasů a kondice desítek GitHub repozitářů."
+      },
+      "de": {
+        "name": "GitHub Repo-, Release- & Health-Profiler",
+        "useCase": "Tech-Due-Diligence & Open-Source-Teams: Bewertung von Stars, Lizenzen, Release-Zyklen und Issue-Aktivität im Bulk."
+      }
+    },
+    {
+      "slug": "playwright-api-sniffer",
+      "category": "security",
+      "standby": false,
+      "price": "$1.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/playwright-api-sniffer",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/devsecops-api-cve-health-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/playwright-api-sniffer-2026-12.csv",
+      "dataUrl": "data/actors/playwright-api-sniffer.json",
+      "status": "SUCCEEDED",
+      "runId": "OBdGoaydmcfDTkajg",
+      "collectedAt": "2026-12-16T08:06:22.189Z",
+      "totalRows": 30,
+      "durationSec": 36.8,
+      "costUsd": 0.0023,
+      "en": {
+        "name": "Playwright XHR/Fetch API Sniffer",
+        "useCase": "Data engineers & AppSec analysts: discover undocumented background JSON APIs inside JS web apps to build 10x faster HTTP integrations."
+      },
+      "cs": {
+        "name": "Playwright XHR/Fetch API Sniffer",
+        "useCase": "Datoví inženýři a AppSec: odhalení skrytých XHR/Fetch JSON endpointů v JS aplikacích pro tvorbu 10x rychlejších HTTP integrací."
+      },
+      "de": {
+        "name": "Playwright XHR/Fetch API-Sniffer",
+        "useCase": "Data-Engineers & AppSec-Analysten: versteckte XHR/Fetch-JSON-APIs in Web-Apps automatisch aufdecken und dokumentieren."
+      }
+    },
+    {
+      "slug": "youtube-video-transcript-scraper",
+      "category": "ai",
+      "standby": true,
+      "price": "$0.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/youtube-video-transcript-scraper",
+      "standbyUrl": "https://forgecrawl--youtube-video-transcript-scraper.apify.actor/",
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/youtube-transcript-ai-summary-notion.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/youtube-video-transcript-scraper-2026-12.csv",
+      "dataUrl": "data/actors/youtube-video-transcript-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "uwZb5HilC6QtvpHN9",
+      "collectedAt": "2026-12-16T08:00:25.412Z",
+      "totalRows": 15,
+      "durationSec": 181.3,
+      "costUsd": 0.0319,
+      "en": {
+        "name": "YouTube Video & Transcript Scraper",
+        "useCase": "AI/RAG builders & content teams: extract reliable transcripts and auto-translations (even on cloud IPs) for LLM summaries and knowledge bases (<500ms Standby)."
+      },
+      "cs": {
+        "name": "YouTube Transkripty a metadata pro AI/RAG",
+        "useCase": "AI vývojáři a tvůrci obsahu: spolehlivé přepisy a překlady YouTube videí bez chyby LOGIN_REQUIRED pro shrnutí v LLM či Notion (<500 ms Standby)."
+      },
+      "de": {
+        "name": "YouTube-Transkripte & Metadaten für AI/RAG",
+        "useCase": "AI-Entwickler & Content-Teams: zuverlässige YouTube-Transkripte und Übersetzungen ohne LOGIN_REQUIRED-Fehler (<500 ms Standby)."
+      }
+    },
+    {
+      "slug": "appstore-reviews-apps-scraper",
+      "category": "ai",
+      "standby": false,
+      "price": "$0.30/1k",
+      "actorUrl": "https://apify.com/forgecrawl/appstore-reviews-apps-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/appstore-1star-competitor-review-miner.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/appstore-reviews-apps-scraper-2026-12.csv",
+      "dataUrl": "data/actors/appstore-reviews-apps-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "Pla81ydLnuk0Aicvr",
+      "collectedAt": "2026-12-16T08:09:27Z",
+      "totalRows": 60,
+      "durationSec": 2.5,
+      "costUsd": 0.0007,
+      "en": {
+        "name": "Apple App Store & 1-Star Review Miner",
+        "useCase": "Product managers & SaaS founders: mine competitor 1–2 star iOS reviews to uncover churn triggers, feature gaps, and ad copy angles."
+      },
+      "cs": {
+        "name": "Apple App Store — Analýza 1–2★ recenzí konkurence",
+        "useCase": "Produktoví manažeři a SaaS zakladatelé: těžba negativních iOS recenzí konkurence pro odhalení bugů, chybějících funkcí a důvodů odchodu."
+      },
+      "de": {
+        "name": "Apple App Store — 1- bis 2-Sterne-Review-Miner",
+        "useCase": "Produktmanager & SaaS-Gründer: Wettbewerber-Bewertungen gezielt nach Churn-Gründen, Bugs und Feature-Lücken auswerten."
+      }
+    },
+    {
+      "slug": "huggingface-hub-scraper",
+      "category": "ai",
+      "standby": false,
+      "price": "FREE",
+      "actorUrl": "https://apify.com/forgecrawl/huggingface-hub-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/huggingface-hub-scraper-2026-12.csv",
+      "dataUrl": "data/actors/huggingface-hub-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "3X5OGUeFmi0wKmiwg",
+      "collectedAt": "2026-12-16T07:57:25.088Z",
+      "totalRows": 150,
+      "durationSec": 2.8,
+      "costUsd": 0.0001,
+      "en": {
+        "name": "Hugging Face Models & Datasets (FREE)",
+        "useCase": "ML engineers & AI researchers: free daily tracking of trending open-weight models, MIT datasets, licenses, and Spaces."
+      },
+      "cs": {
+        "name": "Hugging Face — Modely, datasety a Spaces (ZDARMA)",
+        "useCase": "ML inženýři a AI týmy: bezplatné sledování trendujících open-weight modelů, licencí, stažení a nových datasetů."
+      },
+      "de": {
+        "name": "Hugging Face — Modelle, Datasets & Spaces (KOSTENLOS)",
+        "useCase": "ML-Engineers & AI-Forscher: kostenloses Tracking neuer Open-Weight-Modelle, Datensätze, Lizenzen und Spaces."
+      }
+    },
+    {
+      "slug": "reddit-ai-research-scraper",
+      "category": "ai",
+      "standby": false,
+      "price": "$0.50/1k",
+      "actorUrl": "https://apify.com/forgecrawl/reddit-ai-research-scraper",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/reddit-ai-research-scraper-2026-12.csv",
+      "dataUrl": "data/actors/reddit-ai-research-scraper.json",
+      "status": "SUCCEEDED",
+      "runId": "7aNMgo6YBulrpWDF3",
+      "collectedAt": "2026-12-16T07:59:11.679Z",
+      "totalRows": 80,
+      "durationSec": 107.6,
+      "costUsd": 0.0024,
+      "en": {
+        "name": "Reddit AI Research & Comment Trees",
+        "useCase": "Market researchers & AI agents: pull full nested subreddit discussions formatted directly as clean LLM-ready Markdown."
+      },
+      "cs": {
+        "name": "Reddit AI Research — Vlákna a komentáře v Markdownu",
+        "useCase": "Výzkumníci a AI agenti: stahování celých stromů diskuzí ze subredditů přímo do čistého Markdownu připraveného pro LLM."
+      },
+      "de": {
+        "name": "Reddit AI Research — Threads & Kommentare als Markdown",
+        "useCase": "Marktforscher & AI-Agenten: komplette Subreddit-Diskussionen direkt als sauberes LLM-ready Markdown extrahieren."
+      }
+    },
+    {
+      "slug": "fast-markdown-extractor",
+      "category": "ai",
+      "standby": true,
+      "price": "$0.40/1k",
+      "actorUrl": "https://apify.com/forgecrawl/fast-markdown-extractor",
+      "standbyUrl": "https://forgecrawl--fast-markdown-extractor.apify.actor/",
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/fast-markdown-extractor-2026-12.csv",
+      "dataUrl": "data/actors/fast-markdown-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "CfdZC2ixeUthnsnxI",
+      "collectedAt": "2026-12-16T07:57:31.274Z",
+      "totalRows": 30,
+      "durationSec": 7.1,
+      "costUsd": 0.0004,
+      "en": {
+        "name": "Webpage to Clean Markdown & RAG",
+        "useCase": "AI engineers & RAG pipelines: strip nav/ad clutter into token-efficient Markdown over plain HTTP (<500ms Standby API)."
+      },
+      "cs": {
+        "name": "Webpage to Clean Markdown pro RAG",
+        "useCase": "AI inženýři a RAG pipeline: převod libovolné stránky do čistého tokenově úsporného Markdownu bez prohlížeče (<500 ms Standby API)."
+      },
+      "de": {
+        "name": "Webpage-to-Markdown-Extraktor für RAG",
+        "useCase": "AI-Engineers & RAG-Pipelines: Webseiten ohne Browser in sauberes, token-effizientes Markdown umwandeln (<500 ms Standby API)."
+      }
+    },
+    {
+      "slug": "spa-content-markdown-crawler",
+      "category": "ai",
+      "standby": false,
+      "price": "$1.20/1k",
+      "actorUrl": "https://apify.com/forgecrawl/spa-content-markdown-crawler",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/b2b-schema-url-enrichment-pipeline.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/spa-content-markdown-crawler-2026-12.csv",
+      "dataUrl": "data/actors/spa-content-markdown-crawler.json",
+      "status": "SUCCEEDED",
+      "runId": "0lfrCsIvdOtsH0tHd",
+      "collectedAt": "2026-12-16T08:00:27.805Z",
+      "totalRows": 10,
+      "durationSec": 168.5,
+      "costUsd": 0.0075,
+      "en": {
+        "name": "Dynamic SPA & JS to Markdown Crawler",
+        "useCase": "AI & docs indexing teams: render React/Next.js/Vue SPAs with Playwright asset-blocking into clean RAG-ready Markdown."
+      },
+      "cs": {
+        "name": "SPA & JS Crawler do Markdownu (Playwright)",
+        "useCase": "AI a dokumentační týmy: vykreslení JavaScriptových SPA aplikací (React, Vue, Next.js) s blokací médií přímo do Markdownu."
+      },
+      "de": {
+        "name": "Dynamischer SPA- & JS-to-Markdown-Crawler",
+        "useCase": "AI- & Doku-Teams: React/Next.js/Vue-SPAs per Playwright mit Asset-Blocking in sauberes RAG-Markdown rendern."
+      }
+    },
+    {
+      "slug": "html-table-extractor",
+      "category": "utils",
+      "standby": false,
+      "price": "FREE",
+      "actorUrl": "https://apify.com/forgecrawl/html-table-extractor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ce-jobs-classifieds-sitemap-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/html-table-extractor-2026-12.csv",
+      "dataUrl": "data/actors/html-table-extractor.json",
+      "status": "SUCCEEDED",
+      "runId": "C7aZsOIfzGxDZ6WdE",
+      "collectedAt": "2026-12-16T07:57:50.763Z",
+      "totalRows": 343,
+      "durationSec": 8.2,
+      "costUsd": 0.0018,
+      "en": {
+        "name": "HTML Table to JSON & CSV (FREE)",
+        "useCase": "Data analysts & finance teams: free zero-browser extraction of public HTML tables into clean normalized JSON and CSV rows."
+      },
+      "cs": {
+        "name": "HTML Table na JSON a CSV (ZDARMA)",
+        "useCase": "Datoví analytici a finance: bezplatný převod jakékoli veřejné HTML tabulky do čistého JSONu a CSV pro Excel/Sheets."
+      },
+      "de": {
+        "name": "HTML-Tabellen zu JSON & CSV (KOSTENLOS)",
+        "useCase": "Datenanalysten & Finance-Teams: kostenlose Extraktion öffentlicher HTML-Tabellen in sauberes JSON und CSV."
+      }
+    },
+    {
+      "slug": "news-keyword-monitor",
+      "category": "utils",
+      "standby": false,
+      "price": "$0.30/1k",
+      "actorUrl": "https://apify.com/forgecrawl/news-keyword-monitor",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/news-keyword-monitor-2026-12.csv",
+      "dataUrl": "data/actors/news-keyword-monitor.json",
+      "status": "SUCCEEDED",
+      "runId": "urx73eAB5QzKd2m2t",
+      "collectedAt": "2026-12-16T07:58:02.550Z",
+      "totalRows": 100,
+      "durationSec": 4.0,
+      "costUsd": 0.0001,
+      "en": {
+        "name": "Google & Bing News Keyword Monitor",
+        "useCase": "PR, brand & competitive-intel teams: affordable real-time media monitoring across Google & Bing News with incremental dedup."
+      },
+      "cs": {
+        "name": "Monitoring médií — Google & Bing News",
+        "useCase": "PR a marketingové týmy: dostupný monitoring zmínek o značce a konkurenci v Google i Bing News s inkrementální deduplikací."
+      },
+      "de": {
+        "name": "Google- & Bing-News-Keyword-Monitor",
+        "useCase": "PR- & Competitive-Intelligence-Teams: günstiges Medien-Monitoring für Marken und Wettbewerber inkl. Deduplizierung."
+      }
+    },
+    {
+      "slug": "universal-feed-reader",
+      "category": "utils",
+      "standby": false,
+      "price": "$1.00/1k",
+      "actorUrl": "https://apify.com/forgecrawl/universal-feed-reader",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/ai-rag-rss-corpus-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/universal-feed-reader-2026-12.csv",
+      "dataUrl": "data/actors/universal-feed-reader.json",
+      "status": "SUCCEEDED",
+      "runId": "rHZhehc8ieA1cm16n",
+      "collectedAt": "2026-12-16T07:58:14.418Z",
+      "totalRows": 110,
+      "durationSec": 4.0,
+      "costUsd": 0.0007,
+      "en": {
+        "name": "Universal RSS, Atom & JSON Feed Reader",
+        "useCase": "Newsletter curators & automation builders: normalize heterogeneous RSS 2.0, Atom, and JSON Feeds with date filtering and dedup."
+      },
+      "cs": {
+        "name": "Univerzální čtečka RSS, Atom a JSON feedů",
+        "useCase": "Kurátoři newsletterů a automatizace: sjednocení RSS 2.0, Atom i JSON feedů do jednoho schématu s filtrem data."
+      },
+      "de": {
+        "name": "Universeller RSS-, Atom- & JSON-Feed-Reader",
+        "useCase": "Newsletter-Kuratoren & Automation-Builder: RSS 2.0, Atom und JSON-Feeds einheitlich normalisieren und filtern."
+      }
+    },
+    {
+      "slug": "webpage-screenshot-pdf",
+      "category": "utils",
+      "standby": false,
+      "price": "$1.00/1k",
+      "actorUrl": "https://apify.com/forgecrawl/webpage-screenshot-pdf",
+      "standbyUrl": null,
+      "n8nUrl": "https://github.com/barcuchj/forgecrawl-n8n-templates/blob/main/workflows/technical-seo-ai-readiness-monitor.json",
+      "csvUrl": "https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/webpage-screenshot-pdf-2026-12.csv",
+      "dataUrl": "data/actors/webpage-screenshot-pdf.json",
+      "status": "SUCCEEDED",
+      "runId": "JVky2FUpe9oTFAN9L",
+      "collectedAt": "2026-12-16T08:03:14.737Z",
+      "totalRows": 8,
+      "durationSec": 292.6,
+      "costUsd": 0.0126,
+      "en": {
+        "name": "Playwright Webpage Screenshot & PDF",
+        "useCase": "Compliance, QA & sales teams: archive full-page PNG proofs and print-ready PDFs of invoices, dashboards, or competitor pages."
+      },
+      "cs": {
+        "name": "Playwright Screenshoty a tisková PDF",
+        "useCase": "Compliance, QA a obchod: automatické ukládání full-page PNG důkazů a PDF reportů z webů, faktur či landing pages."
+      },
+      "de": {
+        "name": "Playwright Webpage-Screenshots & PDFs",
+        "useCase": "Compliance-, QA- & Sales-Teams: automatische Full-Page-PNGs und druckfertige PDFs aus Webseiten und Dashboards."
+      }
+    }
+  ]
+}

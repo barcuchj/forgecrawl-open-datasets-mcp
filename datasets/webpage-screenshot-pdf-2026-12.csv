@@ -1,0 +1,20 @@
+url,error,capturedAt,finalUrl,httpStatus,title,screenshotKey,screenshotUrl,pdfKey,pdfUrl
+https://apify.com,"page.goto: Timeout 25000ms exceeded.
+Call log:
+[2m  - navigating to ""https://apify.com/"", waiting until ""networkidle""[22m
+",2026-12-16T07:59:11.167Z,,,,,,,
+https://n8n.io,,2026-12-16T07:59:58.335Z,https://n8n.io/,200,AI Workflow Automation Platform - n8n,capture-2.png,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-2.png?signature=1lnREpfvEgmrg2wOPP9JJ,capture-2.pdf,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-2.pdf?signature=1pO7fywDkZReqCPdCV3Lo
+https://github.com,,2026-12-16T08:00:53.244Z,https://github.com/,200,GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub,capture-3.png,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-3.png?signature=eVsJuWhI9eq9L98PMLj6,capture-3.pdf,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-3.pdf?signature=11ARIynOkpYogxeY36Rt2
+https://huggingface.co,"page.goto: Timeout 25000ms exceeded.
+Call log:
+[2m  - navigating to ""https://huggingface.co/"", waiting until ""networkidle""[22m
+",2026-12-16T08:01:18.540Z,,,,,,,
+https://stripe.com,"page.screenshot: Timeout 30000ms exceeded.
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+",2026-12-16T08:02:01.938Z,,,,,,,
+https://vercel.com,,2026-12-16T08:02:21.835Z,https://vercel.com/,200,Agentic Infrastructure - Vercel,capture-6.png,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-6.png?signature=dh8URFZtx27aH0QbG4zt,capture-6.pdf,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-6.pdf?signature=x1c5QanVMaHXic23BEoe
+https://supabase.com,,2026-12-16T08:02:50.534Z,https://supabase.com/,200,Supabase | The Postgres Development Platform,capture-7.png,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-7.png?signature=Xn8sRLfpe5A5sJVIbFsT,capture-7.pdf,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-7.pdf?signature=jxU4mYEMbcaSZRFQDdN6
+https://crawlee.dev,,2026-12-16T08:03:13.734Z,https://crawlee.dev/,200,Crawlee · Build reliable crawlers. Fast.,capture-8.png,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-8.png?signature=7I0TPNYa2h8OAJtiHaqL,capture-8.pdf,https://api.apify.com/v2/key-value-stores/UdwSQ75kMjvjZAU7M/records/capture-8.pdf?signature=1JSCK0cI8SUzXGw7S0U8T

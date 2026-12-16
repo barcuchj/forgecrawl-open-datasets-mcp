@@ -1,0 +1,2127 @@
+url,finalUrl,httpStatus,title,wordCount,markdownLength,markdown,extractedAt,error
+https://apify.com,https://apify.com/,200,Apify: Marketplace of ready-to-run tools for AI,1890,13695,"- Apify: Marketplace of ready-to-run tools for AI 
+
+[
+Meet Server Actors: always-on APIs ](/store/collections/server-actors)[
+New 
+Meet Server Actors: always-on APIs for real-time web data ](/store/collections/server-actors) 
+165,443 tools for your AI 
+# Apify is the largest marketplace of trusted tools for AI. Get real-time web data, track competitors,
+generate leads, monitor social media, and integrate your apps and agents.
+
+Scrape TikTok prof Find your Actor 
+Copy setup for AI Copied! Paste it to your agent 
+
+Set up Apify for me — read and follow https://apify.com/agents.md 
+## Popular Actors
+
+[
+
+### TikTok Scraper
+
+clockworks / tiktok-scraper 
+Extract data from TikTok videos, hashtags, and users. Use URLs or search queries to scrape TikTok profiles, hashtags, posts, URLs, shares, followers, hearts, names, video, and music-related data. Export scraped data, run the scraper via API, schedule and monitor runs or integrate with other tools. 
+
+Clockworks 
+
+431K 
+
+4.8 
+(371) ](/clockworks/tiktok-scraper)[
+
+### Google Maps Scraper
+
+compass / crawler-google-places 
+Extract data from thousands of Google Maps locations and businesses, including reviews, reviewer details, images, contact info, including full name, email, and job title, opening hours, prices & more. Export data, run via API, schedule and monitor runs, or integrate with other tools. 
+
+Compass 
+
+745K 
+
+4.7 
+(1,825) ](/compass/crawler-google-places)[
+
+### Instagram Scraper
+
+apify / instagram-scraper 
+Extract Instagram posts, reels, profiles, places, hashtags, carousels, and comments. Get data from Instagram using one or more Instagram URLs or search queries: content, context, metrics, metadata. Export scraped data, run the scraper via API, schedule and monitor runs or integrate with other tools. 
+
+Apify 
+
+538K 
+
+4.7 
+(609) ](/apify/instagram-scraper)[
+
+### Website Content Crawler
+
+apify / website-content-crawler 
+Crawl websites and extract text content to feed AI models, LLM applications, vector databases, or RAG pipelines. The Actor supports rich formatting using Markdown, cleans the HTML, downloads files, and integrates well with 🦜🔗 LangChain, LlamaIndex, and the wider LLM ecosystem. 
+
+Apify 
+
+190K 
+
+4.6 
+(235) ](/apify/website-content-crawler)[
+
+### E-commerce Scraping Tool
+
+apify / e-commerce-scraping-tool 
+Scrape data from e-commerce websites with E-commerce Scraping Tool. Scrape almost any retail site in minutes, extract e-commerce data and use it to monitor price details over time or compare different e-commerce sites’ offerings. 
+
+Apify 
+
+17K 
+
+4.3 
+(53) ](/apify/e-commerce-scraping-tool)[
+
+### Facebook Posts Scraper
+
+apify / facebook-posts-scraper 
+Extract posts, videos, and engagement metrics from Facebook pages. Get text captions, reactions, video transcripts, images, external links, collaborators, and more from Facebook pages and profiles. Export ad data, schedule runs via API, and integrate with other tools or AI workflows. 
+
+Apify 
+
+159K 
+
+4.7 
+(235) ](/apify/facebook-posts-scraper) [ Browse Apify Store ](/store) 
+
+Trusted by global technology leaders 
+
+## Connect Apify to the AI you use
+
+One link. Thousands of tools. 
+
+Claude Claude Code CLI Codex Grok Build (Cursor) ChatGPT Other 
+
+On Business or Enterprise plans, your admin may need to allow MCP plugins first. 
+
+### 1 Add Apify 
+
+Claude.ai opens with Apify filled in. Click Add. 
+
+[ Add to Claude.ai ](https://claude.ai/new?modal=add-custom-connector&connectorName=Apify&connectorUrl=https%3A%2F%2Fmcp.apify.com#customize/connectors)[ Add to Claude Desktop ](claude://claude.ai/settings/connectors?modal=add-custom-connector&connectorName=Apify&connectorUrl=https%3A%2F%2Fmcp.apify.com) 
+
+In Claude Desktop, click Add custom connector and paste the copied URL. 
+Can’t use custom connectors? Try the [verified Apify connector](https://claude.ai/directory/6ff8e4c0-eeb2-42ef-a08c-c72f838a9fde) (it finds Actors but can’t run them) or ask your admin. 
+In a terminal? [See the Claude Code CLI steps](#ai-app-setup-tab-claude-code). 
+
+Next to Apify, click Connect. Sign in to Apify and click Allow access. 
+
+In a chat, click +, open Connectors, and turn on Apify. 
+- 
+### 2 Connect 
+
+- 
+### 3 Turn it on 
+
+- 
+### 1 Add Apify 
+
+Click Open in Claude Code and send the prompt, or run the command below in your terminal. The plugin connects Apify and adds skills for scraping and building Actors. 
+
+[ Open in Claude Code ](claude-cli://open?q=claude%20plugin%20marketplace%20add%20apify%2Fapify-claude-code-plugin%20%26%26%20claude%20plugin%20install%20apify%40apify) 
+
+claude plugin marketplace add apify/apify-claude-code-plugin && claude plugin install apify@apify 
+
+Start Claude Code, or run /reload-plugins if it’s open. Run /mcp , select plugin:apify:apify, choose Authenticate and sign in to Apify. Ask it anything. 
+- 
+### 2 Sign in 
+
+- 
+### 1 Open Plugins 
+
+In the ChatGPT desktop app, switch to Codex and open Plugins. Click the dropdown next to +, then Add marketplace. Paste this as the Source, then click Add marketplace. 
+
+apify/apify-codex-plugin 
+
+Using the Codex CLI? Run /plugins , add this marketplace under Add Marketplace , then install Apify from the Apify Plugin tab and sign in. 
+
+Open the Personal tab, click Add next to Apify, then Add to Codex and Install Apify. Or click Install Apify in Codex and send the prompt. 
+
+[ Install Apify in Codex ](codex://new?prompt=Walk%20me%20through%20installing%20the%20Apify%20plugin%20in%20this%20app%2C%20step%20by%20step%3A%20add%20the%20plugin%20marketplace%20apify%2Fapify-codex-plugin%2C%20then%20install%20Apify%20from%20the%20Personal%20tab%20and%20sign%20in.) 
+
+Approve access in the Apify window that opens. Then ask it anything in a new thread. 
+- 
+### 2 Add Apify 
+
+- 
+### 3 Sign in 
+
+- 
+### 1 Add Apify 
+
+Click Open in Grok Build and send the command, or paste it in the agent chat: 
+
+[ Open in Grok Build ](https://cursor.com/link/prompt?text=%2Fadd-plugin+apify) 
+/add-plugin apify 
+
+Open Customize › MCPs, click Connect on Apify MCP, and sign in to Apify. Ask it anything. 
+- 
+### 2 Sign in 
+
+- 
+### 1 Open Plugins 
+
+On chatgpt.com, open Plugins, click +, then Add custom MCP server. 
+
+[ Open ChatGPT ](https://chatgpt.com) 
+
+Name it Apify, paste this link as the Server URL, and keep OAuth. Tick I understand and want to continue, then click Create as a plugin. Click Continue to Apify, sign in, and click Allow access. 
+
+https://mcp.apify.com 
+
+Install the plugin. In a new chat, type @ and pick Apify. 
+- 
+### 2 Add Apify 
+
+- 
+### 3 Install and use it 
+
+- 
+### 1 Add Apify to your AI app 
+
+Add a custom connector or MCP server and paste this link. 
+
+https://mcp.apify.com 
+
+Sign in or create a free account. Click Allow access. Ask it anything. 
+- 
+### 2 Sign in to Apify 
+
+Claude 
+
+Customize 
+
+Connectors 
+
+Connectors 
++ 
+Apify Custom 
+
+Add custom connector 
+Name 
+Apify 
+Remote MCP server URL 
+https://mcp.apify.com 
+
+Cancel 
+Add 
+
+Play all steps 
+[ See more Apify MCP server configurations ](https://mcp.apify.com) 
+
+## Find an Actor or build your own
+
+[ 
+
+### Thousands of pre-built Actors
+
+Feed your AI, generate leads, track prices. Whatever the job on the web, there's an Actor for it. 
+Visit Apify Store ](/store)[ 
+
+### Build and deploy your own
+
+Have a new use case? Start building new Actors with our code templates and extensive guides. 
+Start building ](/actors)[ 
+
+### Or we can build it for you
+
+Rely on our experts to build and maintain custom Actors for you. 
+Learn more ](/professional-services) 
+
+## Build, deploy, and scale your own Actors
+
+Open-source tools 
+Proxies 
+Unblocking 
+Cloud deployment 
+Monitoring 
+Data processing 
+
+### We love open source
+
+Apify works great with both Python and JavaScript, as well as Playwright, Puppeteer, Selenium, Scrapy, and Crawlee - our own web crawling and browser automation library. 
+
+[ ](https://crawlee.dev/)[ Star 26,766 ](https://github.com/apify/crawlee) 
+
+JavaScript 
+
+Python 
+
+1 import { PuppeteerCrawler , Dataset } from ""crawlee"" ; 
+2 
+
+3 const crawler = new PuppeteerCrawler ( { 
+4 async requestHandler ( { request , page , enqueueLinks } ) { 
+5 await Dataset . pushData ( { 
+6 url : request . url , 
+7 title : await page . title ( ) , 
+8 } ) ; 
+9 await enqueueLinks ( ) ; 
+10 } , 
+11 } ) ; 
+12 
+
+13 await crawler . run ( [ ""https://crawlee.dev"" ] ) ; 
+
+[ 
+LlamaIndex ](/templates/python-llamaindex-agent)[ 
+LangChain ](/templates/js-langchain)[ 
+Playwright ](/templates/ts-crawlee-playwright-chrome)[ 
+Puppeteer ](/templates/ts-crawlee-puppeteer-chrome)[ 
+Cheerio ](/templates/ts-crawlee-cheerio)[ 
+Selenium ](/templates/python-selenium)[ 
+Scrapy ](/templates/python-scrapy)[ 
+BeautifulSoup ](/templates/python-crawlee-beautifulsoup) 
+
+## Learn.
+[ 
+
+### Web Scraping Academy
+
+Classes for beginners and experts. Learn about web scraping and automation with our free courses. 
+Visit Academy ](https://docs.apify.com/academy) 
+
+## Code.
+[ 
+
+### Code templates
+
+JavaScript, TypeScript, and Python templates to quick-start your own Actors. 
+Get started ](/templates) 
+
+## Connect.
+[ 
+
+### Discord community
+
+Get help from the Apify developer community of more than 15,000 members. 
+Join community ](https://discord.gg/w3e2v7rWDw) 
+
+## Publish Actors. Get paid.
+
+### Reach thousands of new customers
+
+Building and running a SaaS is hard. Building an Actor and selling it on Apify Store is 10x easier. Get users from day one. 
+[Learn more](/partners/actor-developers) 
+
+No upfront costs 
+Publishing your Actor is free of charge—the customers pay for the computing resources. New creators get $500 free platform credits. 
+
+Rely on Apify infra 
+Actors scale automatically as you gain new users. You don’t need to worry about compute, storage, proxies, or authentication. 
+
+Billing is on us 
+Handling payments, taxes, and invoicing is a painful part of running a SaaS. Apify does all that and sends you a net payout every month. 
+
+## Enterprise-grade solution
+
+Accurate and secure web data from any website, at any scale.
+99.95% uptime. SOC2, GDPR, and CCPA compliant. 
+[Contact sales](/contact-sales)[Learn more](/enterprise) 
+[
+We looked at several providers, and Apify was the most complete, reliant solution we found. It was miles ahead of everything else we reviewed. 
+
+Pranav Singh 
+Former Engineering Manager at Intercom 
+](https://blog.apify.com/intercom-customer-support-ai-chatbot-web-scraping)[
+We selected Apify because of their vast experience with web data collection to empower our sales team with fresh, unique leads. 
+
+Filip Popovic 
+Former COO at Groupon 
+](https://blog.apify.com/groupon-reaches-new-merchants-with-web-data-collection)[
+Our collaboration with Apify proves that advanced IT tools leveraging AI can be the key in detecting infringements of consumer protection legislation. 
+
+Marie-Paule Benassi 
+Consumer Affairs Director at EU 
+](https://blog.apify.com/how-web-scraping-ai-and-the-eu-have-come-together-to-sweep-away-fake-discounts-in-europe) 
+[ Read more customer stories ](/success-stories) 
+
+## Integrate 
+Zapier GitHub Google Sheets Claude any app n8n MCP clients Google Drive Slack Zapier 
+with Actors 
+
+[Browse integrations](/integrations)[View SDKs](https://docs.apify.com/api) 
+
+## It's time to run 
+your first Actor.
+
+[Get started](https://console.apify.com/sign-up)[Get a demo](/contact-sales/demo) 
+
+We use cookies to run the site, measure traffic, and show non‑personalized ads. Cookies are also used for ads personalization. Manage them anytime under Cookie settings in the footer. Read our [privacy policy](https://docs.apify.com/legal/privacy-policy) and [cookie policy](https://docs.apify.com/legal/cookie-policy). 
+
+Got it Cookie settings 
+
+## 
+
+Cookies enable us to store your preferences and give you a personalized website experience. We also use cookies for analytics and targeted marketing. We respect your right to privacy, so you can choose not to allow some types of cookies. Click on the category headings to learn more and change your settings.
+
+[Read our cookie policy](https://apify.com/cookie-policy) Allow All 
+
+### Manage Consent Preferences
+
+Strictly Necessary Cookies 
+Always Active 
+
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information. 
+
+Targeting Cookies 
+Targeting Cookies 
+
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising. 
+
+Performance Cookies 
+Performance Cookies 
+
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance. 
+
+### Cookie List
+
+Clear 
+- 
+checkbox label label 
+Apply Cancel 
+
+Consent Leg.Interest 
+
+checkbox label label 
+checkbox label label 
+checkbox label label 
+
+Reject all Confirm my Choices 
+[ ](https://www.onetrust.com/solutions/consent-and-preferences/)",2026-12-16T07:58:15.114Z,
+https://n8n.io,https://n8n.io/,200,AI Workflow Automation Platform - n8n,1406,7211,"AI Workflow Automation Platform - n8n 
+- 
+
+See [llms.txt](/llms.txt) for all machine-readable content. 
+
+# Build the agent. Understand its workflow. Build the agent. 
+Understand its w o r k f l o w . 
+
+n8n is the platform for agents and workflows you can follow. 
+Open any step, see what it does, and explain to anyone who runs it. 
+
+[ Get Started 
+](https://app.n8n.cloud/register)[ Talk to sales 
+](https://n8n-community.typeform.com/to/y9X2YuGa?ld_bookit_log_id=00DKB000000IOni2AG_1797407907517_4622669836300444) 
+
+When a refund request comes in, look up the order. Then ask me in Slack whether to refund it or open a ticket. 
+Process invoice 
+- Knowledge assistant 
+- Daily News Digest 
+
+Refund requested R e f u n d r e q u e s t e d 
+
+Lookup the order L o o k u p t h e o r d e r 
+
+Investigate the claim I n v e s t i g a t e t h e c l a i m 
+
+Parse the verdict P a r s e t h e v e r d i c t 
+
+Ask for approval on Slack A s k f o r a p p r o v a l o n S l a c k 
+
+Approved? A p p r o v e d ? 
+
+Process refund P r o c e s s r e f u n d 
+
+Open ticket O p e n t i c k e t 
+
+Confirm to customer C o n f i r m t o c u s t o m e r 
+
+Record refund in database R e c o r d r e f u n d i n d a t a b a s e 
+
+Classify reason for refund C l a s s i f y r e a s o n f o r r e f u n d 
+
+Route by reason R o u t e b y r e a s o n 
+
+Get order items G e t o r d e r i t e m s 
+
+Email win-back discount E m a i l w i n - b a c k d i s c o u n t 
+
+Queue a return pickup Q u e u e a r e t u r n p i c k u p 
+
+File QA ticket F i l e Q A t i c k e t 
+
+Merge paths M e r g e p a t h s 
+
+Add to the refunds report A d d t o t h e r e f u n d s r e p o r t 
+
+Publish refund-closed event P u b l i s h r e f u n d - c l o s e d e v e n t 
+
+Claude Sonnet 4.6 C l a u d e S o n n e t 4 . 6 
+
+Read the refund policy R e a d t h e r e f u n d p o l i c y 
+
+Check order history C h e c k o r d e r h i s t o r y 
+
+Read past tickets R e a d p a s t t i c k e t s 
+
+Track the delivery T r a c k t h e d e l i v e r y 
+
+Click here 
+
+Trusted by Fortune 500 companies to build smarter workflows. 
+
+- 
+- 
+- 
+- 
+
+Tom, IT Cécile, Security Konsti, DevOps Alicia, Sales 
+
+### How Tom automated new user onboarding 
+
+New hires get instant access to Slack, Jira, Notion, and more, all in one workflow. [ See how Tom did it ](/case-studies/) 
+
+### How Cécile automated threat investigation 
+
+Suspicious indicators are checked against multiple security tools, combined into one report, and summarized by AI, all in one workflow. [ See how Cécile did it ](/case-studies/) 
+
+### How Konsti automated alert triage 
+
+When an alert comes in, an AI agent investigates it, then routes it by severity to the right people and tools, all in one workflow. [ See how Konsti did it ](/case-studies/) 
+
+### How Alicia automated lead qualification 
+
+New messages are answered and qualified by an AI agent, the lead record is kept up to date, and a reply goes out, all in one workflow. [ See how Alicia did it ](/case-studies/) 
+
+- 
+
+Top 50 Github project with 214.2k stars 
+- 
+
+Rated 4.7/5 from users on G2 
+- 
+
+Join 250k+ developers in our community 
+
+Connect any model, see every decision, and add human approval when needed. 
+
+### Full visibility across agents 
+
+Watch agents work live, or open any past run, all inside the same workflow. 
+
+### Put rules around AI actions 
+
+Use structured inputs and outputs for AI actions. Add human-in-the-loop approvals and rule-based automation. 
+
+### Self-host your AI stack 
+
+Deploy on-prem or with Docker to keep your data in your own environment. Access the source code on GitHub, or use the hosted version. 
+
+### Full visibility across agents 
+
+Watch agents work live, or open any past run, all inside the same workflow. 
+
+### Put rules around AI actions 
+
+Use structured inputs and outputs for AI actions. Add human-in-the-loop approvals and rule-based automation. 
+
+### Self-host your AI stack 
+
+Deploy on-prem or with Docker to keep your data in your own environment. Access the source code on GitHub, or use the hosted version. 
+
+Create workflows anyone can follow with a visual builder and drop into code whenever you need it. 
+
+### Documentation, built in 
+
+The workflow is the documentation. No separate docs. No handover write-ups. 
+
+### Recover in one step 
+
+Spot errors at a glance, Re-run just the step that broke. 
+
+### Every change, tracked 
+
+Version history shows who changed what, and when. 
+
+### Documentation, built in 
+
+The workflow is the documentation. No separate docs. No handover write-ups. 
+
+### Recover in one step 
+
+Spot errors at a glance, Re-run just the step that broke. 
+
+### Every change, tracked 
+
+Version history shows who changed what, and when. 
+
+## Move fast + 
+break nothing
+
+Shipped months ago. Still in control. 
+Feels good, doesn't it? 
+- Move fast. Replay a past run or mock the data. Skip waiting on external systems.  
+- Break nothing. See exactly what happened in the logs. No digging required. 
+Now imagine that across your whole company. 
+
+### Security + control 
+
+Fully on-prem option, SSO SAML, and LDAP, encrypted secret stores, version control, RBAC permissions. 
+
+### Observability + transparency 
+
+Audit logs and log streaming to your SIEM, workflow history, real-time alerts, usage dashboards. 
+
+### Developer experience 
+
+Git-based control, isolated environments, multi-user workflows, workflow diffs. 
+
+### AI governance 
+
+Human-in-the-loop, guardrails, evaluations. 
+
+- 
+
+- 
+
+- 
+
+## Huel saved 1,000 hours with an AI-first culture
+
+""n8n was the big unlock. Tools like ChatGPT and Claude are great, but n8n is the thing that allows you to integrate AI into your work and your processes in a safe and controlled way."" 
+
+Ollie Scheers 
+Chief Technology Officer 
+
+## Vodafone delivers £2.2M security operations win
+
+""n8n provides SOAR capability and workflows in a low-code model, as well as the ability to code for more complex workflows and integrations. It did everything that we wanted, all in one tool."" 
+
+Claire Van Hinsbergh 
+Cyber Operations Engineering Manager 
+
+- 
+n8n makes complex workflows easy to build, and versatile enough for me to add my own 'secret sauce.' Danny Melamed 
+- 
+
+I have found the holy grail of automation. Luisa Vidal 
+- 
+
+n8n’s integration with third-party services is absolutely mind-blowing. It’s like a Swiss army knife for automation. Felix Leber 
+- 
+n8n is the tool that turns 'I have an idea' into 'it's running in production' faster than anything else. Ric Neves 
+- 
+
+Anything is possible with n8n. I think the cloud version is great, they are doing amazing stuff. Robyn Tindall 
+- 
+n8n’s integration with third-party services is absolutely mind-blowing. It’s like a Swiss army knife for automation. Nanbing 
+- 
+
+Thank you to the n8n community. I did the beginners course and promptly took an automation WAY beyond my skill level. Charley Mann 
+- 
+I love the flexibility of n8n and how it lets different applications work together in a single workflow. Ray Fourie 
+- 
+n8n is the glue that holds many of our systems together. Paul Cook 
+- 
+I can move fast, go deep when things get complex, and never feel boxed in. Ali Mazloum 
+
+## Build workflows the way 
+you actually think
+
+[ Start building ](https://app.n8n.cloud/register)",2026-12-16T07:58:33.321Z,
+https://huggingface.co/models,,,,,,,2026-12-16T07:58:58.949Z,"page.goto: Timeout 25000ms exceeded.
+Call log:
+[2m  - navigating to ""https://huggingface.co/models"", waiting until ""networkidle""[22m
+"
+https://vercel.com,https://vercel.com/,200,Agentic Infrastructure - Vercel,185,1240,"- Agentic Infrastructure - Vercel 
+[Skip to content](#geist-skip-nav)
+
+New 
+
+The State of Production AI in 2026 
+[ Read the report ](/blog/the-state-of-production-ai-in-2026) 
+
+Drop to deploy Loading 
+
+## Build agents on infrastructure that thinks like them
+
+Notion powers millions of agent conversations daily on Vercel. Features
+- Durable Orchestration
+- Sandboxed Environments
+- AI Model Gateway
+- Fluid Compute 
+
+## Ship apps that scale from zero to millions instantly
+
+Zapier serves over 100 million monthly website visits on Vercel. 
+- Features
+- Global Delivery
+- Deployment Environments
+- Serverless Functions
+- Web Application Firewall 
+
+## Host platforms that serve every customer
+
+Mintlify powers documentation for over 20,000 companies on Vercel. 
+- Features
+- Tenant Isolation
+- Domain Management
+- Custom SSL Certificates
+- Preview URLs 
+
+## Recently shipped
+
+[
+
+Backend 
+Queue 
+Daemon 
+
+](/backends)[
+
+@data-agent How did revenue
+trend last quarter by region? 
+
+Pulled Q3 revenue from the warehouse.
+EMEA grew 18%, ahead of plan. North America dipped 4% in August.
+I posted the chart in channel #revenue. ](/agents)[
+
+](/sandbox) 
+
+## Built by you, or your agents
+
+[ Deploy now ](/new) 
+Onboard your agent Paste to your agent",2026-12-16T07:59:06.844Z,
+https://stripe.com,https://stripe.com/,200,Stripe | Financial Infrastructure to Grow Your Revenue,1876,14680,"Stripe | Financial Infrastructure to Grow Your Revenue 
+
+- 
+
+Global GDP running on Stripe: 
+# Financial infrastructure to grow your revenue. Accept payments, handle business banking, 1 and implement custom revenue models—from your first transaction to your billionth. 
+
+# Financial infrastructure to grow your revenue. Accept payments, handle business banking, 1 and implement custom revenue models—from your first transaction to your billionth. 
+
+[Get started ](https://dashboard.stripe.com/register)[ Sign up with Google](https://dashboard.stripe.com/login/oauth/google/init) 
+
+[
+](/newsroom/news/stripe-openai-instant-checkout)
+- [
+](/customers/amazon)
+- [
+](/newsroom/news/nvidia-collaboration-with-stripe)
+- [
+](/newsroom/news/stripe-ford-agreement)
+- 
+
+- [
+](/newsroom/news/google-and-stripe)
+- [
+](/customers/shopify)
+- [
+](/customers/mindbody)
+- 
+
+- [
+](/customers/ramp)
+- 
+
+- [
+](/customers/figma)
+- [
+](/customers/woo)
+- [
+](/customers/vercel)
+- [
+](/newsroom/news/stripe-and-uber)
+- [
+](/customers/anthropic)
+- [
+](/customers/brightwheel)
+- [
+](/customers/cursor)
+- [
+](/newsroom/news/stripe-openai-instant-checkout)
+- [
+](/customers/amazon)
+- [
+](/newsroom/news/nvidia-collaboration-with-stripe)
+- [
+](/newsroom/news/stripe-ford-agreement)
+- 
+
+- [
+](/newsroom/news/google-and-stripe)
+- [
+](/customers/shopify)
+- [
+](/customers/mindbody)
+- 
+
+- [
+](/customers/ramp)
+- 
+
+- [
+](/customers/figma)
+- [
+](/customers/woo)
+- [
+](/customers/vercel)
+- [
+](/newsroom/news/stripe-and-uber)
+- [
+](/customers/anthropic)
+- [
+](/customers/brightwheel)
+- [
+](/customers/cursor) 
+
+## Flexible solutions for every business model.
+
+Grow your business with a comprehensive set of payments and financial tools⁠—⁠designed to work individually or together. 
+Grow your business with the most comprehensive set of payments and financial tools. 
+
+### Accept and optimize payments globally—online, in person, and through agents
+
+### Enable any billing model
+
+Pro Plan 
+Billed monthly 
+
+Tokens 
+$0.01 per 1,000 units 
+
+Usage meter 
+
+Tokens used in the last 30 days 
+
+### Stop fraud without stopping growth
+
+Cardholder information Jane Diaz Jane Diaz 
+Card number 4242 4242 4242 4242 4242 4242 4242 4242 
+Date 03/28 03/28 
+CVC 760 760 
+
+Payment analysis 
+Card testing... Transaction fraud... Bot abuse... Risk profile complete 100% 
+
+Fraudulent dispute High risk - 98 
+Bot abuse Low risk - 24 
+
+### Create a card issuing program
+
+### Access borderless money movement with stablecoins and crypto
+
+### Embed payments in your platform
+
+Building the economic infrastructure for AI 
+See what's next for global commerce at Sessions 2027. [Register now ](https://stripesessions.com/?utm_campaign=TCnK5de17i4NOCT41cPDNI9hz) 
+
+## The backbone of global commerce
+
+135+ 
+currencies and payment methods supported 
+
+$1.9T 
+in payments volume processed in 2025 
+
+99.999% 
+historical uptime for Stripe services 
+
+200M+ 
+active subscriptions managed on Stripe Billing 
+
+135+ currencies and payment methods supported 
+
+$1.9T in payments volume processed in 2025 
+
+99.999% [historical uptime](https://status.stripe.com/) for Stripe services 
+
+200M+ active subscriptions managed on Stripe Billing 
+
+## Powering businesses of all sizes.
+
+Run your business on a reliable platform that adapts to your needs. 
+
+### Hertz unifies commerce with Stripe.
+
+[
+
+Read the story 
+](/customers/hertz) 
+
+160 countries 
+
+11K+ locations globally 
+
+Products used Payments, Terminal, Connect, Radar, and Stripe Sigma 
+[Read the story ](/customers/hertz) 
+
+### URBN consolidates $5 billion in online and in-store revenue onto Stripe.
+
+[
+
+Read the story 
+](/customers/urbn) 
+
+5+ consumer brands in retailer portfolio 
+
+700+ store locations 
+
+Products used Payments, Terminal, Connect, Stripe Sigma, Radar, and Link 
+[Read the story ](/customers/urbn) 
+
+### Instacart powers online grocery delivery with Stripe.
+
+[
+
+Read the story 
+](/customers/instacart) 
+
+600K+ shoppers 
+
+1.8K retail partners across nearly 100K stores 
+
+Products used Payments, Connect, Data Pipeline, and Issuing 
+[Read the story ](/customers/instacart) 
+
+### Le Monde improves local and international payments with Stripe.
+
+[
+
+Read the story 
+](/customers/le-monde) 
+
+100% of digital and print payments powered by Stripe 
+
+Less than 3 months to implement and go live 
+
+Products used Payments, Stripe Sigma, and Radar 
+[Read the story ](/customers/le-monde) 
+Realize value faster with dedicated experts 
+
+Professional services. 
+Get tailored guidance from Stripe on implementation, complex integrations, or major migrations. 
+[View services ](/professional-services) 
+
+Stripe-certified experts. 
+Work with a Stripe consulting partner that can integrate and deploy Stripe solutions on your behalf. 
+[View partners ](/partners) 
+
+Support plans. 
+Receive ongoing assistance and day-to-day support for technical questions with tiered plans based on your needs. 
+[View plans ](/support-plans) 
+
+- 
+[
+
+Lovable grows into a vibe-coding juggernaut with Stripe. 
+Read Lovable’s story ](/customers/lovable) 
+- 
+[
+
+Gamma expands to $100M ARR and 70 million users with Stripe. 
+Read Gamma’s story ](/customers/gamma) 
+- 
+[
+
+Runway protects developer time with no-code solutions from Stripe. 
+Read Runway’s story ](/customers/runway) 
+- 
+[
+
+Supabase delivers its backend-as-a-service to 150 countries with Stripe. 
+Read Supabase’s story ](/customers/supabase) 
+- 
+[
+
+Linear partners with Stripe to handle billing and payments. 
+Read Linear’s story ](/customers/linear) 
+- 
+[
+
+ElevenLabs grows into a $3B AI audio leader with Stripe. 
+Watch the video ](/customers/elevenlabs) 
+- 
+[
+
+Browserbase offers usage-based billing for an AI agent browser with Stripe. 
+Read Browserbase’s story ](/customers/browserbase) 
+[
+
+Stripe Startups program. 
+Access financial benefits, a focused community, and expert resources to help you grow your business. 
+Apply now 
+
+](/startups#application)[
+
+Stripe Atlas. 
+Incorporate and get everything you need to fundraise, bank, and accept payments in two business days. 
+Start your company 
+
+](/atlas) 
+
+Get to market faster. 
+Launch and scale payments products with lower operational overhead using embedded components and no-code tools. 
+[Read the guide ](/guides/best-practices-for-launching-and-scaling-platform-payments) 
+
+Grow new lines of revenue. 
+Monetize platform transactions—including payments, card interchange, and financing fees. 
+[Read the guide ](/guides/introduction-to-monetizing-payments) 
+
+Manage platform risk. 
+Stay ahead of global regulations with tools for compliance, credit risk, fraud prevention, and account security. 
+[Read the guide ](/guides/introduction-to-risk-management) 
+
+With Stripe, we have a global technology partner to help our customers—from Canadian yoga studios to British boxing classes—keep growing and evolving in a new wellness world. 
+Kurtis Moyer, Lead Product Manager of Payments, Mindbody [Read the story ](/customers/mindbody) 
+
+Without Stripe, it would have taken significant time and engineering effort to offer these resources to our customers. The financial infrastructure Stripe offers is incredibly valuable to Jobber, and we look forward to seeing what comes next. 
+Laura Collinson, Director of Fintech, Jobber [Read the story ](/customers/jobber) 
+
+Stripe makes the subscriptions and payment piece really easy for everyone involved. And that helps us make it easy for writers and other creators to do the work they want to do on Substack and get paid for it. 
+Seth McMillan, Engineering Manager, Substack [Read the story ](/customers/substack) 
+
+Stripe offers an enterprise-grade infrastructure that puts our customers on the cutting edge of modern payments technology. The combination of Terminal and Connect is a powerful integrated solution. 
+Dax Dasilva, Founder and CEO, Lightspeed [Read the story ](/customers/lightspeed-terminal) 
+
+## Reliable, extensible infrastructure for every stack.
+
+Adapt Stripe to your business needs with flexible integration options. 
+[View developer docs ](https://docs.stripe.com/development)[View Stripe’s GitHub](https://github.com/stripe) 
+
+### Connect to existing systems.
+
+Orchestrate payments across multiple processors, build custom workflows, and connect to third parties using APIs, partner apps, or prebuilt integrations. 
+
+### Scale with confidence.
+
+Handle thousands of transactions per second with consistent speed and reliability, even during peak traffic periods. 
+
+500M+ 
+API requests per day 
+10K+ 
+API requests per second 
+150K+ 
+transactions per minute 
+
+### Choose an integration path.
+
+With AI-powered support, rich documentation, and built-in debugging tools, you can quickly get started with the best option for your business. 
+
+Don’t code? 
+Set up billing, take in-person payments, or share a payment link—right from the Stripe Dashboard, no code required. 
+[Explore no-code ](https://docs.stripe.com/no-code) 
+
+Use a pre-integrated platform. 
+Browse our directory of platforms that integrate Stripe with website-building tools. 
+[See directory ](https://marketplace.stripe.com/) 
+
+Build your own integration. 
+Use our SDKs, APIs, MCP server, and AI developer tools to build and maintain your own integration with Stripe. 
+[Get started ](https://docs.stripe.com/development) 
+
+### Businesses on Stripe generated $1.9T in 2025.
+
+Our annual letter explores the trends defining the internet economy—including steeper growth for newer businesses, faster international expansion, stablecoin progress, agentic commerce, and more. [Read the letter ](/annual-updates/2025) 
+
+### 150K+ users have their best day ever on Stripe.
+
+From Black Friday through Cyber Monday 2025, Stripe processed more than $40B for businesses while maintaining a 99.9999% uptime. [See the numbers ](/newsroom/news/bfcm2025) 
+
+### Tidemark’s vertical and SMB SaaS benchmark report.
+
+Learn what’s driving growth in vertical SaaS in 2025—going multiproduct, embedding fintech, and integrating AI into the core of their products. [Get the data ](/lp/vertical-saas-benchmark-2025?utm_medium=owned-surfaces&utm_source=33d6&utm_campaign=GLOBAL_4250&utm_content=819a&utm_term=a6a6d7b23e01) 
+
+### Shopify’s Tobi Lütke sits down with John Collison.
+
+Hear them discuss the choices that shaped Shopify and Stripe, the future of commerce, and their advice for founders. [Watch video ](https://www.youtube.com/watch?v=eMSqlQMk480) 
+
+### New tools to process payments outside app stores.
+
+New regulations mean new opportunities. Read how Stripe can help you process payments outside of the iOS and Android app stores, giving you more control and helping grow your revenue. [Learn how ](/use-cases/in-app-payments) 
+
+### Crypto.com partners with Stripe to enable better crypto payments.
+
+Learn how the partnership can help you tap into a new global customer base by letting customers pay with their crypto balance directly at checkout. [View announcement ](/customers/crypto-com-spotlight) 
+
+### Make your products shoppable through AI platforms.
+
+Find out how the Agentic Commerce Protocol (ACP) allows any business to accept purchases from AI platforms without requiring any major technical changes. [Read more ](/blog/introducing-our-agentic-commerce-solutions) 
+
+### How leading retailers unify customer experiences and drive growth.
+
+Get insights into how other brands have unified their online and in-store experiences and optimized their checkouts for a seamless shopping experience. [Get the report ](/lp/how-retailers-drive-growth) 
+Item 1 of 8: Businesses on Stripe generated $1.9T in 2025. 
+
+- 
+
+Businesses on Stripe generated $1.9T in 2025. Our annual letter explores the trends defining the internet economy—including steeper growth for newer businesses, faster international expansion, stablecoin progress, agentic commerce, and more. [Read the letter ](/annual-updates/2025) 
+- 
+
+150K+ users have their best day ever on Stripe. From Black Friday through Cyber Monday 2025, Stripe processed more than $40B for businesses while maintaining a 99.9999% uptime. [See the numbers ](/newsroom/news/bfcm2025) 
+- 
+
+Tidemark’s vertical and SMB SaaS benchmark report. Learn what’s driving growth in vertical SaaS in 2025—going multiproduct, embedding fintech, and integrating AI into the core of their products. [Get the data ](/lp/vertical-saas-benchmark-2025?utm_medium=owned-surfaces&utm_source=33d6&utm_campaign=GLOBAL_4250&utm_content=819a&utm_term=a6a6d7b23e01) 
+- 
+
+Shopify’s Tobi Lütke sits down with John Collison. Hear them discuss the choices that shaped Shopify and Stripe, the future of commerce, and their advice for founders. [Watch video ](https://www.youtube.com/watch?v=eMSqlQMk480) 
+- 
+
+New tools to process payments outside app stores. New regulations mean new opportunities. Read how Stripe can help you process payments outside of the iOS and Android app stores, giving you more control and helping grow your revenue. [Learn how ](/use-cases/in-app-payments) 
+- 
+
+Crypto.com partners with Stripe to enable better crypto payments. Learn how the partnership can help you tap into a new global customer base by letting customers pay with their crypto balance directly at checkout. [View announcement ](/customers/crypto-com-spotlight) 
+- 
+
+Make your products shoppable through AI platforms. Find out how the Agentic Commerce Protocol (ACP) allows any business to accept purchases from AI platforms without requiring any major technical changes. [Read more ](/blog/introducing-our-agentic-commerce-solutions) 
+- 
+
+How leading retailers unify customer experiences and drive growth. Get insights into how other brands have unified their online and in-store experiences and optimized their checkouts for a seamless shopping experience. [Get the report ](/lp/how-retailers-drive-growth) 
+
+### Book of the week
+
+Entrepreneurship starts with ideas. 
+
+For more ideas on economic progress and technological advancement, see our in-house publications: 
+[
+Stripe Press ](https://press.stripe.com/)[
+
+Works in Progress ](https://worksinprogress.co/) 
+
+Ready to get started? 
+Create an account instantly, or contact us to design a custom package for your business. 
+[Start now ](https://dashboard.stripe.com/register)[Contact sales](/contact/sales) 
+
+See what you’ll pay 
+Integrated per-transaction pricing with no hidden fees. 
+[Pricing details ](/pricing) 
+
+Start building 
+Get up and running with Stripe in as little as 10 minutes. 
+[Integration options ](https://docs.stripe.com/get-started) 
+
+1 Stripe Treasury includes various distinct Stripe products. See applicable [product terms](/legal/ssa). Stripe is not a bank. Checking accounts are provided exclusively by Fifth Third Bank, National Association, Member FDIC. Deposits are insured through Fifth Third Bank.",2026-12-16T07:59:13.240Z,
+https://linear.app,https://linear.app/,200,"Linear – Plan, build, and review software",732,5026,"- Linear – Plan, build, and review software 
+
+[Skip to content →](#skip-nav)
+[ Introducing the new Linear The new Linear The place where your team builds. See announcement Learn more → ](/releases/2026) 
+
+# Where your teams plan, 
+build, and review software 
+
+[Get started](/signup)[Request a demo](/contact/demo) 
+[Get started](/signup)[Request a demo](/contact/demo) 
+[ New Workbench → ](https://linear.app/workbench) 
+
+[ New Workbench → ](https://linear.app/workbench) 
+
+Home 
+
+Issues Documents Pulse 
+Favorites 
+Trip summary Staff notes 
+Workspace Home Automations Initiatives Projects More 
+Your teams Product 
+Home Automations Initiatives Projects More 
+
+Product Trip summary 
+
+Overview Activity Signals Issues 
+Autopilot On Agent 
+
+### Trip summary
+
+Improvements to the trip summary card whole en-route 
+In Progress High 
+karri 
+
+3 members Oct 9th Dec ’26 Product 
+Resources Trip summary feedback 
+- General feedback 
+- Survey data Direction 
+
+The trip summary is the last thing a rider sees, and right now it’s the screen that sends the most people to support. They can’t tell why the fare changed, the receipt crawls on a bad connection, and there’s no obvious way to flag a problem. 
+We want riders to close the app knowing exactly what they paid for. First up: a clear fare breakdown and receipts that work offline. After that, reporting an issue straight from the trip. 
+
+Issue Chat Code Your MacBook Pro 
+
+Trip summary build this 
+rideshare/rider-app Opus 5.5 High Trip summary 
+
+Powering more than 50,000 companies 
+
+[
+
+- 
+- 
+- 
+- 
+- 
+- 
+- ](/customers) 
+
+## Build on a shared foundation.
+Structured context for your software factory. 
+
+- 
+### Intake
+
+- 
+### Plan
+
+- 
+### Build
+
+- 
+### Review
+
+[
+
+Beta 
+
+Signals. Understand
+what your customers actually want. 
+](/signals)[
+
+Documents. Turn ideas into concrete
+specs, PRDs, and shared context. 
+](/documents)
+
+Product OKRs 
+Mobile Apps 
+ENG-893 iOS onboarding 
+ENG-895 Improve app performance 
+ENG-812 Refresh navigation 
+Platform improvements 
+
+Issues, projects, initiatives. A clear
+hierarchy to organize product work. 
+
+## The best place to build with AI.
+Start, steer, and review agent work. 
+
+[
+
+Beta 
+
+Workbench. A cloud IDE for all your agents. A single focused interface to start, steer, and review agent work. 
+](/workbench)[
+
+Linear Code. A cloud coding agent
+that already knows the work. 
+](/code) 
+
+[
+With Linear’s context and coordination layer, we see our productivity materially improving. 
+
+Chintan Turakhia Coinbase ](/customers/coinbase)[
+You have a choice between moving fast and moving with care. Linear helps us have both. 
+
+Zack Reneau-Wedeen Sierra ](/customers/sierra) 
+
+[
+With Linear’s context and coordination layer, we see our productivity materially improving. 
+
+Chintan Turakhia Senior Director, AI-Native Engineering, Coinbase ](/customers/coinbase)[
+You have a choice between moving fast and moving with care. Linear helps us have both. 
+
+Zack Reneau-Wedeen Head of Product, Sierra ](/customers/sierra) 
+
+## Review more than just code.
+Understand what’s changed and why. 
+
+[
+
+Beta 
+
+Review Agent. Go beyond code. Automatically review
+changes against the original intent and work behind it. 
+](/reviews)[
+
+Guided Reviews & Diffs. A clear path through complex
+changes, with the issues and discussions behind them. 
+](/reviews) 
+
+## Self-driving product operations.
+Automate recurring workstreams. 
+
+Coming soon 
+
+Autopilot. Ready-made workflows for triage, projects,
+and code review that keep work moving. [
+
+Automations. Run routine work across Linear and Slack,
+on a schedule or based on triggers. 
+](/docs/automations) 
+
+## A platform you can build on
+
+Integrations Connect tools like Slack, GitHub, Figma, and Sentry to bring user feedback, conversations, and technical context into Linear. [ Learn more → ](/integrations) 
+
+Linear MCP Take your context anywhere and provide your AI tools with secure access to your issues, projects, initiatives and more. [ Learn more → ](/docs/mcp) 
+
+Developer platform Build your own apps and agents on top of the Linear platform using the GraphQL API and TypeScript SDK. [ Learn more → ](/developers) 
+
+[
+Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster. 
+
+Sam Sipe Scale ](/customers/scale)[
+Our speed is intense and Linear helps us be action biased. 
+
+Nik Koblov Ramp ](/customers/ramp)[
+Linear is excellent, just excellent. It has the right opinions for fast moving teams. 
+
+Kaz Nejatian Opendoor ](/customers/opendoor) 
+
+[
+Every month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster. 
+
+Sam Sipe Head of Engineering, Scale ](/customers/scale)[
+Our speed is intense and Linear helps us be action biased. 
+
+Nik Koblov Head of Engineering, Ramp ](/customers/ramp) 
+
+Powering over 50,000 of the world’s most innovative companies [ Customer stories → ](/customers) 
+
+## Built for the future. Available today.
+
+[Get started](/signup)[Talk to sales](/contact/sales)[Open app](/login)[Download](/download)",2026-12-16T07:59:33.715Z,
+https://supabase.com,https://supabase.com/,200,Supabase | The Postgres Development Platform,1285,9750,"- Supabase | The Postgres Development Platform 
+
+[ Skip to content ](#main) 
+
+[ 116K ](https://github.com/supabase/supabase)
+[ Sign in ](https://supabase.com/dashboard/sign-in)[ Start your project ](https://supabase.com/dashboard/sign-up) 
+[ Dashboard ](/dashboard/projects) Open menu Main menu 
+
+[Sign in](https://supabase.com/dashboard/sign-in)[Start your project](https://supabase.com/dashboard/sign-up) 
+
+[Dashboard](/dashboard/projects) 
+
+[
+
+## Postgres Database
+
+Every project is a full Postgres database , the world's most trusted relational database. 100% portable
+- Built-in Auth with RLS
+- Easy to extend 
+](/database)[
+
+## Authentication
+
+Add user sign ups and logins ,
+securing your data with Row Level Security. 
+](/auth)[
+
+## Edge Functions
+
+Easily write custom code
+without deploying or scaling servers. 
+$ supabase functions deploy 
+](/edge-functions)[
+
+## Storage
+
+Store, organize, and serve 
+large files, from videos to images. 
+
+](/storage)[
+
+## Realtime
+
+Build multiplayer experiences 
+with real-time data synchronization. 
+
+](/realtime)[
+
+## Vector
+
+Integrate your favorite ML-models to 
+store, index and search vector embeddings . 
+- OpenAI 
+- Hugging Face 
+](/modules/vector)[
+
+## Data APIs
+
+Instant ready-to-use REST APIs . 
+
+](https://supabase.com/docs/guides/api)
+Use one or all. Best of breed products. Integrated as a platform. 
+
+Trusted by fast-growing companies worldwide 
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
+### Stay productive and manage your app 
+without leaving the dashboard
+
+Table Editor SQL Editor RLS Policies 
+
+### Use Supabase with React 
+
+import { createClient } from ' @supabase/supabase-js ' 
+
+const supabase = createClient ( 
+process.env. SUPABASE_URL , 
+process.env. SUPABASE_ANON_KEY 
+) 
+
+export default function App () { 
+const [ todos , setTodos ] = useState ([]) 
+
+useEffect (() => { 
+supabase. from ( ' todos ' ). select ( ' * ' ) 
+. then (({ data }) => setTodos (data)) 
+}, []) 
+
+return < TodoList items = {todos} /> 
+} 
+
+import { createClient } from ' @supabase/supabase-js ' 
+
+const supabase = createClient ( 
+process . env . SUPABASE_URL , 
+process . env . SUPABASE_ANON_KEY 
+) 
+
+export default function App () { 
+const [ todos , setTodos ] = useState ([]) 
+
+useEffect ( () => { 
+supabase . from ( ' todos ' ) . select ( ' * ' ) 
+. then ( ({ data }) => setTodos (data)) 
+}, []) 
+
+return < TodoList items = { todos } /> 
+} [Read docs for React ](/docs/guides/getting-started/quickstarts/reactjs) 
+
+### Kickstart your next project 
+with production ready templates 
+[View all examples](/docs/guides/examples) 
+
+[
+
+Stripe Subscriptions Starter 
+The all-in-one subscription starter kit for high-performance SaaS applications, powered by Stripe, Supabase, and Vercel. 
+
+](https://github.com/supabase-community/nextjs-subscription-payments)[
+
+Next.js Starter 
+A Next.js App Router template configured with cookie-based auth using Supabase, TypeScript and Tailwind CSS. 
+
+](https://github.com/vercel/next.js/tree/canary/examples/with-supabase) 
+[
+AI Chatbot 
+An open-source AI chatbot app template built with Next.js, the Vercel AI SDK, OpenAI, and Supabase. ](https://github.com/supabase-community/vercel-ai-chatbot)[
+LangChain + Next.js Starter 
+Starter template and example use-cases for LangChain projects in Next.js, including chat, agents, and retrieval. ](https://github.com/langchain-ai/langchain-nextjs-template)[
+Flutter User Management 
+Get started with Supabase and Flutter by building a user management app with auth, file storage, and database. ](https://github.com/supabase/supabase/tree/master/examples/user-management/flutter-user-management)[
+Expo React Native Starter 
+An extended version of create-t3-turbo implementing authentication on both the web and mobile applications. ](https://github.com/supabase-community/create-t3-turbo) 
+
+### How industry leaders 
+are building with Supabase 
+[More customer stories](/customers) 
+
+Lovable 
+Powering millions of AI-generated apps with a complete Supabase backend. 
+Lovable is about unlocking creativity for anyone. Only 1% of the population knows how to code. Lovable has unlocked that ability for the other 99%. 
+
+Bryan Byrne, Product Manager, Lovable [Read the story →](/customers/lovable) 
+
+Lovable 
+Powering millions of AI-generated apps with a complete Supabase backend. 
+
+Lovable is about unlocking creativity for anyone. Only 1% of the population knows how to code. Lovable has unlocked that ability for the other 99%. 
+
+Bryan Byrne, Product Manager, Lovable [Read the story →](/customers/lovable) 
+
+eXp Realty 
+Empowering 2,000+ employees to build production software with AI. 
+
+The thing that makes everything possible, all of our rapid development now and AI-generated or assisted development, is Supabase. That's the giant whose shoulders we can stand on. 
+
+Seth Siegler, Chief Innovation Officer, eXp Realty [Read the story →](/customers/exprealty) 
+
+Phoenix Energy 
+Migrated critical infrastructure from MongoDB with zero downtime. 
+
+We needed a system that could handle serious performance and security requirements — without slowing down our developers. Supabase has given us both. 
+
+Kris Woods, CTO, Phoenix Energy [Read the story →](/customers/phoenix-energy) 
+
+Chatbase 
+Scaled from zero to $10M ARR on a single Postgres-backed platform. 
+
+Instead of splitting things out as we go, we try to consolidate things more as we do. The technology itself works better when you have things that are closely tied together. That's why we're on Supabase. 
+
+Yasser Elsaid, Founder and CEO, Chatbase [Read the story →](/customers/chatbase) 
+
+Rally 
+From first line of code to fully licensed fintech in three months. 
+
+We could not have built this company without Supabase. If I had to go and build all these components myself, we wouldn't even have launched. 
+
+Thiago Peres, Founder & CTO, Rally [Read the story →](/customers/rally) 
+
+### Join the community
+
+Discover what our community has to say about their Supabase experience. [ Join us on Discord ](https://discord.supabase.com/) 
+
+[
+
+@nerdburn 
+
+It’s fun, feels lightweight, and really quick to spin up user auth and a few tables. Almost too easy! Highly recommend. ](https://twitter.com/nerdburn/status/1356857261495214085) 
+[
+
+@adeelibr 
+
+@supabase shout out, their MCP is awesome. It's helping me create better row securities and telling me best practises for setting up a supabase app ](https://x.com/adeelibr/status/1981356783818985774) 
+[
+
+@SteinlageScott 
+
+I love @supabase's built-in Advisors. The security and performance linters improve everything and boost my confidence in what I'm building! ](https://x.com/SteinlageScott/status/1958603243401183701) 
+
+[
+
+@patrickc 
+
+Very impressed by @supabase's growth. For new startups, they seem to have gone from ""promising"" to ""standard"" in remarkably short order. ](https://x.com/patrickc/status/1979157875600617913) 
+[
+
+@TyronBache 
+
+Really impressed with @supabase's Assistant.
+
+It has helped me troubleshoot and solve complex CORS Configuration issues on Pinger. ](https://x.com/TyronBache/status/1924425289959928039) 
+[
+
+@BowTiedQilin 
+
+Working with @supabase has been one of the best dev experiences I've had lately.
+
+Incredibly easy to set up, great documentation, and so many fewer hoops to jump through than the competition.
+
+I definitely plan to use it on any and all future projects. ](https://x.com/BowTiedQilin/status/1497602628410388480) 
+
+[
+
+@shadcn 
+
+Supabase is really good. ⚡ ](https://x.com/shadcn/status/1672913636132790272) 
+[
+
+@MinimEditor 
+
+I’ve always used Supabase just as a database.
+
+Yesterday, I helped debug a founder’s vibe-coding project built with React + React Router — no backend server.
+The “backend” was entirely Supabase Edge Functions as the API.
+First time using Supabase this way.
+Impressive. ](https://x.com/MinimEditor/status/1954422981708722372) 
+[
+
+@adm_lawson 
+
+Love supabse edge functions. Cursor+Supabase+MCP+Docker desktop is all I need ](https://x.com/adm_lawson/status/1958216298309066887) 
+
+[
+
+@Aliahsan_sfv 
+
+Okay, I finally tried Supabase today and wow... why did I wait so long? 😅 Went from 'how do I even start' to having auth + database + real-time updates working in like 20 minutes. Sometimes the hype is actually justified! #Supabase ](https://x.com/Aliahsan_sfv/status/1967167095894098210) 
+[
+
+@orlandopedro_ 
+
+Love @supabase custom domains
+
+makes the auth so much better ](https://x.com/orlandopedro_/status/1958618806143578336) 
+[
+
+@gokul_i 
+
+First time running @supabase in local. It just works. Very good DX imo. ](https://x.com/gokul_i/status/1958880167889133811) 
+
+[
+
+@yatsiv_yuriy 
+
+Supabase is the best product experience I've had in years.
+Not just tech - taste.
+From docs to latency to the URL structure that makes you think ""oh, that's obvious""
+Feels like every other platform should study how they built it
+@supabase I love you ](https://x.com/yatsiv_yuriy/status/1979182362480071162) 
+[
+
+@sdusteric 
+
+Loving #Supabase MCP. Claude Code would not only plan what data we should save but also figure out a migration script by checking what the schema looks like on Supabase via MCP. ](https://x.com/sdusteric/status/1957703488470921550) 
+[
+
+@dadooos_ 
+
+Run supabase locally and just wow in silence! I am impressed! This is the kind of tooling I would want for my team. ](https://x.com/dadooos_/status/1947924753618243663) 
+
+## Open source from day one
+
+Supabase is built in the open because we believe great developer tools should be transparent, inspectable, and owned by the community. Read, contribute, self-host. You're never locked in, and always in control. 
+[
+View on GitHub ](https://github.com/supabase) 
+
+## Build in a weekend, scale to millions 
+
+[ Start your project ](https://supabase.com/dashboard/sign-up)[ Request a demo ](/contact/sales)",2026-12-16T07:59:55.425Z,
+https://react.dev,https://react.dev/,200,React,1509,12870,"React 
+
+# React
+
+The library for web and native user interfaces 
+[Learn React](/learn)[API Reference](/reference/react) 
+
+## Create user interfaces from components
+
+React lets you build user interfaces out of individual pieces called components. Create your own React components like Thumbnail , LikeButton , and Video . Then combine them into entire screens, pages, and apps. 
+
+### Video.js
+
+function Video ( { video } ) { 
+
+return ( 
+
+< div > 
+
+< Thumbnail video = { video } /> 
+
+< a href = { video . url } > 
+
+< h3 > { video . title } </ h3 > 
+
+< p > { video . description } </ p > 
+
+</ a > 
+
+< LikeButton video = { video } /> 
+
+</ div > 
+
+) ; 
+
+} 
+
+### My video
+
+Video description 
+
+Whether you work on your own or with thousands of other developers, using React feels the same. It is designed to let you seamlessly combine components written by independent people, teams, and organizations. 
+
+## Write components with code and markup
+
+React components are JavaScript functions. Want to show some content conditionally? Use an if statement. Displaying a list? Try array map() . Learning React is learning programming. 
+
+### VideoList.js
+
+function VideoList ( { videos , emptyHeading } ) { 
+
+const count = videos . length ; 
+
+let heading = emptyHeading ; 
+
+if ( count > 0 ) { 
+
+const noun = count > 1 ? 'Videos' : 'Video' ; 
+
+heading = count + ' ' + noun ; 
+
+} 
+
+return ( 
+
+< section > 
+
+< h2 > { heading } </ h2 > 
+
+{ videos . map ( video => 
+
+< Video key = { video . id } video = { video } /> 
+
+) } 
+
+</ section > 
+
+) ; 
+
+} 
+
+## 3 Videos
+
+### First video
+
+Video description 
+
+### Second video
+
+Video description 
+
+### Third video
+
+Video description 
+
+This markup syntax is called JSX. It is a JavaScript syntax extension popularized by React. Putting JSX markup close to related rendering logic makes React components easy to create, maintain, and delete. 
+
+## Add interactivity wherever you need it
+
+React components receive data and return what should appear on the screen. You can pass them new data in response to an interaction, like when the user types into an input. React will then update the screen to match the new data. 
+
+### SearchableVideoList.js
+
+import { useState } from 'react' ; 
+
+function SearchableVideoList ( { videos } ) { 
+
+const [ searchText , setSearchText ] = useState ( '' ) ; 
+
+const foundVideos = filterVideos ( videos , searchText ) ; 
+
+return ( 
+
+< > 
+
+< SearchInput 
+
+value = { searchText } 
+
+onChange = { newText => setSearchText ( newText ) } /> 
+
+< VideoList 
+
+videos = { foundVideos } 
+
+emptyHeading = { `No matches for “ ${ searchText } ”` } /> 
+
+</ > 
+
+) ; 
+
+} 
+
+example.com / videos.html 
+
+# React Videos
+
+A brief history of React 
+
+Search 
+
+## 5 Videos
+
+[](https://www.youtube.com/watch?v=8pDqJVdNa44)[
+### React: The Documentary
+
+The origin story of React ](https://www.youtube.com/watch?v=8pDqJVdNa44) 
+[](https://www.youtube.com/watch?v=x7cQ3mrcKaY)[
+### Rethinking Best Practices
+
+Pete Hunt (2013) ](https://www.youtube.com/watch?v=x7cQ3mrcKaY) 
+[](https://www.youtube.com/watch?v=KVZ-P-ZI6W4)[
+### Introducing React Native
+
+Tom Occhino (2015) ](https://www.youtube.com/watch?v=KVZ-P-ZI6W4) 
+[](https://www.youtube.com/watch?v=V-QO-KO90iQ)[
+### Introducing React Hooks
+
+Sophie Alpert and Dan Abramov (2018) ](https://www.youtube.com/watch?v=V-QO-KO90iQ) 
+[](https://www.youtube.com/watch?v=TQQPAU21ZUw)[
+### Introducing Server Components
+
+Dan Abramov and Lauren Tan (2020) ](https://www.youtube.com/watch?v=TQQPAU21ZUw) 
+
+You don’t have to build your whole page in React. Add React to your existing HTML page, and render interactive React components anywhere on it. 
+[ Add React to your page ](/learn/add-react-to-an-existing-project) 
+
+## Go full-stack 
+with a framework
+
+React is a library. It lets you put components together, but it doesn’t prescribe how to do routing and data fetching. To build an entire app with React, we recommend a full-stack React framework like [Next.js](https://nextjs.org) or [React Router](https://reactrouter.com). 
+
+### confs/[slug].js
+
+import { db } from './database.js' ; 
+
+import { Suspense } from 'react' ; 
+
+async function ConferencePage ( { slug } ) { 
+
+const conf = await db . Confs . find ( { slug } ) ; 
+
+return ( 
+
+< ConferenceLayout conf = { conf } > 
+
+< Suspense fallback = { < TalksLoading /> } > 
+
+< Talks confId = { conf . id } /> 
+
+</ Suspense > 
+
+</ ConferenceLayout > 
+
+) ; 
+
+} 
+
+async function Talks ( { confId } ) { 
+
+const talks = await db . Talks . findAll ( { confId } ) ; 
+
+const videos = talks . map ( talk => talk . video ) ; 
+
+return < SearchableVideoList videos = { videos } /> ; 
+
+} 
+
+example.com / confs/react-conf-2021 
+
+React Conf 2021 React Conf 2019 
+
+Search 
+
+## 19 Videos
+
+[
+
+React Conf ](https://www.youtube.com/watch?v=FZ0cG47msEk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=1)[
+### React 18 Keynote
+
+The React Team ](https://www.youtube.com/watch?v=FZ0cG47msEk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=1) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=ytudH8je5ko&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=2)[
+### React 18 for App Developers
+
+Shruti Kapoor ](https://www.youtube.com/watch?v=ytudH8je5ko&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=2) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=pj5N-Khihgc&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=3)[
+### Streaming Server Rendering with Suspense
+
+Shaundai Person ](https://www.youtube.com/watch?v=pj5N-Khihgc&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=3) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=qn7gRClrC9U&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=4)[
+### The First React Working Group
+
+Aakansha Doshi ](https://www.youtube.com/watch?v=qn7gRClrC9U&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=4) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=oxDfrke8rZg&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=5)[
+### React Developer Tooling
+
+Brian Vaughn ](https://www.youtube.com/watch?v=oxDfrke8rZg&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=5) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=lGEMwh32soc&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=6)[
+### React without memo
+
+Xuan Huang (黄玄) ](https://www.youtube.com/watch?v=lGEMwh32soc&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=6) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=mneDaMYOKP8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=7)[
+### React Docs Keynote
+
+Rachel Nabors ](https://www.youtube.com/watch?v=mneDaMYOKP8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=7) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=-7odLW_hG7s&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=8)[
+### Things I Learnt from the New React Docs
+
+Debbie O'Brien ](https://www.youtube.com/watch?v=-7odLW_hG7s&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=8) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=5X-WEQflCL0&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=9)[
+### Learning in the Browser
+
+Sarah Rainsberger ](https://www.youtube.com/watch?v=5X-WEQflCL0&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=9) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=7cPWmID5XAk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=10)[
+### The ROI of Designing with React
+
+Linton Ye ](https://www.youtube.com/watch?v=7cPWmID5XAk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=10) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=zL8cz2W0z34&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=11)[
+### Interactive Playgrounds with React
+
+Delba de Oliveira ](https://www.youtube.com/watch?v=zL8cz2W0z34&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=11) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=lhVGdErZuN4&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=12)[
+### Re-introducing Relay
+
+Robert Balicki ](https://www.youtube.com/watch?v=lhVGdErZuN4&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=12) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=9L4FFrvwJwY&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=13)[
+### React Native Desktop
+
+Eric Rozell and Steven Moyes ](https://www.youtube.com/watch?v=9L4FFrvwJwY&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=13) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=NLj73vrc2I8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=14)[
+### On-device Machine Learning for React Native
+
+Roman Rädle ](https://www.youtube.com/watch?v=NLj73vrc2I8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=14) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=oPfSC5bQPR8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=15)[
+### React 18 for External Store Libraries
+
+Daishi Kato ](https://www.youtube.com/watch?v=oPfSC5bQPR8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=15) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=dcm8fjBfro8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=16)[
+### Building Accessible Components with React 18
+
+Diego Haz ](https://www.youtube.com/watch?v=dcm8fjBfro8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=16) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=S4a0QlsH0pU&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=17)[
+### Accessible Japanese Form Components with React
+
+Tafu Nakazaki ](https://www.youtube.com/watch?v=S4a0QlsH0pU&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=17) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=b3l4WxipFsE&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=18)[
+### UI Tools for Artists
+
+Lyle Troxell ](https://www.youtube.com/watch?v=b3l4WxipFsE&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=18) 
+[
+
+React Conf ](https://www.youtube.com/watch?v=HS6vIYkSNks&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=19)[
+### Hydrogen + React 18
+
+Helen Lin ](https://www.youtube.com/watch?v=HS6vIYkSNks&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=19) 
+
+React is also an architecture. Frameworks that implement it let you fetch data in asynchronous components that run on the server or even during the build. Read data from a file or a database, and pass it down to your interactive components. 
+[ Get started with a framework ](/learn/creating-a-react-app) 
+
+## Use the best from every platform
+
+People love web and native apps for different reasons. React lets you build both web apps and native apps using the same skills. It leans upon each platform’s unique strengths to let your interfaces feel just right on every platform. 
+
+example.com 
+
+Stay true to the web 
+People expect web app pages to load fast. On the server, React lets you start streaming HTML while you’re still fetching data, progressively filling in the remaining content before any JavaScript code loads. On the client, React can use standard web APIs to keep your UI responsive even in the middle of rendering. 
+
+12:25 PM 
+
+Go truly native 
+People expect native apps to look and feel like their platform. [React Native](https://reactnative.dev) and [Expo](https://github.com/expo/expo) let you build apps in React for Android, iOS, and more. They look and feel native because their UIs are truly native. It’s not a web view—your React components render real Android and iOS views provided by the platform. 
+
+With React, you can be a web and a native developer. Your team can ship to many platforms without sacrificing the user experience. Your organization can bridge the platform silos, and form teams that own entire features end-to-end. 
+[ Build for native platforms ](https://reactnative.dev/) 
+
+## Upgrade when the future is ready
+
+React approaches changes with care. Every React commit is tested on business-critical surfaces with over a billion users. Over 100,000 React components at Meta help validate every migration strategy. 
+
+The React team is always researching how to improve React. Some research takes years to pay off. React has a high bar for taking a research idea into production. Only proven approaches become a part of React. 
+[ Read more React news ](/blog) 
+
+Latest React News 
+
+[
+
+## React 19.3
+
+September 9, 2026 ](/blog/2026/09/09/react-19-3) 
+[
+
+## The React Foundation: A New Home for React Hosted by the Linux Foundation
+
+February 24, 2026 ](/blog/2026/02/24/the-react-foundation) 
+[
+
+## Additional Vulnerabilities in RSC
+
+December 11, 2025 ](/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components) 
+[
+
+## Vulnerability in React Server Components
+
+December 3, 2025 ](/blog/2025/12/03/critical-security-vulnerability-in-react-server-components) 
+[ Read more React news ](/blog) 
+
+## Join a community 
+of millions
+
+You’re not alone. Two million developers from all over the world visit the React docs every month. React is something that people and teams can agree on. 
+
+This is why React is more than a library, an architecture, or even an ecosystem. React is a community. It’s a place where you can ask for help, find opportunities, and meet new friends. You will meet both developers and designers, beginners and experts, researchers and artists, teachers and students. Our backgrounds may be very different, but React lets us all create user interfaces together. 
+
+## Welcome to the 
+React community
+[Get Started](/learn)",2026-12-16T08:00:01.127Z,
+https://nextjs.org,https://nextjs.org/,200,Next.js by Vercel - The React Framework,585,4965,"- Next.js by Vercel - The React Framework 
+
+# The React Framework for the Web
+
+Used by the world's largest companies, Next.js enables you to create high-quality web applications with the power of React components. 
+
+$ npx create-next-app@latest npx create-next-app@latest 
+
+## Everything you need to build great products on the web
+
+[
+
+Built-in Optimizations → Automatic Image, Font, and Script Optimizations for improved UX and Core Web Vitals. ](/docs/app/getting-started/images)
+- [
+
+Dynamic HTML Streaming → Instantly stream UI from the server, integrated with the App Router and React Suspense. ](/docs/app/getting-started/fetching-data#streaming)
+- [
+
+React Server Components → Add components without sending additional client-side JavaScript. Built on the latest React features. ](/docs/app/getting-started/server-and-client-components)
+- [
+Data Fetching → Make your React component async and await your data. Next.js supports both server and client data fetching. ](/docs/app/getting-started/fetching-data)
+- [
+CSS Support → Style your application with your favorite tools, including support for CSS Modules, Tailwind CSS, and popular community libraries. ](/docs/app/getting-started/css)
+- [
+Client and Server Rendering → Flexible rendering and caching options, including Incremental Static Regeneration (ISR), on a per-page level. ](/docs/app/getting-started/server-and-client-components)
+- [
+Server Actions → Run server code by calling a function. Skip the API. Then, easily revalidate cached data and update your UI in one network roundtrip. ](/docs/app/getting-started/mutating-data)
+- [
+Route Handlers → Build API endpoints to securely connect with third-party services for handling auth or listening for webhooks. ](/docs/app/getting-started/route-handlers)
+- [
+Proxy → Take control of the incoming request. Use code to define routing and access rules for authentication, experimentation, and internationalization. ](/docs/app/getting-started/proxy)
+- [
+Advanced Routing & Nested Layouts → Create routes using the file system, including support for more advanced routing patterns and UI layouts. ](/docs/app/getting-started/layouts-and-pages)
+- [ Next.js 16 → The power of full-stack to the frontend.
+Read the release notes. ](/blog/next-16) 
+
+## Built on a foundation of fast, production-grade tooling
+
+- [
+
+React → The library for web and native user interfaces. Next.js is built on the latest React features, including Server Components and Actions. ](https://react.dev/)
+- [
+
+Turbopack → An incremental bundler optimized for JavaScript and TypeScript, written in Rust, and built into Next.js. ](/docs/app/api-reference/turbopack)
+- [
+
+Speedy Web Compiler → An extensible Rust-based platform for the next generation of fast developer tools, and can be used for both compilation and minification. ](https://swc.rs/) 
+
+## The framework of choice 
+when it matters
+
+[ ](https://vercel.com/customers/washington-post-next.js-vercel-engineering-at-the-speed-of-breaking-news)[ ](https://vercel.com/customers/how-sonos-amplified-their-devex) 
+[ ](https://www.notion.com/)[ ](https://dice.fm/)[ ](https://www.nike.com/) 
+
+For performance, efficiency and developer experience . Next.js is trusted by some of the biggest names on the web. 
+
+“ It’s just a pity we didn’t go sooner. Next.js and Vercel make our developers happier, make us go to market quicker, and let us move with confidence. ” Jonathan Lemon Software Engineering Manager 
+“ With Next.js, we now consistently average 0.09 or lower for Cumulative Layout Shift, placing our site in the top tier for user experience and Core Web Vitals. ” Senior Software Engineer, Frontend 
+
+## Get started in seconds
+
+Jumpstart your Next.js development with pre-built solutions from Vercel and our community. 
+[ Deploy Now ](https://vercel.com/new/clone?utm_source=next-site&utm_medium=homepage&utm_campaign=nextjs-templates&b=main&s=https%3A%2F%2Fgithub.com%2Fvercel%2Fvercel%2Ftree%2Fmain%2Fexamples%2Fnextjs&template=nextjs&teamCreateStatus=hidden)[ All templates ](https://vercel.com/templates/next.js?utm_source=next-site&utm_medium=homepage&utm_campaign=nextjs-templates) 
+- [
+Next.js Boilerplate A Next.js application and a Serverless Function API Route. examples/nextjs ](https://vercel.com/templates/next.js/nextjs-boilerplate)
+- [
+Chatbot A full-featured, hackable Next.js AI chatbot built by Vercel. examples/chatbot ](https://vercel.com/templates/next.js/chatbot)
+- [
+Platforms Starter Kit A template for site builders and low-code tools. vercel/platforms ](https://vercel.com/templates/next.js/platforms-starter-kit)
+- [
+ISR Blog Incremental Static Regeneration blog with Next.js and WordPress. examples/cms-wordpress ](https://vercel.com/templates/next.js/isr-blog-nextjs-wordpress)
+- [
+Next.js Commerce Starter kit for high-performance ecommerce sites. vercel/commerce ](https://vercel.com/templates/next.js/nextjs-commerce) 
+
+## Ready to deploy?
+
+[ Get started ](/docs)[ Learn Next.js ](/learn)",2026-12-16T08:00:07.403Z,
+https://crawlee.dev,https://crawlee.dev/,200,Crawlee · Build reliable crawlers. Fast.,342,4017,"Crawlee · Build reliable crawlers. Fast. 
+
+[Skip to main content](#__docusaurus_skipToContent_fallback) 
+
+# Build reliable web scrapers. Fast.
+
+Crawlee is a web scraping library for JavaScript and Python. It handles blocking, crawling, proxies, and browsers for you. 
+
+[ Learn more ](/js) npx crawlee create my-crawler 
+
+[ Learn more ](https://crawlee.dev/python) uvx 'crawlee[cli]' create my-crawler 
+
+JavaScript Python 
+
+[Run on ](https://console.apify.com/actors/6i5QsHBMtm3hKph70?runConfig=eyJ1IjoiRWdQdHczb2VqNlRhRHQ1cW4iLCJ2IjoxfQ.eyJpbnB1dCI6IntcbiAgICBcImNvZGVcIjogXCJpbXBvcnQgeyBQbGF5d3JpZ2h0Q3Jhd2xlciB9IGZyb20gJ2NyYXdsZWUnO1xcblxcbi8vIENyYXdsZXIgc2V0dXAgZnJvbSB0aGUgcHJldmlvdXMgZXhhbXBsZS5cXG5jb25zdCBjcmF3bGVyID0gbmV3IFBsYXl3cmlnaHRDcmF3bGVyKHtcXG4gICAgLy8gVXNlIHRoZSByZXF1ZXN0SGFuZGxlciB0byBwcm9jZXNzIGVhY2ggb2YgdGhlIGNyYXdsZWQgcGFnZXMuXFxuICAgIGFzeW5jIHJlcXVlc3RIYW5kbGVyKHsgcmVxdWVzdCwgcGFnZSwgZW5xdWV1ZUxpbmtzLCBwdXNoRGF0YSwgbG9nIH0pIHtcXG4gICAgICAgIGNvbnN0IHRpdGxlID0gYXdhaXQgcGFnZS50aXRsZSgpO1xcbiAgICAgICAgbG9nLmluZm8oYFRpdGxlIG9mICR7cmVxdWVzdC5sb2FkZWRVcmx9IGlzICcke3RpdGxlfSdgKTtcXG5cXG4gICAgICAgIC8vIFNhdmUgcmVzdWx0cyBhcyBKU09OIHRvIC4vc3RvcmFnZS9kYXRhc2V0cy9kZWZhdWx0XFxuICAgICAgICBhd2FpdCBwdXNoRGF0YSh7IHRpdGxlLCB1cmw6IHJlcXVlc3QubG9hZGVkVXJsIH0pO1xcblxcbiAgICAgICAgLy8gRXh0cmFjdCBsaW5rcyBmcm9tIHRoZSBjdXJyZW50IHBhZ2VcXG4gICAgICAgIC8vIGFuZCBhZGQgdGhlbSB0byB0aGUgY3Jhd2xpbmcgcXVldWUuXFxuICAgICAgICBhd2FpdCBlbnF1ZXVlTGlua3MoKTtcXG4gICAgfSxcXG5cXG4gICAgLy8gVW5jb21tZW50IHRoaXMgb3B0aW9uIHRvIHNlZSB0aGUgYnJvd3NlciB3aW5kb3cuXFxuICAgIC8vIGhlYWRsZXNzOiBmYWxzZSxcXG5cXG4gICAgLy8gQ29tbWVudCB0aGlzIG9wdGlvbiB0byBzY3JhcGUgdGhlIGZ1bGwgd2Vic2l0ZS5cXG4gICAgbWF4UmVxdWVzdHNQZXJDcmF3bDogMjAsXFxufSk7XFxuXFxuLy8gQWRkIGZpcnN0IFVSTCB0byB0aGUgcXVldWUgYW5kIHN0YXJ0IHRoZSBjcmF3bC5cXG5hd2FpdCBjcmF3bGVyLnJ1bihbJ2h0dHBzOi8vY3Jhd2xlZS5kZXYnXSk7XFxuXFxuLy8gRXhwb3J0IHRoZSBlbnRpcmV0eSBvZiB0aGUgZGF0YXNldCB0byBhIHNpbmdsZSBmaWxlIGluXFxuLy8gLi9zdG9yYWdlL2tleV92YWx1ZV9zdG9yZXMvcmVzdWx0LmNzdlxcbmNvbnN0IGRhdGFzZXQgPSBhd2FpdCBjcmF3bGVyLmdldERhdGFzZXQoKTtcXG5hd2FpdCBkYXRhc2V0LmV4cG9ydFRvQ1NWKCdyZXN1bHQnKTtcXG5cXG4vLyBPciB3b3JrIHdpdGggdGhlIGRhdGEgZGlyZWN0bHkuXFxuY29uc3QgZGF0YSA9IGF3YWl0IGNyYXdsZXIuZ2V0RGF0YSgpO1xcbmNvbnNvbGUudGFibGUoZGF0YS5pdGVtcyk7XFxuXCJcbn0iLCJvcHRpb25zIjp7ImNvbnRlbnRUeXBlIjoiYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCIsIm1lbW9yeSI6NDA5Nn19.WKB14SjgTceKYyhONw2oXTkiOao6X4-UAS7cIuwqGvo&asrc=run_on_apify)
+
+import { PlaywrightCrawler } from 'crawlee' ; 
+
+// PlaywrightCrawler crawls the web using a headless browser controlled by the Playwright library. 
+
+const crawler = new PlaywrightCrawler ( { 
+
+// Use the requestHandler to process each of the crawled pages. 
+
+async requestHandler ( { request , page , enqueueLinks , pushData , log } ) { 
+
+const title = await page . title ( ) ; 
+
+log . info ( ` Title of ${ request . loadedUrl } is ' ${ title } ' ` ) ; 
+
+// Save results as JSON to `./storage/datasets/default` directory. 
+
+await pushData ( { title , url : request . loadedUrl } ) ; 
+
+// Extract links from the current page and add them to the crawling queue. 
+
+await enqueueLinks ( ) ; 
+
+} , 
+
+// Uncomment this option to see the browser window. 
+
+// headless: false, 
+
+// Comment this option to scrape the full website. 
+
+maxRequestsPerCrawl : 20 , 
+
+} ) ; 
+
+// Add first URL to the queue and start the crawl. 
+
+await crawler . run ( [ 'https://crawlee.dev' ] ) ; 
+
+// Export the whole dataset to a single file in `./result.csv`. 
+
+await crawler . exportData ( './result.csv' ) ; 
+
+// Or work with the data directly. 
+
+const data = await crawler . getData ( ) ; 
+
+console . table ( data . items ) ; 
+
+Or start with a template from our CLI 
+$ npx crawlee create my-crawler 
+Built with 🤍 by Apify. Forever free and open-source. 
+
+## Get started now!
+
+Crawlee won’t fix broken selectors for you (yet), but it makes building and maintaining reliable crawlers faster and easier—so you can focus on what matters most. 
+[ Get started with JS ](/js)[ Get started with Python ](https://crawlee.dev/python)",2026-12-16T08:00:26.263Z,

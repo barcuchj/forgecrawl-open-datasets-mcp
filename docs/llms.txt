@@ -1,53 +1,41 @@
-# ForgeCrawl Open Data Observatory (2026-12-07)
+# ForgeCrawl Open Data Observatory & 35-Actor Benchmark Hub
+> Live MIT-licensed open datasets, real-world business use cases, and live Apify Actor benchmarks in EN / CS / DE.
+> Hub URL: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/ (Languages: ?lang=en, ?lang=cs, ?lang=de)
+> Updated: 2026-12-16T08:12:12Z | Actors: 35 | Fresh Benchmark Rows: 3,137
 
-> The largest open monthly market, AI Search Readiness (`/llms.txt`), SaaS, Real Estate, Hiring, E-Commerce & YouTube RAG benchmark — 53,604 freshly extracted MIT-licensed records + 1,840,165 transcript words across 7 live studies, refreshed automatically on the 1st of every month via ForgeCrawl Labs Apify Actors.
-
-## Live Explorer
-- Interactive 7-Tab Observatory: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/
-- GitHub Repository (MIT Open Data): https://github.com/barcuchj/forgecrawl-open-datasets-mcp
-- Free Importable n8n Workflow Templates: https://github.com/barcuchj/forgecrawl-n8n-templates
-- All 35 ForgeCrawl Apify Actors: https://apify.com/forgecrawl
-
-## 7 Live Open Benchmarks (Updated 2026-12-07)
-
-1. **AI Search Readiness & `/llms.txt` Adoption (10,000 Global Websites)**
-   - Headline: 1,309 / 10,000 (13.1%) publish `/llms.txt`; 1,385 (13.9%) block >=1 AI crawler (RFC 9309).
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#ai
-   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-benchmark-2026-12.csv
-   - Actor: https://apify.com/forgecrawl/ai-readiness-auditor
-
-2. **Central European Real Estate Price/m² & Gross Rental Yield (5,344 Listings Across 13 Cities in CZ/AT/PL)**
-   - Headline: Gross annual rental yields range from 3.41% to 5.62% across 13 Czech, Austrian & Polish cities.
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#realestate
-   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ce-real-estate-index-2026-12.csv
-   - Actors: https://apify.com/forgecrawl/sreality-cz-scraper | https://apify.com/forgecrawl/willhaben-at-scraper | https://apify.com/forgecrawl/otodom-pl-scraper
-
-3. **Top 108 AI, SaaS & Consumer iOS Apps (20,622 Customer Reviews)**
-   - Headline: 43.4% of recent reviews are 1–2 stars despite high headline store averages.
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#appstore
-   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/saas-ai-ios-reviews-5000-2026-12.csv
-   - Actor: https://apify.com/forgecrawl/appstore-reviews-apps-scraper
-
-4. **Live Tech ATS Hiring Signals (10,666 Open Roles Across 86 Companies)**
-   - Headline: Only 20.6% of open Greenhouse, Lever & Ashby tech roles explicitly list Remote work.
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#ats
-   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/tech-ats-hiring-index-2026-12.csv
-   - Actor: https://apify.com/forgecrawl/ats-jobs-scraper
-
-5. **European B2B Tech Stack, Impressum & DNS MX Compliance (944 Companies Across 11 Markets)**
-   - Headline: 32.9% expose legal Impressum pages; 36.8% expose live DNS MX-verified emails.
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#b2b
-   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/eu-b2b-techstack-impressum-2026-12.csv
-   - Actor: https://apify.com/forgecrawl/eu-contact-impressum-enricher
-
-6. **YouTube AI & Developer Talks RAG Corpus (213 Full Transcripts, 1,840,165 Words, 181.3 Hours)**
-   - Headline: Clean MIT-licensed spoken-language JSONL corpus of top AI, ML & software engineering lectures ready for chunking & RAG embeddings.
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#youtube
-   - Raw JSONL: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/youtube-ai-dev-rag-corpus-2026-12.jsonl
-   - Actor: https://apify.com/forgecrawl/youtube-video-transcript-scraper
-
-7. **Shopify D2C Holiday Discounts & Stockouts (5,815 Live SKUs Across 30 Brands)**
-   - Headline: 23.5% (1,369/5,815) of sampled SKUs carry active holiday compare-at markdowns.
-   - Live Tab: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/#shopify
-   - Raw CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/shopify-d2c-discounts-2026-12.csv
-   - Actor: https://apify.com/forgecrawl/shopify-products-fast-scraper
+## All 35 Public Apify Actors & Open Datasets (MIT CSV)
+- **willhaben-at-scraper** ($0.60/1k, 120 rows, 25.9s): Investors & Austrian agencies: automate gross rental yield calculations, >=3% price-drop alerts, and Vienna/Graz/Linz/Salzburg pricing benchmarks. | Store: https://apify.com/forgecrawl/willhaben-at-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/willhaben-at-scraper-2026-12.csv
+- **sreality-cz-scraper** ($0.60/1k, 120 rows, 66.5s): Czech property funds & brokers: track Prague/Brno/Ostrava asking prices per m², detect undervalued listings, and monitor market liquidity daily. | Store: https://apify.com/forgecrawl/sreality-cz-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/sreality-cz-scraper-2026-12.csv
+- **bezrealitky-scraper** ($1.50/1k, 80 rows, 160.3s): Buyers & relocation teams: capture zero-commission direct-owner apartments in Czechia the minute they appear without browser overhead. | Store: https://apify.com/forgecrawl/bezrealitky-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/bezrealitky-scraper-2026-12.csv
+- **otodom-pl-scraper** ($0.80/1k, 61 rows, 78.6s): Cross-border real estate analysts: compare Warsaw, Wroclaw & Krakow yields (5.5%+) and track private vs. agency supply shifts. | Store: https://apify.com/forgecrawl/otodom-pl-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/otodom-pl-scraper-2026-12.csv
+- **bazos-classifieds-scraper** ($0.50/1k, 91 rows, 16.9s): Resellers, auto dealers & procurement teams: spot cross-border electronics, car, and machinery arbitrage across 4 Central European countries. | Store: https://apify.com/forgecrawl/bazos-classifieds-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/bazos-classifieds-scraper-2026-12.csv
+- **olx-pl-scraper** ($0.60/1k, 80 rows, 24.6s): E-commerce resellers & market analysts: monitor Polish secondhand pricing medians, rental availability, and seller inventory trends. | Store: https://apify.com/forgecrawl/olx-pl-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/olx-pl-scraper-2026-12.csv
+- **local-business-extractor** ($1.50/1k, 25 rows, 32.7s): Local SEO agencies & directory builders: extract verified addresses, opening hours, phones, and geo coordinates from Schema.org JSON-LD. | Store: https://apify.com/forgecrawl/local-business-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/local-business-extractor-2026-12.csv
+- **ats-jobs-scraper** ($0.80/1k, 250 rows, 3.9s): B2B sales & recruiting teams: detect high-intent buying signals when target SaaS accounts suddenly open 5+ engineering or sales roles. | Store: https://apify.com/forgecrawl/ats-jobs-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ats-jobs-scraper-2026-12.csv
+- **jobs-cz-scraper** ($0.50/1k, 100 rows, 48.8s): HR analytics & recruiters: benchmark Czech salary bands, monitor competitor hiring velocity, and build niche job aggregators. | Store: https://apify.com/forgecrawl/jobs-cz-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/jobs-cz-scraper-2026-12.csv
+- **tech-remote-jobs-scraper** (FREE, 150 rows, 4.3s): Developers & staffing agencies: free unified feed of remote engineering roles and transparent salary ranges from RemoteOK and Hacker News. | Store: https://apify.com/forgecrawl/tech-remote-jobs-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/tech-remote-jobs-scraper-2026-12.csv
+- **job-posting-extractor** ($1.50/1k, 20 rows, 9.2s): Job boards & comp researchers: pull standardized salary ranges, currency, employment type, and publish dates from any career page. | Store: https://apify.com/forgecrawl/job-posting-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/job-posting-extractor-2026-12.csv
+- **eu-contact-impressum-enricher** ($0.80/1k, 40 rows, 130.5s): DACH & EU B2B growth teams: enrich domains with statutory Impressum legal entities, VAT/IČO IDs, tech stacks, and DNS MX-verified emails. | Store: https://apify.com/forgecrawl/eu-contact-impressum-enricher | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/eu-contact-impressum-enricher-2026-12.csv
+- **brand-contact-extractor** ($2.50/1k, 30 rows, 3.5s): Marketing agencies & CRM enrichment: extract logos, LinkedIn/X/GitHub/Instagram handles, phones, and contact pages from bulk domain lists. | Store: https://apify.com/forgecrawl/brand-contact-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/brand-contact-extractor-2026-12.csv
+- **bulk-email-mx-validator** ($0.20/1k [Standby <500ms], 50 rows, 2.6s): RevOps & email marketers: cut bounce rates before campaigns via RFC syntax, live DNS MX, role-based, and disposable domain checks (<500ms Standby). | Store: https://apify.com/forgecrawl/bulk-email-mx-validator | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/bulk-email-mx-validator-2026-12.csv
+- **shopify-products-fast-scraper** ($0.40/1k, 135 rows, 32.9s): D2C brands & e-commerce managers: monitor competitor compare-at discounts, restocks, and new SKU launches without headless Chrome. | Store: https://apify.com/forgecrawl/shopify-products-fast-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/shopify-products-fast-scraper-2026-12.csv
+- **product-jsonld-extractor** ($2.50/1k [Standby <500ms], 20 rows, 8.4s): Price-comparison & MAP monitoring teams: extract standardized price, SKU, GTIN, brand, and stock status from any storefront (<500ms Standby). | Store: https://apify.com/forgecrawl/product-jsonld-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/product-jsonld-extractor-2026-12.csv
+- **ai-readiness-auditor** ($3.00/1k [Standby <500ms], 100 rows, 88.1s): SEO & GEO consultants: audit client sites for `llms.txt`, GPTBot/ClaudeBot/PerplexityBot blocks, and Schema.org readiness (<500ms Standby). | Store: https://apify.com/forgecrawl/ai-readiness-auditor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/ai-readiness-auditor-2026-12.csv
+- **domain-intel-profiler** ($0.40/1k [Standby <500ms], 100 rows, 43.1s): Security & vendor-risk teams: bulk check DNS, SPF/DMARC email security, TLS expiry, HTTP headers, and `security.txt` (<500ms Standby). | Store: https://apify.com/forgecrawl/domain-intel-profiler | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/domain-intel-profiler-2026-12.csv
+- **url-redirect-auditor** ($0.80/1k, 50 rows, 4.7s): Technical SEO & DevOps teams: catch 301/302 redirect loops, slow hops, and silent 404s across site migrations and XML sitemaps. | Store: https://apify.com/forgecrawl/url-redirect-auditor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/url-redirect-auditor-2026-12.csv
+- **og-metadata-extractor** ($0.80/1k, 50 rows, 10.7s): Content & growth teams: verify `og:image`, Twitter/X Cards, canonical URLs, and JSON-LD blocks across thousands of landing pages. | Store: https://apify.com/forgecrawl/og-metadata-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/og-metadata-extractor-2026-12.csv
+- **fast-sitemap-extractor** (FREE, 200 rows, 2.5s): SEO engineers & RAG builders: free recursive unpacking of nested `sitemap_index.xml` and `robots.txt` with `lastmod` dates. | Store: https://apify.com/forgecrawl/fast-sitemap-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/fast-sitemap-extractor-2026-12.csv
+- **pkg-cve-auditor** ($0.35/1k, 60 rows, 21.4s): DevSecOps & engineering leads: monitor npm, PyPI, Maven, Go, Cargo & NuGet dependencies against OSV.dev CVEs in automated Slack digests. | Store: https://apify.com/forgecrawl/pkg-cve-auditor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/pkg-cve-auditor-2026-12.csv
+- **openapi-endpoint-auditor** ($1.00/1k, 219 rows, 4.8s): AppSec & API governance teams: flatten OpenAPI 3.x/Swagger 2.0 specs into an auditable inventory of routes, auth schemes, and parameters. | Store: https://apify.com/forgecrawl/openapi-endpoint-auditor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/openapi-endpoint-auditor-2026-12.csv
+- **github-repo-intel** ($0.45/1k, 50 rows, 9.2s): VCs, CTOs & open-source teams: score repository adoption, license risk, release cadence, and issue backlog across dozens of repos. | Store: https://apify.com/forgecrawl/github-repo-intel | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/github-repo-intel-2026-12.csv
+- **playwright-api-sniffer** ($1.50/1k, 30 rows, 36.8s): Data engineers & AppSec analysts: discover undocumented background JSON APIs inside JS web apps to build 10x faster HTTP integrations. | Store: https://apify.com/forgecrawl/playwright-api-sniffer | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/playwright-api-sniffer-2026-12.csv
+- **youtube-video-transcript-scraper** ($0.50/1k [Standby <500ms], 15 rows, 181.3s): AI/RAG builders & content teams: extract reliable transcripts and auto-translations (even on cloud IPs) for LLM summaries and knowledge bases (<500ms Standby). | Store: https://apify.com/forgecrawl/youtube-video-transcript-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/youtube-video-transcript-scraper-2026-12.csv
+- **appstore-reviews-apps-scraper** ($0.30/1k, 60 rows, 2.5s): Product managers & SaaS founders: mine competitor 1–2 star iOS reviews to uncover churn triggers, feature gaps, and ad copy angles. | Store: https://apify.com/forgecrawl/appstore-reviews-apps-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/appstore-reviews-apps-scraper-2026-12.csv
+- **huggingface-hub-scraper** (FREE, 150 rows, 2.8s): ML engineers & AI researchers: free daily tracking of trending open-weight models, MIT datasets, licenses, and Spaces. | Store: https://apify.com/forgecrawl/huggingface-hub-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/huggingface-hub-scraper-2026-12.csv
+- **reddit-ai-research-scraper** ($0.50/1k, 80 rows, 107.6s): Market researchers & AI agents: pull full nested subreddit discussions formatted directly as clean LLM-ready Markdown. | Store: https://apify.com/forgecrawl/reddit-ai-research-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/reddit-ai-research-scraper-2026-12.csv
+- **fast-markdown-extractor** ($0.40/1k [Standby <500ms], 30 rows, 7.1s): AI engineers & RAG pipelines: strip nav/ad clutter into token-efficient Markdown over plain HTTP (<500ms Standby API). | Store: https://apify.com/forgecrawl/fast-markdown-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/fast-markdown-extractor-2026-12.csv
+- **spa-content-markdown-crawler** ($1.20/1k, 10 rows, 168.5s): AI & docs indexing teams: render React/Next.js/Vue SPAs with Playwright asset-blocking into clean RAG-ready Markdown. | Store: https://apify.com/forgecrawl/spa-content-markdown-crawler | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/spa-content-markdown-crawler-2026-12.csv
+- **html-table-extractor** (FREE, 343 rows, 8.2s): Data analysts & finance teams: free zero-browser extraction of public HTML tables into clean normalized JSON and CSV rows. | Store: https://apify.com/forgecrawl/html-table-extractor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/html-table-extractor-2026-12.csv
+- **news-keyword-monitor** ($0.30/1k, 100 rows, 4.0s): PR, brand & competitive-intel teams: affordable real-time media monitoring across Google & Bing News with incremental dedup. | Store: https://apify.com/forgecrawl/news-keyword-monitor | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/news-keyword-monitor-2026-12.csv
+- **universal-feed-reader** ($1.00/1k, 110 rows, 4.0s): Newsletter curators & automation builders: normalize heterogeneous RSS 2.0, Atom, and JSON Feeds with date filtering and dedup. | Store: https://apify.com/forgecrawl/universal-feed-reader | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/universal-feed-reader-2026-12.csv
+- **webpage-screenshot-pdf** ($1.00/1k, 8 rows, 292.6s): Compliance, QA & sales teams: archive full-page PNG proofs and print-ready PDFs of invoices, dashboards, or competitor pages. | Store: https://apify.com/forgecrawl/webpage-screenshot-pdf | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/webpage-screenshot-pdf-2026-12.csv
