@@ -1,7 +1,7 @@
 # ForgeCrawl Open Data Observatory & 35-Actor Benchmark Hub
 > Live MIT-licensed open datasets, real-world business use cases, and live Apify Actor benchmarks in EN / CS / DE.
 > Hub URL: https://barcuchj.github.io/forgecrawl-open-datasets-mcp/ (Languages: ?lang=en, ?lang=cs, ?lang=de)
-> Updated: 2026-12-18T13:53:12Z | Actors: 35 | Fresh Benchmark Rows: 3,137
+> Updated: 2026-12-19T09:37:56Z | Actors: 35 | Fresh Benchmark Rows: 3,137
 
 ## All 35 Public Apify Actors & Open Datasets (MIT CSV)
 - **willhaben-at-scraper** ($0.60/1k, 120 rows, 25.9s): Investors & Austrian agencies: automate gross rental yield calculations, >=3% price-drop alerts, and Vienna/Graz/Linz/Salzburg pricing benchmarks. | Store: https://apify.com/forgecrawl/willhaben-at-scraper | CSV: https://raw.githubusercontent.com/barcuchj/forgecrawl-open-datasets-mcp/main/datasets/willhaben-at-scraper-2026-12.csv
